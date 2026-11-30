@@ -10,11 +10,12 @@ DAMAGED = [
     ('Regensburger Altstadt', 'Christmas market text has lost words'),
     ('ange Tir es für Milch', 'glass-bottle text ends in unreadable fragments'),
     ('quilt kaum ein Regeln', 'toy-industry text has lost words in the middle'),
+    ('Nun haben wir {7} Bitte', 'word list was cut to the 10 answers (no distractors) and the key for gaps 6-8 does not fit the sentence ("Nun haben wir nun Bitte")'),
     ('Münzen fast allen europäischen Mitgliedsstaaten', 'banknote forgery text has garbled sentences in its last three paragraphs'),
 ]
 found = []
 for lv in ('b1', 'b2'):
-    for part in ('lesen1', 'lesen2'):
+    for part in ('lesen1', 'lesen2', 'sprach1', 'sprach2', 'lesen3'):
         fn = f'{D}/{lv}/{part}.json'
         data = json.load(open(fn, encoding='utf8'))
         for it in data:

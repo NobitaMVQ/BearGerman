@@ -121,3 +121,10 @@ select.dup{border-color:var(--die);box-shadow:inset 0 0 0 1px var(--die)}
 .mkso.sel{border-color:var(--pick);background:color-mix(in srgb,var(--pick) 14%,var(--card))}
 .mkso.used{opacity:.6}
 .mkso.clr{font:600 15px "Be Vietnam Pro",sans-serif;color:var(--mute);background:var(--card)}
+
+/* retry list */
+.mkprac{list-style:none;margin:8px 0 0;padding:0}
+.mkprac li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:10px 0;border-top:1px solid var(--edge)}
+.mkprac li>div{overflow-wrap:anywhere}
+.mkprac small{grid-column:1;color:var(--mute);font-size:13px}
+.mkprac button{grid-row:1/3;grid-column:2;min-height:44px;padding:6px 16px;border-radius:10px;font-weight:700}

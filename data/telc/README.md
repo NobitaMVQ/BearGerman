@@ -98,3 +98,11 @@ but **not every text was read individually**. Lesen 3 ads and the Sprachbaustein
 **Damaged items** (`damaged.json`): five items have lost words or figures that cannot be restored without the original
 (b1-lesen1-04, b1-lesen1-19, b2-lesen1-18, b2-lesen1-45, b2-lesen2-26). They are flagged `"damaged": true`, kept in the
 data, and skipped by the mock test.
+
+## Answer audit and Sprachbausteine
+Every cloze item was re-checked by filling in the keyed answers and running LanguageTool with all style and repetition rules.
+Fixed: `nahkommen` → `nachkommen` (b2-sprach2-06), three nouns that must be capitalised (Takt, Rand, Flut), two stray capitals,
+a missing space, and the whole punctuation of the letter b2-sprach1-21. **b1-sprach2-12** has a word list cut to the 10 answers
+(no distractors) and keys for gaps 6–8 that do not fit the sentence; it is flagged damaged.
+A proposed automatic fix for Lesen 3 ads (lowercasing line-initial capitals) was tested and **rejected**: it would have lowercased
+real sentence starts, because every ad line is independent. Lesen 3 ads were therefore not auto-edited.

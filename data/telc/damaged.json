@@ -10,6 +10,11 @@
   "reason": "Christmas market text has lost words"
  },
  {
+  "id": "b1-sprach2-12",
+  "title": "THOMAS/ANNA JENNIFER",
+  "reason": "word list was cut to the 10 answers (no distractors) and the key for gaps 6-8 does not fit the sentence (\"Nun haben wir nun Bitte\")"
+ },
+ {
   "id": "b2-lesen1-18",
   "title": "Spielen",
   "reason": "toy-industry text has lost words in the middle"

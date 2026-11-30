@@ -8,7 +8,7 @@
   "source": "quiz/210.html",
   "heading": "Herr Blanco Ruiz (PETRA)",
   "text": [
-   "Sehr geehrte Herr Blanco Ruiz,",
+   "Sehr geehrter Herr Blanco Ruiz,",
    "ich schreibe Ihnen auf die Anzeige, die {1} in der heutigen Bild – Zeitung aufgefallen ist. Da ich {2} einige Monate beruflich nach Südamerika gehe, muss ich sehr schnell Spanisch lernen. Für einen richtigen Sprachkurs habe ich leider {3} Zeit. Aber Ihre Methode interessiert mich, vor allem die Sprachübungen {4} den CDs.",
    "Ich denke, damit könnte ich ganz {5}. Ich arbeite {6} liebsten mit meinem PC. Sie schreiben, {7} Ihr Programm besonders die alltägliche Kommunikation fördert. Wie lange wird es dauern, {8} ich mich meinen Geschäftsfreunden richtig unterhalten kann? Und wie viele Stunden {9} Woche sollte man mindestens üben? Können Sie mir eine Musterlektion schicken? Ich {10} gerne ausprobieren, wie ihre Methode funktioniert.",
    "Mit freundlichen Grüßen",
@@ -628,9 +628,9 @@
   "heading": "Sahara-Länder",
   "text": [
    "Sehr geehrte Damen und Herren,",
-   "seit längerem plane ich eine Wanderreise in die Sahara-Länder. Nun ist mir beim Lesen der Zeitschrift Berge die Anzeige von Geo-Tours aufgefallen, denn {1} steht, dass Sie auf Erlebnisreisen in Wüstenregionen spezialisiert sind. Vielleicht haben Sie das richtige Angebot für uns - {2} für mich und meine 17-Jährige Tochter.",
+   "seit längerem plane ich eine Wanderreise in die Sahara-Länder. Nun ist mir beim Lesen der Zeitschrift Berge die Anzeige von Geo-Tours aufgefallen, denn {1} steht, dass Sie auf Erlebnisreisen in Wüstenregionen spezialisiert sind. Vielleicht haben Sie das richtige Angebot für uns - {2} für mich und meine 17-jährige Tochter.",
    "Unsere Vorstellungen sind im Einzelnen diese:",
-   "Zuerst eine Wanderreise, etwa 10 Tage, möglichst leichte Tageswanderungen(ca. 4 – 5 Stunden), und {3} ein Erholungsurlaub am Meer. Bieten Sie solche Kombinationen an? Und {4} ja, zu welchem Preis? Zur Wanderreise {5} ich noch folgende Fragen: Wird das Gepäck von einem Übernachtungsort zum nächsten transportiert? Schläft man immer {6} freiem Himmel? Ich {7} auch wissen, wie die Reisegruppen zusammengesetzt sind, {8} Sprache die Reiseleiterin/ der Reiseleiter spricht und ob ein Arzt {9} ist.",
+   "Zuerst eine Wanderreise, etwa 10 Tage, möglichst leichte Tageswanderungen (ca. 4 – 5 Stunden), und {3} ein Erholungsurlaub am Meer. Bieten Sie solche Kombinationen an? Und {4} ja, zu welchem Preis? Zur Wanderreise {5} ich noch folgende Fragen: Wird das Gepäck von einem Übernachtungsort zum nächsten transportiert? Schläft man immer {6} freiem Himmel? Ich {7} auch wissen, wie die Reisegruppen zusammengesetzt sind, {8} Sprache die Reiseleiterin/ der Reiseleiter spricht und ob ein Arzt {9} ist.",
    "Ich freue mich auf Ihr {10}.",
    "Mit freundlichen Grüßen",
    "ANNETTE LUCHSINGER"
@@ -923,6 +923,10 @@
     "n": 10,
     "answer": "WÄREN"
    }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "word list was cut to the 10 answers (no distractors) and the key for gaps 6-8 does not fit the sentence (\"Nun haben wir nun Bitte\")"
   ]
  },
  {
@@ -1089,7 +1093,7 @@
   "text": [
    "Sehr geehrte Damen und Herren,",
    "nachdem ich Ihr Inserat gelesen habe, möchte ich {1} gern genauer über Ihr Restaurant informieren. In einem Monat feiere ich meinen 30. Geburtstag und möchte dazu viele Freunde und {2} einladen. {3} wäre Ihr Hotel sicher sehr gut geeignet. Deshalb noch einige Fragen {4} Sie: Ich rechne ungefähr mit 25 Personen. Wie hoch ist die Miete für den passenden Raum und {5} Gerichte können Sie mir empfehlen? Da fast alle Gäste mit dem Auto kommen werden, wäre es auch wichtig, {6} genügend Parkplätze vorhanden sind.",
-   "Es wäre {7} freundlich von Ihnen, wenn Sie mir möglichst bald Bescheid geben könnten, damit ich die Einladungen verschicken {8}.Bitte senden Sie mir einen Prospekt Ihres Hotels {9} genauer Wegbeschreibung. Sollten Ihre Räume für den Monat Mai {10} ausgebucht sein, geben Sie mir bitte umgehend Bescheid.",
+   "Es wäre {7} freundlich von Ihnen, wenn Sie mir möglichst bald Bescheid geben könnten, damit ich die Einladungen verschicken {8}. Bitte senden Sie mir einen Prospekt Ihres Hotels {9} genauer Wegbeschreibung. Sollten Ihre Räume für den Monat Mai {10} ausgebucht sein, geben Sie mir bitte umgehend Bescheid.",
    "Mit freundlichen Grüßen",
    "Barbara Heuberger"
   ],

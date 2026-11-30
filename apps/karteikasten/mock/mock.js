@@ -84,12 +84,12 @@ async function mkRebuild(rec){
       if(gs.length)parts.push({part:o.p,groups:gs,ans:o.a||{},secs:o.secs||0,fb:o.fb});
     }else{const it=data.find(x=>x.id===o.item);if(it)parts.push({part:o.p,item:it,ans:o.a||{},secs:o.secs||0,fb:o.fb})}
   }
-  return{id:rec.id,lv:rec.lv,mode:rec.mode,ts:rec.ts,i:Math.min(rec.i||0,Math.max(0,parts.length-1)),parts,partT:Date.now(),timer:true};
+  return{id:rec.id,lv:rec.lv,mode:rec.mode,retakeOf:rec.retakeOf,ts:rec.ts,i:Math.min(rec.i||0,Math.max(0,parts.length-1)),parts,partT:Date.now(),timer:true};
 }
 function mkRecord(R,final){
-  const parts=R.parts.map(p=>{const o={p:p.part,secs:p.secs||0,a:p.ans};if(p.part==='hoeren')o.g=p.groups.map(x=>x.key);else o.item=p.item.id;if(p.fb)o.fb=p.fb;
+  const parts=R.parts.map(p=>{const o={p:p.part,secs:p.secs||0,a:p.ans,t:mkCleanT(p.part==='hoeren'?p.groups[0].g.title:(p.item.title||p.item.heading))};if(p.part==='hoeren')o.g=p.groups.map(x=>x.key);else o.item=p.item.id;if(p.fb)o.fb=p.fb;
     if(final){const s=mkScore(p);o.score=s.score;o.max=s.max}return o});
-  const rec={kind:'mock',id:R.id,ts:R.ts,lv:R.lv,mode:R.mode,i:R.i,parts};
+  const rec={kind:'mock',id:R.id,ts:R.ts,lv:R.lv,mode:R.mode,i:R.i,parts};if(R.retakeOf)rec.retakeOf=R.retakeOf;
   if(final){const t=mkTotals(R);rec.score=t.score;rec.max=t.max;rec.pct=t.pct;rec.done=1}
   return rec;
 }
@@ -235,7 +235,7 @@ function mkRender(){
   clearInterval(MK.tick);mkCloseSheet();
   if(MK.view==='run'&&MK.run){root.innerHTML=mkRunHtml();mkAfterRun();MK.tick=setInterval(mkClock,1000);mkClock()}
   else if(MK.view==='result'&&MK.run)root.innerHTML=mkResultHtml();
-  else root.innerHTML=mkSetupHtml();
+  else{root.innerHTML=mkSetupHtml();mkFillTitles()}
 }
 function mkSetupHtml(){
   const lv=MK.lv,avail=MK.idx?mkParts(lv):[],h=mkHist(),dr=mkDraft();
@@ -268,8 +268,8 @@ function mkHistoryHtml(h){
   let o=`<div class="mkbox"><h3>Your ${lv} results</h3><div class="figs" style="margin:0">${[[h.length,'tests taken'],[avg+'%','average'],[best+'%','best'],[passN+'/'+h.length,'passed ('+MK_PASS+'%)']].map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div>`;
   o+=`<div><b>Last ${recent.length} tests</b><p class="phint">Each bar is one test, oldest on the left. Green means at or above the ${MK_PASS}% pass mark (dashed line).</p><div class="mktrend" role="img" aria-label="Scores of your last ${recent.length} tests">${recent.map(a=>`<i class="${a.pct>=MK_PASS?'ok':''}" style="height:${Math.max(3,a.pct)}%" title="${esc(new Date(a.ts).toLocaleDateString('en-GB'))}: ${a.pct}%"></i>`).join('')}</div></div>`;
   o+=`<div><b>Average by part</b>${per.map(p=>`<div class="mkbr"><span>${esc(p.n)}</span><div class="mkbar ${p.pct>=MK_PASS?'ok':'no'}"><i style="width:${p.pct}%"></i></div><b>${p.pct}%</b></div>`).join('')}</div>`;
-  o+=`<ul class="mkhist">${h.slice(0,30).map(a=>{const open=MK.open===a.id,when=new Date(a.ts).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}),secs=(a.parts||[]).reduce((s,p)=>s+(p.secs||0),0);
-    return`<li><button class="mkhrow" type="button" data-act="open" data-id="${esc(a.id)}" aria-expanded="${open}"><span>${esc(when)} · ${a.mode==='full'?'Full test':esc(MK_NAME[a.mode]||a.mode)}</span><small>${a.score}/${a.max} points · ${mkFmt(secs)}</small><span class="mkflag ${a.pct>=MK_PASS?'ok':'no'}">${a.pct}%</span></button>${open?`<div class="mkdet">${(a.parts||[]).map(p=>`<div class="mkbr"><span>${esc(MK_NAME[p.p]||p.p)}</span><div class="mkbar ${p.max&&p.score/p.max*100>=MK_PASS?'ok':'no'}"><i style="width:${p.max?Math.round(p.score/p.max*100):0}%"></i></div><b>${p.max?p.score+'/'+p.max:'–'}</b></div>`).join('')}<div class="acts"><button class="ghost" type="button" data-act="del" data-id="${esc(a.id)}">Delete</button><button class="pri" type="button" data-act="review" data-id="${esc(a.id)}">Review answers</button></div></div>`:''}</li>`}).join('')}</ul></div>`;
+  o+=mkPracticeHtml(h)+`<ul class="mkhist">${h.slice(0,30).map(a=>{const open=MK.open===a.id,when=new Date(a.ts).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}),secs=(a.parts||[]).reduce((s,p)=>s+(p.secs||0),0);
+    return`<li><button class="mkhrow" type="button" data-act="open" data-id="${esc(a.id)}" aria-expanded="${open}"><span>${esc(when)} · ${a.mode==='full'?'Full test':a.mode==='retake'?'Retake':esc(MK_NAME[a.mode]||a.mode)}</span><small>${a.score}/${a.max} points · ${mkFmt(secs)}</small><span class="mkflag ${a.pct>=MK_PASS?'ok':'no'}">${a.pct}%</span></button>${open?`<div class="mkdet">${(a.parts||[]).map(p=>`<div class="mkbr"><span>${esc(MK_NAME[p.p]||p.p)}</span><div class="mkbar ${p.max&&p.score/p.max*100>=MK_PASS?'ok':'no'}"><i style="width:${p.max?Math.round(p.score/p.max*100):0}%"></i></div><b>${p.max?p.score+'/'+p.max:'–'}</b></div>`).join('')}<div class="acts"><button class="ghost" type="button" data-act="del" data-id="${esc(a.id)}">Delete</button><button class="ghost" type="button" data-act="retake" data-id="${esc(a.id)}">Retake test</button>${(a.parts||[]).some(p=>p.max&&p.score/p.max*100<MK_PASS)?`<button class="ghost" type="button" data-act="retryfail" data-id="${esc(a.id)}">Retake failed parts</button>`:''}<button class="pri" type="button" data-act="review" data-id="${esc(a.id)}">Review answers</button></div></div>`:''}</li>`}).join('')}</ul></div>`;
   return o;
 }
 function mkRunHtml(){
@@ -292,18 +292,59 @@ function mkClock(){
 }
 function mkLeave(){const R=MK.run;if(!R||R.partT==null)return;const p=R.parts[R.i];if(p)p.secs=(p.secs||0)+Math.round((Date.now()-R.partT)/1000);R.partT=Date.now()}
 
+/* retake what you failed */
+const mkCleanT=s=>String(s||'').replace(/[؀-ۿ]+/g,'').replace(/\s*\|?\s*code\s*:?\s*\d+.*$/i,'').replace(/[\s–-]+$/,'').trim();
+function mkPracticed(h){
+  const m=new Map();
+  [...h].reverse().forEach(a=>(a.parts||[]).forEach(p=>{
+    if(!p.max)return;const key=p.p+'|'+(p.g?p.g.join(','):p.item),pc=Math.round(p.score/p.max*100),e=m.get(key)||{key,part:p.p,n:0,best:0,t:''};
+    e.n++;e.best=Math.max(e.best,pc);e.last=pc;e.ts=a.ts;e.id=a.id;if(p.t)e.t=p.t;m.set(key,e)}));
+  return[...m.values()].sort((x,y)=>y.ts-x.ts);
+}
+function mkPracticeHtml(h){
+  const L=mkPracticed(h);if(!L.length)return'';
+  const weak=L.filter(e=>e.last<MK_PASS);
+  const li=(e,pri)=>`<li><div><b>${esc(MK_NAME[e.part]||e.part)}</b> · <span class="mkt" lang="de" data-lv="${MK.lv}" data-p="${e.part}" data-k="${esc(e.key)}">${esc(e.t||'')}</span></div><small>last ${e.last}% · best ${e.best}% · ${e.n}× · ${esc(new Date(e.ts).toLocaleDateString('en-GB',{day:'numeric',month:'short'}))}</small><button class="${pri?'pri':'ghost'}" type="button" data-act="retryone" data-id="${esc(e.id)}" data-p="${e.part}">Retry</button></li>`;
+  return`<div class="mkbox"><h3>Parts to retry</h3>${weak.length?`<p class="phint" style="margin:0">Your latest try on each of these was below ${MK_PASS}%. A retry uses the same exercise with fresh answers, so you can see whether it sticks.</p><ul class="mkprac">${weak.map(e=>li(e,true)).join('')}</ul>`:'<p class="phint" style="margin:0">Nothing to retry: your latest try on every part reached the pass mark.</p>'}<details><summary class="link" style="min-height:44px;display:flex;align-items:center">All ${L.length} part${L.length===1?'':'s'} you have done</summary><ul class="mkprac">${L.map(e=>li(e,false)).join('')}</ul></details></div>`;
+}
+async function mkFillTitles(){
+  const els=[...document.querySelectorAll('#mkRoot .mkt[data-p]')].filter(e=>!e.textContent);if(!els.length)return;
+  for(const k of new Set(els.map(e=>e.dataset.lv+'/'+e.dataset.p))){const[lv,p]=k.split('/');await mkPart(lv,p).catch(()=>null)}
+  els.forEach(e=>{
+    const d=MK.data[e.dataset.lv+'/'+e.dataset.p];if(!d)return;const ref=e.dataset.k.split('|')[1]||'';let t='';
+    if(e.dataset.p==='hoeren'){const[id,gi]=ref.split(',')[0].split('#'),it=d.find(x=>x.id===id);t=it&&it.groups[+gi]?mkCleanT(it.groups[+gi].title):''}
+    else{const it=d.find(x=>x.id===ref);t=it?mkCleanT(it.title||it.heading||''):''}
+    e.textContent=t||ref});
+}
+async function mkRetake(id,only){
+  const rec=MK.hist.find(a=>a.id===id);if(!rec)return;
+  const sel=Object.assign({},rec,{parts:(rec.parts||[]).filter(o=>only==='failed'?(o.max&&o.score/o.max*100<MK_PASS):Array.isArray(only)?only.includes(o.p):true)});
+  if(!sel.parts.length){MK.note='Nothing to retake: every part reached the pass mark.';MK.err=false;MK.view='setup';MK.run=null;mkRender();return}
+  MK.busy=true;MK.note='';mkRender();
+  try{
+    const R=await mkRebuild(sel);R.parts=R.parts.filter(p=>!(p.item&&p.item.damaged));
+    if(!R.parts.length)throw 0;
+    R.parts.forEach(p=>{p.ans={};p.secs=0;delete p.fb});
+    Object.assign(R,{id:mkId(),ts:Date.now(),i:0,partT:Date.now(),timer:MK.timer,mode:'retake',retakeOf:rec.id,saved:false});
+    MK.run=R;MK.lv=rec.lv;MK.picked=true;MK.view='run';MK.confirm=false;MK.added=new Set();mkSaveDraft();
+  }catch(e){MK.note='This test could not be reopened because its exam data is no longer available.';MK.err=true;MK.view='setup';MK.run=null}
+  MK.busy=false;mkRender();window.scrollTo({top:0});
+}
+
 /* results */
 function mkResultHtml(){
-  const R=MK.run,t=mkTotals(R),pass=t.pct>=MK_PASS,saved=R.saved;
+  const R=MK.run,t=mkTotals(R),pass=t.pct>=MK_PASS,saved=R.saved,hasRec=MK.hist.some(a=>a.id===R.id),failed=p=>{const s=mkScore(p);return!!s.max&&s.score/s.max*100<MK_PASS},nfail=R.parts.filter(failed).length;
   let o=`<div class="mkh"><h2>${saved?'Test review':'Your result'}</h2><span class="phint" style="margin:0">${esc(R.lv.toUpperCase())} · ${esc(new Date(R.ts).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}</span></div>`;
   if(MK.note)o+=`<p class="mknote${MK.err?' err':''}" role="status">${esc(MK.note)}</p>`;
   o+=`<div class="mkbox"><div class="mkscore"><b>${t.pct}%</b><span class="mkflag ${pass?'ok':'no'}">${pass?'Passed':'Below the '+MK_PASS+'% pass mark'}</span></div><p class="phint" style="margin:0">${t.score} of ${t.max} points${R.parts.some(p=>p.part==='schreiben'&&!p.fb)?'. Writing was not marked, so it is not counted':''}.</p>`;
+  const prev=R.retakeOf&&MK.hist.find(a=>a.id===R.retakeOf);
+  if(prev){const keys=R.parts.map(p=>p.part);let ps=0,pm=0;(prev.parts||[]).forEach(o=>{if(keys.includes(o.p)&&o.max){ps+=o.score;pm+=o.max}});if(pm)o+=`<p class="phint" style="margin:0">Retake: last time on these parts you scored ${ps}/${pm} (${Math.round(ps/pm*100)}%), now ${t.score}/${t.max} (${t.pct}%).</p>`}
   o+=R.parts.map(p=>{const s=mkScore(p),pc=s.max?Math.round(s.score/s.max*100):0;
-    return`<div class="mkbr"><span>${esc(MK_NAME[p.part])}</span><div class="mkbar ${s.max?(pc>=MK_PASS?'ok':'no'):''}"><i style="width:${pc}%"></i></div><b>${s.max?s.score+'/'+s.max:'–'}</b></div>`}).join('')+'</div>';
+    return`<div class="mkbr"><span>${esc(MK_NAME[p.part])}</span><div class="mkbar ${s.max?(pc>=MK_PASS?'ok':'no'):''}"><i style="width:${pc}%"></i></div><b>${s.max?s.score+'/'+s.max:'–'}</b></div>`}).join('')+(nfail&&hasRec?`<div class="acts" style="padding:4px 0 0"><button class="pri" type="button" data-act="retryfail" data-id="${esc(R.id)}">Retry the ${nfail} failed part${nfail>1?'s':''}</button></div>`:'')+'</div>';
   R.parts.forEach(p=>{
     if(p.part==='schreiben'){o+=mkWriteHtml(p);return}
     const s=mkScore(p);
-    o+=`<details class="mkrv"${s.rows.some(r=>!r.ok)?' open':''}><summary><span>${esc(MK_NAME[p.part])}</span><span>${s.score}/${s.max} · ${mkFmt(p.secs||0)}</span></summary><ol>${s.rows.map(r=>`<li class="mkrw ${r.ok?'ok':'no'}"><span class="m" aria-label="${r.ok?'correct':'wrong'}">${r.ok?'✓':'✗'}</span><div><span lang="de">${esc(r.q)}</span>${r.ok?`<small>${esc(r.you)}</small>`:`<small>You: ${esc(r.you)}</small><small>Correct: ${esc(r.right)}</small>`}</div></li>`).join('')}</ol></details>`;
+    o+=`<details class="mkrv"${s.rows.some(r=>!r.ok)?' open':''}><summary><span>${esc(MK_NAME[p.part])}</span><span>${s.score}/${s.max} · ${mkFmt(p.secs||0)}</span></summary><ol>${s.rows.map(r=>`<li class="mkrw ${r.ok?'ok':'no'}"><span class="m" aria-label="${r.ok?'correct':'wrong'}">${r.ok?'✓':'✗'}</span><div><span lang="de">${esc(r.q)}</span>${r.ok?`<small>${esc(r.you)}</small>`:`<small>You: ${esc(r.you)}</small><small>Correct: ${esc(r.right)}</small>`}</div></li>`).join('')}</ol>${failed(p)&&hasRec?`<div class="acts" style="padding:0 14px 12px"><button class="ghost" type="button" data-act="retryone" data-id="${esc(R.id)}" data-p="${p.part}">Retry this part</button></div>`:''}</details>`;
   });
   const wl=mkWordsFor(R);
   o+=`<div class="mkbox"><h3>Words to review</h3>${wl.length?`<p class="phint" style="margin:0">Words from your Karteikasten lists that appear in what you missed and are not mastered yet. Adding a word makes it due in Learn.</p><ul class="mkwl">${wl.map(i=>{const v=V[i],c=S.c[i],t0=today(),st=!c?'new':c[0]<=t0?'due now':'learning',ad=MK.added.has(i)||st==='due now';
@@ -416,6 +457,9 @@ $('v-mock').addEventListener('click',async e=>{
   else if(a==='back'||a==='again'){MK.view='setup';MK.run=null;MK.note='';mkRender();if(a==='again')mkStart();window.scrollTo({top:0})}
   else if(a==='open'){MK.open=MK.open===b.dataset.id?null:b.dataset.id;mkRender()}
   else if(a==='review')mkOpenAttempt(b.dataset.id);
+  else if(a==='retake')mkRetake(b.dataset.id,null);
+  else if(a==='retryfail')mkRetake(b.dataset.id,'failed');
+  else if(a==='retryone')mkRetake(b.dataset.id,[b.dataset.p]);
   else if(a==='del'){await mkRemove(b.dataset.id);MK.open=null;mkRender()}
   else if(a==='addw'){mkAddWord(+b.dataset.i);mkRender()}
   else if(a==='addall'){mkWordsFor(MK.run).forEach(mkAddWord);mkRender()}

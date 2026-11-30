@@ -98,7 +98,7 @@
    "klar",
    "mancher",
    "mit",
-   "takt",
+   "Takt",
    "tipp",
    "was",
    "wink"
@@ -134,7 +134,7 @@
    },
    {
     "n": 8,
-    "answer": "takt"
+    "answer": "Takt"
    },
    {
     "n": 9,
@@ -392,7 +392,7 @@
    "sowie",
    "sodass",
    "noch",
-   "nahkommen",
+   "nachkommen",
    "kam",
    "ging",
    "eingriffe",
@@ -421,7 +421,7 @@
    },
    {
     "n": 5,
-    "answer": "nahkommen"
+    "answer": "nachkommen"
    },
    {
     "n": 6,
@@ -537,7 +537,7 @@
    "sollte",
    "so",
    "rechnen",
-   "rand",
+   "Rand",
    "kann",
    "gültig",
    "gelten",
@@ -578,7 +578,7 @@
    },
    {
     "n": 8,
-    "answer": "rand"
+    "answer": "Rand"
    },
    {
     "n": 9,
@@ -679,7 +679,7 @@
    "abgrenzen",
    "als",
    "diesen",
-   "flut",
+   "Flut",
    "korrekt",
    "meisten",
    "recht",
@@ -694,7 +694,7 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "flut"
+    "answer": "Flut"
    },
    {
     "n": 2,
