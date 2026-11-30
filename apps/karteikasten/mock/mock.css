@@ -1,0 +1,88 @@
+/* ---- mock test ---- */
+.mkh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin:0 0 6px}
+.mkh h2{margin:0}
+.mkbox{padding:14px;border:1px solid var(--edge);border-radius:14px;background:var(--card);display:grid;gap:12px;margin:14px 0}
+.mkbox>b,.mkbox h3{margin:0}
+.mkrow2{display:grid;gap:6px}
+.mkrow2>b{font-size:14px;color:var(--mute)}
+.mkplan{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:15px}
+.mkplan li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--edge)}
+.mkplan li span:last-child{color:var(--mute);white-space:nowrap}
+.mkbig{width:100%;min-height:54px;border-radius:12px;font-weight:700;font-size:17px}
+.mknote{margin:0;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14px;color:var(--mute)}
+.mknote.err{color:var(--die);background:color-mix(in srgb,var(--die) 10%,var(--card))}
+.mksteps{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px}
+.mkstep{flex:none;min-height:40px;padding:6px 12px;border-radius:999px;border:1px solid var(--edge);background:var(--card);font-size:14px;white-space:nowrap}
+.mkstep[aria-current=step]{background:var(--pick);border-color:var(--pick);color:#fff}
+.mkstep.done::before{content:"\2713\00a0";color:var(--das)}
+.mkstep[aria-current=step].done::before{color:#fff}
+.mkclock{font-variant-numeric:tabular-nums;font-weight:700;font-size:15px}
+.mkclock.over{color:var(--amber)}
+.mkq{padding:12px 14px;border:1px solid var(--edge);border-radius:12px;background:var(--card);margin:10px 0;display:grid;gap:8px}
+.mkq p{margin:0}
+.mkq h3{margin:0;font-size:17px}
+.mkn{font-size:13px;color:var(--mute);letter-spacing:.04em;text-transform:uppercase}
+.mktxt{padding:12px 14px;border-radius:12px;background:var(--soft);margin:10px 0;display:grid;gap:8px;font:17px/1.55 "Source Serif 4",Georgia,serif}
+.mktxt p{margin:0}
+.mktxt h3{margin:0;font-size:19px}
+.mktxt ul{margin:0;padding-left:20px}
+.mkhl{margin:10px 0;padding:12px 14px 12px 40px;border-radius:12px;background:var(--soft);display:grid;gap:6px;font-weight:600}
+.mkl{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute)}
+.mkl select,.mkfill select{min-height:44px;min-width:88px;max-width:100%;font-size:16px;padding:6px 10px;border:1.5px solid var(--edge);border-radius:10px;background:var(--bg)}
+select.dup{border-color:var(--die);box-shadow:inset 0 0 0 1px var(--die)}
+.mkfs{border:1px solid var(--edge);border-radius:12px;margin:10px 0;padding:6px 12px 8px;background:var(--card)}
+.mkfs legend{padding:0 6px;font-weight:700}
+.mkfs label{display:flex;gap:10px;align-items:flex-start;padding:8px 4px;min-height:44px;cursor:pointer}
+.mkfs input{margin:4px 0 0;width:20px;height:20px;flex:none}
+.mkgap{display:inline-block;min-width:2em;padding:0 8px;border-radius:8px;background:color-mix(in srgb,var(--der) 14%,transparent);color:var(--der);font:700 15px/1.5 "Be Vietnam Pro",sans-serif;text-align:center}
+.mkgap.on{background:color-mix(in srgb,var(--das) 16%,transparent);color:var(--das);font:700 inherit/1.5 "Source Serif 4",Georgia,serif}
+.mkfill{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:10px;align-items:center;margin:8px 0}
+.mkbank{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.mkbank span{padding:4px 10px;border-radius:999px;background:var(--soft);font:600 15px/1.4 "Source Serif 4",Georgia,serif}
+.mkst{display:grid;gap:4px;padding:10px 0;border-top:1px solid var(--edge)}
+.mkrf{display:flex;gap:18px}
+.mkrf label{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.mkrf input{width:20px;height:20px}
+.mkw{width:100%;min-height:280px;padding:12px 14px;border:1.5px solid var(--edge);border-radius:12px;background:var(--bg);font:18px/1.55 "Source Serif 4",Georgia,serif;resize:vertical}
+.mkw:focus{border-color:var(--der);outline:none}
+.mknav{display:flex;gap:8px;margin:18px 0 4px;flex-wrap:wrap}
+.mknav button{flex:1 1 130px;min-height:48px;border-radius:12px;font-weight:700}
+.mkscore{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.mkscore b{font:700 clamp(44px,13vw,68px)/1 "Source Serif 4",Georgia,serif;font-variant-numeric:tabular-nums}
+.mkflag{display:inline-block;padding:3px 12px;border-radius:999px;font-weight:700;font-size:14px}
+.mkflag.ok{background:color-mix(in srgb,var(--das) 16%,transparent);color:var(--das)}
+.mkflag.no{background:color-mix(in srgb,var(--die) 14%,transparent);color:var(--die)}
+.mkbr{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.4em;gap:10px;align-items:center;font-size:14px;padding:4px 0}
+.mkbar{height:12px;border-radius:6px;background:var(--new);overflow:hidden}
+.mkbar i{display:block;height:100%;background:var(--lrn)}
+.mkbar.ok i{background:var(--das)}.mkbar.no i{background:var(--die)}
+.mkbr b{text-align:right;font-variant-numeric:tabular-nums}
+.mktrend{display:flex;align-items:flex-end;gap:6px;height:120px;position:relative;border-bottom:1px solid var(--edge)}
+.mktrend::before{content:"";position:absolute;left:0;right:0;bottom:60%;border-top:1px dashed var(--mute);opacity:.7;pointer-events:none}
+.mktrend i{flex:1 1 0;max-width:34px;border-radius:5px 5px 0 0;background:var(--die);min-height:3px}
+.mktrend i.ok{background:var(--das)}
+.mkhist{list-style:none;margin:0;padding:0}
+.mkhist>li{border-top:1px solid var(--edge)}
+.mkhrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;width:100%;text-align:left;background:none;border:0;padding:10px 2px;min-height:52px}
+.mkhrow small{grid-column:1;color:var(--mute);font-size:13px}
+.mkhrow .mkflag{grid-row:1/3;grid-column:2;align-self:center}
+.mkdet{padding:0 2px 12px;display:grid;gap:6px}
+.mkdet .acts{padding:6px 0 0}
+.mkrv{margin:8px 0;border:1px solid var(--edge);border-radius:12px;background:var(--card)}
+.mkrv>summary{padding:12px 14px;min-height:48px;cursor:pointer;font-weight:700;display:flex;justify-content:space-between;gap:10px}
+.mkrv ol{list-style:none;margin:0;padding:0 14px 8px}
+.mkrw{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:2px 8px;padding:8px 0;border-top:1px solid var(--edge);font-size:15px}
+.mkrw .m{font-weight:700}
+.mkrw.ok .m{color:var(--das)}.mkrw.no .m{color:var(--die)}
+.mkrw div{display:grid;gap:2px}
+.mkrw small{color:var(--mute);font-size:13px}
+.mkfb{display:grid;gap:8px}
+.mkfb ul{margin:0;padding-left:20px}
+.mkwl{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mkwl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:8px 10px;border-radius:9px;background:var(--soft)}
+.mkwl .nn{font:600 17px/1.35 "Source Serif 4",Georgia,serif}
+.mkwl small{grid-column:1;color:var(--mute);font-size:13px}
+.mkwl button{grid-row:1/3;grid-column:2;min-height:40px;padding:6px 12px;border-radius:10px;font-weight:700;font-size:14px}
+/* five tabs must fit a phone: keep each tab whole and let the bar scroll if it must */
+.tabs button{flex:none}
+@media (max-width:600px){.tabs{gap:0}.tabs button{padding:10px 8px 12px;font-size:14.5px}.mkbr{grid-template-columns:8.8em minmax(0,1fr) 3.6em}.mkbox{padding:12px}}
