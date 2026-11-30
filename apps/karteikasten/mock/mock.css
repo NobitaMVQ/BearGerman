@@ -128,3 +128,10 @@ select.dup{border-color:var(--die);box-shadow:inset 0 0 0 1px var(--die)}
 .mkprac li>div{overflow-wrap:anywhere}
 .mkprac small{grid-column:1;color:var(--mute);font-size:13px}
 .mkprac button{grid-row:1/3;grid-column:2;min-height:44px;padding:6px 16px;border-radius:10px;font-weight:700}
+
+/* multiple choice: the question is a heading, the options are plain choices (no a/b/c letters) */
+.mkfs{padding:10px 12px 6px}
+.mkstem{margin:0 0 6px;font-weight:700;line-height:1.4;display:flex;gap:10px;align-items:baseline}
+.mkqn{flex:none;min-width:1.6em;height:1.6em;display:inline-grid;place-items:center;border-radius:999px;background:var(--soft);color:var(--mute);font-size:14px}
+.mkfs label{border-top:1px solid var(--edge)}
+.mkfs label:first-of-type{border-top:0}

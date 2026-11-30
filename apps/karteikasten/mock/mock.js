@@ -161,7 +161,7 @@ function mkForm(p){
     return`<p class="phint" style="margin:0">Under each text, tap the box to see all ${H.length} headlines.</p>`+it.texts.map((t,i)=>`<article class="mkq"><b class="mkn">Text ${i+1}</b>${mkParas(t.paras)}${mkPicker(i,opts,a[i],'Choose a headline')}</article>`).join('');
   }
   if(p.part==='lesen2')
-    return`<div class="mktxt">${it.heading?`<h3>${esc(it.heading)}</h3>`:''}${mkParas(it.passage)}</div>`+it.questions.map((q,i)=>`<fieldset class="mkfs"><legend>${i+1}. ${esc(q.q)}</legend>${q.options.map(o=>`<label><input type="radio" name="q${i}" data-key="${i}" value="${esc(o.key)}"${a[i]===o.key?' checked':''}><span><b>${esc(o.key)}</b> ${esc(o.text)}</span></label>`).join('')}</fieldset>`).join('');
+    return`<div class="mktxt">${it.heading?`<h3>${esc(it.heading)}</h3>`:''}${mkParas(it.passage)}</div>`+it.questions.map((q,i)=>`<div class="mkfs" role="radiogroup" aria-labelledby="mkq${i}"><p class="mkstem" id="mkq${i}"><span class="mkqn">${i+1}</span>${esc(q.q)}</p>${q.options.map(o=>`<label><input type="radio" name="q${i}" data-key="${i}" value="${esc(o.key)}"${a[i]===o.key?' checked':''}><span>${esc(o.text)}</span></label>`).join('')}</div>`).join('');
   if(p.part==='lesen3'){
     const opts=it.ads.map(x=>({v:x.letter,l:x.letter.toUpperCase(),t:x.paras.join('\n')})).concat([{v:'x',l:'X',t:'No ad fits this situation'}]);
     return`<p class="phint" style="margin:0">Under each situation, tap the box to read all ${it.ads.length} ads.</p>`+it.situations.map((s,i)=>`<article class="mkq"><p><b>${i+1}.</b> ${esc(s.text)}</p>${mkPicker(i,opts,a[i],'Choose an ad')}</article>`).join('');
