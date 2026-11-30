@@ -25,6 +25,9 @@ const log=[],errs=[];
    const picks=await pg.$$('#mkForm .mkpick');
    for(const pk of picks){await (await pk.$('.mkpb')).click();const os=await pk.$$('.mkop:not(.clr)');await os[(n++)%os.length].click()}
    if(picks.length&&i===0){ok((await pg.$$eval('.mkpick .mkpb.set',x=>x.length))===picks.length,'every picker shows its chosen headline');const lab=await pg.$eval('.mkpick .mkpl',x=>x.textContent);ok(lab.length>12,'picker button shows full text: '+lab.slice(0,60))}
+   const gapNs=await pg.$$eval('#mkForm .mkgap',g=>[...new Set(g.map(x=>x.dataset.n))]);
+   for(const gn of gapNs){await pg.click('#mkForm .mkgap[data-n="'+gn+'"]');await pg.waitForSelector('#mkSheet:not([hidden])');const os=await pg.$$('#mkSheet .mkso[data-g=opt]');await os[(n++)%os.length].click()}
+   if(gapNs.length&&i===3){ok(await pg.$$eval('#mkForm fieldset',f=>f.length)===0,'no option lists below the cloze text');ok(await pg.$$eval('#mkSheet',s=>s[0].hidden),'sheet closes after choosing')}
    const rad=await pg.$$eval('#mkForm fieldset',fs=>fs.length);
    for(let k=0;k<rad;k++){await pg.locator('#mkForm fieldset').nth(k).locator('input[type=radio]').first().check()}
    if(i===0)await pg.screenshot({path:SHOTS+'/2-run-lesen1.png'});

@@ -27,8 +27,8 @@ const out=[];
     if(o.p==='lesen1')for(let t=0;t<it.texts.length;t++){if(it.texts[t].answer==null)continue;total++;await pg.click('.mkpick[data-key="'+t+'"] .mkpb');await pg.click('.mkpick[data-key="'+t+'"] .mkop[data-v="'+it.texts[t].answer+'"]')}
     if(o.p==='lesen2')for(let q=0;q<it.questions.length;q++){total++;await pg.evaluate(([q,v])=>document.querySelector('input[name="q'+q+'"][value="'+v+'"]').click(),[q,it.questions[q].answer])}
     if(o.p==='lesen3')for(let s=0;s<it.situations.length;s++){total++;await pg.click('.mkpick[data-key="'+s+'"] .mkpb');await pg.click('.mkpick[data-key="'+s+'"] .mkop[data-v="'+(it.situations[s].answer||'x')+'"]')}
-    if(o.p==='sprach1')for(const bl of it.blanks){total++;if(bl.answer.includes('---'))doubleGap++;await pg.evaluate(([n,v])=>[...document.querySelectorAll('input[name="g'+n+'"]')].find(x=>x.value===v).click(),[bl.n,bl.answer])}
-    if(o.p==='sprach2')for(const bl of it.blanks){total++;const w=it.bank.find(x=>x.toLowerCase()===bl.answer.toLowerCase());await pg.selectOption('select[data-key="'+bl.n+'"]',w)}
+    if(o.p==='sprach1')for(const bl of it.blanks){total++;if(bl.answer.includes('---'))doubleGap++;await pg.click('#mkForm .mkgap[data-n="'+bl.n+'"]');await pg.evaluate(v=>[...document.querySelectorAll('#mkSheet .mkso[data-g=opt]')].find(b=>b.dataset.v===v).click(),bl.answer)}
+    if(o.p==='sprach2')for(const bl of it.blanks){total++;const w=it.bank.find(x=>x.toLowerCase()===bl.answer.toLowerCase());await pg.click('#mkForm .mkgap[data-n="'+bl.n+'"]');await pg.evaluate(v=>[...document.querySelectorAll('#mkSheet .mkso[data-g=opt]')].find(b=>b.dataset.v===v).click(),w)}
   }
   await pg.click('.mkstep:nth-child('+draft.parts.length+')');
   await pg.click('[data-act=finish]');

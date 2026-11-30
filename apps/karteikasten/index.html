@@ -366,6 +366,22 @@ select.dup{border-color:var(--die);box-shadow:inset 0 0 0 1px var(--die)}
 .mkop small{grid-column:2;color:var(--amber);font-size:13px;font-weight:700}
 .mkop small:empty{display:none}
 .mkop.clr{color:var(--mute)}
+
+/* tappable gaps + answer sheet */
+.mkgap{border:0;cursor:pointer;min-height:32px;padding:2px 10px;line-height:1.3;margin:0 1px;border-radius:8px;vertical-align:baseline}
+.mkgap.cur{outline:2px solid var(--der);outline-offset:1px}
+.mkgap.dup{background:color-mix(in srgb,var(--die) 16%,transparent);color:var(--die)}
+.mksheet{position:fixed;left:0;right:0;bottom:0;z-index:15;max-width:720px;margin:0 auto;background:var(--card);border:1px solid var(--edge);border-bottom:0;border-radius:16px 16px 0 0;box-shadow:0 -10px 30px rgba(0,0,0,.35);max-height:52vh;overflow:auto;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(12px + env(safe-area-inset-bottom,0px))}
+.mkshh{display:flex;align-items:center;gap:8px;margin-bottom:8px;position:sticky;top:-10px;background:var(--card);padding:4px 0}
+.mkshh span{color:var(--mute);font-size:14px}
+.mkshh .mksp{flex:1}
+.mkshh button{min-width:44px;min-height:44px;border-radius:10px;border:1.5px solid var(--edge);background:var(--card);font-size:20px;line-height:1}
+.mkopts{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.mkso{display:grid;gap:2px;min-height:48px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--edge);background:var(--soft);text-align:left;font:600 17px/1.3 "Source Serif 4",Georgia,serif;overflow-wrap:anywhere}
+.mkso small{font:400 12px/1.2 "Be Vietnam Pro",sans-serif;color:var(--amber)}
+.mkso.sel{border-color:var(--pick);background:color-mix(in srgb,var(--pick) 14%,var(--card))}
+.mkso.used{opacity:.6}
+.mkso.clr{font:600 15px "Be Vietnam Pro",sans-serif;color:var(--mute);background:var(--card)}
 </style>
 </head>
 <body>
@@ -1372,12 +1388,8 @@ function mkForm(p){
     return`<p class="phint" style="margin:0">Under each situation, tap the box to read all ${it.ads.length} ads.</p>`+it.situations.map((s,i)=>`<article class="mkq"><p><b>${i+1}.</b> ${esc(s.text)}</p>${mkPicker(i,opts,a[i],'Choose an ad')}</article>`).join('');
   }
   if(p.part==='sprach1'||p.part==='sprach2'){
-    const occ={},txt2=it.text.map(par=>'<p>'+esc(par).replace(/\{(\d+)\}/g,(m,n)=>{const o=occ[n]=(occ[n]===undefined?-1:occ[n])+1;return`<span class="mkgap" data-n="${n}" data-o="${o}">${n}</span>`})+'</p>').join('');
-    let h=`<div class="mktxt">${it.heading?`<h3>${esc(it.heading)}</h3>`:''}${txt2}</div>`;
-    if(p.part==='sprach1')h+=it.blanks.map(b=>`<fieldset class="mkfs"><legend>Gap ${b.n}</legend>${b.options.map(o=>`<label><input type="radio" name="g${b.n}" data-key="${b.n}" value="${esc(o)}"${a[b.n]===o?' checked':''}><span>${esc(o.replace('---',' … '))}</span></label>`).join('')}</fieldset>`).join('');
-    else{const bank=[...it.bank].sort((x,y)=>x.localeCompare(y,'de'));
-      h+=`<div class="mkbank" aria-label="Word list">${bank.map(w=>`<span lang="de">${esc(w)}</span>`).join('')}</div>`+it.blanks.map(b=>`<div class="mkfill"><b>${b.n}</b><select data-key="${b.n}" aria-label="Word for gap ${b.n}"><option value="">–</option>${bank.map(w=>`<option value="${esc(w)}"${a[b.n]===w?' selected':''}>${esc(w)}</option>`).join('')}</select></div>`).join('')}
-    return h;
+    const occ={},txt2=it.text.map(par=>'<p>'+esc(par).replace(/\{(\d+)\}/g,(m,n)=>{const o=occ[n]=(occ[n]===undefined?-1:occ[n])+1;return`<button type="button" class="mkgap" data-act="gap" data-n="${n}" data-o="${o}" aria-label="Gap ${n}">${n}</button>`})+'</p>').join('');
+    return`<p class="phint" style="margin:0">Tap a number in the text to choose its answer.</p><div class="mktxt">${it.heading?`<h3>${esc(it.heading)}</h3>`:''}${txt2}</div>`;
   }
   if(p.part==='hoeren')
     return p.groups.map((x,g)=>`<section class="mkq"><b class="mkn">Recording ${g+1} of ${p.groups.length}</b><audio controls preload="none" style="width:100%" src="exam/audio/${encodeURIComponent(x.g.audio.replace(/\.m4a$/i,'.mp3'))}"></audio>${x.g.statements.map((s,k)=>`<div class="mkst"><span>${k+1}. ${esc(s.text)}</span><span class="mkrf"><label><input type="radio" name="h${g}_${k}" data-key="${g}.${k}" value="1"${a[g+'.'+k]==='1'?' checked':''}>richtig</label><label><input type="radio" name="h${g}_${k}" data-key="${g}.${k}" value="0"${a[g+'.'+k]==='0'?' checked':''}>falsch</label></span></div>`).join('')}</section>`).join('');
@@ -1386,14 +1398,50 @@ function mkForm(p){
   return'';
 }
 function mkFillGaps(p){
+  const cnt={};if(p.part==='sprach2')Object.values(p.ans).forEach(v=>{if(v){const k=String(v).toLowerCase();cnt[k]=(cnt[k]||0)+1}});
   document.querySelectorAll('#mkRoot .mkgap').forEach(s=>{const v=p.ans[s.dataset.n];
-    if(!v){s.textContent=s.dataset.n;s.classList.remove('on');return}
-    const parts=String(v).split('---');s.textContent=parts[Math.min(+s.dataset.o,parts.length-1)];s.classList.add('on')});
+    s.classList.toggle('cur',!!MK.gap&&String(MK.gap.n)===s.dataset.n);
+    if(!v){s.textContent=s.dataset.n;s.classList.remove('on','dup');return}
+    const parts=String(v).split('---');s.textContent=parts[Math.min(+s.dataset.o,parts.length-1)];s.classList.add('on');
+    s.classList.toggle('dup',p.part==='sprach2'&&cnt[String(v).toLowerCase()]>1)});
 }
 function mkDups(p){
   if(!['lesen1','lesen3','sprach2'].includes(p.part))return;
   const cnt={};Object.entries(p.ans).forEach(([k,v])=>{if(v!==''&&v!=='x'&&v!==undefined)cnt[String(v).toLowerCase()]=(cnt[String(v).toLowerCase()]||0)+1});
   document.querySelectorAll('#mkRoot select[data-key]').forEach(s=>{s.classList.toggle('dup',!!s.value&&s.value!=='x'&&cnt[s.value.toLowerCase()]>1)});
+}
+
+/* gap sheet: tap a number in a cloze text and pick the answer right there */
+function mkSheetEl(){
+  let s=$('mkSheet');
+  if(!s){
+    s=document.createElement('div');s.id='mkSheet';s.className='mksheet';s.hidden=true;s.setAttribute('role','dialog');s.setAttribute('aria-label','Choose an answer');document.body.appendChild(s);
+    s.addEventListener('click',e=>{
+      const b=e.target.closest('[data-g]');if(!b||!MK.run||!MK.gap)return;const a=b.dataset.g,p=MK.run.parts[MK.run.i];
+      if(a==='close')mkCloseSheet();
+      else if(a==='prev'||a==='next'){const ns=p.item.blanks.map(x=>x.n),i=ns.indexOf(MK.gap.n);mkOpenGap(ns[(i+(a==='next'?1:-1)+ns.length)%ns.length])}
+      else{if(a==='opt')p.ans[MK.gap.n]=b.dataset.v;else delete p.ans[MK.gap.n];mkCloseSheet();mkFillGaps(p);mkSaveDraft();mkStepDone(p)}
+    });
+  }
+  return s;
+}
+function mkCloseSheet(){
+  const s=$('mkSheet');if(s&&!s.hidden){s.hidden=true;document.body.style.paddingBottom=''}
+  MK.gap=null;if(MK.run&&MK.view==='run'&&MK.run.parts[MK.run.i])mkFillGaps(MK.run.parts[MK.run.i]);
+}
+function mkOpenGap(n){
+  const p=MK.run.parts[MK.run.i],b=p.item.blanks.find(x=>x.n===n);if(!b)return;
+  MK.gap={n};const s=mkSheetEl();
+  const opts=p.part==='sprach1'?b.options.map(o=>({v:o,l:o.replace('---',' … ')})):[...p.item.bank].sort((x,y)=>x.localeCompare(y,'de')).map(w=>({v:w,l:w}));
+  const cur=p.ans[n],used={};
+  if(p.part==='sprach2')Object.entries(p.ans).forEach(([k,v])=>{if(v&&+k!==n)used[String(v).toLowerCase()]=k});
+  const ns=p.item.blanks.map(x=>x.n),pos=ns.indexOf(n)+1;
+  s.innerHTML=`<div class="mkshh"><b>Gap ${n}</b><span>${pos} of ${ns.length}</span><span class="mksp"></span><button type="button" data-g="prev" aria-label="Previous gap">‹</button><button type="button" data-g="next" aria-label="Next gap">›</button><button type="button" data-g="close" aria-label="Close">✕</button></div><div class="mkopts">${opts.map(o=>{const u=used[o.v.toLowerCase()];return`<button type="button" class="mkso${cur===o.v?' sel':''}${u?' used':''}" data-g="opt" data-v="${esc(o.v)}" lang="de">${esc(o.l)}${u?`<small>used in gap ${u}</small>`:''}</button>`}).join('')}${cur?'<button type="button" class="mkso clr" data-g="clr">Clear</button>':''}</div>`;
+  s.hidden=false;document.body.style.paddingBottom=s.offsetHeight+'px';
+  mkFillGaps(p);
+  const g=document.querySelector(`#mkRoot .mkgap[data-n="${n}"]`);
+  if(g){const r=g.getBoundingClientRect(),avail=innerHeight-s.offsetHeight;
+    if(r.top<70||r.bottom>avail-16)window.scrollBy({top:r.top-Math.min(120,avail*.3),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 }
 
 /* render */
@@ -1405,7 +1453,7 @@ function renderMock(){
 }
 function mkRender(){
   const root=$('mkRoot');if(!root)return;
-  clearInterval(MK.tick);
+  clearInterval(MK.tick);mkCloseSheet();
   if(MK.view==='run'&&MK.run){root.innerHTML=mkRunHtml();mkAfterRun();MK.tick=setInterval(mkClock,1000);mkClock()}
   else if(MK.view==='result'&&MK.run)root.innerHTML=mkResultHtml();
   else root.innerHTML=mkSetupHtml();
@@ -1570,10 +1618,12 @@ async function mkResume(){
 function mkGo(i){mkLeave();MK.run.i=Math.max(0,Math.min(MK.run.parts.length-1,i));MK.confirm=false;MK.note='';mkSaveDraft();mkRender();window.scrollTo({top:0})}
 $('v-mock').addEventListener('click',async e=>{
   if(!e.target.closest('.mkpick'))mkClosePicks();
+  if(!e.target.closest('.mkgap'))mkCloseSheet();
   const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act;
   if(a==='lv'){MK.picked=true;MK.lv=b.dataset.v;MK.mode='full';MK.open=null;mkRender()}
   else if(a==='pick'){const pn=b.closest('.mkpick').querySelector('.mkpo'),was=pn.hidden;mkClosePicks();if(was){pn.hidden=false;b.setAttribute('aria-expanded','true')}}
   else if(a==='opt'){const pk=b.closest('.mkpick'),p=MK.run.parts[MK.run.i],k=pk.dataset.key;if(b.dataset.v==='')delete p.ans[k];else p.ans[k]=b.dataset.v;mkPickSync(p);mkClosePicks();mkSaveDraft();mkStepDone(p);pk.querySelector('.mkpb').focus({preventScroll:true})}
+  else if(a==='gap'){const n=+b.dataset.n;if(MK.gap&&MK.gap.n===n)mkCloseSheet();else mkOpenGap(n)}
   else if(a==='mode'){MK.mode=b.dataset.v;mkRender()}
   else if(a==='timer'){MK.timer=b.dataset.v==='1';mkRender()}
   else if(a==='start')mkStart();
@@ -1598,6 +1648,7 @@ $('v-mock').addEventListener('change',e=>{
   mkFillGaps(p);mkDups(p);mkSaveDraft();
   mkStepDone(p);
 });
+document.addEventListener('keydown',e=>{if(e.key==='Escape')mkCloseSheet()});
 function mkBoot(){MK.hist=mkLoadLocal().sort((a,b)=>b.ts-a.ts);const l=MK.hist.find(a=>a.done);if(l)MK.lv=l.lv}
 
 /* ---------- boot ---------- */

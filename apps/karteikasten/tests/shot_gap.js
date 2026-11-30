@@ -1,0 +1,30 @@
+const {chromium}=require('playwright');const fs=require('fs'),path=require('path');
+const ROOT=process.argv[2],SHOTS=process.argv[3];
+const CT={'.html':'text/html','.json':'application/json','.mp3':'audio/mpeg','.pdf':'application/pdf'};
+(async()=>{
+ const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2});
+ await ctx.addInitScript('try{localStorage.clear()}catch(e){}');
+ await ctx.route('http://test.local/**',r=>{let p=new URL(r.request().url()).pathname;if(p==='/')p='/index.html';const f=path.join(ROOT,decodeURIComponent(p));
+   if(fs.existsSync(f)&&fs.statSync(f).isFile())r.fulfill({status:200,contentType:CT[path.extname(f)]||'application/octet-stream',body:fs.readFileSync(f)});else r.fulfill({status:404,body:'nf'})});
+ const pg=await ctx.newPage();const errs=[];pg.on('pageerror',e=>errs.push(e.message));
+ await pg.goto('http://test.local/index.html#mock');await pg.waitForSelector('[data-act=start]:not([disabled])');
+ await pg.click('[data-act=mode][data-v=sprach1]');await pg.click('[data-act=start]');await pg.waitForSelector('.mkgap');
+ await pg.click('.mkgap[data-n="7"]');await pg.waitForSelector('#mkSheet:not([hidden])');await pg.waitForTimeout(500);
+ await pg.screenshot({path:SHOTS+'/g1-sprach1.png'});
+ await pg.click('#mkSheet .mkso[data-g=opt]');
+ // next / prev navigation
+ await pg.click('.mkgap[data-n="2"]');await pg.click('#mkSheet [data-g=next]');
+ console.log('next from gap 2 ->', await pg.textContent('#mkSheet .mkshh b'));
+ await pg.click('#mkSheet [data-g=prev]');await pg.click('#mkSheet [data-g=prev]');
+ console.log('prev x2 from 3 ->', await pg.textContent('#mkSheet .mkshh b'));
+ await pg.click('[data-act=quit]');await pg.click('[data-act=discard]');
+ await pg.click('[data-act=lv][data-v=b2]');await pg.click('[data-act=mode][data-v=sprach2]');await pg.click('[data-act=start]');await pg.waitForSelector('.mkgap');
+ await pg.click('.mkgap[data-n="3"]');await pg.waitForSelector('#mkSheet:not([hidden])');await pg.waitForTimeout(500);
+ await pg.click('#mkSheet .mkso[data-g=opt]');
+ await pg.click('.mkgap[data-n="6"]');await pg.waitForTimeout(400);
+ await pg.screenshot({path:SHOTS+'/g2-sprach2.png'});
+ const used=await pg.$$eval('#mkSheet .mkso.used',x=>x.length);console.log('sprach2: options marked used after one choice =',used);
+ await pg.keyboard.press('Escape');console.log('Escape closes sheet:',await pg.$eval('#mkSheet',s=>s.hidden));
+ console.log('pageerrors:',errs.length?errs.join(';'):'none');
+ await b.close();
+})();
