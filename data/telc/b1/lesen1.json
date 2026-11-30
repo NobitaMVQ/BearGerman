@@ -73,7 +73,7 @@
   "texts": [
    {
     "paras": [
-     "Frauen lachen auf viele Arten Sie kichern glucksen und manchmal singen sie fast bei Männern dagegen kommt das viel seltener vor. Aber gemeinsam ist Männern und Frauen, dass sie in Vokalen lachen die im Mundzentrum gebildet werden. Und das ist entscheidend: Nur wenn die Vokale im Mundzentrum gebildet werden, ist das Lachen für uns fröhlich und positiv. Damit ist bewiesen, dass das Lachen vom Weihnachtsmann, dass wie eine tiefes Ho, ho, ho klingt. Kaum als fröhlich empfunden wird. Denn dieser Laut wird im hinteren Teil des Mundraums gebildet."
+     "Frauen lachen auf viele Arten: Sie kichern, glucksen und manchmal singen sie fast; bei Männern dagegen kommt das viel seltener vor. Aber gemeinsam ist Männern und Frauen, dass sie in Vokalen lachen, die im Mundzentrum gebildet werden. Und das ist entscheidend: Nur wenn die Vokale im Mundzentrum gebildet werden, ist das Lachen für uns fröhlich und positiv. Damit ist bewiesen, dass das Lachen vom Weihnachtsmann, das wie ein tiefes „Ho, ho, ho“ klingt, kaum als fröhlich empfunden wird. Denn dieser Laut wird im hinteren Teil des Mundraums gebildet."
     ],
     "answer": 3
    },
@@ -140,7 +140,7 @@
    {
     "paras": [
      "WIEN:",
-     "Eine einmalige Abteilung für drei bis sechsjährige Kinder wurde im technischen Museum (15, Mariahitferstraße 112) eröffnet. In einem speziell für Kinder eingerichteten Bereich können die jüngsten Besucher Technik angreifen. Dort gibt es unter anderem Plasmascheiben, die Blitze erzeugen, ein Laufrad und ein Hüpfklavier, mit dem die Kinder Töne erspringen können. Viel Spaß macht den Kleinen auch, in einem Elektroauto herumzukurven und sich in verschiedenen Zerrspiegeln zu betrachten."
+     "Eine einmalige Abteilung für drei- bis sechsjährige Kinder wurde im Technischen Museum (15, Mariahilfer Straße 112) eröffnet. In einem speziell für Kinder eingerichteten Bereich können die jüngsten Besucher Technik angreifen. Dort gibt es unter anderem Plasmascheiben, die Blitze erzeugen, ein Laufrad und ein Hüpfklavier, mit dem die Kinder Töne erspringen können. Viel Spaß macht den Kleinen auch, in einem Elektroauto herumzukurven und sich in verschiedenen Zerrspiegeln zu betrachten."
     ],
     "answer": 6
    },
@@ -195,7 +195,7 @@
    },
    {
     "paras": [
-     "Geheimnisse der modernen Konditorkunst der Meister des Süßen, Herwig Gasser, in Jahre hinweg sammelte der Bäcker des berühmten Wiener Café Landmann Mehlspeisenrezepte. Von der Birnentorte über den Apfelstrudel bis hin zum Heidelbeerstolle Verlag Kettel, 110 Fotos, 300 Seiten. ISBAN 3 – 85134 – 014 -0."
+     "Geheimnisse der modernen Konditorkunst: Der Meister des Süßen, Herwig Gasser, sammelte über Jahre hinweg als Bäcker des berühmten Wiener Café Landtmann Mehlspeisenrezepte. Von der Birnentorte über den Apfelstrudel bis hin zum Heidelbeerstollen. Verlag Kettel, 110 Fotos, 300 Seiten. ISBN 3-85134-014-0."
     ],
     "answer": 6
    },
@@ -211,6 +211,11 @@
     ],
     "answer": 8
    }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "coffeehouse survey text is missing words and figures",
+   "BildungsDidacta text is missing most of its second half"
   ]
  },
  {
@@ -872,7 +877,7 @@
   "texts": [
    {
     "paras": [
-     "Ein neuer Trend in Sachen Wohnen setzt sich immer mehr durch: Ökodörfer, Ilve. Vielfalt ist groß. Außerdem bieten sie eine echte Alternative zur Anonymität und dem Großstadtleben. Nicht nur auf sich selbst, sondern auch auf einen bewussten Umgang mit Gesellschaft und Natur soll in Zukunft geachtet werden. Bei den neuen Wohnungen setzt man auf ökologisches Bauen und auf erneuerbare Energien. Die meisten Ökosiedlungen verfügen über Se minarzentren, in denen Lehrgänge zu dieser neuen Form des Miteinanders angeboten werden."
+     "Ein neuer Trend in Sachen Wohnen setzt sich immer mehr durch: Ökodörfer. Ihre Vielfalt ist groß. Außerdem bieten sie eine echte Alternative zur Anonymität und dem Großstadtleben. Nicht nur auf sich selbst, sondern auch auf einen bewussten Umgang mit Gesellschaft und Natur soll in Zukunft geachtet werden. Bei den neuen Wohnungen setzt man auf ökologisches Bauen und auf erneuerbare Energien. Die meisten Ökosiedlungen verfügen über Seminarzentren, in denen Lehrgänge zu dieser neuen Form des Miteinanders angeboten werden."
     ],
     "answer": 8
    },
@@ -1006,6 +1011,11 @@
     ],
     "answer": 9
    }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "Christmas market text has lost words",
+   "glass-bottle text ends in unreadable fragments"
   ]
  }
 ]

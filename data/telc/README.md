@@ -85,3 +85,16 @@ lowercase MC option starts, most others proper names and style preferences such 
 (LanguageTool, needs Java + `pip install language_tool_python`), `stage2.py` + `fixes.py`
 (applies the LanguageTool-derived and dictionary fixes), `build.py` (final schema + validation),
 `audit.py`, `cloze_check.py`. The raw downloaded HTML (62 MB) is not stored here.
+
+## Reading review (Lesen 1 and 2)
+A second, manual pass fixed missing full stops, commas, quotation marks and paragraph breaks in the worst reading texts
+(about 70 passages, plus 23 long Lesen 2 passages split into paragraphs at sentence ends). Every edit was checked word by
+word against the original (`tools/telc/reading/apply_reading.py`); words were changed only for clear typos or to make a
+garbled sentence grammatical, and the edit scripts in `tools/telc/reading/reading_*.py` list each change.
+
+A grammar scan of all 362 Lesen 1/2 texts found a median of 0.5 flags per 100 words, so most texts are in decent shape,
+but **not every text was read individually**. Lesen 3 ads and the Sprachbausteine texts were not part of this pass.
+
+**Damaged items** (`damaged.json`): five items have lost words or figures that cannot be restored without the original
+(b1-lesen1-04, b1-lesen1-19, b2-lesen1-18, b2-lesen1-45, b2-lesen2-26). They are flagged `"damaged": true`, kept in the
+data, and skipped by the mock test.

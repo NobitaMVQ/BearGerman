@@ -39,7 +39,7 @@
    },
    {
     "paras": [
-     "Keine Lust mehr auf die Konsum-Gesellschaft? Dann könnte es ein erster Schritt sein, den Lieblingspulli zu stopfen statt zu entsorgen oder den alten Wecker von Oma noch mal zum Laufen zu bringen. Ob Fahrrad, Fernseher oder Smartphone - man muss bei Defekten nicht gleich alles wegwerfen. In sogenannten Repair-Cafés können defekte Gegenstände unter fachkundiger Anleitung wieder instandgesetzt werden. Damit schonen wir die Umwelt und den Geldbeutel„, erklärt Thomas Rederitz, Inhaber eines solchen Reparaturcafés. Repair-Cafés verstehen sich als Initiative gegen die Wegwerfmentalität. Da viele Firmen keinen Reparaturservice mehr anbieten, muss vieles aufwendig entsorgt werden, sagt Rederitz. Dass sie nicht immer nötig., manchmal ist ja auch nur eine Schraube lecker, oder es fehlt ein kleines Bauteil, das leicht ersetzt werden kann. “Im Reparaturcafé wir gemeinsam gewerkelt, geschraubt, genäht, gebastelt - und auch gelacht und geredet. Die Reparatur wird in jedem Fall sachgerecht durchgeführt; Denn zu dem freiwilligen Mitarbeiter von Repair-Cafés gehört Handwerksmeister der unterschiedlichsten Fachrichtungen."
+     "Keine Lust mehr auf die Konsum-Gesellschaft? Dann könnte es ein erster Schritt sein, den Lieblingspulli zu stopfen statt zu entsorgen oder den alten Wecker von Oma noch mal zum Laufen zu bringen. Ob Fahrrad, Fernseher oder Smartphone – man muss bei Defekten nicht gleich alles wegwerfen. In sogenannten Repair-Cafés können defekte Gegenstände unter fachkundiger Anleitung wieder instandgesetzt werden. „Damit schonen wir die Umwelt und den Geldbeutel“, erklärt Thomas Rederitz, Inhaber eines solchen Reparaturcafés. Repair-Cafés verstehen sich als Initiative gegen die Wegwerfmentalität. „Da viele Firmen keinen Reparaturservice mehr anbieten, muss vieles aufwendig entsorgt werden“, sagt Rederitz. „Dabei ist das nicht immer nötig: Manchmal ist ja auch nur eine Schraube locker, oder es fehlt ein kleines Bauteil, das leicht ersetzt werden kann. Im Reparaturcafé wird gemeinsam gewerkelt, geschraubt, genäht, gebastelt – und auch gelacht und geredet. Die Reparatur wird in jedem Fall sachgerecht durchgeführt, denn zu den freiwilligen Mitarbeitern von Repair-Cafés gehören Handwerksmeister der unterschiedlichsten Fachrichtungen.“"
     ],
     "answer": 0
    },
@@ -820,7 +820,7 @@
    },
    {
     "paras": [
-     "Die Abkürzung TWAN klingt nach einem neuen Computerprogramm, tatsächlich steht sie für eine neue fotografische Methode, die der Iraner Babak Amin Tafreshi entwickelt hat. Diese neue Methode führt zu Ergebnissen: Noch nie hat man die Sterne so eindrucksvoll über den Landschaften der Erde gesehen wie auf den Bildern in diesem Buch - ein Genuss für die Augen. Was man auf den 160 Seiten des Buches sieht, ist meines Wissens ohne Beispiel. Viele der gezeigten Orte und Landschaften sind bekannte Motive, hier aber wirken Sie doch vollkommen anders, als man Sie kennt. Da Sieht man Sterne über den Ruinen von dem Mond über ungarischen Wäldern, die dem kalifornischen Mammutbaum ‚General Grant‘. Die drei Stefan Seipp Gernot Meiser und Babak A. Tafreshi wurden unterstützt von einem weltweiten Team erfahrener Naturfotografen. Auf den letzten Seiten des Buchs erfährt man auch, dass „Fotografieren im TWAN-Stil heißt. Bei fortgeschrittener Dämmerung oder Dunkelheit Aufnahmen zu machen, auch wenn man selbst nicht mehr viel sehen kann“, neben aller Technik kommt es aber auf den künstlerischen Blick dB Fotografen an - und viel Geduld."
+     "Die Abkürzung TWAN klingt nach einem neuen Computerprogramm, tatsächlich steht sie für eine neue fotografische Methode, die der Iraner Babak Amin Tafreshi entwickelt hat. Diese neue Methode führt zu Ergebnissen: Noch nie hat man die Sterne so eindrucksvoll über den Landschaften der Erde gesehen wie auf den Bildern in diesem Buch – ein Genuss für die Augen. Was man auf den 160 Seiten des Buches sieht, ist meines Wissens ohne Beispiel. Viele der gezeigten Orte und Landschaften sind bekannte Motive, hier aber wirken sie doch vollkommen anders, als man sie kennt. Die drei, Stefan Seipp, Gernot Meiser und Babak A. Tafreshi, wurden unterstützt von einem weltweiten Team erfahrener Naturfotografen. Auf den letzten Seiten des Buchs erfährt man auch, was „Fotografieren im TWAN-Stil“ heißt: „Bei fortgeschrittener Dämmerung oder Dunkelheit Aufnahmen zu machen, auch wenn man selbst nicht mehr viel sehen kann.“ Neben aller Technik kommt es aber auf den künstlerischen Blick des Fotografen an – und viel Geduld."
     ],
     "answer": 6
    },
@@ -934,6 +934,10 @@
     ],
     "answer": 7
    }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "toy-industry text has lost words in the middle"
   ]
  },
  {
@@ -2288,6 +2292,10 @@
     ],
     "answer": 5
    }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "text has lost words and a figure in the first paragraph (assisted-living text)"
   ]
  }
 ]

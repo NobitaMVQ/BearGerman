@@ -1,0 +1,23 @@
+const {chromium}=require('playwright');const fs=require('fs'),path=require('path');
+const ROOT=process.argv[2],SHOTS=process.argv[3];
+const CT={'.html':'text/html','.json':'application/json','.mp3':'audio/mpeg','.pdf':'application/pdf'};
+(async()=>{
+ const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2});
+ await ctx.route('http://test.local/**',r=>{let p=new URL(r.request().url()).pathname;if(p==='/')p='/index.html';const f=path.join(ROOT,decodeURIComponent(p));
+   if(fs.existsSync(f)&&fs.statSync(f).isFile())r.fulfill({status:200,contentType:CT[path.extname(f)]||'application/octet-stream',body:fs.readFileSync(f)});else r.fulfill({status:404,body:'nf'})});
+ const pg=await ctx.newPage();await ctx.addInitScript('try{localStorage.clear()}catch(e){}');
+ await pg.goto('http://test.local/index.html#mock');
+ await pg.waitForSelector('[data-act=start]:not([disabled])');
+ await pg.click('[data-act=mode][data-v=lesen1]');await pg.click('[data-act=start]');await pg.waitForSelector('.mkpick');
+ await pg.click('.mkpick .mkpb');
+ await pg.locator('.mkpick').first().scrollIntoViewIfNeeded();
+ await pg.screenshot({path:SHOTS+'/p1-open.png'});
+ await pg.click('.mkpick .mkop:nth-child(4)');
+ await pg.click('.mkpick .mkpb');await pg.screenshot({path:SHOTS+'/p2-chosen.png'});
+ await pg.click('.mkstep,[data-act=quit]').catch(()=>{});
+ await pg.goto('http://test.local/index.html#mock');await pg.waitForSelector('[data-act=start]');
+ await pg.evaluate(()=>localStorage.removeItem('telc-mock-v1-draft'));await pg.reload();await pg.waitForSelector('[data-act=start]:not([disabled])');
+ await pg.click('[data-act=mode][data-v=lesen3]');await pg.click('[data-act=start]');await pg.waitForSelector('.mkpick');
+ await pg.click('.mkpick .mkpb');await pg.screenshot({path:SHOTS+'/p3-lesen3.png'});
+ await b.close();
+})();

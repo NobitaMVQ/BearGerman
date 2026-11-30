@@ -22,6 +22,9 @@ const log=[],errs=[];
  for(let i=0;i<5;i++){
    const sel=await pg.$$('#mkForm select[data-key]');
    for(const s of sel){const o=await s.$$eval('option',o=>o.map(x=>x.value).filter(Boolean));if(o.length){await s.selectOption(o[(n++)%o.length]);}}
+   const picks=await pg.$$('#mkForm .mkpick');
+   for(const pk of picks){await (await pk.$('.mkpb')).click();const os=await pk.$$('.mkop:not(.clr)');await os[(n++)%os.length].click()}
+   if(picks.length&&i===0){ok((await pg.$$eval('.mkpick .mkpb.set',x=>x.length))===picks.length,'every picker shows its chosen headline');const lab=await pg.$eval('.mkpick .mkpl',x=>x.textContent);ok(lab.length>12,'picker button shows full text: '+lab.slice(0,60))}
    const rad=await pg.$$eval('#mkForm fieldset',fs=>fs.length);
    for(let k=0;k<rad;k++){await pg.locator('#mkForm fieldset').nth(k).locator('input[type=radio]').first().check()}
    if(i===0)await pg.screenshot({path:SHOTS+'/2-run-lesen1.png'});

@@ -1,0 +1,27 @@
+[
+ {
+  "id": "b1-lesen1-04",
+  "title": "NADJA/CLAUDIA",
+  "reason": "coffeehouse survey text is missing words and figures"
+ },
+ {
+  "id": "b1-lesen1-19",
+  "title": "MORITZ",
+  "reason": "Christmas market text has lost words"
+ },
+ {
+  "id": "b2-lesen1-18",
+  "title": "Spielen",
+  "reason": "toy-industry text has lost words in the middle"
+ },
+ {
+  "id": "b2-lesen1-45",
+  "title": "Wohnen/السكن",
+  "reason": "text has lost words and a figure in the first paragraph (assisted-living text)"
+ },
+ {
+  "id": "b2-lesen2-26",
+  "title": "Weniger Euro",
+  "reason": "banknote forgery text has garbled sentences in its last three paragraphs"
+ }
+]

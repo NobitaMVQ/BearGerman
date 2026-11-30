@@ -2834,6 +2834,10 @@
     ],
     "answer": "b"
    }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "banknote forgery text has garbled sentences in its last three paragraphs"
   ]
  },
  {
