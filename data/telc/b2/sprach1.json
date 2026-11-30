@@ -1,0 +1,4119 @@
+[
+ {
+  "id": "b2-sprach1-01",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Herr Martini",
+  "source": "quiz/30.html",
+  "text": [
+   "Sehr geehrter Herr Martini,",
+   "vielen Dank für Ihre Anfrage vom 16. Juni {1} der Studienreise Ihrer Schulklasse nach Frankfurt am Main im {2} Oktober.",
+   "Die Unterkunft bei deutschen Gastfamilien ist prinzipiell möglich. Die Familien werden von uns sorgfältig {3} strengen Kriterien ausgewählt, die Sie in der beiliegenden Informationsbroschüre auf den Seiten 15 bis 17 finden. Pro Gastfamilie können ein oder zwei Schülerinnen bzw. Schüler untergebracht werden. Unsere Gastfamilien {4} Halbpension, d. h. in der Regel Frühstück und Abendessen, an. Alle Familien wohnen im näheren Umkreis der Schule, {5} der Weg von der Unterkunft zum Unterricht innerhalb von maximal 10 Minuten zu Fuß zurückgelegt werden kann.",
+   "Zweimal pro Woche ist die Teilnahme am Schulunterricht Ihrer Partnerschule in Frankfurt, der Heinrich-Böll-Schule, in den Fächern Geografie, Kunst und Deutsch vorgesehen. Die Unterrichtssprache ist Deutsch. {6} Schülerinnen und Schülern der Partnerschule wird das Freizeit- und Kulturprogramm durchgeführt. Dazu gehört z. B. {7} der Gemäldegalerie „Städel“, des Museums für Kunsthandwerk und des Deutschen Postmuseums. Auch ein Besuch beim Hessischen Rundfunk {8}. Jeweils dienstags und freitags werden Kulturabende veranstaltet, an denen die verschiedenen Aspekte und Unterschiede der deutschen und der italienischen Kultur {9} werden sollen. Weitere Informationen finden Sie in der beiliegenden Broschüre. Wir hoffen, dass Sie und Ihre Klasse einen erlebnisreichen und unvergesslichen Aufenthalt in Frankfurt {10} werden. Bei weiteren Fragen setzen Sie sich bitte mit uns in Verbindung.",
+   "Mit freundlichen Grüßen",
+   "Sibylle Lauterbacher",
+   "Stiftung Schüleraustausch Frankfurt"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "an",
+     "von",
+     "zu"
+    ],
+    "answer": "zu"
+   },
+   {
+    "n": 2,
+    "options": [
+     "ankommenden",
+     "gekommenen",
+     "kommenden"
+    ],
+    "answer": "kommenden"
+   },
+   {
+    "n": 3,
+    "options": [
+     "aus",
+     "mit",
+     "nach"
+    ],
+    "answer": "nach"
+   },
+   {
+    "n": 4,
+    "options": [
+     "bieten",
+     "fordern",
+     "nehmen"
+    ],
+    "answer": "bieten"
+   },
+   {
+    "n": 5,
+    "options": [
+     "so dass",
+     "weil",
+     "wenn"
+    ],
+    "answer": "so dass"
+   },
+   {
+    "n": 6,
+    "options": [
+     "Gemeinsam mit",
+     "Verbunden von",
+     "Zusammen neben"
+    ],
+    "answer": "Gemeinsam mit"
+   },
+   {
+    "n": 7,
+    "options": [
+     "die Ansicht",
+     "der Besuch",
+     "das Betrachten"
+    ],
+    "answer": "der Besuch"
+   },
+   {
+    "n": 8,
+    "options": [
+     "hat geplant",
+     "ist geplant",
+     "wird geplant haben"
+    ],
+    "answer": "ist geplant"
+   },
+   {
+    "n": 9,
+    "options": [
+     "besprochen",
+     "gesprochen",
+     "versprochen"
+    ],
+    "answer": "besprochen"
+   },
+   {
+    "n": 10,
+    "options": [
+     "haben",
+     "hatten",
+     "hätten"
+    ],
+    "answer": "haben"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-02",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Judith oder Lina",
+  "source": "quiz/31.html",
+  "text": [
+   "Hallo Judith oder Lina,",
+   "wir habe uns ja lange nicht gesehen. Ich hoffe, du hattest einen richtig schönen Urlaub in Kroatien! Danke auch für deine Urlaubskartei! Die hat mich echt neidisch gemacht; ich habe ja erst im September Urlaub. {1} rufst du heute schon deine E-Mails ab und liest diese Nachricht von mir! Wir, als das gesamte Team, möchten {2} unserer Kollegin Elena zu ihrer Pensionierung gemeinsam etwas zum Abschied schenken. Ihre Abschiedsfeier ist ja {3} übermorgen abends im großen Konferenzraum unserer Firma. Bist du {4} einverstanden, dass wir ihr zusammen einen Gutschein und einen Blumenstrauß schenken? Jeder zahlt etwas 10 € dazu. Ich denke, das ist angemessen. Du erinnerst dich: {5} wir das letzte Mal gesammelt hatten, gab es Beschwerden wegen der Höhe des Betrags. Aber möglicherweise hast du eine bessere Idee. Michael und ich gehen dann nachmittags {6} in der Stadt einkaufen. Die Glückwunschkarte für Elena könntest du dann übermorgen noch {7} vor der Feier unterschreiben. Wir treffen uns ja alle vorher und gehen gemeinsam hin. In der Firma war heute nicht viel los. Aber in den letzten 14 Tagen hatten viele Kollegen Urlaub, {8} ich sehr viel zu tun hatte. Es gibt übrigens auch {9} neue Entwicklungen in der Firma, von denen ich dir dann übermorgen erzählen kann. Wahrscheinlich bist du nach der langen Fahrt sehr müde. Schlaf dich morgen gut aus; wir sehen uns dann auf Elenas Feier! Ich wünsche dir heute einen {10} Tag.",
+   "Liebe Grüße,",
+   "Cosima"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "Zuversichtlich",
+     "Möglichst",
+     "Hoffentlich"
+    ],
+    "answer": "Hoffentlich"
+   },
+   {
+    "n": 2,
+    "options": [
+     "vermutlich",
+     "nämlich",
+     "bestimmt"
+    ],
+    "answer": "nämlich"
+   },
+   {
+    "n": 3,
+    "options": [
+     "schon",
+     "fast",
+     "beinahe"
+    ],
+    "answer": "schon"
+   },
+   {
+    "n": 4,
+    "options": [
+     "damit",
+     "dafür",
+     "dadurch"
+    ],
+    "answer": "damit"
+   },
+   {
+    "n": 5,
+    "options": [
+     "Wenn",
+     "Wann",
+     "Als"
+    ],
+    "answer": "Als"
+   },
+   {
+    "n": 6,
+    "options": [
+     "zueinander",
+     "voneinander",
+     "miteinander"
+    ],
+    "answer": "miteinander"
+   },
+   {
+    "n": 7,
+    "options": [
+     "vor Kurzem",
+     "kürzlich",
+     "kurz"
+    ],
+    "answer": "kurz"
+   },
+   {
+    "n": 8,
+    "options": [
+     "weshalb",
+     "insofern",
+     "deshalb"
+    ],
+    "answer": "weshalb"
+   },
+   {
+    "n": 9,
+    "options": [
+     "vollkommen",
+     "sämtlich",
+     "erschöpfend"
+    ],
+    "answer": "vollkommen"
+   },
+   {
+    "n": 10,
+    "options": [
+     "passenden",
+     "bequemen",
+     "angenehmen"
+    ],
+    "answer": "angenehmen"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-03",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Igor",
+  "source": "quiz/32.html",
+  "text": [
+   "Lieber Igor,",
+   "vielen Dank für deine Nachricht,{1} die ich mich sehr gefreut habe. Es ist echt eine tolle Idee im Sommer gemeinsam zu verreisen! Aber möchtest du wirklich mit dem Auto fahren? Ich würde lieber die Bahn nehmen, denn das ist umweltfreundlicher und {2} noch billiger Momentan bin ich nämlich mal wieder etwas knapp bei Kasse. Wir könnten doch eine Interrail-Tour machen. Mit einem Global Pass können wir in 30 Europäischen Ländern Zug {3} und zwar wann und wohin auch immer allerdings nicht bei uns in Deutschland. Hier müssen wir extra zahlen. Aber wir haben es ja von mir aus nicht allzu weit bis zur Grenze. {4} wir noch keine 26 Jahre alt sind, können wir den Pass ausgesprochen günstig bekommen. Der Preis hängt {5} ab, wie lange wir unterwegs sein wollen. Wenn du lieber nur ein einziges Land bereisen möchtest, schlage ich vor, nach Frankreich zu fahren, Dann nämlich würden wir für ein Interrail-Ticket sogar noch weniger zahlen. Ich habe auch schon mit meiner Tante in Marseille {6} und sie hat gleich vorgeschlagen, {7} wir einige Tage bei ihr verbringen. Meine Cousins Jérôme und Matthieu, die in Paris studieren, haben Semesterferien und werden auch dort sein. Die beiden würden {8} freuen, mit uns um die Häuser /zu ziehen, und könnten uns sicherlich die angesagtesten Clubs der Stadt zeigen. Wegen {9} Sprachkenntnisse brauchst du dir nicht den Kopf zu zerbrechen, denn die beiden sprechen ziemlich gut Deutsch. Was hältst du davon? Hast du noch andere Vorschläge? Ich freue mich {10} schon sehr auf unsere gemeinsame Reise.",
+   "Bis bald",
+   "Thomas"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "mit",
+     "über",
+     "wegen"
+    ],
+    "answer": "über"
+   },
+   {
+    "n": 2,
+    "options": [
+     "außerdem",
+     "sonst",
+     "weiterhin"
+    ],
+    "answer": "außerdem"
+   },
+   {
+    "n": 3,
+    "options": [
+     "fahren",
+     "kommen",
+     "nehmen"
+    ],
+    "answer": "fahren"
+   },
+   {
+    "n": 4,
+    "options": [
+     "da",
+     "darum",
+     "deshalb"
+    ],
+    "answer": "da"
+   },
+   {
+    "n": 5,
+    "options": [
+     "deshalb",
+     "damit",
+     "davon"
+    ],
+    "answer": "davon"
+   },
+   {
+    "n": 6,
+    "options": [
+     "besprochen",
+     "gesprochen",
+     "versprochen"
+    ],
+    "answer": "gesprochen"
+   },
+   {
+    "n": 7,
+    "options": [
+     "als",
+     "dass",
+     "wenn"
+    ],
+    "answer": "dass"
+   },
+   {
+    "n": 8,
+    "options": [
+     "euch",
+     "sich",
+     "uns"
+    ],
+    "answer": "sich"
+   },
+   {
+    "n": 9,
+    "options": [
+     "das",
+     "der",
+     "die"
+    ],
+    "answer": "der"
+   },
+   {
+    "n": 10,
+    "options": [
+     "bestenfalls",
+     "jedenfalls",
+     "keinesfalls"
+    ],
+    "answer": "jedenfalls"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-04",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Maria",
+  "source": "quiz/33.html",
+  "text": [
+   "Hallo Maria",
+   "Bevor Wieder der Arbeitsalltag beginnt. schicke ich dir {1} rasch einige Zeilen um dir von unserem Wochenende zu erzählen. Es ist so schade, dass du {2} deiner Grippe nicht dabei sein konntest! Wir haben dich alle sehr vermisst. {3} auf Mikro sind Alle mit dem Zug angereist und wir haben uns schon am Bahnhof getroffen. Nachdem wir unser Gepäck abgestellt {4}. haben wir gleich einen Rundgang durch den Ort gemacht. Lilo wusste viel Interessantes zu erzählen. Sie lebt ja schon einige Jahre dort und hat sich {5} ausgezeichnete Fremdenführerin erwiesen. Besonders beeindruckt hat uns der Wunderschöne Park, in dem gerade die Rhododendren blühten. Eine Wahre Pracht. Das hätte dir auch gefallen! später sind wir zum Amseisee gewandert, den man in kurzer Zeit vom Ort aus erreicht. Dort haben wir eine Bootsfahrt über den See gemacht. vom Boot aus hat man einen Wunderbaren Blick auf die beeindruckende Felsenlandschaft. Am Abend stand dann die Felsenbühne {6} dem Programm. Die Wanderung am nächsten Tag war {7} schön anstrengend. aber Wunderbar. {8} alle ziemlich erschöpft waren. haben wir nach dem Abendessen noch lange zusammen gegessen. Und über alte Zeiten geplaudert. Am nächsten Morgen nach unserem gemeinsamen Frühstück waren uns einig, dass wir bald wieder zusammen einen Ausflug machen {9}. Und nächste Mal musst du unbedingt dabei sein. Im Anhang schicke ich dir einige. Wie du siehst, war unser Treffen wirklich lustig! Ich hoffe, dass es dir {10} schon wieder besser geht.",
+   "Liebe Grüße von uns allem",
+   "Cem"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "momentan",
+     "noch",
+     "weiterhin"
+    ],
+    "answer": "noch"
+   },
+   {
+    "n": 2,
+    "options": [
+     "deswegen",
+     "wegen",
+     "weil"
+    ],
+    "answer": "wegen"
+   },
+   {
+    "n": 3,
+    "options": [
+     "abgesehen",
+     "außer",
+     "bis"
+    ],
+    "answer": "bis"
+   },
+   {
+    "n": 4,
+    "options": [
+     "haben",
+     "hatten",
+     "hätten"
+    ],
+    "answer": "hatten"
+   },
+   {
+    "n": 5,
+    "options": [
+     "als",
+     "für",
+     "zur"
+    ],
+    "answer": "als"
+   },
+   {
+    "n": 6,
+    "options": [
+     "auf",
+     "in",
+     "zu"
+    ],
+    "answer": "auf"
+   },
+   {
+    "n": 7,
+    "options": [
+     "absolut",
+     "ganz",
+     "vollkommen"
+    ],
+    "answer": "ganz"
+   },
+   {
+    "n": 8,
+    "options": [
+     "obwohl",
+     "trotzdem",
+     "ungeachtet"
+    ],
+    "answer": "obwohl"
+   },
+   {
+    "n": 9,
+    "options": [
+     "durften",
+     "konnten",
+     "sollten"
+    ],
+    "answer": "sollten"
+   },
+   {
+    "n": 10,
+    "options": [
+     "inzwischen",
+     "während",
+     "zwischen"
+    ],
+    "answer": "inzwischen"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-05",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Ida",
+  "source": "quiz/34.html",
+  "text": [
+   "Liebe Ida,",
+   "nun ist es schon drei Monate her, dass ich nach Frankfurt gezogen bin. Es hat ziemlich lange gedauert, bis ich mich hier eingelebt habe. Am Anfang hatte ich mich auch gar nicht {1} die neue Stelle und das Leben in der Stadt gefreut. Dass ich mich für meine neue Arbeitsstelle umgezogen war, hatte mich eine Zeitlang sogar ein bisschen geärgert. Ich {2} ja auch täglich mit dem Zug fahren können, statt mir eine Wohnung in der Nähe der Firma zu suchen. Zuerst habe ich {3} in meiner neuen Wohnung auch gar nicht richtig wohlgefühlt. Aber nachdem ich meine Umzugskartons {4}, konnte ich endlich die Stadt richtig erkunden. Seit einiger Zeit gefällt es mir in Frankfurt nun richtig gut. Das liegt vor allem {5} dass ich eine neue Freundin gefunden habe. Annabelle wohnt in derselben Straße wie ich und wir haben uns auf einem Flohmarkt in unserem Stadtviertel kennengelernt. Sie hat dort ihre alten Bücher verkauft. Als wir {6} ins Gespräch kamen, haben wir festgestellt, dass wir ähnliche Interessen und Hobbys teilen: Sie mag ebenfalls ausgefallene Mode und moderne Kunst und wir gehen nun regelmäßig zusammen ins Schwimmbad. Mein Leben sieht nun also ganz anders aus {7} noch vor drei Monaten. Mit meiner neuen Stelle bin ich auch zufrieden, {8} ich oft Überstunden machen muss. Dafür herrscht jedoch ein angenehmes Betriebsklima {9} uns in der Abteilung. Jetzt habe ich viel von mir erzählt, aber Dich noch gar nicht gefragt, wie es Dir {10} geht. Gibt es etwas Neues bei Dir? Ich freue mich auf Deine nächste Mail!",
+   "Herzliche Grüße",
+   "Deine Emilia"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "an",
+     "auf",
+     "wegen"
+    ],
+    "answer": "auf"
+   },
+   {
+    "n": 2,
+    "options": [
+     "habe",
+     "hätte",
+     "würde"
+    ],
+    "answer": "hätte"
+   },
+   {
+    "n": 3,
+    "options": [
+     "dich",
+     "uns",
+     "mich"
+    ],
+    "answer": "mich"
+   },
+   {
+    "n": 4,
+    "options": [
+     "ausgepackt habe",
+     "ausgepackt hatte",
+     "auspakte"
+    ],
+    "answer": "ausgepackt hatte"
+   },
+   {
+    "n": 5,
+    "options": [
+     "daran",
+     "daraf",
+     "darin"
+    ],
+    "answer": "daran"
+   },
+   {
+    "n": 6,
+    "options": [
+     "einander",
+     "gegeneinander",
+     "miteinander"
+    ],
+    "answer": "miteinander"
+   },
+   {
+    "n": 7,
+    "options": [
+     "als",
+     "denn",
+     "wenn"
+    ],
+    "answer": "als"
+   },
+   {
+    "n": 8,
+    "options": [
+     "obwohl",
+     "trotzdem",
+     "während"
+    ],
+    "answer": "obwohl"
+   },
+   {
+    "n": 9,
+    "options": [
+     "bei",
+     "mit",
+     "zu"
+    ],
+    "answer": "bei"
+   },
+   {
+    "n": 10,
+    "options": [
+     "eigentlich",
+     "hoffentlich",
+     "sichererlich"
+    ],
+    "answer": "eigentlich"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-06",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Andrea",
+  "source": "quiz/35.html",
+  "text": [
+   "Liebe Andrea,",
+   "vielen Dank für deine Nachricht. Entschuldige bitte, dass ich {1} jetzt antworte, aber ich konnte gestern meinen Laptop nicht verwenden. Ich hatte ihn zu Peter gebracht, damit er mir ein neues Betriebssystem installiert. Jetzt funktioniert alles {2}, so dass ich endlich meine Fotos sortieren konnte. Peter und ich haben uns die Fotos von deinem letzten Besuch hier angesehen. Es war so lustig, du musst bald wieder mal {3} uns kommen. Nun zu deiner Nachricht: Du suchst also einen Sommerjob im Bereich Touristik und wolltest wissen, ob ich einen Tipp für dich habe. Ich habe mich hier ein wenig umgehört, aber du bist {4} spät dran mit deiner Suche. Nur das Hotel „Seeblick“ sucht noch jemanden für die Rezeption. Man braucht keine {5} Berufserfahrung; nur Englisch ist zwingende Voraussetzung, eine {6} Fremdsprache wäre noch besser. Das wäre für Juli und August, fünf Tage in der Woche. Du musst dich allerdings sehr bald {7}, am besten noch heute. Die Kontaktperson findest du auf der Webseite des Hotels. leider kenne ich die Hotelbesitzer nicht persönlich, {8} hätte ich mich natürlich sofort für dich eingesetzt. Ich werde {9} wieder im Kinder-Feriencamp arbeiten. Eigentlich wollte ich dieses Jahr ins Ausland, aber dann habe ich mich doch {10}, hier zu bleiben. Meine Mutter hat sich noch nicht richtig von ihrer Operation erholt, und ich lasse sie ungern allein. Also bewirb dich gleich - es wäre toll, wenn wir uns im Sommer viel sehen könnten. Falls es nicht klappt, hoffe ich doch, dass du uns bald besuchen kommst!",
+   "In der Zwischenzeit alles Liebe",
+   "Sophia"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "erst",
+     "gleich",
+     "zuerst"
+    ],
+    "answer": "erst"
+   },
+   {
+    "n": 2,
+    "options": [
+     "am besten",
+     "bestenfalls",
+     "bestens"
+    ],
+    "answer": "bestens"
+   },
+   {
+    "n": 3,
+    "options": [
+     "bei",
+     "mit",
+     "zu"
+    ],
+    "answer": "zu"
+   },
+   {
+    "n": 4,
+    "options": [
+     "fast",
+     "ungefähr",
+     "ziemlich"
+    ],
+    "answer": "ziemlich"
+   },
+   {
+    "n": 5,
+    "options": [
+     "besondere",
+     "geringe",
+     "gute"
+    ],
+    "answer": "besondere"
+   },
+   {
+    "n": 6,
+    "options": [
+     "künftige",
+     "nächste",
+     "weitere"
+    ],
+    "answer": "weitere"
+   },
+   {
+    "n": 7,
+    "options": [
+     "anwerben",
+     "bewerben",
+     "umwerben"
+    ],
+    "answer": "bewerben"
+   },
+   {
+    "n": 8,
+    "options": [
+     "außerdem",
+     "damals",
+     "sonst"
+    ],
+    "answer": "sonst"
+   },
+   {
+    "n": 9,
+    "options": [
+     "deshalb",
+     "trotzdem",
+     "übrigens"
+    ],
+    "answer": "übrigens"
+   },
+   {
+    "n": 10,
+    "options": [
+     "ausgemacht",
+     "beschlossen",
+     "entschieden"
+    ],
+    "answer": "entschieden"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-07",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Andrea 2",
+  "source": "quiz/91.html",
+  "text": [
+   "Liebe Andrea,",
+   "vielen Dank für deine Nachricht. Entschuldige bitte, dass ich {1} jetzt antworte, aber ich konnte gestern meinen Laptop nicht verwenden. Ich hatte ihn zu Peter gebracht, damit er mir ein neues Betriebssystem installiert. Jetzt funktioniert alles {2}, so dass ich endlich meine Fotos sortieren konnte. Peter und ich haben uns die Fotos von deinem letzten Besuch hier angesehen. Es war so lustig, du musst bald wieder mal {3} uns kommen. Nun zu deiner Nachricht: Du suchst also einen Sommerjob im Bereich Touristik und wolltest wissen, ob ich einen Tipp für dich habe. Ich habe mich hier ein wenig umgehört, {4} du bist ziemlich spät dran mit deiner Suche. Nur das Hotel „Seeblick“ sucht noch jemanden für die Rezeption. Man braucht keine {5} Berufserfahrung; nur Englisch ist zwingende Voraussetzung, eine {6} Fremdsprache wäre noch besser. Das wäre für Juli und August, fünf Tage in der Woche. Du musst dich allerdings sehr bald {7}, am besten noch heute. Die Kontaktperson findest du auf der Webseite des Hotels. {8} kenne ich die Hotelbesitzer nicht persönlich, sonst hätte ich mich natürlich sofort für dich eingesetzt. Ich werde {9} wieder im Kinder-Feriencamp arbeiten. Eigentlich wollte ich dieses Jahr ins Ausland, aber dann habe ich mich doch {10}, hier zu bleiben. Meine Mutter hat sich noch nicht richtig von ihrer Operation erholt, und ich lasse sie ungern allein. Also bewirb dich gleich - es wäre toll, wenn wir uns im Sommer viel sehen könnten. Falls es nicht klappt, hoffe ich doch, dass du uns bald besuchen kommst!",
+   "In der Zwischenzeit alles Liebe",
+   "Sophia"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "erst",
+     "gleich",
+     "zuerst"
+    ],
+    "answer": "erst"
+   },
+   {
+    "n": 2,
+    "options": [
+     "am besten",
+     "bestenfalls",
+     "bestens"
+    ],
+    "answer": "bestens"
+   },
+   {
+    "n": 3,
+    "options": [
+     "bei",
+     "mit",
+     "zu"
+    ],
+    "answer": "zu"
+   },
+   {
+    "n": 4,
+    "options": [
+     "aber",
+     "denn",
+     "oder"
+    ],
+    "answer": "aber"
+   },
+   {
+    "n": 5,
+    "options": [
+     "besondere",
+     "geringe",
+     "gute"
+    ],
+    "answer": "besondere"
+   },
+   {
+    "n": 6,
+    "options": [
+     "künftige",
+     "nächste",
+     "weitere"
+    ],
+    "answer": "weitere"
+   },
+   {
+    "n": 7,
+    "options": [
+     "anwerben",
+     "bewerben",
+     "umwerben"
+    ],
+    "answer": "bewerben"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Bedauerliche",
+     "leider",
+     "schade"
+    ],
+    "answer": "leider"
+   },
+   {
+    "n": 9,
+    "options": [
+     "deshalb",
+     "trotzdem",
+     "übrigens"
+    ],
+    "answer": "übrigens"
+   },
+   {
+    "n": 10,
+    "options": [
+     "ausgemacht",
+     "beschlossen",
+     "entschieden"
+    ],
+    "answer": "entschieden"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-08",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Autorinnen und Autoren",
+  "source": "quiz/36.html",
+  "text": [
+   "Liebe Autorinnen und Autoren,",
+   "weihnachten ist nicht mehr weit, und bevor wir uns alle in die wohlverdienten Feiertage verabschieden, möchte ich euch noch einmal an den Redaktionsschluss für unsere Vereinszeitung erinnern, den wir für den 10. Januar festgelegt haben. {1} ihr alle wisst, kann Claudia, unsere fleißige Layouterin, sich erst dann an die Arbeit machen, wenn alle Texte und Bilder {2}. Die fertige Datei muss bis spätestens 22. Januar in der Druckerei sein, damit das Heft pünktlich zum 1. Februar fertig sein kann. Ein gutes Layout ist auch {3} Interesse der Autorinnen und Autoren. Ist es schlecht, schenkt man dem Artikel automatisch weniger Beachtung. Liefert also bitte eure Beiträge rechtzeitig {4}. Für die Bildbearbeitung ist wie immer Florian zuständig. Bitte die Bilder im TIF- oder im JPG-Format liefern und bitte den Bildnachweis anführen, wenn die Bilder nicht von euch selbst stammen. Für eure eigenen Bilder liegt das Copyright natürlich {5} euch. Leider sind die Verkaufszahlen unserer Vereinszeitung im letzten Jahr {6} zurückgegangen. Deshalb möchten wir euch alle noch einmal herzlich {7} bitten, nur Themen zu wählen, die unsere Vereinsmitglieder betreffen und sie auch wirklich {8}. Das heißt nicht, {9} man große Themen wie Politik oder Gesellschaft nicht behandeln kann, aber sie sollten leserfreundlich verpackt sein. Wir verstehen uns ausdrücklich {10} unabhängige Zeitung und möchten uns keinen Maulkorb umhängen lassen. Trotzdem sollten die Beiträge im Rahmen sachlicher Meinungsäußerungen bleiben. In diesem Sinne freut sich die Redaktion auf zahlreiche Artikel!",
+   "Beste Grüße und viel Erfolg",
+   "Eure Redaktion"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "wie",
+     "was",
+     "wann"
+    ],
+    "answer": "wie"
+   },
+   {
+    "n": 2,
+    "options": [
+     "vorliegen",
+     "unterligegen",
+     "liegen lassen"
+    ],
+    "answer": "vorliegen"
+   },
+   {
+    "n": 3,
+    "options": [
+     "von",
+     "ohne",
+     "im"
+    ],
+    "answer": "im"
+   },
+   {
+    "n": 4,
+    "options": [
+     "zu",
+     "ein",
+     "ab"
+    ],
+    "answer": "ab"
+   },
+   {
+    "n": 5,
+    "options": [
+     "mit",
+     "für",
+     "bei"
+    ],
+    "answer": "bei"
+   },
+   {
+    "n": 6,
+    "options": [
+     "unerschütterlich",
+     "stark",
+     "fest"
+    ],
+    "answer": "stark"
+   },
+   {
+    "n": 7,
+    "options": [
+     "deswegen",
+     "darum",
+     "dafür"
+    ],
+    "answer": "darum"
+   },
+   {
+    "n": 8,
+    "options": [
+     "besprechen",
+     "aussprechen",
+     "ansprechen"
+    ],
+    "answer": "ansprechen"
+   },
+   {
+    "n": 9,
+    "options": [
+     "ob",
+     "dass",
+     "damit"
+    ],
+    "answer": "dass"
+   },
+   {
+    "n": 10,
+    "options": [
+     "sowie",
+     "als ob",
+     "als"
+    ],
+    "answer": "als"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-09",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Geissler oder Dippold",
+  "source": "quiz/37.html",
+  "text": [
+   "Liebe Familie Geissler, oder Dippold,",
+   "vielen Dank für Ihre Antwort {1} meine Bewerbung als Au-pair-Mädchen. Danke schön auch für die Fotos von den Kindern. Ich bin schon sehr gespannt und freue mich sehr Ihre Familie im September kennenzulernen! Im Juni schließe ich meine Schulausbildung {2} und möchte auch noch mein Deutsch {3} verbessern. Dafür werde ich im Sommer noch einen Sprachkurs an einer Sommerschule in meiner Heimat {4}. Anschließend fahre ich mit meiner Familie für drei Wochen in Urlaub ans Meer. ich habe noch eine Frage {5} Sie. Sie schreiben, dass Sie für die Weihnachtsferien einen Skiurlaub planen, bei dem ich mitfahren kann, wenn ich möchte. Ich habe aber keinen Ski und Skibekleidung. Kann ich mir diese Sachen bei {6} ausleihen? In meiner Heimat werde ich sie kaum jemals wieder brauchen. Aber ich bin immer offen für Neues und möchte das Skilaufen gern einmal ausprobieren. Danke schön, {7} Sie mich am Flughafen abholen kommen. Ich habe meinen Flug nach Frankfurt {8} gebucht. Am 2.9. werde ich sehr früh in Frankfurt laden, nämlich um 5:15 Uhr. Ich schlage {9}, dass wir uns erst gegen 7:30 Uhr in einem Café treffen. Vielleicht komme ich ja mit Verspätung oder muss länger auf mein Gepäck warten. Dann müssen Sie nicht so früh da sein. Bitte schreiben Sie mir, wenn Sie noch etwas über mich wissen möchten! Ich schicke einige Fotos mit der Mail, damit die Kinder schon ein bisschen {10} von mir sehen.",
+   "Viele Grüße",
+   "Ihre Asja"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "wegen",
+     "von",
+     "auf"
+    ],
+    "answer": "auf"
+   },
+   {
+    "n": 2,
+    "options": [
+     "zu",
+     "aus",
+     "ab"
+    ],
+    "answer": "ab"
+   },
+   {
+    "n": 3,
+    "options": [
+     "kaum",
+     "fast",
+     "ein bisschen"
+    ],
+    "answer": "ein bisschen"
+   },
+   {
+    "n": 4,
+    "options": [
+     "unterrichten",
+     "machen",
+     "lernen"
+    ],
+    "answer": "machen"
+   },
+   {
+    "n": 5,
+    "options": [
+     "über",
+     "für",
+     "an"
+    ],
+    "answer": "an"
+   },
+   {
+    "n": 6,
+    "options": [
+     "irgendwo",
+     "irgendjemandem",
+     "irgendetwas"
+    ],
+    "answer": "irgendjemandem"
+   },
+   {
+    "n": 7,
+    "options": [
+     "falls",
+     "dass",
+     "dafür"
+    ],
+    "answer": "dass"
+   },
+   {
+    "n": 8,
+    "options": [
+     "schon",
+     "noch",
+     "bevor"
+    ],
+    "answer": "schon"
+   },
+   {
+    "n": 9,
+    "options": [
+     "zu",
+     "vor",
+     "nach"
+    ],
+    "answer": "vor"
+   },
+   {
+    "n": 10,
+    "options": [
+     "weniger",
+     "viel",
+     "mehr"
+    ],
+    "answer": "mehr"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-10",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Herr Dr. Dobromil",
+  "source": "quiz/38.html",
+  "text": [
+   "Sehr geehrter Herr Dr. Dobromil,",
+   "mit {1} Interesse habe ich Ihr Stellenangebot in der Essener Zeitung gelesen, {2} Sie eine Teilzeit-Mitarbeiterin in Ihrem Antiquitätengeschäft suchen. Es reizt mich eine verantwortungsvolle Aufgabe in einem so renommierten Geschäft wie dem {3} übernehmen {4}.",
+   "Nach dem Abitur am Kreisgymnasium in Velbert begann ich eine dreijährige Schreinerlehre {5} der Firma Eichelbohrer & Co und besuchte die Kreisberufsschule in Velbert. Nach erfolgreichem Abschluss meiner Berufsausbildung arbeitete ich {6} bei Stutz & Partner - Möbeldesign in Düsseldorf. Danach schrieb ich mich an der Fachhochschule Köln im Fachbereich Möbeldesign ein und {7} meine Liebe zu antiquarischen Möbelstücken.",
+   "Meine Spezialität ist das stilgenaue Restaurieren und Aufarbeiten antiquarischer Möbel insbesondere aus dem Biedermeier und dem Jugendstil. Aufgrund meiner Berufserfahrung und meines Studiums konnte ich umfangreiche Kenntnisse erwerben, {8} Möbelstile und die Herstellungskunst in den verschiedensten Epochen {9} in Nord {9} in Südeuropa angeht.",
+   "Mein Studium lässt mir genügend Zeit, eine Teilzeitstelle zu übernehmen, die darüber hinaus meinen beruflichen Fähigkeiten und Neigungen entspricht. Aus diesem Grund habe ich mich entschlossen, {10}, und bewerbe mich um die von Ihnen angebotene Teilzeitstelle.",
+   "Ich freue mich auf ein persönliches Gespräch.",
+   "Mit freundlichen Grüßen,",
+   "Sabina Holzinger"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "allergrößte",
+     "allergrößtem",
+     "allergrößten"
+    ],
+    "answer": "allergrößtem"
+   },
+   {
+    "n": 2,
+    "options": [
+     "an dem",
+     "auf dem",
+     "in dem"
+    ],
+    "answer": "in dem"
+   },
+   {
+    "n": 3,
+    "options": [
+     "Ihrem",
+     "Ihren",
+     "Ihres"
+    ],
+    "answer": "Ihren"
+   },
+   {
+    "n": 4,
+    "options": [
+     "können",
+     "könnte",
+     "zu können"
+    ],
+    "answer": "zu können"
+   },
+   {
+    "n": 5,
+    "options": [
+     "an",
+     "bei",
+     "mit"
+    ],
+    "answer": "bei"
+   },
+   {
+    "n": 6,
+    "options": [
+     "ein Jahr lang",
+     "durch ein Jahr",
+     "seit einem Jahr"
+    ],
+    "answer": "ein Jahr lang"
+   },
+   {
+    "n": 7,
+    "options": [
+     "entdeckte",
+     "erfand",
+     "merkte"
+    ],
+    "answer": "entdeckte"
+   },
+   {
+    "n": 8,
+    "options": [
+     "das",
+     "was",
+     "welches"
+    ],
+    "answer": "was"
+   },
+   {
+    "n": 9,
+    "options": [
+     "sowohl---als auch",
+     "teils---teils",
+     "weder---noch"
+    ],
+    "answer": "sowohl---als auch"
+   },
+   {
+    "n": 10,
+    "options": [
+     "auf Ihre Anzeige antworten",
+     "auf Ihre Anzeige zu antworten",
+     "um auf Ihre Anzeige zu antworten"
+    ],
+    "answer": "auf Ihre Anzeige zu antworten"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-11",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Frau Szabo",
+  "source": "quiz/92.html",
+  "text": [
+   "Sehr geehrte Frau Szabo,",
+   "vielen Dank für Ihr Interesse {1} unseren Deutschkursen. Anbei erhalten Sie das angeforderte Anmeldeformular, das Sie bitte ausgefüllt an uns zurückschicken. Mit der Anmeldung überweisen Sie bitte eine Anzahlung {2} von € 200,- auf unser Konto. Die Kontoverbindung finden Sie unten auf dem Anmeldeformular. {3} besserer Einschätzung Ihrer Vorkenntnisse haben wir einen Einstufungstest beigelegt. Wenn Sie die Tests bögen ausfüllen und mit der Anmeldung an uns zurücksenden, helfen Sie uns bei der Kursplanung. Ein mündlicher Test wird sich am ersten Unterrichtstag in unserer Schule {4}. Damit sind wir in der Lage, den für Sie angemessenen Kurs auszuwählen. Außerdem finden Sie in den Unterlagen einen Fragenbogen {5} Ihrer Freizeitinteressen. Wir werden uns bemühen, Ihnen den Aufenthalt in Leipzig so angenehm {6} möglich zu gestalten. Schließlich füllen Sie bitte das grüne Unterkunft Blatt aus. Sie können wählen zwischen einem 3-Sterne-Hotel, {7} Privatunterkunft in einer deutschen Gastfamilie oder der Unterkunft in einem Studentenwohnheim. Letzteres ist nur in den Semesterferien der Universität - in der Regel vom 15.2. bis 15.4. und vom 15.7. bis 15.10. - möglich. Geben Sie bitte auch Ihre Verpflegungswünsche - Frühstück oder Halbpension - an. Beachten Sie aber, dass im Studentenwohnheim nur Selbstverpflegung möglich ist. {8} Ihre Anmeldung bei uns eingegangen ist, erhalten Sie eine Anmeldebestätigung und einen Stadtplan mit Wegbeschreibung, {9} Sie den Weg zu uns ohne Umstände finden. Die Adresse Ihrer Unterkunft erhalten Sie ca. 2 Wochen vor Kursbeginn. {10} weitere Fragen steht Ihnen unser Sekretariat gerne montags bis freitags von 8 bis 18 Uhr zur Verfügung.",
+   "Mit freundlichen Grüßen",
+   "Gerhard Dietz"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "an",
+     "bei",
+     "in"
+    ],
+    "answer": "an"
+   },
+   {
+    "n": 2,
+    "options": [
+     "in Betrag",
+     "in Höhe",
+     "in Summe"
+    ],
+    "answer": "in Höhe"
+   },
+   {
+    "n": 3,
+    "options": [
+     "für",
+     "zur",
+     "zwecks"
+    ],
+    "answer": "zwecks"
+   },
+   {
+    "n": 4,
+    "options": [
+     "angeschlossen",
+     "anschließen",
+     "anschließen an"
+    ],
+    "answer": "anschließen"
+   },
+   {
+    "n": 5,
+    "options": [
+     "anlässlich",
+     "bezüglich",
+     "mittels"
+    ],
+    "answer": "bezüglich"
+   },
+   {
+    "n": 6,
+    "options": [
+     "als",
+     "wenn",
+     "wie"
+    ],
+    "answer": "wie"
+   },
+   {
+    "n": 7,
+    "options": [
+     "ein",
+     "einem",
+     "einer"
+    ],
+    "answer": "einer"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Sobald",
+     "Sofort",
+     "Sooft"
+    ],
+    "answer": "Sobald"
+   },
+   {
+    "n": 9,
+    "options": [
+     "dafür",
+     "damit",
+     "dazu"
+    ],
+    "answer": "damit"
+   },
+   {
+    "n": 10,
+    "options": [
+     "Bei",
+     "Für",
+     "Als"
+    ],
+    "answer": "Für"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-12",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Frau Szabo 2",
+  "source": "quiz/144.html",
+  "text": [
+   "Sehr geehrte Frau Szabo,",
+   "vielen Dank für die Interesse an unseren Deutschkursen. {1} erhalten Sie das angeforderte Anmeldeformular, das Sie bitte ausgefüllt an uns zurückschicken. Mit der Anmeldung überweisen Sie bitte eine Anzahlung {2} von € 200,- auf unser Konto. Die Kontoverbindung finden Sie unten auf dem Anmeldeformular {3} genaueren Einschätzung Ihrer Vorkenntnisse haben wir einen Einstufungstest beigelegt. Wenn Sie die Tetsbögen ausfüllen und mit der Anmeldung an uns zurücksenden, helfen Sie uns bei der Kursplanung. Ein mündlicher Test wird sich am ersten Unterrichtstag in unserer Schule auch ein mündlicher Test {4}. Damit sind wir in der Lage, den für Sie angemessenen Kurs auszuwählen.",
+   "Außerdem finden Sie in den Unterlagen einen Fragebogen {5} Ihrer Freizeitinteressen, denn wir werden uns bemühen, Ihnen Aufenthalt in Leipzig {6} angenehm zu gestalten. Schließlich füllen Sie bitte das grüne Unterkunft Blatt aus. Sie können wählen zwischen einem 3-Sterne Hotel, {7}. Privatunterkunft in einer deutschen Gastfamilie oder der Unterkunft in einem Studentenwohnheim. Letzteres ist nur in den Semesterferien der Universität - in der Regel vom 15.2. bis 15.4. und vom 15.7. bis 15.10. - möglich.",
+   "Geben Sie bitte auch Ihre Verpflegungswünsche - Frühstück oder Halbpension - an. Beachten Sie aber, dass im Studentenwohnheim nur Selbstverpflegung möglich ist. {8} Ihre Anmeldung bei uns eingegangen ist, erhalten Sie eine Anmeldebestätigung und einen Stadtplan mit Wegbeschreibung {9}.",
+   "Sie den Weg zu uns ohne Umstände finden Die Adresse ihrer Unterkunft erhalten Sie ca. 2 Wochen vor Kursbeginn. {10} weitere Fragen steht Ihnen unser Sekretariat gerne montags bis freitags von 8 bis 18 Uhr zur Verfügung.",
+   "Mit freundlichen Grüßen",
+   "Gerhard Dietz"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "anbei",
+     "dabei",
+     "vorbei"
+    ],
+    "answer": "anbei"
+   },
+   {
+    "n": 2,
+    "options": [
+     "in Betrag",
+     "in Höhe",
+     "in Summe"
+    ],
+    "answer": "in Höhe"
+   },
+   {
+    "n": 3,
+    "options": [
+     "für",
+     "zur",
+     "zweck"
+    ],
+    "answer": "zur"
+   },
+   {
+    "n": 4,
+    "options": [
+     "durchführen",
+     "stattfinden",
+     "veranstalten"
+    ],
+    "answer": "stattfinden"
+   },
+   {
+    "n": 5,
+    "options": [
+     "anlässlich",
+     "bezüglich",
+     "mittels"
+    ],
+    "answer": "bezüglich"
+   },
+   {
+    "n": 6,
+    "options": [
+     "möglich",
+     "möglicherweise",
+     "möglichst"
+    ],
+    "answer": "möglichst"
+   },
+   {
+    "n": 7,
+    "options": [
+     "ein",
+     "einem",
+     "einer"
+    ],
+    "answer": "einer"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Sobald",
+     "Sofort",
+     "Sooft"
+    ],
+    "answer": "Sobald"
+   },
+   {
+    "n": 9,
+    "options": [
+     "dafür",
+     "damit",
+     "dazu"
+    ],
+    "answer": "damit"
+   },
+   {
+    "n": 10,
+    "options": [
+     "Bei",
+     "Für",
+     "Als"
+    ],
+    "answer": "Für"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-13",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Corinna",
+  "source": "quiz/93.html",
+  "text": [
+   "Liebe Corinna,",
+   "es tut mir wirklich leid, {1} ich dir seit Ewigkeiten nicht mehr geschrieben habe. Aber du weißt ja: Ich habe seit drei Monaten eine neue Arbeit. Und da hatte ich gar keine Zeit, mich mit etwas Anderem zu {2} als mit der neuen Arbeit. Es hat mich wirklich überrascht, wie schnell ich nach dem Abschluss meiner Ausbildung etwas gefunden habe. Dabei haben alle immer nur gesagt: „Gärtner? Die gibt es {3} wie Sand am Meer, wie willst du da so schnell einen Job finden?“. Ich arbeite jetzt in einer Baumschule. Wir kultivieren und verkaufen Obstbäume, {4} an die Obstbauern der näheren Umgebung. Die Arbeit macht mir großen Spaß, es ist andererseits aber ein bisschen anstrengend, acht Stunden am Tag körperlich - {5} im Freien - zu arbeiten. Und leider {6} ich fast eine dreiviertel Stunde mit dem Zug fahren, um an meinen Arbeitsplatz zu kommen. Wenn ich dann am Abend nach Hause komme, bin ich so müde, dass ich eigentlich nur noch fernsehen oder Musik hören kann. Ich habe im Moment nur {7} Lust, etwas zu unternehmen, aber ich bin mir sicher: Sie {8} wieder. Wie geht es dir denn? Du müsstest doch jetzt auch bald mit deiner Ausbildung fertig sein, oder? Hast du schon damit angefangen, dich bei verschiedenen Arbeitgebern zu bewerben? Oder {9} du dir noch ein bisschen Zeit damit? Ich würde dir in jedem Fall raten: Fang so früh wie {10} mit den Bewerbungen an, je früher, desto besser. Du weißt ja, was unser Klassenlehrer in der Realschule immer gesagt hat: Gut Ding will Weile haben. So, jetzt muss ich aufhören und ins Bett gehen, damit ich morgen wieder fit bin.",
+   "Mach's gut, bis bald,",
+   "dein Richard"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "dass",
+     "ob",
+     "weil"
+    ],
+    "answer": "dass"
+   },
+   {
+    "n": 2,
+    "options": [
+     "bedienen",
+     "beeilen",
+     "beschäftigen"
+    ],
+    "answer": "beschäftigen"
+   },
+   {
+    "n": 3,
+    "options": [
+     "bloß",
+     "doch",
+     "nur"
+    ],
+    "answer": "doch"
+   },
+   {
+    "n": 4,
+    "options": [
+     "außerdem",
+     "insbesondere",
+     "jedoch"
+    ],
+    "answer": "insbesondere"
+   },
+   {
+    "n": 5,
+    "options": [
+     "übermächtig",
+     "übermäßig",
+     "überwiegend"
+    ],
+    "answer": "überwiegend"
+   },
+   {
+    "n": 6,
+    "options": [
+     "darf",
+     "muss",
+     "soll"
+    ],
+    "answer": "muss"
+   },
+   {
+    "n": 7,
+    "options": [
+     "gering",
+     "knapp",
+     "wenig"
+    ],
+    "answer": "wenig"
+   },
+   {
+    "n": 8,
+    "options": [
+     "kommt",
+     "läuft",
+     "steht"
+    ],
+    "answer": "kommt"
+   },
+   {
+    "n": 9,
+    "options": [
+     "brauchst",
+     "hast",
+     "lässt"
+    ],
+    "answer": "lässt"
+   },
+   {
+    "n": 10,
+    "options": [
+     "kürzlich",
+     "möglich",
+     "üblich"
+    ],
+    "answer": "möglich"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-14",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Justus oder Juhannas",
+  "source": "quiz/94.html",
+  "text": [
+   "Lieber Justus, oder Juhannas",
+   "vielen Dank für deine Urlaubskarte, {1} die ich mich wirklich sehr gefreut habe! Ich wusste {2} nicht, dass ihr gerne wandern geht. Oder habt ihr das jetzt zum ersten Mal gemacht? Als Kind war ich mit meinen Eltern mal wandern, aber mir hat das damals nicht {3} gefallen. Ich war auch noch klein und hatte keine Lust, so lange zu laufen. Heute fahre ich lieber an den Strand und mache einen schönen Badeurlaub. Den ganzen Tag lesen, in der Sonne liegen, ab und zu mal ins Wasser gehen - {4} habe ich schon im Alltag genug Stress. Dabei fällt mir ein: Wie ist eigentlich deine neue Stelle? Du arbeitest doch jetzt in dieser internationalen Baufirma, oder? Bist du jetzt schneller im Büro als früher oder ist die Firma sogar noch weiter {5} als deine alte? Du musstest ja immer ziemlich lange fahren, daran erinnere ich mich noch gut! Ich denke im Moment auch darüber nach, die Stelle zu {6}. Mein Chef und meine Kollegen sind zwar total nett und die Bezahlung ist auch gut, aber ich mache fast jeden Tag das Gleiche - und das jetzt schon seit über zehn Jahren. Ehrlich {7} langweile ich mich in den letzten Monaten immer häufiger und würde gerne noch mal etwas Neues ausprobieren. Deshalb mache ich ab dem {8} Monat erst mal eine Weiterbildung, sonst hätte ich wohl nicht so gute Chancen, eine neue Stelle zu bekommen. Schließlich wird es auch immer schwieriger, {9} älter man ist. Die meisten Arbeitgeber wollen doch lieber jüngere Angestellte. Wie {10} es, wenn wir uns demnächst treffen würden? Wir könnten in diesem neuen Restaurant in der Innenstadt essen gehen. Melde dich doch einfach mal wieder!",
+   "Viele Grüße",
+   "Richard"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "an",
+     "für",
+     "über"
+    ],
+    "answer": "über"
+   },
+   {
+    "n": 2,
+    "options": [
+     "daher",
+     "gar",
+     "sicher"
+    ],
+    "answer": "gar"
+   },
+   {
+    "n": 3,
+    "options": [
+     "besonders",
+     "einfach",
+     "kaum"
+    ],
+    "answer": "besonders"
+   },
+   {
+    "n": 4,
+    "options": [
+     "allerdings",
+     "außerdem",
+     "schließlich"
+    ],
+    "answer": "schließlich"
+   },
+   {
+    "n": 5,
+    "options": [
+     "steht",
+     "abgerückt",
+     "entfernt"
+    ],
+    "answer": "entfernt"
+   },
+   {
+    "n": 6,
+    "options": [
+     "ändern",
+     "verwechseln",
+     "wechselten"
+    ],
+    "answer": "wechselten"
+   },
+   {
+    "n": 7,
+    "options": [
+     "gesagt",
+     "sagend",
+     "zu sagen"
+    ],
+    "answer": "gesagt"
+   },
+   {
+    "n": 8,
+    "options": [
+     "kommende",
+     "kommendem",
+     "kommenden"
+    ],
+    "answer": "kommenden"
+   },
+   {
+    "n": 9,
+    "options": [
+     "als",
+     "je",
+     "weil"
+    ],
+    "answer": "je"
+   },
+   {
+    "n": 10,
+    "options": [
+     "ist",
+     "war",
+     "wäre"
+    ],
+    "answer": "wäre"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-15",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Justus oder Juhannas 2",
+  "source": "quiz/95.html",
+  "text": [
+   "Lieber Justus, oder Juhannas",
+   "vielen Dank für deine Urlaubskarte, {1} die ich mich wirklich sehr gefreut habe! Ich wusste {2} nicht, dass ihr gerne wandern geht. Oder habt ihr das jetzt zum ersten Mal gemacht? Als Kind war ich mit meinen Eltern mal wandern, aber mir hat das damals nicht {3} gefallen. Ich war auch noch klein und hatte keine Lust, so lange zu laufen. Heute fahre ich lieber an den Strand und mache einen schönen Badeurlaub. Den ganzen Tag lesen, in der Sonne liegen, ab und zu mal ins Wasser gehen - {4} habe ich schon im Alltag genug Stress. Dabei fällt mir ein: Wie ist eigentlich deine neue Stelle? Du arbeitest doch jetzt in dieser internationalen Baufirma, oder? Bist du jetzt schneller im Büro als früher oder ist die Firma sogar noch weiter {5} als deine alte? Du musstest ja immer ziemlich lange fahren, daran erinnere ich mich noch gut! Ich denke im Moment auch darüber nach, die Stelle zu {6}. Mein Chef und meine Kollegen sind zwar total nett und die Bezahlung ist auch gut, aber ich mache fast jeden Tag das Gleiche - und das jetzt schon seit über zehn Jahren. Ehrlich {7} langweile ich mich in den letzten Monaten immer häufiger und würde gerne noch mal etwas Neues ausprobieren. Deshalb mache ich ab dem {8} Monat erst mal eine Weiterbildung, sonst hätte ich wohl nicht so gute Chancen, eine neue Stelle zu bekommen. Schließlich wird es auch immer schwieriger, {9} älter man ist. Die meisten Arbeitgeber wollen doch lieber jüngere Angestellte. Wie {10} es, wenn wir uns demnächst treffen würden? Wir könnten in diesem neuen Restaurant in der Innenstadt essen gehen. Melde dich doch einfach mal wieder!",
+   "Viele Grüße",
+   "Richard"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "an",
+     "für",
+     "über"
+    ],
+    "answer": "über"
+   },
+   {
+    "n": 2,
+    "options": [
+     "daher",
+     "ersten",
+     "sicher"
+    ],
+    "answer": "daher"
+   },
+   {
+    "n": 3,
+    "options": [
+     "besonders",
+     "einfach",
+     "kaum"
+    ],
+    "answer": "besonders"
+   },
+   {
+    "n": 4,
+    "options": [
+     "allerdings",
+     "außerdem",
+     "schließlich"
+    ],
+    "answer": "schließlich"
+   },
+   {
+    "n": 5,
+    "options": [
+     "steht",
+     "abgerückt",
+     "entfernt"
+    ],
+    "answer": "entfernt"
+   },
+   {
+    "n": 6,
+    "options": [
+     "ändern",
+     "verwechseln",
+     "wechselten"
+    ],
+    "answer": "wechselten"
+   },
+   {
+    "n": 7,
+    "options": [
+     "gesagt",
+     "sagend",
+     "zu sagen"
+    ],
+    "answer": "gesagt"
+   },
+   {
+    "n": 8,
+    "options": [
+     "kommende",
+     "kommendem",
+     "kommenden"
+    ],
+    "answer": "kommenden"
+   },
+   {
+    "n": 9,
+    "options": [
+     "als",
+     "je",
+     "weil"
+    ],
+    "answer": "je"
+   },
+   {
+    "n": 10,
+    "options": [
+     "ist",
+     "war",
+     "wäre"
+    ],
+    "answer": "wäre"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-16",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Ferdinand, Phillip, Christopher",
+  "source": "quiz/96.html",
+  "text": [
+   "Hallo Ferdinand, oder Hallo Phillip’, oder Hallo Christopher",
+   "nun habe ich mich schon so lange nicht bei dir gemeldet - das tut mir wirklich leid! Ich hatte in den vergangenen Monaten viel Stress, weil ich ja nun studiere und nebenbei noch arbeiten muss, {1} meine Miete und alles andere bezahlen zu können. Zum Glück macht mir mein Nebenjob wenigstens Spaß. Ich weiß nicht, {2} ich das sonst durchhalten würde. Vielleicht habe ich dir schon erzählt, dass ich abends und am Wochenende in einer Kneipe in der Küche helfe. Das ist zwar oft sehr anstrengend, {3} anderseits ist dauernd was los, es wird nicht langweilig, und meine Kollegen sind total nett. Erinnerst du dich noch an unsere Zeit in der Grundschule? Mit acht Jahren wollte ich ja {4} Kellnerin werden, weil man da Trinkgeld bekommt. Naja, jetzt bin ich in der Küche gelandet, knapp daneben ist auch vorbei. Was macht denn deine Ausbildung? Wenn ich {5} nicht täusche, bist du ja in einem halben Jahr schon fertig, oder? Das ist ja nicht mehr lang! Neulich habe ich übrigens Tina und Kevin hier in der Nähe der Uni getroffen - die waren ja schon ein Paar, {6} wir noch in der Schule gegangen sind, und jetzt will sie tatsächlich verheiratet! Wie sehen denn deine Pläne für die {7} Wochenenden aus? Wir könnten uns ja vielleicht mal wieder treffen und in Ruhe quatschen - hättest du Lust {8}? In meiner Straße hat vor einem Monat ein nettes kleines Café aufgemacht, die haben nicht nur sehr leckere Kuchen, {9} auch einige kleine Gerichte zu wirklich günstigen Preisen. Wäre das was {10} dich? Mail wir doch einfach, wenn du magst, ich würde mich freuen.",
+   "Viele Grüße,",
+   "Nadine"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "damit",
+     "für",
+     "um"
+    ],
+    "answer": "um"
+   },
+   {
+    "n": 2,
+    "options": [
+     "wenn",
+     "wie",
+     "wo"
+    ],
+    "answer": "wie"
+   },
+   {
+    "n": 3,
+    "options": [
+     "damit",
+     "denn",
+     "doch"
+    ],
+    "answer": "doch"
+   },
+   {
+    "n": 4,
+    "options": [
+     "bestimmt",
+     "unbedingt",
+     "völlig"
+    ],
+    "answer": "unbedingt"
+   },
+   {
+    "n": 5,
+    "options": [
+     "dich",
+     "mich",
+     "sich"
+    ],
+    "answer": "mich"
+   },
+   {
+    "n": 6,
+    "options": [
+     "als",
+     "da",
+     "wenn"
+    ],
+    "answer": "als"
+   },
+   {
+    "n": 7,
+    "options": [
+     "jetzigen",
+     "kommenden",
+     "letzten"
+    ],
+    "answer": "kommenden"
+   },
+   {
+    "n": 8,
+    "options": [
+     "danach",
+     "darüber",
+     "dazu"
+    ],
+    "answer": "dazu"
+   },
+   {
+    "n": 9,
+    "options": [
+     "als",
+     "ebenso",
+     "oder"
+    ],
+    "answer": "als"
+   },
+   {
+    "n": 10,
+    "options": [
+     "einen",
+     "einfach",
+     "einzig"
+    ],
+    "answer": "einfach"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-17",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Paola",
+  "source": "quiz/97.html",
+  "text": [
+   "Liebe Paola,",
+   "vielen Dank für deine Nachricht und die vielen schönen Fotos. Eure Laura ist wirklich niedlich! Ich hoffe, dass wir {1} Bald kennenlernen. Aber ich weiß, wie anstrengend die erste Zeit mit einem Baby sein kann. {2} Warten wir lieber noch etwas, bevor wir euch besuchen. Sagt uns einfach Bescheid, {3} euch ein Treffen lieb wäre. Eine kleine Überraschung für eure Laura steht {4} jeden Fall bereit. Bei uns gibt es auch einige Veränderungen. Elijah ist diesen Herbst eingeschult worden. Er Kommt mit allem gut zurecht und hat auch schon Freundschaften geschlossen. Lea geht nun in den Kindergarten. {5} diesem Jahr sind hier im Ort Grundschule und Kindergarten in demselben Gebäudekomplex untergebracht. Das kommt uns sehr gelegen. Nun ist es vormittags sehr still bei uns im Haus. Ich überlege mir, {6} ich nicht wieder anfangen soll, halbtags zu arbeiten. In meinen alten Beruf als Krankenschwester möchte ich aber nicht zurück, denn ich kann mir gar nicht {7}, wie ich den Schichtdienst im Krankenhaus und die Kinderbetreuung unter einen Hut bringen soll. Wahrscheinlich bewerbe ich mich bei einer Arztpraxis oder der Verwaltung einer Krankenkasse. Was hältst du {8}? Fällt dir vielleicht eine Tätigkeit ein, bei der meine Ausbildung {9} Krankenschwester von Vorteil wäre? Wie dem auch {10} -ich wünsche euch viel Glück und Freude mit eurem Baby. Wenn Du irgendwelche Tipps brauchst, kannst du mich jederzeit anrufen. Im Anhang schicke ich dir ein paar Fotos vom Schulanfang. Ich freue mich schon darauf, euch bald wiederzusehen.",
+   "Viele Grüße,",
+   "Sarah"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "ihr",
+     "Sie",
+     "sie"
+    ],
+    "answer": "sie"
+   },
+   {
+    "n": 2,
+    "options": [
+     "deshalb",
+     "obwohl",
+     "trotzdem"
+    ],
+    "answer": "deshalb"
+   },
+   {
+    "n": 3,
+    "options": [
+     "bis",
+     "dann",
+     "wann"
+    ],
+    "answer": "wann"
+   },
+   {
+    "n": 4,
+    "options": [
+     "auf",
+     "im",
+     "in"
+    ],
+    "answer": "auf"
+   },
+   {
+    "n": 5,
+    "options": [
+     "seit",
+     "vom",
+     "Zum"
+    ],
+    "answer": "seit"
+   },
+   {
+    "n": 6,
+    "options": [
+     "ob",
+     "obwohl",
+     "ohnehin"
+    ],
+    "answer": "ob"
+   },
+   {
+    "n": 7,
+    "options": [
+     "verstellen",
+     "vorstellen",
+     "zustellen"
+    ],
+    "answer": "vorstellen"
+   },
+   {
+    "n": 8,
+    "options": [
+     "dafür",
+     "damit",
+     "davon"
+    ],
+    "answer": "davon"
+   },
+   {
+    "n": 9,
+    "options": [
+     "als",
+     "wie",
+     "zu"
+    ],
+    "answer": "als"
+   },
+   {
+    "n": 10,
+    "options": [
+     "hätte",
+     "sei",
+     "wäre"
+    ],
+    "answer": "sei"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-18",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Julian",
+  "source": "quiz/100.html",
+  "text": [
+   "Liebes Julian,",
+   "Wie geht es dir? Ich hoffe, du hattest eine schöne Reise und {1} dich gut erholen.",
+   "Ich {2} ja auch gerne mal wieder ans Meer fahren, aber im Moment habe ich leider keine Zeit {3} Urlaub. Wie du dir bestimmt vorstellen kannst, war ich in den letzten Wochen vor allem mit meinem Umzug beschäftigt. Du weißt ja, dass ich zuerst ziemlich skeptisch war, Nach so {4} Jahren in Berlin konnte ich mir gar nicht mehr vorstellen, mich in einer kleinen Stadt wie Bamberg niederzulassen.",
+   "Bamberg hat nur rund 77.000 Einwohner, aber langweilig ist es hier trotzdem nicht, wie ich inzwischen festgestellt habe. Mittlerweile fühle ich mich hier sogar richtig wohl. Die Stadt hat wirklich viel zu bieten. Es gibt jahrhundertealte Sehenswürdigkeiten in Hülle und Fülle, und in der Altstadt {5} mir besonders die schönen Fachwerkhäuser, die überwiegend aus dem Mittelalter stammen. Ich gehe oft durch die Fußgängerzone, {6} dort gibt es viele kleine Läden, Cafés und Restaurants mit typisch fränkischen Spezialitäten. Ich glaube, dir würde es hier auch gefallen. {7} du willst, zeige ich dir gerne mal die Stadt. Hättest du vielleicht Lust, mich im nächsten Monat zu besuchen? {8} ist bei mir wach der Umzugsstress vorbei.",
+   "Im Moment steht noch eine große Anzahl nicht {9} Kisten in meinem Wohnzimmer, die ausgepackt werden müssen. Mit meiner neuen Wohnung habe ich übrigens auch Glück gehabt, {10} sie geräumig und zentral gelegen ist.",
+   "Wir können ja mal telefonieren, dann erzähle ich dir mehr.",
+   "Liebe Grüße",
+   "Anna"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "musstest",
+     "konntest",
+     "solltest"
+    ],
+    "answer": "konntest"
+   },
+   {
+    "n": 2,
+    "options": [
+     "würde",
+     "werde",
+     "soll"
+    ],
+    "answer": "würde"
+   },
+   {
+    "n": 3,
+    "options": [
+     "nach",
+     "um",
+     "für"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 4,
+    "options": [
+     "vielen",
+     "lange",
+     "wenigen"
+    ],
+    "answer": "vielen"
+   },
+   {
+    "n": 5,
+    "options": [
+     "schaut",
+     "gefallen",
+     "finde"
+    ],
+    "answer": "gefallen"
+   },
+   {
+    "n": 6,
+    "options": [
+     "denn",
+     "weil",
+     "obwohl"
+    ],
+    "answer": "denn"
+   },
+   {
+    "n": 7,
+    "options": [
+     "Wenn",
+     "Dass",
+     "Als"
+    ],
+    "answer": "Wenn"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Dann",
+     "Wann",
+     "Während"
+    ],
+    "answer": "Dann"
+   },
+   {
+    "n": 9,
+    "options": [
+     "ausgeräumt",
+     "geschlossen",
+     "vergessen"
+    ],
+    "answer": "ausgeräumt"
+   },
+   {
+    "n": 10,
+    "options": [
+     "dass",
+     "damit",
+     "weil"
+    ],
+    "answer": "weil"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-19",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Lara",
+  "source": "quiz/103.html",
+  "text": [
+   "Liebe Lara,",
+   "bitte verzeih mir, dass ich erst jetzt auf {1} Brief antworte. Ich hatte in den letzten Wochen praktisch keine freie Minute und kam einfach nicht dazu, dir zu schreiben. Jetzt aber tue ich es, {2} du wirklich tolle Neuigkeiten mitzuteilen hast. Schon immer hast du von großen Abenteuern und Reisen in die Ferne geträumt. Ich weiß {3} gut, wie wir uns als Gymnasiasten fremde Länder ausgemalt haben. Nun verschlägt es dich und deine Familie also nach Dubai - und du sagst unserem Land für einige Zeit Adieu. Ich weiß, dass mit dieser Versetzung für dich ein Traum in Erfüllung geht. {4} deinen Neubeginn wünschen Peter und ich dir alles Gute. Wir freuen uns auch sehr, dass ihr alle gesund und munter seid und hoffen, dass das so bleibt. Bei uns geht mehr oder weniger alles seinen gewohnten Gang. Robert gefällt es gut auf seiner {5} Stelle. Er muss sich einfach noch einarbeiten. Lorenz ist jetzt 15. Du weißt {6}, was das heißt. Er hält sich für den Größten und macht uns viele Schwierigkeiten. Aber irgendwann geht auch das vorüber. Sandra ist jetzt auch schon in der dritten Klasse und bringt gute Noten nach Hause. {7} sind wir natürlich stolz. Es {8} schön, wenn wir uns vor deiner Abreise noch einmal treffen würden. Vielleicht findet ihr {9} der Umzugsvorbereitungen noch Zeit. Wie wäre es mit einem gemeinsamen Sonntagsbrunch in unserem Garten? Bitte melde dich doch, damit wir etwas abmachen {10}.",
+   "Liebe Grüße",
+   "deine Vanessa"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "dein",
+     "deine",
+     "deinen"
+    ],
+    "answer": "deinen"
+   },
+   {
+    "n": 2,
+    "options": [
+     "denn",
+     "obwohl",
+     "weil"
+    ],
+    "answer": "weil"
+   },
+   {
+    "n": 3,
+    "options": [
+     "noch",
+     "schon",
+     "weiterhin"
+    ],
+    "answer": "noch"
+   },
+   {
+    "n": 4,
+    "options": [
+     "Für",
+     "Vor",
+     "Zu"
+    ],
+    "answer": "Für"
+   },
+   {
+    "n": 5,
+    "options": [
+     "neue",
+     "neuen",
+     "neuer"
+    ],
+    "answer": "neuen"
+   },
+   {
+    "n": 6,
+    "options": [
+     "bloß",
+     "ja",
+     "mal"
+    ],
+    "answer": "ja"
+   },
+   {
+    "n": 7,
+    "options": [
+     "Damit",
+     "Darauf",
+     "Darüber"
+    ],
+    "answer": "Darauf"
+   },
+   {
+    "n": 8,
+    "options": [
+     "ist",
+     "wäre",
+     "würde"
+    ],
+    "answer": "wäre"
+   },
+   {
+    "n": 9,
+    "options": [
+     "aufgrund",
+     "trotz",
+     "wegen"
+    ],
+    "answer": "trotz"
+   },
+   {
+    "n": 10,
+    "options": [
+     "können",
+     "könnten",
+     "konnten"
+    ],
+    "answer": "können"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-20",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Lieber David",
+  "source": "quiz/105.html",
+  "text": [
+   "Lieber David,",
+   "was für eine schöne Überraschung, dass Du nach Deutschland kommst. Und {1} schöner ist es, dass Du uns besuchen willst, {2} Du in München zu tun hast und wir in Köln wohnen, was ja nicht so nah ist.",
+   "Du bist jederzeit herzlich willkommen. Wir können für Dich ein interessantes Wochenende organisieren. Du kannst Dir den Kölner Dom {3} und noch ein paar andere Sehenswürdigkeiten. Und natürlich {4} wir genug Zeit für Gespräche haben. Die Briefe, die wir sonst schreiben, können persönliche Gespräche ja nicht ersetzen.",
+   "Mach dir keine Sorgen über Deinen Ausflug nach Köln. Schreib uns kurz, an welchem Tag und um welche Uhrzeit Du am Hauptbahnhof {5}. Wir holen Dich dort mit dem Auto ab, so dass Du Dir keine Gedanken über Bus und Straßenbahn machen musst. Warte einfach am Bahnsteig auf uns, {6} wir uns verspäten sollten.",
+   "Zu Hause erwartet Dich ein Gästezimmer. Es ist das Zimmer unseres Sohnes, der schon seit Jahren eine eigene Wohnung hat. Wir benutzen es {7} für ihn, wenn er zu Besuch kommt, aber auch für andere Gäste. Es wird Dir bestimmt gefallen. Wir können dann alte Erinnerungen {8}. Wir haben sehr viele Fotos gemacht, {9} wir bei Dir zu Besuch waren. Kaum zu glauben, dass inzwischen schon drei Jahre vergangen sind. Es ist in dieser Zeit viel geschehen; aber {10} Dich überraschen...",
+   "Wir wünschen Dir eine gute Reise und freuen uns auf Deinen Besuch.",
+   "Viele Grüße",
+   "Karl und Monika"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "ganz",
+     "noch",
+     "zwar"
+    ],
+    "answer": "noch"
+   },
+   {
+    "n": 2,
+    "options": [
+     "jedoch",
+     "obwohl",
+     "trotzdem"
+    ],
+    "answer": "obwohl"
+   },
+   {
+    "n": 3,
+    "options": [
+     "anschauen",
+     "überschauen",
+     "vorschauen"
+    ],
+    "answer": "anschauen"
+   },
+   {
+    "n": 4,
+    "options": [
+     "konnten",
+     "sollten",
+     "wollten"
+    ],
+    "answer": "sollten"
+   },
+   {
+    "n": 5,
+    "options": [
+     "ankommen wirst",
+     "anzukommen wirst",
+     "wirst ankommen"
+    ],
+    "answer": "ankommen wirst"
+   },
+   {
+    "n": 6,
+    "options": [
+     "falls",
+     "für den Fall",
+     "im Fall"
+    ],
+    "answer": "falls"
+   },
+   {
+    "n": 7,
+    "options": [
+     "neulich",
+     "seitdem",
+     "vormals"
+    ],
+    "answer": "seitdem"
+   },
+   {
+    "n": 8,
+    "options": [
+     "auffrischen",
+     "aufholen",
+     "aufsparen"
+    ],
+    "answer": "auffrischen"
+   },
+   {
+    "n": 9,
+    "options": [
+     "als",
+     "wann",
+     "wo"
+    ],
+    "answer": "als"
+   },
+   {
+    "n": 10,
+    "options": [
+     "geh",
+     "komm",
+     "lass"
+    ],
+    "answer": "lass"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-21",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Maria, Lieber Timur",
+  "source": "quiz/106.html",
+  "text": [
+   "Liebe Maria, Lieber Timur",
+   "herzlich Dank für die Einladung zu eurer Hochzeit fest nachdem wir gestern aus dem Urlaub zurückgekommen {1} haben wir euren Brief und die Einladungskarte im Briefkasten entdeckt {2} gibt es nicht viel zu überlegen Natürlich kommen wir sehr gern wir freuen uns sehr {3} euch. dass ihr nun endlich diesen Schritt wagt. Es ist eine geniale Idee {4} in der Türkei {4} in Österreich zu feiern. So können alle Freunde und {5} dabei sein. Wir hoffen, dass wir einige {6} alten Freunde wiedersehen werden.",
+   "Ihr habt geschrieben, dass Timurs Eltern und seine Schwestern auch in Österreich sein werden Endlich lernen wir auch Timurs Familie kennen und wie schön. dass ihr in Marias Heimatdorf im Mühlviertel feiert Wir erinnern uns noch oft an die langen Partynacht die wir dort {7} jugendliche gemeinsam verbracht haben nun überlegen wir {8} wir nicht gleich ein Hotelzimmer für einige Tage buchen sollten Ihr habt ja sicher mit den Besitzungen alle Hände voll zu {9}. Dann können wir am Freitag wandern gehen. Am Samstag ist dann euer Fest und am Sonntag {10} wir die Gelegenheit vor der Abreise noch gemütlich zusammen zu frühstückt in welchem Hotel habt ihr eure Verwandten untergebracht? Seid ihr auch in einem Hotel, oder übernachtet ihr bei deinen Eltern, Maria? Nun, das können wir alles noch später besprochen.",
+   "Vorerst freuen wir uns einfach nur auf euch und eure fest.",
+   "Noch einmal viele Dank für die Einladung und bis bald!",
+   "Yasmin und Peter"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "seine",
+     "sind",
+     "waren"
+    ],
+    "answer": "waren"
+   },
+   {
+    "n": 2,
+    "options": [
+     "da",
+     "das",
+     "dass"
+    ],
+    "answer": "da"
+   },
+   {
+    "n": 3,
+    "options": [
+     "an",
+     "auf",
+     "für"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 4,
+    "options": [
+     "je---desto",
+     "sowohl---als auch",
+     "weder---noch"
+    ],
+    "answer": "sowohl---als auch"
+   },
+   {
+    "n": 5,
+    "options": [
+     "verwandte",
+     "verwandeten",
+     "verwandter"
+    ],
+    "answer": "verwandte"
+   },
+   {
+    "n": 6,
+    "options": [
+     "unsere",
+     "unseren",
+     "unserer"
+    ],
+    "answer": "unserer"
+   },
+   {
+    "n": 7,
+    "options": [
+     "als",
+     "für",
+     "wie"
+    ],
+    "answer": "als"
+   },
+   {
+    "n": 8,
+    "options": [
+     "dass",
+     "falls",
+     "ob"
+    ],
+    "answer": "ob"
+   },
+   {
+    "n": 9,
+    "options": [
+     "bereten",
+     "machen",
+     "tun"
+    ],
+    "answer": "tun"
+   },
+   {
+    "n": 10,
+    "options": [
+     "hätten",
+     "könnten",
+     "sollten"
+    ],
+    "answer": "hätten"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-22",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Vanessa",
+  "source": "quiz/114.html",
+  "text": [
+   "Liebe Vanessa,",
+   "danke für deinen Brief, {1} ich mich total gefreut habe. Du fragst dich bestimmt, warum du schon drei Wochen {2} von mir gehört hast, oder? Ich war mit meiner Gastfamilie in Urlaub. Vierzehn Tage im Allgäu - mit den Kindern Stefan, Anja und Karina. Du weißt {3} selbst, wie anstrengend es ist, wenn man ständig drei kleine Kinder um sich hat, die pausenlos unterhalten werden möchten. {4} ist es übrigens in deiner Au-pair-Familie mit der kleinen Dorothea?",
+   "Das Allgäu liegt in Süddeutschland am Fuß {5} Alpen. Wir sind fast jeden Tag gewandert, immer bergauf und bergab. Den Kindern und mir haben ständig die Füße weh {6}, doch meine Gasteltern, Herr und Frau Zimmer, sind einfach immer weitergelaufen. Die Deutschen lieben es nämlich, in der Natur spazieren zu gehen, bis sie vor Erschöpfung {7}.",
+   "Unterwegs haben wir manchmal an einer sogenannten „Wassertretstelle“ Rast gemacht. Das sind kleine Wasserbecken, die oft mitten im Wald liegen. Durch das Becken fließt ein Bach mit eiskaltem Wasser, das direkt von den Bergen kommt. Stell {8} vor, alle Wanderer ziehen ihre Schuhe und Strümpfe aus und laufen durch dieses Becken. Als ich meinen Fuß in dieses kalte Wasser getaucht hatte, dachte ich, dass ich gleich sterben muss.",
+   "Am Wochenende haben wir alle Minigolf gespielt. Dabei muss ein Golfball mit einem Schläger in ein etwa Zehn Meter entferntes Loch geschlagen werden. Aber vor dem Loch gibt es {9} Menge Hindernisse: Gräben, kleine Hügel, Tunnel. Der Spieler, dessen Ball mit den wenigsten Schlägen im Loch ankommt, hat gewonnen. Die Kinder wollten gar nicht mehr {10} aufhören.",
+   "Jetzt muss ich aber Schluss machen, die Kinder warten auf ihr Abendessen, denn die Zimmers sind heute nicht da: Sie wandern mal wieder.",
+   "Viele Grüße",
+   "deine Mercedes"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "an den",
+     "auf dem",
+     "über den"
+    ],
+    "answer": "über den"
+   },
+   {
+    "n": 2,
+    "options": [
+     "nichts mehr",
+     "noch nicht",
+     "keines"
+    ],
+    "answer": "nichts mehr"
+   },
+   {
+    "n": 3,
+    "options": [
+     "doch",
+     "eben",
+     "überhaupt"
+    ],
+    "answer": "doch"
+   },
+   {
+    "n": 4,
+    "options": [
+     "Wann",
+     "Was",
+     "Wie"
+    ],
+    "answer": "Wie"
+   },
+   {
+    "n": 5,
+    "options": [
+     "der",
+     "die",
+     "von"
+    ],
+    "answer": "der"
+   },
+   {
+    "n": 6,
+    "options": [
+     "gelaufen",
+     "getan",
+     "geworden"
+    ],
+    "answer": "getan"
+   },
+   {
+    "n": 7,
+    "options": [
+     "durchfallen",
+     "umfallen",
+     "wegfallen"
+    ],
+    "answer": "umfallen"
+   },
+   {
+    "n": 8,
+    "options": [
+     "dich",
+     "dir",
+     "mal"
+    ],
+    "answer": "dir"
+   },
+   {
+    "n": 9,
+    "options": [
+     "alle",
+     "ganze",
+     "jede"
+    ],
+    "answer": "jede"
+   },
+   {
+    "n": 10,
+    "options": [
+     "dabei",
+     "damit",
+     "davon"
+    ],
+    "answer": "damit"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-23",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Frau Goronsksa",
+  "source": "quiz/115.html",
+  "text": [
+   "Sehr geehrte Frau Goronsksa,",
+   "vielen Dank für Ihre Anfrage vom 12. September bezüglich unserer Sprachurlaube in Deutschland und Österreich. Unsere Organisation unterhält insgesamt zehn Schulen, acht {1} in Deutschland und zwei in Österreich, an {2} Sie ausnahmslos sowohl Ihr Deutsch verbessern als auch an einem anspruchsvollen Kultur- und Freizeitprogramm teilnehmen können.",
+   "Der Sprachunterricht findet in der Regel {3} fünf Tagen pro Woche statt, jeweils in der Zeit von 9 bis 13 und von 15 bis 17 Uhr. {4} ist kein Nachmittagsunterricht. Das Kursangebot umfasst alle Niveaustufen. Die Mindestdauer für einen Kurs beträgt zwei Wochen, Sie können jedoch auch vier, sechs oder acht Wochen bleiben. Zu Beginn {5} wird ein Einstufungstest durchgeführt, mit {6} Hilfe wir herausfinden, welcher Kurs für Sie der geeignete ist. Nach Abschluss Ihres Aufenthaltes erhalten Sie eine Teilnahmebescheinigung.",
+   "Selbstverständlich können Sie bei uns Tests auf allen Niveaustufen von A1 bis C1 ablegen und erhalten, {7} Sie den Test bestehen, ein international anerkanntes Zertifikat. Hinsichtlich unseres Kultur- und Freizeitprogramms gibt es verschiedene Wahlmöglichkeiten, die {8} vor Ort angeboten werden. Dazu zählen Ausflüge in die nähere Umgebung, Museums- und Theaterbesuche und vieles mehr.",
+   "Was die Übernachtung am Kursort angeht, können Sie zwischen einer Unterbringung in einer Gastfamilie und der Unterkunft in einfachen Hotels wählen. Im Unterkunftspreis {9} jeweils Halbpension eingeschlossen, das heißt Frühstück und Mittagessen. Bitte teilen Sie uns mit, wenn Sie bestimmte Lebensmittel ausschließen, z. B. vegetarisch essen oder {10}. Alles Weitere entnehmen Sie bitte dem beiliegenden Katalog. Bei weiteren Fragen sind wir gerne für Sie da.",
+   "Mit freundlichen Grüßen",
+   "Natalie Spengler"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "dabei",
+     "daraus",
+     "davon"
+    ],
+    "answer": "davon"
+   },
+   {
+    "n": 2,
+    "options": [
+     "denen",
+     "die",
+     "den"
+    ],
+    "answer": "denen"
+   },
+   {
+    "n": 3,
+    "options": [
+     "an",
+     "durch",
+     "in"
+    ],
+    "answer": "an"
+   },
+   {
+    "n": 4,
+    "options": [
+     "Jeder Mittwoch",
+     "Mittwochs",
+     "Zum Mittwoch"
+    ],
+    "answer": "Mittwochs"
+   },
+   {
+    "n": 5,
+    "options": [
+     "jedem Kurs",
+     "jeden Kurs",
+     "jedes Kurses"
+    ],
+    "answer": "jedes Kurses"
+   },
+   {
+    "n": 6,
+    "options": [
+     "der",
+     "deren",
+     "dessen"
+    ],
+    "answer": "dessen"
+   },
+   {
+    "n": 7,
+    "options": [
+     "obwohl",
+     "wenn",
+     "wobei"
+    ],
+    "answer": "wenn"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Ihnen",
+     "Sie",
+     "Euch"
+    ],
+    "answer": "Ihnen"
+   },
+   {
+    "n": 9,
+    "options": [
+     "hat",
+     "ist",
+     "wird"
+    ],
+    "answer": "ist"
+   },
+   {
+    "n": 10,
+    "options": [
+     "eine Diät halten müssen",
+     "müssen eine Diät halten",
+     "müssen halten eine Diät"
+    ],
+    "answer": "eine Diät halten müssen"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-24",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Karin",
+  "source": "quiz/118.html",
+  "text": [
+   "Liebe Karin,",
+   "vielen Dank für deine letzte E-Mail! Ich habe mich wirklich sehr gefreut zu lesen, dass es dir in München so gut gefällt. Endlich kannst du auch das studieren, {1} du möchtest - das ist doch super! Wie ist es {2} so an der Uni dort? Hast du schon neue Leute kennengelernt? Und wie sieht deine Woche aus? Hast du viele Veranstaltungen? Musst du zuhause auch {3} viel lernen? Jobbst du eigentlich noch nebenbei?",
+   "Du siehst, ich habe jede Menge Fragen an dich! Deshalb würde ich deine Einladung wirklich gerne {4} und dich demnächst in München besuchen kommen. Im Moment habe ich noch nicht so viel Zeit, weil ich mich viel {5} Jonas kümmern muss - er ist ja erst sechs Monate alt - und Thomas leider keinen Urlaub nehmen kann. Aber {6} frei hat, komme ich mal für ein, zwei Tage zu dir. Ich bin ja so gespannt, wie du wohnst! In einer Wohngemeinschaft zu leben, ist bestimmt toll, {7} es mal Streit gibt. Aber du hast ja geschrieben, dass deine beiden Mitbewohnerinnen sehr nett sind und ihr euch alle gut versteht. Das freut mich wirklich {8} dich!",
+   "Bei mir gibt es gar nicht viel Neues. Wir hatten {9} mal überlegt, in eine größere Wohnung zu ziehen, aber die Mieten sind ja hier in Köln recht hoch und wir {10} uns nicht viel zumuten - also bleiben wir lieber erst mal in dieser Wohnung. Umziehen kann man ja auch später noch.",
+   "Also, meld' dich doch mal wieder!",
+   "Liebe Grüße,",
+   "Heike"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "das",
+     "was",
+     "welches"
+    ],
+    "answer": "was"
+   },
+   {
+    "n": 2,
+    "options": [
+     "denn",
+     "doch",
+     "mal"
+    ],
+    "answer": "denn"
+   },
+   {
+    "n": 3,
+    "options": [
+     "dazu",
+     "noch",
+     "sogar"
+    ],
+    "answer": "noch"
+   },
+   {
+    "n": 4,
+    "options": [
+     "abnehmen",
+     "annehmen",
+     "nehmen"
+    ],
+    "answer": "annehmen"
+   },
+   {
+    "n": 5,
+    "options": [
+     "für",
+     "über",
+     "um"
+    ],
+    "answer": "um"
+   },
+   {
+    "n": 6,
+    "options": [
+     "bevor",
+     "bis",
+     "sobald"
+    ],
+    "answer": "sobald"
+   },
+   {
+    "n": 7,
+    "options": [
+     "wenn",
+     "auch wenn",
+     "wenn auch"
+    ],
+    "answer": "auch wenn"
+   },
+   {
+    "n": 8,
+    "options": [
+     "an",
+     "für",
+     "über"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 9,
+    "options": [
+     "demnächst",
+     "neulich",
+     "noch nicht"
+    ],
+    "answer": "neulich"
+   },
+   {
+    "n": 10,
+    "options": [
+     "müssen",
+     "sollen",
+     "wollen"
+    ],
+    "answer": "wollen"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-25",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Jutta",
+  "source": "quiz/119.html",
+  "text": [
+   "Liebe Jutta,",
+   "schon so lange habe ich dir nicht geschrieben, ich hatte aber {1} einen triftigen Grund. Ich habe das Schreiben {2} meiner Krankheit vernachlässigt. Ich hatte fürchterliche Rücken - und Kreuz schmerzen, ich habe aber die richtige Untersuchung immer wieder {3}.",
+   "Ich habe immer nur einige Medikamente eingenommen, die für kurze Zeit zwar geholfen haben, aber die Schmerzen kamen immer zurück. Schließlich konnte ich {4} richtig schlafen und mich so natürlich auch bei der Arbeit nicht konzentrieren. Mein Arzt hat mich ins Krankenhaus zu einigen Untersuchungen {5}. Die sind anstrengend gewesen und haben ziemlich lange gedauert. Die Lage ist aber nicht so schlimm. Da ich zu viel bei der Arbeit sitze und dazu noch ein paar Kilo {6} habe, ist meine Wirbelsäule belastet. Zum Glück muss ich aber nicht operiert werden. Ich gehe jetzt einige Monate lang {7} Behandlung. Einige Behandlungen sind schon {8} mir und sie scheinen wirksam zu sein.",
+   "Ich hoffe, dass sich mein Zustand auch weiterhin verbessern wird. Dann werde ich bald wieder gesund. Früher war ich bei einem Naturheilpraktiker, der {9} auch geraten hat, mich mehr zu bewegen. Ich glaube, es ist höchste Zeit, damit anzufangen. So könnte ich wenigstens auch etwas abnehmen, was mir {10} schaden würde.",
+   "Soweit für heute, schreib mir bald.",
+   "Herzliche Grüße",
+   "deine Anna"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "darauf",
+     "dafür",
+     "dazu"
+    ],
+    "answer": "dafür"
+   },
+   {
+    "n": 2,
+    "options": [
+     "statt",
+     "wegen",
+     "während"
+    ],
+    "answer": "wegen"
+   },
+   {
+    "n": 3,
+    "options": [
+     "verschieben",
+     "verschiebten",
+     "verschoben"
+    ],
+    "answer": "verschoben"
+   },
+   {
+    "n": 4,
+    "options": [
+     "nicht mehr",
+     "sogar nicht",
+     "noch nicht"
+    ],
+    "answer": "nicht mehr"
+   },
+   {
+    "n": 5,
+    "options": [
+     "geschicken",
+     "eingewiesen",
+     "nachgewiesen"
+    ],
+    "answer": "eingewiesen"
+   },
+   {
+    "n": 6,
+    "options": [
+     "Übergewicht",
+     "Gleichgewicht",
+     "Gleichgültigkeit"
+    ],
+    "answer": "Übergewicht"
+   },
+   {
+    "n": 7,
+    "options": [
+     "zur",
+     "auf",
+     "für"
+    ],
+    "answer": "zur"
+   },
+   {
+    "n": 8,
+    "options": [
+     "über",
+     "vor",
+     "hinter"
+    ],
+    "answer": "hinter"
+   },
+   {
+    "n": 9,
+    "options": [
+     "vor allem",
+     "unter anderem",
+     "auf alle Fälle"
+    ],
+    "answer": "unter anderem"
+   },
+   {
+    "n": 10,
+    "options": [
+     "eigentlich",
+     "überhaupt",
+     "gar nicht"
+    ],
+    "answer": "gar nicht"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-26",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Meike",
+  "source": "quiz/126.html",
+  "text": [
+   "Liebe Meike,",
+   "vielen Dank für deine Mail! Es freut mich, dass du dich in Bremen wohlfühlst und mit deiner {1} Arbeit zufrieden bist. Auch ich habe eine Menge zu erzählen. Du weißt ja, wie unzufrieden ich in letzter Zeit oft war. {2} ich einen neuen Chef habe, hat sich in der Firma viel verändert: Die Arbeitsatmosphäre ist schlechter geworden und ich muss viele Überstunden machen. Daher habe ich oft {3} nachgedacht, ob ein beruflicher Neuanfang das Richtige für mich wäre.",
+   "Nun, inzwischen habe ich einen ersten Schritt unternommen: Ich habe {4} an einer Fernuniversität für ein Psychologie-Studium eingeschrieben. {5} ich zuerst einige Bedenken hatte, bin ich nun sehr froh über meine Entscheidung. Anfangs war ich mir nicht sicher, ob ich nebenberuflich ein Studium schaffen {6}. Schließlich muss ich ja auch noch meinen Lebensunterhalt verdienen. Außerdem hatte ich Angst, dass mir das Lernen nicht mehr so leichtfallen würde. {7} war ich wirklich sehr nervös.",
+   "Das Studium macht mir wirklich Spaß. Allerdings habe ich es unterschätzt, wie viel Zeit die Vorbereitungen in Anspruch {8}. Manchmal fehlt mir bei dem Fernstudium auch der direkte Austausch mit Kommilitonen, denn der Lehrstoff arbeite ich alleine zuhause durch. Für {9} ist es aber eine große Hilfe, dass die Fernuniversität Chatgruppen anbietet, in {10} man rund um die Uhr Fragen stellen kann. Ich bin jedenfalls gespannt, wie es mit meinem Studium weitergeht.",
+   "Wie wäre es, wenn wir demnächst mal wieder telefonieren? Ich würde mich freuen, bald von dir zu hören.",
+   "Herzliche Grüße",
+   "Elise"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "neue",
+     "neuen",
+     "neuer"
+    ],
+    "answer": "neuen"
+   },
+   {
+    "n": 2,
+    "options": [
+     "Seit",
+     "Sobald",
+     "Solange"
+    ],
+    "answer": "Seit"
+   },
+   {
+    "n": 3,
+    "options": [
+     "daran",
+     "darauf",
+     "darüber"
+    ],
+    "answer": "darüber"
+   },
+   {
+    "n": 4,
+    "options": [
+     "es",
+     "mich",
+     "mir"
+    ],
+    "answer": "mich"
+   },
+   {
+    "n": 5,
+    "options": [
+     "Damit",
+     "Obwohl",
+     "Wenn"
+    ],
+    "answer": "Obwohl"
+   },
+   {
+    "n": 6,
+    "options": [
+     "dürfte",
+     "könnte",
+     "müsste"
+    ],
+    "answer": "könnte"
+   },
+   {
+    "n": 7,
+    "options": [
+     "als",
+     "nach",
+     "wie"
+    ],
+    "answer": "wie"
+   },
+   {
+    "n": 8,
+    "options": [
+     "nahmen",
+     "nehmen",
+     "nimmt"
+    ],
+    "answer": "nehmen"
+   },
+   {
+    "n": 9,
+    "options": [
+     "mein",
+     "mich",
+     "mir"
+    ],
+    "answer": "mich"
+   },
+   {
+    "n": 10,
+    "options": [
+     "denen",
+     "der",
+     "die"
+    ],
+    "answer": "denen"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-27",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Leon",
+  "source": "quiz/128.html",
+  "text": [
+   "Betreff: Grüße {1} Berlin",
+   "Hallo Leon,",
+   "vielen Dank für deine letzte Mail aus Peking! Du arbeitest ja jetzt schon seit einem halben Jahr in China – unglaublich, wie schnell die Zeit vergeht.",
+   "Leider hatte ich in den letzten drei Wochen keine Zeit, dir zu antworten, weil ich viel zu tun hatte. Aber jetzt berichte ich dir, {2} alles los war.",
+   "Also, im Büro haben wir derzeit viel Stress, {3} drei Kollegen im Urlaub sind und eine weitere Kollegin seit zwei Wochen krank ist. Jetzt müssen wir mit fünf Leuten die Arbeit erledigen, die sonst neun Leute machen. Ich weiß wirklich nicht, wer diese Urlaubsplanung gemacht hat. Hoffentlich {4} das in Zukunft besser organisiert.",
+   "Am Wochenende waren Carmen und ich dann ein paarmal aus. Wir waren zum Beispiel bei einem Konzert von „Belasco“. Kennst du die Band? Eigentlich war ich an dem Abend ganz schön kaputt und {5} am liebsten zuhause geblieben, aber ich hatte Carmen die Karten zum Geburtstag geschenkt. Da {6} ich ja schlecht auf dem Sofa sitzen bleiben! Im Nachhinein muss ich sagen: Ein Glück, dass wir zu dem Konzert gegangen sind, {7} es war einfach nur super!",
+   "An den letzten beiden Wochenenden hatten wir dann auch noch Familienfeiern: Erst hatte meine ältere Schwester Geburtstag und hat groß gefeiert, dann hat ein Cousin geheiratet und uns eingeladen. {8} war zwar schön, aber auch anstrengend. Ich bin froh, dass wir für die kommenden Wochenenden {9} keine Pläne haben.",
+   "Das war’s erst mal von mir. Melde dich doch wieder, ich freue mich {10} deine nächste E-Mail!"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "aus",
+     "von",
+     "über"
+    ],
+    "answer": "aus"
+   },
+   {
+    "n": 2,
+    "options": [
+     "wann",
+     "was",
+     "wie"
+    ],
+    "answer": "was"
+   },
+   {
+    "n": 3,
+    "options": [
+     "da",
+     "obwohl",
+     "wenn"
+    ],
+    "answer": "da"
+   },
+   {
+    "n": 4,
+    "options": [
+     "ist",
+     "wird",
+     "würde"
+    ],
+    "answer": "wird"
+   },
+   {
+    "n": 5,
+    "options": [
+     "bin",
+     "wäre",
+     "war"
+    ],
+    "answer": "wäre"
+   },
+   {
+    "n": 6,
+    "options": [
+     "konnte",
+     "sollte",
+     "musste"
+    ],
+    "answer": "konnte"
+   },
+   {
+    "n": 7,
+    "options": [
+     "aber",
+     "sondern",
+     "denn"
+    ],
+    "answer": "denn"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Beides",
+     "Beiden",
+     "Beide"
+    ],
+    "answer": "Beides"
+   },
+   {
+    "n": 9,
+    "options": [
+     "erst",
+     "noch",
+     "schon"
+    ],
+    "answer": "noch"
+   },
+   {
+    "n": 10,
+    "options": [
+     "über",
+     "für",
+     "auf"
+    ],
+    "answer": "auf"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-28",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Clara",
+  "source": "quiz/130.html",
+  "text": [
+   "Hallo Clara,",
+   "aus Lyon sende ich dir herzliche Grüße! Ich sitze gerade in einem gemütlichen, aber ziemlich vollen Bistro in der Altstadt und genieße meinen Urlaub. Nun ist es ja schon einige Monate her, dass wir zuletzt {1} gehört haben. Ich hoffe, es geht dir gut!",
+   "Zurzeit mache ich eine Rundreise {2} Europa, die ich übrigens schon lange geplant hatte. {3} du weißt, habe ich in den letzten zwei Jahren sehr viel gearbeitet und konnte mir nur selten freinehmen. Nach dem ganzen Stress musste ich unbedingt mal eine längere Pause einlegen. Dank meiner gesammelten Überstunden kann ich nun acht Wochen Urlaub am Stück machen. Mein Chef {4} zuerst nicht gerade von dieser Idee begeistert, aber am Ende konnte ich ihn doch überzeugen. In den Sommermonaten ist {5} in der Firma ohnehin etwas ruhiger.",
+   "Nun klappere ich nach und nach alle Städte ab, die auf der Liste meiner Traumziele stehen. Ich bin nur mit dem Zug oder Bus unterwegs, denn ich fliege ja nicht sehr gerne. Meine {6} Station war Amsterdam, dann ging es über Brüssel nach Lyon und bald werde ich weiter Richtung Süden reisen. Der Büroalltag fehlt mir wirklich überhaupt nicht. Ich möchte gar nicht {7} denken, dass ich irgendwann wieder an den Schreibtisch zurück {8}. In den letzten Tagen kam {9} manchmal der Gedanke, dass ich nach meiner Rückkehr auch etwas ganz Neues anfangen {10}.",
+   "Ich wünsche dir einen schönen Sommer!",
+   "Herzliche Grüße und bis bald",
+   "Mark"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "miteinander",
+     "voneinander",
+     "zueinander"
+    ],
+    "answer": "miteinander"
+   },
+   {
+    "n": 2,
+    "options": [
+     "durch",
+     "über",
+     "in"
+    ],
+    "answer": "durch"
+   },
+   {
+    "n": 3,
+    "options": [
+     "Als",
+     "Wie",
+     "Wenn"
+    ],
+    "answer": "Wie"
+   },
+   {
+    "n": 4,
+    "options": [
+     "war",
+     "wurde",
+     "würde"
+    ],
+    "answer": "war"
+   },
+   {
+    "n": 5,
+    "options": [
+     "es",
+     "er",
+     "man"
+    ],
+    "answer": "es"
+   },
+   {
+    "n": 6,
+    "options": [
+     "erste",
+     "ersten",
+     "erst"
+    ],
+    "answer": "erste"
+   },
+   {
+    "n": 7,
+    "options": [
+     "daran",
+     "darüber",
+     "davon"
+    ],
+    "answer": "daran"
+   },
+   {
+    "n": 8,
+    "options": [
+     "kann",
+     "mag",
+     "muss"
+    ],
+    "answer": "muss"
+   },
+   {
+    "n": 9,
+    "options": [
+     "bei",
+     "in",
+     "mir"
+    ],
+    "answer": "mir"
+   },
+   {
+    "n": 10,
+    "options": [
+     "bräuchte",
+     "dürfte",
+     "könnte"
+    ],
+    "answer": "könnte"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-29",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Lieber Thomas",
+  "source": "quiz/133.html",
+  "text": [
+   "Lieber Thomas,",
+   "ich muss dir unbedingt etwas erzählen: Ich bin heute das erste Mal in meinem Leben Ski gefahren, {1} ich mir das bisher nie zugetraut hatte. Meine Freundin Lisa hat mich eingeladen, einige Tage mit ihr und ihren Eltern in den Bergen zu verbringen. Und bevor ich ankam, {2} sie schon einen Individuellen Skikurs für mich gebucht! Du kannst dir vorstellen, wie mich das Überrascht hat!",
+   "Ich {3} es mir schon anders überlegen, aber Lisa wollte nichts {4} hören. Heute Morgen ging es dann los. {5} war ich ziemlich aufgeregt, {5} habe ich mich auch unheimlich gefreut. Mit der Skilehrerin habe ich mich gleich gut verstanden. Sie hat mich abgeholt und mir {6} geholfen, im Sportgeschäft Schuhe, Skier, Stöcke und einen Helm für mich {7}. Dann hat mir die Skilehrerin einige {8} Dinge erklärt. Ich war anfangs sehr unsicher, mit der Zeit ließ das aber nach. Die Kinder im Zwergerlkurs scheinen {9}.",
+   "Gegensatz zu mir überhaupt keine Angst zu haben. Des Schlimmste am ersten Tag war der Schlepplift. Erst habe ich den Lift einige Male verpasst, dann bin ich hingefallen. Irgendwie habe ich es dann doch noch geschafft. Und zum Schluss bin ich mit der Lehrerin sogar eine leichte Piste runtergefahren. Morgen habe ich wieder zwei Stunden. Ich habe jetzt schon Muskelkater und mir tut alles weh! Ich weiß gar nicht, {10} ich das schaffen soll. Ich werde dich über meine Fortschritte auf dem Laufenden halten.",
+   "Bis bald und liebe Grüße",
+   "Samira"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "obwohl",
+     "trotz",
+     "während"
+    ],
+    "answer": "obwohl"
+   },
+   {
+    "n": 2,
+    "options": [
+     "hat",
+     "hatte",
+     "hätte"
+    ],
+    "answer": "hatte"
+   },
+   {
+    "n": 3,
+    "options": [
+     "konnte",
+     "sollte",
+     "wollte"
+    ],
+    "answer": "wollte"
+   },
+   {
+    "n": 4,
+    "options": [
+     "dafür",
+     "damit",
+     "davon"
+    ],
+    "answer": "davon"
+   },
+   {
+    "n": 5,
+    "options": [
+     "Einerseite---andererseits",
+     "weder---noch",
+     "zwar---aber"
+    ],
+    "answer": "Einerseite---andererseits"
+   },
+   {
+    "n": 6,
+    "options": [
+     "dabei",
+     "davon",
+     "dazu"
+    ],
+    "answer": "dabei"
+   },
+   {
+    "n": 7,
+    "options": [
+     "aussuchen",
+     "ausgesucht",
+     "auszusuchen"
+    ],
+    "answer": "auszusuchen"
+   },
+   {
+    "n": 8,
+    "options": [
+     "grundlegende",
+     "grundlegenden",
+     "grundlegender"
+    ],
+    "answer": "grundlegende"
+   },
+   {
+    "n": 9,
+    "options": [
+     "am",
+     "im",
+     "zum"
+    ],
+    "answer": "im"
+   },
+   {
+    "n": 10,
+    "options": [
+     "dass",
+     "ob",
+     "wie"
+    ],
+    "answer": "wie"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-30",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Dr. Moosberger",
+  "source": "quiz/135.html",
+  "text": [
+   "Sehr geehrter Herr Dr. Moosberger,",
+   "mit {1} Interesse habe ich Ihr Stellenangebot in der Essener Zeitung gelesen, {2} Sie eine Teilzeit-Mitarbeiterin in Ihrem Antiquitätengeschäft suchen. Es reizt mich eine verantwortungsvolle Aufgabe in einem {3} renommierten Geschäft wie dem Ihrigen übernehmen {4}.",
+   "Nach dem Abitur am Kreisgymnasium in Velbert {5} ich eine dreijährige Schreinerlehre bei der Firma Eichelbohrer & Co und besuchte die Kreisberufsschule in Velbert. Nach erfolgreichem Abschluss meiner Berufsausbildung arbeitete ich {6} bei Stutz & Partner - Möbeldesign in Düsseldorf. Danach schrieb ich mich an der Fachhochschule Köln im Fachbereich Möbeldesign ein und {7} meine Liebe zu antiquarischen Möbelstücken.",
+   "Meine Spezialität ist das stilgenaue Restaurieren und Aufarbeiten antiquarischer Möbel insbesondere aus dem Biedermeier und dem Jugendstil. {8} meiner Berufserfahrung und meines Studiums konnte ich umfangreiche Kenntnisse erwerben, was Möbelstile und die Herstellungskunst in den verschiedensten Epochen {9} in Nord {9} in Südeuropa angeht.",
+   "Mein Studium lässt mir genügend Zeit, eine Teilzeitstelle zu übernehmen, die darüber hinaus meinen beruflichen Fähigkeiten und Neigungen entspricht. Aus diesem Grund habe ich mich entschlossen, {10}, und bewerbe mich um die von Ihnen angebotene Teilzeitstelle.",
+   "Ich freue mich auf ein persönliches Gespräch.",
+   "Mit freundlichen Grüßen,",
+   "Sabina Holzinger"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "allergrößte",
+     "allergrößtem",
+     "allergrößten"
+    ],
+    "answer": "allergrößtem"
+   },
+   {
+    "n": 2,
+    "options": [
+     "an dem",
+     "auf dem",
+     "in dem"
+    ],
+    "answer": "in dem"
+   },
+   {
+    "n": 3,
+    "options": [
+     "als",
+     "so",
+     "wie"
+    ],
+    "answer": "so"
+   },
+   {
+    "n": 4,
+    "options": [
+     "können",
+     "könnte",
+     "zu können"
+    ],
+    "answer": "zu können"
+   },
+   {
+    "n": 5,
+    "options": [
+     "begann",
+     "beging",
+     "belief"
+    ],
+    "answer": "begann"
+   },
+   {
+    "n": 6,
+    "options": [
+     "ein Jahr lang",
+     "durch ein Jahr",
+     "seit einem Jahr"
+    ],
+    "answer": "ein Jahr lang"
+   },
+   {
+    "n": 7,
+    "options": [
+     "entdeckte",
+     "erfand",
+     "merkte"
+    ],
+    "answer": "entdeckte"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Dabei",
+     "Während",
+     "inzwischen"
+    ],
+    "answer": "Während"
+   },
+   {
+    "n": 9,
+    "options": [
+     "sowohl---als auch",
+     "teils---teils",
+     "weder---noch"
+    ],
+    "answer": "sowohl---als auch"
+   },
+   {
+    "n": 10,
+    "options": [
+     "auf Ihre Anzeige antworten",
+     "auf Ihre Anzeige zu antworten",
+     "um auf Ihre Anzeige zu antworten"
+    ],
+    "answer": "auf Ihre Anzeige zu antworten"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-31",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Lina & Florian",
+  "source": "quiz/137.html",
+  "text": [
+   "Liebe Lina, lieber Florian,",
+   "nun sind wir schon einige Monate in unserer neuen Wohnung, und ihr habt uns noch immer nicht besucht. Ihr {1} doch endlich unser neues Heim und unsere kleine Stadt Kennenlernen. Deshalb möchten wir euch {2} das verlängerte Wochenende Anfang Juni einladen. Wenn ihr am Donnerstagabend anreist, haben wir drei ganze Tage zur Verfügung. Wohnen könnt ihr natürlich {3} uns. Emma fährt im Juni in Urlaub, und sie überlässt euch gern ihr Zimmer.",
+   "Die Stadt Steyr hat {4} zu bieten. Wir können eine Führung durch die historische Altstadt machen, die romantischen Innenhöfe besichtigen und auf {5} Turm der Stadtpfarrkirche steigen. Da geht es über 228 Stufen 60 Meter hinauf. Bei einem längeren Rundgang {6}. Auch die wunderbare Schlossbibliothek und das Tapetenzimmer zu besichtigen. Besonders interessant ist die Runde durch den Wehrgraten, {7} man an den alten Bauten den Wandel der Industrie nachvollziehen kann, {8} erfährt man alles über die Eisenindustrie, die den Reichtum der Stadt begründet hat.",
+   "Außerdem finden an {9} Wochenende die jährlichen Literaturtage Stadt. Bei dieser Veranstaltung präsentieren zeitgenössische Autorinnen und Autoren ihre Neuerscheinungen. Die Lesungen finden zum Großteil in den prächtigen Arkadenhöfen statt. Die Stimmung dort ist wirklich eine ganz besondere. Lina, das wäre doch was für dich, oder? Auch die Umgebung kann {10} sehen lassen. Praktisch vor den Toren der Stadt beginnt der Nationalpark Kalkalpen, Dort kann man wunderbar wandern und Rad fahren. Ihr könnt in der Stadt auch Räder ausleihen. Wir hoffen sehr, dass ihr noch keine Plane für das Wochenende habt und zu uns kommen könnt.",
+   "Viele liebe Grüße und hoffentlich bis bald!",
+   "Chiara und Mark"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "dürft",
+     "konnt",
+     "sollt"
+    ],
+    "answer": "sollt"
+   },
+   {
+    "n": 2,
+    "options": [
+     "an",
+     "für",
+     "in"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 3,
+    "options": [
+     "bei",
+     "unter",
+     "zu"
+    ],
+    "answer": "bei"
+   },
+   {
+    "n": 4,
+    "options": [
+     "einige",
+     "einiges",
+     "einigen"
+    ],
+    "answer": "einiges"
+   },
+   {
+    "n": 5,
+    "options": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "answer": "den"
+   },
+   {
+    "n": 6,
+    "options": [
+     "ist",
+     "sind",
+     "waren"
+    ],
+    "answer": "sind"
+   },
+   {
+    "n": 7,
+    "options": [
+     "wann",
+     "wie",
+     "wo"
+    ],
+    "answer": "wo"
+   },
+   {
+    "n": 8,
+    "options": [
+     "dabei",
+     "daneben",
+     "darin"
+    ],
+    "answer": "dabei"
+   },
+   {
+    "n": 9,
+    "options": [
+     "dies",
+     "diesem",
+     "dieses"
+    ],
+    "answer": "diesem"
+   },
+   {
+    "n": 10,
+    "options": [
+     "man",
+     "sich",
+     "Sie"
+    ],
+    "answer": "sich"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-32",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Agnieszka",
+  "source": "quiz/138.html",
+  "text": [
+   "Liebe Agnieszka,",
+   "jetzt ist es schon bald ein halbes Jahr {1}, dass ich dir das letzte Mal geschrieben habe.",
+   "Bitte denke jetzt nicht, dass ich dich vergessen habe. Aber, wie du ja schon weißt. stehe ich vor der Abschlussprüfung in Deutsch und das bedeutet jede Menge Arbeit und Stress.",
+   "Stell dir vor, ausgerechnet jetzt, nur zwei Wochen vor der Prüfung, ist unsere Lehrerin, Frau Reuter, {2}. Sie liegt sogar im Krankenhaus und kommt erst wieder zurück, {3} unsere Prüfung schon längst vorbei ist. Ihre Vertretung. Frau Eichhorn. ist {4} sehr nett, {4} sie hat gerade erst mit dem Unterrichten angefangen und noch keine Erfahrung. Das macht uns alle ein bisschen unsicher. Aber in zwei Wochen ist hoffentlich alles geschafft. Und dann {5} ich alle Bücher und Hefte in die Ecke legen und erst einmal ein paar Tage gar nichts tun. {6} freue ich mich schon riesig. Wenn du Zeit und Lust hast. kannst du mich doch besuchen kommen und wir können zusammen etwas unternehmen. Wir wollten doch schon lange Bad Homburg besuchen und im Taunus wandern. Was hältst du {7}?",
+   "Was macht deine Au—pair—Familie? Musst du immer noch so viel Hausarbeit machen? Hören „deine“ Kinder auf dich oder tanzen sie {8} noch immer auf der Nase herum, wie du in deinem letzten Brief geschrieben hast? Es ist bestimmt nicht so leicht, einen zweijährigen Jungen und ein vierjähriges Mädchen den ganzen Tag {9}. Aber ich kenne dich: Du hast gute Ideen und bestimmt hast du schon einen Weg gefunden, {10} du mit Kindern zurechtkommst.",
+   "So, jetzt muss ich mich wieder an meine Prüfungsvorbereitung machen, sonst wird mir die Zeit zu knapp. Ich grüße dich ganz herzlich und wünsche dir alles Gute.",
+   "Bis bald",
+   "Deine Louise"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "her",
+     "hin",
+     "vorbei"
+    ],
+    "answer": "her"
+   },
+   {
+    "n": 2,
+    "options": [
+     "erkrankt",
+     "gekränkt",
+     "kränklich"
+    ],
+    "answer": "erkrankt"
+   },
+   {
+    "n": 3,
+    "options": [
+     "als",
+     "da",
+     "wenn"
+    ],
+    "answer": "wenn"
+   },
+   {
+    "n": 4,
+    "options": [
+     "nicht nur---sondern",
+     "teils---teils",
+     "zwar---aber"
+    ],
+    "answer": "zwar---aber"
+   },
+   {
+    "n": 5,
+    "options": [
+     "werde",
+     "wollte",
+     "würde"
+    ],
+    "answer": "werde"
+   },
+   {
+    "n": 6,
+    "options": [
+     "Dafür",
+     "Danach",
+     "Darauf"
+    ],
+    "answer": "Darauf"
+   },
+   {
+    "n": 7,
+    "options": [
+     "darüber",
+     "davon",
+     "dazu"
+    ],
+    "answer": "davon"
+   },
+   {
+    "n": 8,
+    "options": [
+     "dich",
+     "dir",
+     "sich"
+    ],
+    "answer": "dir"
+   },
+   {
+    "n": 9,
+    "options": [
+     "beschäftigen lassen",
+     "beschäftigt zu sein",
+     "zu beschäftigen"
+    ],
+    "answer": "zu beschäftigen"
+   },
+   {
+    "n": 10,
+    "options": [
+     "weshalb",
+     "wie",
+     "wo"
+    ],
+    "answer": "wie"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-33",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Jens",
+  "source": "quiz/142.html",
+  "text": [
+   "Hi Jens,",
+   "danke für Deine Mail, schön. von Dir zu hören! Ich freu mich, dass es Dir so gut geht in einer fremden Stadt ganz neu anzufangen ist ja doch nicht so ohne...",
+   "Dieses Mal will ich Dich nicht wieder so ewig auf meine Antwort warten {1} und schreibe entgegen meinen sonstigen Gewohnheiten gleich zurück.",
+   "Nicht zuletzt. {2} ich gern noch mehr über Deinen neuen Job {3} Fußballtrainer für Kinder erfahren möchte. Ich wusste gar nicht. {4} Du so fußballbegeistert bist!",
+   "Früher warst Du doch in einer Handballmannschaft, oder? Wie kommst Du denn mit den Kindern klar, hast Du da nicht ständig Probleme mit der Disziplin? Und wie alt sind die Kinder, die Du trainierst, genau?",
+   "Ich frage, weil ich in meinem Sportunterricht zurzeit {5} viel Stress habe.",
+   "Du hast ja noch, dass ich ein Sportstudium angefangen habe, oder? Tja, an der Uni lief bisher auch alles glatt, {6} Schulpraktikum habe ich es einfach nicht geschafft, mich einer Gruppe von zwanzig 14-jährigen Jungs {7}. Die waren total laut und haben nur das gemacht, {8} sie wollten. Die Stunde endete in einem {9} Chaos.",
+   "Deshalb hab ich im Moment eine mittelgroße Krise und kann {10} gar nicht mehr vorstellen, Lehrer zu werden. Aber vielleicht hast Du ja ein paar Tipps und Kniffe für mich, wie man sich einem Haufen pubertierender Jungs Gehör verschaffen kann?",
+   "Bitte schreib mir schnell zurück!",
+   "Also hoffentlich bis bald",
+   "Dein etwas verzweifelter Matthias"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "gelassen",
+     "lassen",
+     "ließ"
+    ],
+    "answer": "lassen"
+   },
+   {
+    "n": 2,
+    "options": [
+     "denn",
+     "weil",
+     "wenn"
+    ],
+    "answer": "weil"
+   },
+   {
+    "n": 3,
+    "options": [
+     "als",
+     "für",
+     "wie"
+    ],
+    "answer": "als"
+   },
+   {
+    "n": 4,
+    "options": [
+     "dass",
+     "ob",
+     "wann"
+    ],
+    "answer": "dass"
+   },
+   {
+    "n": 5,
+    "options": [
+     "eigentlich",
+     "unbedingt",
+     "ziemlich"
+    ],
+    "answer": "ziemlich"
+   },
+   {
+    "n": 6,
+    "options": [
+     "beim",
+     "für",
+     "während"
+    ],
+    "answer": "beim"
+   },
+   {
+    "n": 7,
+    "options": [
+     "durchsetzen",
+     "durchzusetzen",
+     "zu durchsetzen"
+    ],
+    "answer": "durchzusetzen"
+   },
+   {
+    "n": 8,
+    "options": [
+     "das",
+     "was",
+     "welches"
+    ],
+    "answer": "was"
+   },
+   {
+    "n": 9,
+    "options": [
+     "totalem",
+     "totalen",
+     "totales"
+    ],
+    "answer": "totalen"
+   },
+   {
+    "n": 10,
+    "options": [
+     "mich",
+     "mir",
+     "sich"
+    ],
+    "answer": "mir"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-34",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Frau Melchior",
+  "source": "quiz/301.html",
+  "text": [
+   "Sehr geehrte Frau Melchior,",
+   "vielen Dank für Ihr Schreiben von letztem Dienstag, {1} Sie um nähere Informationen zu der geplanten Dresden-Reise im kommenden Juni gebeten haben. {2} unser Programmheft erst in zwei Wochen fertig ist, gebe ich Ihnen schon einmal ein paar Vorabinformationen.",
+   "Die Reise findet in der Zeit vom 3. bis 8. Juni statt. Die Anreise erfolgt mit der Bahn. {3} sind Sie im Hotel Corona, das {4} in der Stadtmitte befindet. Ihnen stehen Einzel- oder Doppelzimmer mit Bad zur Verfügung. Der Reisepreis beträgt 650 € im Doppel- sowie 950 € im Einzelzimmer, jeweils mit Frühstück.",
+   "Das eigentliche Programm der Reise startet am 4. Juni mit einer Stadtrundfahrt, in deren Verlauf Ihnen alle wichtigen Sehenswürdigkeiten {5} werden. Am Nachmittag werden Sie den Zwinger mit seiner umfangreichen Sammlung an Bildern, Porzellan und Skulpturen besuchen. Für den Abend ist ein Besuch {6} Semper-Oper geplant, wo am Abend Mozarts Zauberflöte aufgeführt wird.",
+   "Am 5. Juni machen Sie einen Ausflug zu dem vor den Toren der Stadt liegenden barocken Schloss Pillnitz, dessen Park {7} seine exotischen Pflanzen berühmt ist. Während der halbstündigen Busfahrt fahren Sie über die berühmte Elbbrücke Blaues Wunder. Am 6. Juni geht es in das Residenzschloss mit dem Grünen Gewölbe. Darin befinden sich über 3000 Werke der Goldschmiede- und Juwelierkunst. Am Abend geht es in die wiederaufgebaute Frauenkirche. Hier erwartet Sie ein Konzert mit Musik von Johann Sebastian Bach. Der 7. Juni {8} zu Ihrer freien Verfügung. Vielleicht möchten Sie einen Einkaufsbummel machen oder an einer Fahrt in die nahe gelegene Sächsische Schweiz {9}.",
+   "Ich hoffe, dass Ihnen diese Vorabinformationen einen Überblick über die geplante Reise {10}.",
+   "Nähere Informationen enthält dann unser Programmheft, in dem Sie auch die genauen Abfahrts- und Ankunftszeiten finden.",
+   "Mit freundlichen Grüßen",
+   "Jasmin Krämer",
+   "Reisedienst Krämer"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "für das",
+     "in dem",
+     "von dem"
+    ],
+    "answer": "in dem"
+   },
+   {
+    "n": 2,
+    "options": [
+     "Da",
+     "Wann",
+     "Wenn"
+    ],
+    "answer": "Da"
+   },
+   {
+    "n": 3,
+    "options": [
+     "Untergebracht",
+     "Verbracht",
+     "Zugebracht"
+    ],
+    "answer": "Untergebracht"
+   },
+   {
+    "n": 4,
+    "options": [
+     "man",
+     "sich",
+     "Sie"
+    ],
+    "answer": "sich"
+   },
+   {
+    "n": 5,
+    "options": [
+     "geschaut",
+     "gesehen",
+     "gezeigt"
+    ],
+    "answer": "gezeigt"
+   },
+   {
+    "n": 6,
+    "options": [
+     "der",
+     "die",
+     "von"
+    ],
+    "answer": "der"
+   },
+   {
+    "n": 7,
+    "options": [
+     "für",
+     "mit",
+     "wegen"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 8,
+    "options": [
+     "fällt",
+     "liegt",
+     "steht"
+    ],
+    "answer": "steht"
+   },
+   {
+    "n": 9,
+    "options": [
+     "beteiligen",
+     "fahren",
+     "teilnehmen"
+    ],
+    "answer": "teilnehmen"
+   },
+   {
+    "n": 10,
+    "options": [
+     "verschaffen",
+     "vermachen",
+     "schaffen"
+    ],
+    "answer": "verschaffen"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-35",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Herr Wensel",
+  "source": "quiz/HerrWenzel.html",
+  "text": [
+   "Sprachbausteine, Teil 1",
+   "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort (a, b oder c) in die Lücken passt. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 21–30.",
+   "Sehr geehrter Herr Wenzel,",
+   "vielen Dank {1} Ihre Anfrage bezüglich der Aktivitäten des Kulturbunds. Unser Hauptanliegen ist es, das kulturelle Leben zu bereichern und kulturelle Initiativen zu fördern. Für unsere Mitglieder findet einmal im Monat – und zwar {2} am ersten Montag – ein kultureller Abend in unserer Geschäftsstelle in der Villa Emilia statt. Jeder Abend ist einem bestimmten kulturellen Aspekt {3}, von der Dichtung über die Musik bis hin zum Theater.",
+   "Darüber hinaus besuchen wir regelmäßig Theateraufführungen innerhalb Deutschlands und haben dazu mehrere {4} Treffen. Von besonderem Interesse dürften für die {5} unserer Mitglieder unsere Studienreisen sein. Diese führen beispielsweise {6} der Route deutscher Dichter von Frankfurt nach Weimar, nach Salzburg und vieles mehr.",
+   "In diesem Jahr bieten wir übrigens eine ganz besondere Reise an: {7} den Spuren Tschaikowskis nach Russland. Alle von uns veranstalteten Reisen werden von sachkundigen Musik- oder Literaturwissenschaftlern begleitet, mit {8} Hilfe Sie Ihr kulturelles Wissen erweitern können. Auch bei der Wahl der Verkehrsmittel und Unterkünfte wird auf besonderen Komfort geachtet.",
+   "Ein besonderer Service ist die Kartentausche. Wenn Sie Theaterkarten besitzen, aber nicht nutzen wollen, können Sie diese bei uns gegen andere Karten umtauschen – {9} diese organisatorisch möglich ist.",
+   "Der Preis für die Mitgliedschaft beträgt 200 Euro pro Jahr für eine Einzelperson bzw. 300 Euro für eine Doppelmitgliedschaft (zwei Personen, z.B. Ehepaare, Freunde etc.). Unsere Geschäftsstelle ist von Montag bis Freitag, von 9 bis 12 und von 14 bis 17 Uhr {10} und steht Ihnen für Fragen gern zur Verfügung. Eine Anmeldeformular liegt diesem Schreiben bei.",
+   "In kultureller Verbundenheit grüßen wir Sie herzlich",
+   "Sabine Sänger",
+   "Kulturbund"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "auf",
+     "für",
+     "wegen"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 2,
+    "options": [
+     "jeden",
+     "jedoch",
+     "jeweils"
+    ],
+    "answer": "jeweils"
+   },
+   {
+    "n": 3,
+    "options": [
+     "gedacht",
+     "geeignet",
+     "gewidmet"
+    ],
+    "answer": "gewidmet"
+   },
+   {
+    "n": 4,
+    "options": [
+     "vorbereitende",
+     "vorbereitend",
+     "vorbereiteten"
+    ],
+    "answer": "vorbereitende"
+   },
+   {
+    "n": 5,
+    "options": [
+     "am meisten",
+     "meisten",
+     "meistens"
+    ],
+    "answer": "meisten"
+   },
+   {
+    "n": 6,
+    "options": [
+     "entlang",
+     "gegenüber",
+     "während"
+    ],
+    "answer": "entlang"
+   },
+   {
+    "n": 7,
+    "options": [
+     "auf",
+     "hinter",
+     "neben"
+    ],
+    "answer": "auf"
+   },
+   {
+    "n": 8,
+    "options": [
+     "der",
+     "deren",
+     "dessen"
+    ],
+    "answer": "deren"
+   },
+   {
+    "n": 9,
+    "options": [
+     "sofern",
+     "sogar",
+     "sogleich"
+    ],
+    "answer": "sofern"
+   },
+   {
+    "n": 10,
+    "options": [
+     "erhältlich",
+     "erreichbar",
+     "wirksam"
+    ],
+    "answer": "erreichbar"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-36",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Anna",
+  "source": "quiz/Liebeanna.html",
+  "text": [
+   "Sprachbausteine, Teil 1",
+   "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort (a, b oder c) in die Lücken passt. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 21–30.",
+   "Liebe Anna,",
+   "jetzt ist schon bald ein halbes Jahr {1}, seit ich dir das letzte Mal geschrieben habe. Bitte denke jetzt nicht, dass ich dich vergessen habe. Aber, wie du ja schon weißt, stehe ich vor der Abschlussprüfung in Deutsch und das bedeutet jede Menge Arbeit und Stress.",
+   "Stell dir vor, ausgerechnet jetzt, nur zwei Wochen vor der Prüfung, ist unsere Lehrerin, Frau Reuter, {2} erkrankt. Sie liegt sogar im Krankenhaus und kommt erst wieder zurück, {3} unsere Prüfung schon längst vorbei ist. Ihre Vertretung, Frau Eichhorn, ist {4} sehr nett, aber sie hat gerade erst mit dem Unterrichten angefangen und noch keine Erfahrung. Das macht uns alle ein bisschen unsicher. Aber in zwei Wochen ist hoffentlich alles geschafft. Und dann {5} ich alle Bücher und Hefte in die Ecke legen und erst einmal ein paar Tage gar nichts tun. {6} freue ich mich schon riesig. Wenn du Zeit und Lust hast, kannst du mich doch besuchen kommen und wir können zusammen etwas unternehmen. Wir wollten doch schon lange Bad Homburg besuchen und im Taunus wandern. Was hältst du {7}?",
+   "Was macht deine Au-pair-Familie? Musst du immer noch so viel Hausarbeit machen? Hören „deine“ Kinder auf dich oder tanzen sie dir immer noch {8} der Nase herum, wie du in deinem letzten Brief geschrieben hast? Es ist bestimmt nicht so leicht, einen zweijährigen Jungen und ein vierjähriges Mädchen den ganzen Tag {9}. Aber ich kenne dich: Du hast gute Ideen und bestimmt hast du schon einen Weg gefunden, wie du mit den Kindern {10}.",
+   "So, jetzt muss ich mich wieder an meine Prüfungsvorbereitung machen, sonst wird mir die Zeit zu knapp. Ich grüße dich ganz herzlich und wünsche dir alles Gute.",
+   "Bis bald",
+   "Deine Marta"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "vergangen",
+     "vergehend",
+     "vergingen"
+    ],
+    "answer": "vergangen"
+   },
+   {
+    "n": 2,
+    "options": [
+     "gleich",
+     "plötzlich",
+     "sofort"
+    ],
+    "answer": "plötzlich"
+   },
+   {
+    "n": 3,
+    "options": [
+     "als",
+     "da",
+     "wenn"
+    ],
+    "answer": "wenn"
+   },
+   {
+    "n": 4,
+    "options": [
+     "sondern",
+     "sowohl",
+     "zwar"
+    ],
+    "answer": "zwar"
+   },
+   {
+    "n": 5,
+    "options": [
+     "werde",
+     "wollte",
+     "würde"
+    ],
+    "answer": "würde"
+   },
+   {
+    "n": 6,
+    "options": [
+     "Damit",
+     "Darauf",
+     "Davon"
+    ],
+    "answer": "Darauf"
+   },
+   {
+    "n": 7,
+    "options": [
+     "darüber",
+     "davon",
+     "dazu"
+    ],
+    "answer": "davon"
+   },
+   {
+    "n": 8,
+    "options": [
+     "an",
+     "auf",
+     "in"
+    ],
+    "answer": "auf"
+   },
+   {
+    "n": 9,
+    "options": [
+     "beschäftigen lassen",
+     "beschäftigt zu sein",
+     "zu beschäftigen"
+    ],
+    "answer": "zu beschäftigen"
+   },
+   {
+    "n": 10,
+    "options": [
+     "zurechtkamst",
+     "zurechtkommst",
+     "zurechtzukommen"
+    ],
+    "answer": "zurechtkommst"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-37",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebe Sandra",
+  "source": "quiz/Liebesandra.html",
+  "text": [
+   "Sprachbausteine, Teil 1",
+   "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort (a, b oder c) in die Lücken passt. Markieren Sie Ihre Lösungen auf dem Antwortbogen bei den Aufgaben 21–30.",
+   "Liebe Sandra,",
+   "aus Helgoland sende ich dir herzlich Grüße! Vielleicht überrascht es {1}, dass ich Urlaub auf einer Nordseeinsel mache. Sonst zieht es mich ja immer in den Süden. Ehrlich gesagt, noch vor Kurzem hätte ich auch nicht gedacht, dass ein Urlaub ganz ohne Partyleben das Richtige für mich sein {2}. Aber ich hatte in den letzten Monaten auf der Arbeit viel Stress und wünsche mir im Moment vor allem Ruhe – wenn man sich {3} der Hektik des Alltags erholen möchte, ist Helgoland jedenfalls genau der richtige Ort. Man kann an den Strand gehen, baden oder einfach mal gar nichts unternehmen.",
+   "Das Klima ist mild und nicht zu heiß, was ich {4} sehr angenehm empfinde. Es gibt weder Fabriken noch Autoverkehr und somit auch keine Luftverschmutzung. Helgoland besteht eigentlich {5} zwei Inseln: einer Felseninsel und einer kleineren Sandinsel, die per Fähre zu erreichen {6}. Man kann dort Seehunde und Kegelrobben beobachten. Ich glaube, es gibt kaum einen anderen Ort auf der Welt, wo man wild {7} Tiere so gut aus der Nähe beobachten kann.",
+   "Viele Touristen bleiben übrigens nur {8} Stunden auf der Insel. {9} die Tagesausflüger wieder abgefahren sind, kehrt Stille ein. Nachts kann man hier wirklich gut schlafen, weil man nur ein bisschen Wellenrauschen hört.",
+   "Was gibt es bei dir denn Neues? Du hast ja mal gesagt, dass du gern umziehen {10} – wie sieht es aus? Hast du schon mit der Wohnungssuche begonnen? Ich freue mich, bald wieder von dir zu hören!",
+   "Viele Grüße",
+   "Dorothée"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "dich",
+     "dir",
+     "sich"
+    ],
+    "answer": "dich"
+   },
+   {
+    "n": 2,
+    "options": [
+     "könnte",
+     "möchte",
+     "müsste"
+    ],
+    "answer": "könnte"
+   },
+   {
+    "n": 3,
+    "options": [
+     "mit",
+     "von",
+     "vor"
+    ],
+    "answer": "von"
+   },
+   {
+    "n": 4,
+    "options": [
+     "als",
+     "für",
+     "wie"
+    ],
+    "answer": "als"
+   },
+   {
+    "n": 5,
+    "options": [
+     "aus",
+     "in",
+     "zu"
+    ],
+    "answer": "aus"
+   },
+   {
+    "n": 6,
+    "options": [
+     "hat",
+     "ist",
+     "wird"
+    ],
+    "answer": "ist"
+   },
+   {
+    "n": 7,
+    "options": [
+     "lebende",
+     "lebenden",
+     "lebender"
+    ],
+    "answer": "lebende"
+   },
+   {
+    "n": 8,
+    "options": [
+     "wenige",
+     "wenigen",
+     "weniger"
+    ],
+    "answer": "wenige"
+   },
+   {
+    "n": 9,
+    "options": [
+     "Sobald",
+     "Sofern",
+     "Somit"
+    ],
+    "answer": "Sobald"
+   },
+   {
+    "n": 10,
+    "options": [
+     "dürftest",
+     "könntest",
+     "würdest"
+    ],
+    "answer": "würdest"
+   }
+  ]
+ },
+ {
+  "id": "b2-sprach1-38",
+  "level": "b2",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "Liebes Julian - المعدل",
+  "source": "quiz/liebesjulianv2.html",
+  "text": [
+   "Liebes Julian,",
+   "Wie geht es dir? Ich hoffe, du hattest eine schöne Reise und {1} dich gut erholen.",
+   "Ich {2} ja auch gerne mal wieder ans Meer fahren, aber im Moment habe ich leider keine Zeit {3} Urlaub. Wie du dir bestimmt vorstellen kannst, war ich in den letzten Wochen vor allem mit meinem Umzug beschäftigt. Du weißt ja, dass ich zuerst ziemlich skeptisch war, Nach so {4} Jahren in Berlin konnte ich mir gar nicht mehr vorstellen, mich in einer kleinen Stadt wie Bamberg niederzulassen.",
+   "Bamberg hat nur rund 77.000 Einwohner, aber langweilig ist es hier trotzdem nicht, wie ich inzwischen festgestellt habe. Mittlerweile fühle ich mich hier sogar richtig wohl. Die Stadt hat wirklich viel zu bieten. Es gibt jahrhundertealte Sehenswürdigkeiten in Hülle und Fülle, und in der Altstadt {5} mir besonders die schönen Fachwerkhäuser, die überwiegend aus dem Mittelalter stammen. Ich gehe oft durch die Fußgängerzone, {6} dort gibt es viele kleine Läden, Cafés und Restaurants mit typisch fränkischen Spezialitäten. Ich glaube, dir würde es hier auch gefallen. {7} du willst, zeige ich dir gerne mal die Stadt. Hättest du vielleicht Lust, mich im nächsten Monat zu besuchen? {8} ist bei mir wach der Umzugsstress vorbei.",
+   "Im Moment steht noch eine große Anzahl nicht {9} Kisten in meinem Wohnzimmer, die ausgepackt werden müssen. Mit meiner neuen Wohnung habe ich übrigens auch Glück gehabt, {10} sie geräumig und zentral gelegen ist.",
+   "Wir können ja mal telefonieren, dann erzähle ich dir mehr.",
+   "Liebe Grüße",
+   "Anna"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "konntest",
+     "könntest",
+     "dürfen"
+    ],
+    "answer": "konntest"
+   },
+   {
+    "n": 2,
+    "options": [
+     "würde",
+     "werden",
+     "Wäre"
+    ],
+    "answer": "würde"
+   },
+   {
+    "n": 3,
+    "options": [
+     "für",
+     "als",
+     "von"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 4,
+    "options": [
+     "vielen",
+     "Mehr",
+     "Viel"
+    ],
+    "answer": "vielen"
+   },
+   {
+    "n": 5,
+    "options": [
+     "Gefällt",
+     "Mögen",
+     "gefallen"
+    ],
+    "answer": "gefallen"
+   },
+   {
+    "n": 6,
+    "options": [
+     "als",
+     "denn",
+     "wenn"
+    ],
+    "answer": "denn"
+   },
+   {
+    "n": 7,
+    "options": [
+     "Wenn",
+     "außerdem",
+     "Da"
+    ],
+    "answer": "Wenn"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Dann",
+     "Wenn",
+     "denn"
+    ],
+    "answer": "Dann"
+   },
+   {
+    "n": 9,
+    "options": [
+     "ausgeräumte",
+     "ausgeräumter",
+     "ausgeräumten"
+    ],
+    "answer": "ausgeräumte"
+   },
+   {
+    "n": 10,
+    "options": [
+     "weil",
+     "so dass",
+     "zu"
+    ],
+    "answer": "weil"
+   }
+  ]
+ }
+]

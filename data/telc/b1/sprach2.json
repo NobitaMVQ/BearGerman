@@ -1,0 +1,1572 @@
+[
+ {
+  "id": "b1-sprach2-01",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "PETRA/ALICIA",
+  "source": "quiz/210.html",
+  "heading": "Herr Blanco Ruiz (PETRA)",
+  "text": [
+   "Sehr geehrte Herr Blanco Ruiz,",
+   "ich schreibe Ihnen auf die Anzeige, die {1} in der heutigen Bild – Zeitung aufgefallen ist. Da ich {2} einige Monate beruflich nach Südamerika gehe, muss ich sehr schnell Spanisch lernen. Für einen richtigen Sprachkurs habe ich leider {3} Zeit. Aber Ihre Methode interessiert mich, vor allem die Sprachübungen {4} den CDs.",
+   "Ich denke, damit könnte ich ganz {5}. Ich arbeite {6} liebsten mit meinem PC. Sie schreiben, {7} Ihr Programm besonders die alltägliche Kommunikation fördert. Wie lange wird es dauern, {8} ich mich meinen Geschäftsfreunden richtig unterhalten kann? Und wie viele Stunden {9} Woche sollte man mindestens üben? Können Sie mir eine Musterlektion schicken? Ich {10} gerne ausprobieren, wie ihre Methode funktioniert.",
+   "Mit freundlichen Grüßen",
+   "Ihre KARIN ÜBERSCHÄR"
+  ],
+  "bank": [
+   "am",
+   "bis",
+   "dass",
+   "für",
+   "gute",
+   "keine",
+   "mich",
+   "mir",
+   "mit",
+   "möchte",
+   "ohne",
+   "pro",
+   "während",
+   "wäre",
+   "würden"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "mir"
+   },
+   {
+    "n": 2,
+    "answer": "für"
+   },
+   {
+    "n": 3,
+    "answer": "keine"
+   },
+   {
+    "n": 4,
+    "answer": "mit"
+   },
+   {
+    "n": 5,
+    "answer": "gute"
+   },
+   {
+    "n": 6,
+    "answer": "am"
+   },
+   {
+    "n": 7,
+    "answer": "dass"
+   },
+   {
+    "n": 8,
+    "answer": "bis"
+   },
+   {
+    "n": 9,
+    "answer": "pro"
+   },
+   {
+    "n": 10,
+    "answer": "möchte"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-02",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "EVA",
+  "source": "quiz/212.html",
+  "heading": "Herr Maier",
+  "text": [
+   "Sehr geehrter Herr Maier,",
+   "ich habe Ihre Anzeige in der Zeitung vom letzten {1} gelesen und interessiere mich sehr {2} das Angebot. Ich {3} mit meiner Mutter und ihrer Schwester, die beide schon etwas ältere Damen sind, im September ein paar {4} Urlaub machen und benötige daher einige Informationen.",
+   "Ist die Benutzung des Hallenbads und der Sauna im Preis enthalten oder {5} wir diese extra bezahlen? Weiters würde mich noch interessieren, {6} Pensionisten eine Ermäßigung bekommen. Sie schreiben darüber leider {7} in Ihrer Anzeige. {8} möchte ich wissen, ob man in der Gegend um das Hotel einfache Wanderungen unternehmen kann.",
+   "Ich wäre Ihnen sehr dankbar, {9} Sie mir Bildmaterial zum Hotel und der Landschaft sowie eine Preisliste zukommen lassen könnten.",
+   "Ich bedanke mich im {10} für die Informationen.",
+   "Mit freundlichen Grüßen",
+   "ANNELIESE SCHNEEBERGER"
+  ],
+  "bank": [
+   "AUßERDEM",
+   "DÜRFEN",
+   "ERSTENS",
+   "FÜR",
+   "KEINES",
+   "MÖCHTE",
+   "MÜSSEN",
+   "NICHTS",
+   "OB",
+   "OBWOHL",
+   "TAGE",
+   "ÜBER",
+   "VORAUS",
+   "WENN",
+   "WOCHENENDE"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "WOCHENENDE"
+   },
+   {
+    "n": 2,
+    "answer": "FÜR"
+   },
+   {
+    "n": 3,
+    "answer": "MÖCHTE"
+   },
+   {
+    "n": 4,
+    "answer": "TAGE"
+   },
+   {
+    "n": 5,
+    "answer": "MÜSSEN"
+   },
+   {
+    "n": 6,
+    "answer": "OB"
+   },
+   {
+    "n": 7,
+    "answer": "NICHTS"
+   },
+   {
+    "n": 8,
+    "answer": "AUßERDEM"
+   },
+   {
+    "n": 9,
+    "answer": "WENN"
+   },
+   {
+    "n": 10,
+    "answer": "VORAUS"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-03",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "IRIS",
+  "source": "quiz/214.html",
+  "heading": "Versicherung",
+  "text": [
+   "Frankfurter Allianz",
+   "Bahnstr. 99",
+   "Max Kuhne",
+   "Tel.: 069-951670",
+   "Frankfurt, den....",
+   "Neuer Berater für Ihre Versicherungen",
+   "Sehr geehrter Herr Frankel,",
+   "wir möchten Sie darüber informieren, {1} Ihre Versicherungen künftig von Herrn Max Kuhne bearbeitet werden. Ihm wurden {2} Unterlangen übergeben.",
+   "Alle Kundendaten {3} selbstverständlich streng vertraulich behandelt. Wenn Sie also {4} zu Ihren Versicherungen haben, wenden Sie sich in Zukunft bitte an Herrn Kuhne. Er berät und {5} Sie gern. Auch im Schadensfall {6} er Ihnen schnell und zuverlässig weiter. Im Übrigen möchten wir uns {7} einen Fehler in unserer letzten Beitragsrechnung entschuldigen. Leider ist {8} die Adresse von Herrn Kuhne nicht korrekt.",
+   "Seine {9} Anschrift und Telefonnummer finden Sie auf diesem Brief oben rechts.",
+   "Wir danken {10} für Ihr Vertrauen.",
+   "Mit freundlichen Grüßen",
+   "Ihre Frankfurter Allianz"
+  ],
+  "bank": [
+   "ANTWORTEN",
+   "AUF",
+   "DASS",
+   "DORT",
+   "FRAGEN",
+   "FÜR",
+   "HABEN",
+   "HILFT",
+   "IHNEN",
+   "IHRE",
+   "INFORMIERT",
+   "OB",
+   "RICHTIGE",
+   "WERDEN",
+   "ZU"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "DASS"
+   },
+   {
+    "n": 2,
+    "answer": "IHRE"
+   },
+   {
+    "n": 3,
+    "answer": "WERDEN"
+   },
+   {
+    "n": 4,
+    "answer": "FRAGEN"
+   },
+   {
+    "n": 5,
+    "answer": "INFORMIERT"
+   },
+   {
+    "n": 6,
+    "answer": "HILFT"
+   },
+   {
+    "n": 7,
+    "answer": "FÜR"
+   },
+   {
+    "n": 8,
+    "answer": "DORT"
+   },
+   {
+    "n": 9,
+    "answer": "RICHTIGE"
+   },
+   {
+    "n": 10,
+    "answer": "IHNEN"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-04",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "SOPHIE",
+  "source": "quiz/253.html",
+  "heading": "Zusendung der Informationsmaterialien",
+  "text": [
+   "Sehr geehrte Damen und Herren,",
+   "vielen Dank für die {1} Zusendung der Informationsmaterialien. Ich interessiere mich sowohl für das Seminar Schutz gegen Computerviren als {2} für Einführung ins Internet.",
+   "Dazu habe ich noch {3} Fragen: Ist die Veranstaltung Einführung ins Internet auch wirklich für Anfänger gedacht? Da ich noch gar keine Erfahrung habe, möchte ich mich {4} jetzt auf das Seminar vorbereiten. {5} Sie mir die Schulungsunterlagen bereits vorher schicken?",
+   "Gibt es für die {6} Seminare noch genügend freie Plätze? Bis {7} muss ich mich spätestens anmelden?",
+   "Und nun noch eine Frage zur Bezahlung: Auslandsüberweisungen sind sehr teuer, daher {8} ich wissen, {9} man im Voraus bezahlen muss oder auch vor Ort bar bezahlen kann.",
+   "{10} ich auch eine Kursbestätigung am Ende des Seminars erhalten?",
+   "Mit freundlichen Grüßen",
+   "WILLY GATES"
+  ],
+  "bank": [
+   "AUCH",
+   "BEIDEN",
+   "EINE",
+   "EINIGE",
+   "KÖNNTEN",
+   "MÖCHTE",
+   "MÜSSEN",
+   "OB",
+   "SCHNELLE",
+   "SCHON",
+   "SOLL",
+   "SONDERN",
+   "VORNE",
+   "WANN",
+   "WERDE"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "SCHNELLE"
+   },
+   {
+    "n": 2,
+    "answer": "AUCH"
+   },
+   {
+    "n": 3,
+    "answer": "EINIGE"
+   },
+   {
+    "n": 4,
+    "answer": "SCHON"
+   },
+   {
+    "n": 5,
+    "answer": "KÖNNTEN"
+   },
+   {
+    "n": 6,
+    "answer": "BEIDEN"
+   },
+   {
+    "n": 7,
+    "answer": "WANN"
+   },
+   {
+    "n": 8,
+    "answer": "MÖCHTE"
+   },
+   {
+    "n": 9,
+    "answer": "OB"
+   },
+   {
+    "n": 10,
+    "answer": "WERDE"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-05",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "NICOLE",
+  "source": "quiz/252.html",
+  "heading": "Beschwerde",
+  "text": [
+   "Sehr geehrte Damen und Herren,",
+   "mit großem Interesse und auch mit Hoffnung habe ich Ihre Anzeige gelesen. leider {1} ich Sie im Moment nicht anrufen, da das Telefon immer belegt ist.",
+   "{2} schreibe ich Ihnen diese Mail. Mein Sohn Matthias macht {3} zwei Jahren sein Abitur, {4} seine Leistungen sind zurzeit nicht so gut. Ich mache {5} vor allem bei den Fächern Physik und Mathematik große Sorgen. Matthias ist nicht dumm, aber er ist etwas faul und denkt, er brauche {6} Fächer nicht. Fragen wollte ich nun, {7} es bei Ihnen auch individuelle Physik – und Mathematiknachhilfe gibt. Und {8} finden die Stunden statt? Am späten Nachmittag oder am frühen Abend? Mir wäre es jedenfalls sehr wichtig, dass Sie meinem Sohn helfen {9}.",
+   "Ab 19.30 Uhr bin ich telefonisch {10} der Nummer 0428-1734 zu erreichen.",
+   "Mit freundlichen Grüßen",
+   "JOSEF MARTINELL"
+  ],
+  "bank": [
+   "ABER",
+   "DARF",
+   "DASS",
+   "DESHALB",
+   "DIESE",
+   "IN",
+   "KANN",
+   "KÖNNTEN",
+   "MICH",
+   "MIR",
+   "OB",
+   "OBWOHL",
+   "UNTER",
+   "VOR",
+   "WANN"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "KANN"
+   },
+   {
+    "n": 2,
+    "answer": "DESHALB"
+   },
+   {
+    "n": 3,
+    "answer": "IN"
+   },
+   {
+    "n": 4,
+    "answer": "ABER"
+   },
+   {
+    "n": 5,
+    "answer": "MIR"
+   },
+   {
+    "n": 6,
+    "answer": "DIESE"
+   },
+   {
+    "n": 7,
+    "answer": "OB"
+   },
+   {
+    "n": 8,
+    "answer": "WANN"
+   },
+   {
+    "n": 9,
+    "answer": "KÖNNTEN"
+   },
+   {
+    "n": 10,
+    "answer": "UNTER"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-06",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "NADJA/CLAUDIA",
+  "source": "quiz/255.html",
+  "heading": "Angebot",
+  "text": [
+   "Sehr geehrte Damen und Herren,",
+   "ich habe Ihre Anzeige gelesen und interessiere mich sehr für Ihr Angebot. Ich komme aus Kroatien und möchte {1} den nächsten Sommerferien mein Deutsch verbessern.",
+   "Klagenfurt ist für mich der ideale Ort, {2} das nicht so weit weg von meiner Heimatstadt Zagreb ist. Da kann ich an den Wochenenden vielleicht auch {3} nach Hause fahren. Nun aber zu meiner Person: Ich bin 24 Jahre alt und habe in der Schule vier Jahre lang Deutsch gelernt. Ich kann zwar {4} ganz gut schreiben, {5} ich habe immer wieder Probleme beim freien Sprechen. Im Herbst möchte ich in Hamburg ein Studium beginnen, für das ich ebenfalls gute Deutschkenntnisse brauche. Am liebsten wäre mir ein vierwöchiger Deutschkurs, {6} nur vormittags stattfindet, {7} ich nachmittags etwas anderes machen kann. Ich hätte den ganzen August bis Mitte September Zeit. {8} Sie einen passenden Kurs für mich haben, schicken Sie mir bitte sobald {9} möglich nähere Informationen zu.",
+   "Mich interessieren auch Ihre Freizeitprogramme, Spezialkurse, die Unterkunftsmöglichkeiten und natürlich die Preise.",
+   "Bitte empfehlen Sie mir auch ein {10} gute Webseiten über Klagenfurt und den Wörthersee.",
+   "Vielen Dank im Voraus und freundliche Grüße",
+   "Ivica Palic"
+  ],
+  "bank": [
+   "ABER",
+   "DAMIT",
+   "DER",
+   "IN",
+   "MANCHMAL",
+   "MIT",
+   "PAAR",
+   "SCHON",
+   "SEHR",
+   "TROTZ",
+   "WANN",
+   "WEIL",
+   "WENN",
+   "WIE",
+   "ZU"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "IN"
+   },
+   {
+    "n": 2,
+    "answer": "WEIL"
+   },
+   {
+    "n": 3,
+    "answer": "MANCHMAL"
+   },
+   {
+    "n": 4,
+    "answer": "SCHON"
+   },
+   {
+    "n": 5,
+    "answer": "ABER"
+   },
+   {
+    "n": 6,
+    "answer": "DER"
+   },
+   {
+    "n": 7,
+    "answer": "DAMIT"
+   },
+   {
+    "n": 8,
+    "answer": "WENN"
+   },
+   {
+    "n": 9,
+    "answer": "WIE"
+   },
+   {
+    "n": 10,
+    "answer": "PAAR"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-07",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "ANDREAS",
+  "source": "quiz/256.html",
+  "heading": "Herr Gauberger",
+  "text": [
+   "Sehr geehrter Herr Gauberger,",
+   "ihre Anzeige habe ich mit Interesse gelesen. Ich bin {1} lange Rentner und bekomme monatlich nur wenig Geld. Wenn ich die Möglichkeit {2}, noch ein wenig zu verdienen, würde mir das sehr helfen. Ich bin {3} schon 72 Jahre alt, aber noch bei sehr guter Gesundheit. Daher denke ich, dass ich die Arbeit {4} Probleme machen kann.",
+   "Seit über dreißig Jahren treibe ich {5} Tag Sport. Auch das frühe Aufstehen macht mir gar {6} aus. Einige Fragen hätte ich trotzdem noch: Müssen die Zeitungen {7} ausgetragen werden und wie lange ist man unterwegs? Außerdem möchte ich natürlich wissen, {8} man verdient.",
+   "Ich bin gerne bereit, mich bei {9} vorzustellen, damit Sie sehen können, dass ich für die Tätigkeit {10} bin.",
+   "Mit freundlichen Grüßen",
+   "EBERHARD SPITZWEG"
+  ],
+  "bank": [
+   "BEQUEM",
+   "GEEIGNET",
+   "HÄTTE",
+   "IHNEN",
+   "JEDEN",
+   "KÖNNTE",
+   "MEHR",
+   "NICHTS",
+   "OHNE",
+   "SCHON",
+   "SIE",
+   "TÄGLICH",
+   "WIE HOCH",
+   "WIE VIEL",
+   "ZWAR"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "SCHON"
+   },
+   {
+    "n": 2,
+    "answer": "HÄTTE"
+   },
+   {
+    "n": 3,
+    "answer": "ZWAR"
+   },
+   {
+    "n": 4,
+    "answer": "OHNE"
+   },
+   {
+    "n": 5,
+    "answer": "JEDEN"
+   },
+   {
+    "n": 6,
+    "answer": "NICHTS"
+   },
+   {
+    "n": 7,
+    "answer": "TÄGLICH"
+   },
+   {
+    "n": 8,
+    "answer": "WIE VIEL"
+   },
+   {
+    "n": 9,
+    "answer": "IHNEN"
+   },
+   {
+    "n": 10,
+    "answer": "GEEIGNET"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-08",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "ANDREAS2/JAN",
+  "source": "quiz/258.html",
+  "heading": "Frau Bauer",
+  "text": [
+   "Sehr geehrte Frau Bauer,",
+   "ich habe Ihre Anzeige in der Neuen Presse gelesen und bin an dem Filmprojekt sehr {1}. ich war schon {2} für einige Wochen im Ausland. Vor allem im Sommer habe ich während meines Studiums viele Sprachkurse besucht. Länger als ein halbes Jahr habe ich {3} einmal im Ausland gelebt, und zwar {4} zwei Jahren. Mein Chef machte mir damals das Angebot, acht Monate im Tochterunternehmen der Firma in Portugal zu {5}, was ich dann auch getan habe.",
+   "Am Anfang war es sehr schwer, weil ich niemanden kannte und alles sehr neu und {6} für mich war. Eigentlich wollte ich so schnell wie {7} wieder zurück. Aber dann habe ich nette Kollegen kennen gelernt, die mir auch über die Kultur und das Leben in Portugal {8} haben.",
+   "Ich glaube, dass meine Erfahrungen für viele andere Menschen, die auch im Ausland leben wollen, sehr interessant sein könnten, und ich {9} gerne auch vor der Kamera darüber erzählen. {10} Sie noch weitere Fragen an mich haben, können Sie mich gerne anrufen, meine Telefonnummer ist 07612/64788980.",
+   "Ich würde mich freuen, bald von Ihnen zu hören.",
+   "Mit freundlichen Grüßen",
+   "KAROLINE POINTNER"
+  ],
+  "bank": [
+   "ALS",
+   "ANFANGEN",
+   "ARBEITEN",
+   "ERZÄHLT",
+   "FALLS",
+   "INFORMIERT",
+   "INTERESSIERT",
+   "MÖCHTEN",
+   "MÖGLICH",
+   "NUR",
+   "ÖFTER",
+   "UNBEKANNT",
+   "VOR",
+   "WÜRDE",
+   "ZWISCHEN"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "INTERESSIERT"
+   },
+   {
+    "n": 2,
+    "answer": "ÖFTER"
+   },
+   {
+    "n": 3,
+    "answer": "NUR"
+   },
+   {
+    "n": 4,
+    "answer": "VOR"
+   },
+   {
+    "n": 5,
+    "answer": "ARBEITEN"
+   },
+   {
+    "n": 6,
+    "answer": "UNBEKANNT"
+   },
+   {
+    "n": 7,
+    "answer": "MÖGLICH"
+   },
+   {
+    "n": 8,
+    "answer": "ERZÄHLT"
+   },
+   {
+    "n": 9,
+    "answer": "WÜRDE"
+   },
+   {
+    "n": 10,
+    "answer": "FALLS"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-09",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "ANNIKA1&2",
+  "source": "quiz/260.html",
+  "heading": "Sahara-Länder",
+  "text": [
+   "Sehr geehrte Damen und Herren,",
+   "seit längerem plane ich eine Wanderreise in die Sahara-Länder. Nun ist mir beim Lesen der Zeitschrift Berge die Anzeige von Geo-Tours aufgefallen, denn {1} steht, dass Sie auf Erlebnisreisen in Wüstenregionen spezialisiert sind. Vielleicht haben Sie das richtige Angebot für uns - {2} für mich und meine 17-Jährige Tochter.",
+   "Unsere Vorstellungen sind im Einzelnen diese:",
+   "Zuerst eine Wanderreise, etwa 10 Tage, möglichst leichte Tageswanderungen(ca. 4 – 5 Stunden), und {3} ein Erholungsurlaub am Meer. Bieten Sie solche Kombinationen an? Und {4} ja, zu welchem Preis? Zur Wanderreise {5} ich noch folgende Fragen: Wird das Gepäck von einem Übernachtungsort zum nächsten transportiert? Schläft man immer {6} freiem Himmel? Ich {7} auch wissen, wie die Reisegruppen zusammengesetzt sind, {8} Sprache die Reiseleiterin/ der Reiseleiter spricht und ob ein Arzt {9} ist.",
+   "Ich freue mich auf Ihr {10}.",
+   "Mit freundlichen Grüßen",
+   "ANNETTE LUCHSINGER"
+  ],
+  "bank": [
+   "ANFRAGE",
+   "ANGEBOT",
+   "DABEI",
+   "DAFÜR",
+   "DANACH",
+   "DARIN",
+   "DESHALB",
+   "HÄTTE",
+   "MIT",
+   "MÖCHTE",
+   "NÄMLICH",
+   "UNTER",
+   "WÄRE",
+   "WELCHE",
+   "WENN"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "DARIN"
+   },
+   {
+    "n": 2,
+    "answer": "NÄMLICH"
+   },
+   {
+    "n": 3,
+    "answer": "DANACH"
+   },
+   {
+    "n": 4,
+    "answer": "WENN"
+   },
+   {
+    "n": 5,
+    "answer": "HÄTTE"
+   },
+   {
+    "n": 6,
+    "answer": "UNTER"
+   },
+   {
+    "n": 7,
+    "answer": "MÖCHTE"
+   },
+   {
+    "n": 8,
+    "answer": "WELCHE"
+   },
+   {
+    "n": 9,
+    "answer": "DABEI"
+   },
+   {
+    "n": 10,
+    "answer": "ANGEBOT"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-10",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "CAROLINA/CORINA",
+  "source": "quiz/263.html",
+  "heading": "QUANTUM-SYSTEM",
+  "text": [
+   "Das Lotterie – Systemspiel",
+   "Otto – Suhr- Allee 100. D- 10120 Berlin",
+   "Sehr geehrte Lottospieler,",
+   "wer möchte nicht auch {1} bei sechs Richtigen im Lotto dabei sein? Vertrauen Sie beim Lottospiel nicht {2} auf das Glück, denn Sie {3} Ihre Chancen selbst strak verbessern, {4} Sie mit unserem Lotterie-System spielen – und das für nur 5 Euro in der Woche! {5} allein zu spielen, spielen Sie mit uns in einer starken Spielergemeinschaft. Dadurch erhöhen sich {6} automatisch Ihre Chancen! Und was Sie gewinnen können? {7} unserem Quantum-System spielen Sie mit einer Chance auf einen Gewinn von 1 Million Euro! Alle Gewinne erhalten Sie umgehend und ungekürzt zu 100%- das {8} wir Ihnen!",
+   "Davon habe ich mich selbst überzeugt! Spielen Sie mit uns das Quantum – System: {9} 700 Quantum – Systemspielgruppen haben zusammen schon über sieben Millionen Euro gewonnen.",
+   "Herzliche Grüße",
+   "Ihre SABINE MEIER-PÜTZ",
+   "PS: Als besondere Gewinnchance erhalten Sie heute das. Vier-Richtige-Gratisspiel. {10} Sie hier unbedingt mit und gewinnen Sie! Ich drücke Ihnen die Daumen……"
+  ],
+  "bank": [
+   "BEI",
+   "BEREITS",
+   "EINMAL",
+   "EURE",
+   "GANZ",
+   "GARANTIEREN",
+   "GESTERN",
+   "KÖNNEN",
+   "MACHEN",
+   "NUR",
+   "STATT",
+   "TECHNISCH",
+   "ÜBER",
+   "UNSER",
+   "WENN"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "EINMAL"
+   },
+   {
+    "n": 2,
+    "answer": "NUR"
+   },
+   {
+    "n": 3,
+    "answer": "KÖNNEN"
+   },
+   {
+    "n": 4,
+    "answer": "WENN"
+   },
+   {
+    "n": 5,
+    "answer": "STATT"
+   },
+   {
+    "n": 6,
+    "answer": "GANZ"
+   },
+   {
+    "n": 7,
+    "answer": "BEI"
+   },
+   {
+    "n": 8,
+    "answer": "GARANTIEREN"
+   },
+   {
+    "n": 9,
+    "answer": "BEREITS"
+   },
+   {
+    "n": 10,
+    "answer": "MACHEN"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-11",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "VERA",
+  "source": "quiz/265.html",
+  "heading": "Alpenvereins",
+  "text": [
+   "Chiffre 2063/9369",
+   "Sehr geehrter Unbekannter,",
+   "mein Mann und ich haben Ihre Anzeige in den Mitteilungen des Deutschen Alpenvereins {1}. Wir wohnen etwa 40 km außerhalb von Nürnberg und schreiben Ihnen, {2} wir Lust hätten, etwas in einer Gruppe zu machen.",
+   "Unseren Sommerurlaub verbringen wir eigentlich regelmäßig in den Bergen. Und {3} es unser Terminkalender erlaubt, gehen wir auch noch am Wochenende wandern, {4} fahren wir in die Gegend vom Wilden Kaiser, wo wir inzwischen alle Wanderwege {5}. Wir fahren zwar beide auch Ski, {6} der Winter den Bergen ist nicht so unbedingt unsere Sache.",
+   "Dagegen macht es {7} viel Spaß. Fahrrad zu fahren, hier in Leupoldstein haben wir tolle Radwege, die durch die Felder führen. Daher {8} wir uns auch auf gemeinsame Radtouren hier bei uns freuen.",
+   "Zum Schluss noch ein {9} Worte zu uns selbst. Wir sind 64 und 62. Jahre alt, lieben Musik und gehen ab und zu gern ins Theater.",
+   "Rufen Sie uns doch einfach {10} an: Tel.: 09243/7448.",
+   "Viele Grüße",
+   "Ilka und Heiner Grossmann"
+  ],
+  "bank": [
+   "ABER",
+   "AUSSEN",
+   "EINMAL",
+   "ENTDECKT",
+   "ETWAS",
+   "HATTEN",
+   "KENNEN",
+   "LERNEN",
+   "OFT",
+   "PAAR",
+   "UNS",
+   "WANN",
+   "WEIL",
+   "WÜRDEN",
+   "WENN"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "ENTDECKT"
+   },
+   {
+    "n": 2,
+    "answer": "WEIL"
+   },
+   {
+    "n": 3,
+    "answer": "WENN"
+   },
+   {
+    "n": 4,
+    "answer": "OFT"
+   },
+   {
+    "n": 5,
+    "answer": "KENNEN"
+   },
+   {
+    "n": 6,
+    "answer": "ABER"
+   },
+   {
+    "n": 7,
+    "answer": "UNS"
+   },
+   {
+    "n": 8,
+    "answer": "WÜRDEN"
+   },
+   {
+    "n": 9,
+    "answer": "PAAR"
+   },
+   {
+    "n": 10,
+    "answer": "EINMAL"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-12",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "THOMAS/ANNA JENNIFER",
+  "source": "quiz/267.html",
+  "heading": "Organisation",
+  "text": [
+   "Sehr geehrte Damen und Herren,",
+   "unsere Organisation hat den {1}, eine deutsch-französische Konferenz zu europäischen Entwicklungsprogrammen vorzubereiten.",
+   "Diese Veranstaltung könnte in Breisach {2}, und daher brauchen wir von Ihnen nähere {3}. In Ihrer Anzeige {4} Sie die Sehenswürdigkeiten von Breisach und die verschiedenen touristischen Möglichkeiten. Deshalb erscheint uns Ihre Stadt als sehr {5}, auch {6} sie als Brücke zu Europa gilt.",
+   "Nun haben wir {7} Bitte: Für diese Veranstaltung suchen wir ein gutes Hotel, möglichst am Ufer des Rheins, mit Konferenz- und Arbeitsräumen, ausgestattet mit den notwendigen technischen Anlagen, Internetanschluss usw. Es sollte {8} ruhig gelegen sein. Können Sie uns dazu Vorschläge schicken? Der {9} wäre 15.-21. November.",
+   "Bitte geben Sie uns möglichst bald Bescheid. Für Prospekte und Informationen zu Preisen und Buchungsbedingungen {10} wir Ihnen dankbar.",
+   "Mit freundlichen Grüßen",
+   "ADRIAN SCHÖLLER",
+   "EVD Trans GmbH"
+  ],
+  "bank": [
+   "WÄREN",
+   "STATTFINDEN",
+   "GEEIGNET",
+   "INFORMATIONEN",
+   "WEGEN",
+   "AUFTRAG",
+   "NUN",
+   "TERMIN",
+   "AM",
+   "NENNEN"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "AUFTRAG"
+   },
+   {
+    "n": 2,
+    "answer": "STATTFINDEN"
+   },
+   {
+    "n": 3,
+    "answer": "INFORMATIONEN"
+   },
+   {
+    "n": 4,
+    "answer": "NENNEN"
+   },
+   {
+    "n": 5,
+    "answer": "GEEIGNET"
+   },
+   {
+    "n": 6,
+    "answer": "WEGEN"
+   },
+   {
+    "n": 7,
+    "answer": "NUN"
+   },
+   {
+    "n": 8,
+    "answer": "AM"
+   },
+   {
+    "n": 9,
+    "answer": "TERMIN"
+   },
+   {
+    "n": 10,
+    "answer": "WÄREN"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-13",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "TAMARA/JAKOB SONJA",
+  "source": "quiz/270.html",
+  "heading": "Frau Borner",
+  "text": [
+   "Sehr geehrte Frau Borner,",
+   "es gibt ganz viele Ratschläge, wie man sich ernähren soll, was man essen soll und was nicht.",
+   "Die meisten Empfehlungen sind aber nicht für etwas, {1} gegen etwas, und zwar immer wieder gegen etwas anderes: gegen Fleisch zum Beispiel oder gegen Zucker, aber auch gegen Milch. so {2} man etwa, wer kein Fleisch isst, lebt nicht nur gesünder, sondern fühlt sich auch besser. {3} Durchsehen einer Zeitschrift ist mir Ihre Anzeige aufgefallen, und nun habe ich folgende Fragen an Sie: Von {4} Nahrungsmitteln darf man eigentlich so viel essen, wie man will? Was {5} jeden Tag gegessen werden? Und wie ist das mit der Milch? Die einen sagen, Milch ist sehr gesund {6} der vielen wichtigen Nährstoffe. Andere meinen, wer viel Milch trinkt, kann Probleme mit dem Magen bekommen. Außerdem kann man anstelle {7} Milch auch Mineralwasser trinken. Was soll ich jetzt glauben?",
+   "Für eine Antwort {8} meine Fragen danke ich Ihnen im Voraus. Könnten Sie mir auch noch eine Broschüre schicken? Das Thema Essen und Sport {9} mich besonders interessieren, {10} ich selber viel Sport treibe.",
+   "Mit freundlichen Grüßen",
+   "Silvia Schönenberger"
+  ],
+  "bank": [
+   "AUF",
+   "BEIM",
+   "DESWEGEN",
+   "MÖCHTE",
+   "NENNT",
+   "SAGT",
+   "SOLLTE",
+   "SONDERN",
+   "VON",
+   "WAS",
+   "WEGEN",
+   "WEIL",
+   "WELCHEN",
+   "WÜRDE",
+   "ZUM"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "SONDERN"
+   },
+   {
+    "n": 2,
+    "answer": "SAGT"
+   },
+   {
+    "n": 3,
+    "answer": "BEIM"
+   },
+   {
+    "n": 4,
+    "answer": "WELCHEN"
+   },
+   {
+    "n": 5,
+    "answer": "SOLLTE"
+   },
+   {
+    "n": 6,
+    "answer": "WEGEN"
+   },
+   {
+    "n": 7,
+    "answer": "VON"
+   },
+   {
+    "n": 8,
+    "answer": "AUF"
+   },
+   {
+    "n": 9,
+    "answer": "WÜRDE"
+   },
+   {
+    "n": 10,
+    "answer": "WEIL"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-14",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "VIKTOR",
+  "source": "quiz/272.html",
+  "heading": "Frau Campe",
+  "text": [
+   "Sehr geehrte Frau Campe,",
+   "mein Deutschlehrer hat mich {1} informiert, dass Sie in St. Andreasburg Intensivkurse in Deutsch anbieten.",
+   "Ich lerne {2} zwei Jahren Deutsch in Yverden, einer kleinen Stadt in der Westschweiz. Es gefällt mir hier, aber ich lebe in einer französischsprachigen Region und auch meine Arbeitskollegen {3} nur Französisch (oder Englisch) mit mir. So habe ich einfach zu {4} Gelegenheit, Deutsch zu sprechen. Deshalb interessiere ich mich {5} für Ihre Intensivkurse. Die Oberpfalz {6} ich schon seit langem einmal kennen lernen. Ich habe schon viel darüber gehört und gelesen, war aber selber noch nie dort.",
+   "Bevor ich mich für einen Sprachkurs in St. Anderasburg entscheide, {7} ich noch einige Fragen. Bieten Sie auch Sprachkurse an, in denen man international anerkannte Diplome erwerben kann? {8}. Studenten nehmen an einem Kurs teil? Kann man abends auch noch individuell mit dem Computer weiterlernen? Muss man für die Exkursionen extra bezahlen oder sind die Kosten {9} schon im Kursgeld enthalten?",
+   "Für Ihre Antwort {10} meine Fragen bedanke ich mich vielmals.",
+   "Mit freundlichen Grüßen",
+   "Nadia Grade"
+  ],
+  "bank": [
+   "AUF",
+   "DAFÜR",
+   "DARÜBER",
+   "HÄTTE",
+   "KANN",
+   "KÖNNEN",
+   "MÖCHTE",
+   "SEHR",
+   "SEIT",
+   "SPRECHEN",
+   "VOR",
+   "WENIG",
+   "WIE",
+   "WIE VIELE",
+   "WISSEN"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "DARÜBER"
+   },
+   {
+    "n": 2,
+    "answer": "SEIT"
+   },
+   {
+    "n": 3,
+    "answer": "SPRECHEN"
+   },
+   {
+    "n": 4,
+    "answer": "WENIG"
+   },
+   {
+    "n": 5,
+    "answer": "SEHR"
+   },
+   {
+    "n": 6,
+    "answer": "MÖCHTE"
+   },
+   {
+    "n": 7,
+    "answer": "HÄTTE"
+   },
+   {
+    "n": 8,
+    "answer": "WIE VIELE"
+   },
+   {
+    "n": 9,
+    "answer": "DAFÜR"
+   },
+   {
+    "n": 10,
+    "answer": "AUF"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-15",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "ALEX & CORA",
+  "source": "quiz/274.html",
+  "heading": "Inserat",
+  "text": [
+   "Sehr geehrte Damen und Herren,",
+   "nachdem ich Ihr Inserat gelesen habe, möchte ich {1} gern genauer über Ihr Restaurant informieren. In einem Monat feiere ich meinen 30. Geburtstag und möchte dazu viele Freunde und {2} einladen. {3} wäre Ihr Hotel sicher sehr gut geeignet. Deshalb noch einige Fragen {4} Sie: Ich rechne ungefähr mit 25 Personen. Wie hoch ist die Miete für den passenden Raum und {5} Gerichte können Sie mir empfehlen? Da fast alle Gäste mit dem Auto kommen werden, wäre es auch wichtig, {6} genügend Parkplätze vorhanden sind.",
+   "Es wäre {7} freundlich von Ihnen, wenn Sie mir möglichst bald Bescheid geben könnten, damit ich die Einladungen verschicken {8}.Bitte senden Sie mir einen Prospekt Ihres Hotels {9} genauer Wegbeschreibung. Sollten Ihre Räume für den Monat Mai {10} ausgebucht sein, geben Sie mir bitte umgehend Bescheid.",
+   "Mit freundlichen Grüßen",
+   "Barbara Heuberger"
+  ],
+  "bank": [
+   "AN",
+   "BEKANNTE",
+   "BEREITS",
+   "DAFÜR",
+   "DARÜBER",
+   "DASS",
+   "FAMILIE",
+   "KANN",
+   "MICH",
+   "MIT",
+   "MUSS",
+   "OB",
+   "SEHR",
+   "WAS",
+   "WELCHE"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "MICH"
+   },
+   {
+    "n": 2,
+    "answer": "BEKANNTE"
+   },
+   {
+    "n": 3,
+    "answer": "DAFÜR"
+   },
+   {
+    "n": 4,
+    "answer": "AN"
+   },
+   {
+    "n": 5,
+    "answer": "WELCHE"
+   },
+   {
+    "n": 6,
+    "answer": "DASS"
+   },
+   {
+    "n": 7,
+    "answer": "SEHR"
+   },
+   {
+    "n": 8,
+    "answer": "KANN"
+   },
+   {
+    "n": 9,
+    "answer": "MIT"
+   },
+   {
+    "n": 10,
+    "answer": "BEREITS"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-16",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "PAUL",
+  "source": "quiz/276.html",
+  "heading": "Kroatien",
+  "text": [
+   "Sehr geehrte Damen und Herren,",
+   "ich habe Ihre Anzeige gelesen und interessiere mich sehr für Ihr Angebot. Ich komme aus Kroatien und möchte {1} den nächsten Sommerferien mein Deutsch verbessern.",
+   "Klagenfurt ist für mich der ideale Ort, {2} das nicht so weit weg von meiner Heimatstadt Zagreb ist. Da kann ich an den Wochenenden vielleicht auch {3} nach Hause fahren. Nun aber zu meiner Person: Ich bin 24 Jahre alt und habe in der Schule vier Jahre lang Deutsch gelernt. Ich kann zwar {4} ganz gut schreiben, {5} ich habe immer wieder Probleme beim freien Sprechen.",
+   "Im Herbst möchte ich in Hamburg ein Studium beginnen, für das ich ebenfalls gute Deutschkenntnisse brauche. Am liebsten wäre mir ein vierwöchiger Deutschkurs, {6} nur vormittags stattfindet, {7} ich nachmittags etwas anderes machen kann. Ich hätte den ganzen August bis Mitte September Zeit. {8} Sie einen passenden Kurs für mich haben, schicken Sie mir bitte sobald {9} möglich nähere Informationen zu. Mich interessieren auch Ihre Freizeitprogramme, Spezialkurse, die Unterkunftsmöglichkeiten und natürlich die Preise. Bitte empfehlen Sie mir auch ein {10} gute Webseiten über Klagenfurt und den Wörthersee.",
+   "Vielen Dank im Voraus und freundliche Grüße",
+   "Ivica Palic"
+  ],
+  "bank": [
+   "ABER",
+   "DAMIT",
+   "DER",
+   "IN",
+   "MANCHMAL",
+   "MIT",
+   "PAAR",
+   "SCHON",
+   "SEHR",
+   "TROTZ",
+   "WANN",
+   "WEIL",
+   "WENN",
+   "WIE",
+   "ZU"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "IN"
+   },
+   {
+    "n": 2,
+    "answer": "WEIL"
+   },
+   {
+    "n": 3,
+    "answer": "MANCHMAL"
+   },
+   {
+    "n": 4,
+    "answer": "SCHON"
+   },
+   {
+    "n": 5,
+    "answer": "ABER"
+   },
+   {
+    "n": 6,
+    "answer": "DER"
+   },
+   {
+    "n": 7,
+    "answer": "DAMIT"
+   },
+   {
+    "n": 8,
+    "answer": "WENN"
+   },
+   {
+    "n": 9,
+    "answer": "WIE"
+   },
+   {
+    "n": 10,
+    "answer": "PAAR"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-17",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "RITA",
+  "source": "quiz/277.html",
+  "heading": "Frankfurter Rundschau",
+  "text": [
+   "Ihre Anzeige in der Frankfurter Rundschau",
+   "Sehr geehrte Frau Herrmann,",
+   "ich habe Ihre Anzeige in der Frankfurter Rundschau vom 5. Oktober gelesen und interessiere mich sehr für die 3-Zimmer-Wohnung.",
+   "Zurzeit wohne ich noch in Krakau(Polen). Demnächst {1} ich aber aus beruflichen Gründen mit meinem Sohn (3 Jahre) {2} Frankfurt umziehen. Deshalb suche ich zum 1. November eine Wohnung, {3} möglichst zentral gelegen sein sollte. Ihre Wohnung {4} deshalb genau richtig für uns.",
+   "Ich hätte jedoch noch einige Fragen zu Ihrer Anzeige: Ist die Wohnung auch für Kleinkinder {5}? Und gibt es in der näheren Umgebung einen Spielplatz, {6} mein Sohn spielen könnte? Außerdem würde ich {7} wissen, ob die Haltung von Haustieren in {8} Wohnung erlaubt ist. {9} es möglich ist, würden wir nämlich gerne unseren Hund mitbringen.",
+   "Ich danke Ihnen {10} jetzt für Ihre Antwort und grüße Sie freundlich.",
+   "KASIAKLOC"
+  ],
+  "bank": [
+   "DER",
+   "DIE",
+   "ERST",
+   "GEEIGNET",
+   "GERNE",
+   "HÄTTE",
+   "IN",
+   "MUSS",
+   "NACH",
+   "NOCH",
+   "SCHON",
+   "WANN",
+   "WÄRE",
+   "WENN",
+   "WO"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "MUSS"
+   },
+   {
+    "n": 2,
+    "answer": "NACH"
+   },
+   {
+    "n": 3,
+    "answer": "DIE"
+   },
+   {
+    "n": 4,
+    "answer": "WÄRE"
+   },
+   {
+    "n": 5,
+    "answer": "GEEIGNET"
+   },
+   {
+    "n": 6,
+    "answer": "WO"
+   },
+   {
+    "n": 7,
+    "answer": "GERNE"
+   },
+   {
+    "n": 8,
+    "answer": "DER"
+   },
+   {
+    "n": 9,
+    "answer": "WENN"
+   },
+   {
+    "n": 10,
+    "answer": "SCHON"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-18",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "MIROSLAV",
+  "source": "quiz/279.html",
+  "heading": "Vogelsbergmagazin",
+  "text": [
+   "Sehr geehrte Damen und Herren,",
+   "mit großem Interesse habe ich Ihre {1} in der Zeitschrift „Vogelsbergmagazin“ gelesen. Da ich den Vogelsbergkreis sehr gut kenne, möchte ich mich {2} Wanderführer bewerben.",
+   "Aus Erfahrung weiß ich, {3} den Besuchern dort vor allem Wanderungen angeboten werden, die sich besonders {4} Familien mit Kindern eignen. Ich habe {5} an mehreren Spezialexkursionen in den Vogelsberg teilgenommen. Dabei habe ich viel {6} die einzigartige Pflanzen- und Tierwelt dieser Region gelernt.",
+   "Da ich außerdem Student der {7} Biologie und Pädagogik bin, glaube ich auch, für diesen Ferienjob besonders geeignet zu sein. Als künftiger Lehrer bin ich gern {8} Menschen zusammen und im vergangenen Jahr habe ich den Sommer mit einer Gruppe von Jugendlichen in den Bergen verbracht. Als Vorbereitung musste ich ein spannendes {9} für die jungen Gäste zusammenstellen.",
+   "Sollte meine Bewerbung Ihr Interesse wecken, bitte ich Sie, mir so bald wie möglich {10} zu geben, damit ich noch Zeit genug habe, mich gut auf die Führungen vorzubereiten.",
+   "Mit freundlichen Grüßen",
+   "..."
+  ],
+  "bank": [
+   "ALS",
+   "ANZEIGE",
+   "BESCHEID",
+   "DA",
+   "DASS",
+   "DEINE",
+   "FÄCHER",
+   "FÜR",
+   "MIT",
+   "PROGRAMM",
+   "SCHON",
+   "SOLL",
+   "ÜBER",
+   "WIE",
+   "WÜRDE"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "ANZEIGE"
+   },
+   {
+    "n": 2,
+    "answer": "ALS"
+   },
+   {
+    "n": 3,
+    "answer": "DASS"
+   },
+   {
+    "n": 4,
+    "answer": "FÜR"
+   },
+   {
+    "n": 5,
+    "answer": "SCHON"
+   },
+   {
+    "n": 6,
+    "answer": "ÜBER"
+   },
+   {
+    "n": 7,
+    "answer": "FÄCHER"
+   },
+   {
+    "n": 8,
+    "answer": "MIT"
+   },
+   {
+    "n": 9,
+    "answer": "PROGRAMM"
+   },
+   {
+    "n": 10,
+    "answer": "BESCHEID"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-19",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "KARLA/MORITZ",
+  "source": "quiz/281.html",
+  "heading": "Emilia",
+  "text": [
+   "Hallo Emilia,",
+   "gestern hat mir mein Englischlehrer Informationen über ein Stipendium in den USA geschickt und ich {1} gleich an uns beide denken. Wir haben uns doch sowieso schon {2} einiger Zeit überlegt, nach dem Abitur im Ausland zu studieren. Vielleicht sollten wir diese Gelegenheit nutzen. Es gibt natürlich {3} Garantie, dass wir genommen werden, aber probieren können wir es, oder?",
+   "Ich fände es toll, ein {4} Jahre in einem neuen Umfeld zu verbringen. Eine andere Kultur zu erleben und {5} unsere Englischkenntnisse zu verbessern, das wäre doch genial! So ein Auslandsaufenthalt ist nicht nur abenteuerlich, {6} kann auch nützlich für die Zukunft sein.",
+   "Das Beste an der Sache ist, wir {7} direkt auf dem Campus wohnen. Außerdem gibt es viele {8} Wahlveranstaltungen we Chorsingen, Theater und sportliche Aktivitäten. Wenn du Lust hast, könnten wir uns treffen und die {9} zusammen durchsehen. Wie sieht es {10} Woche bei dir aus?",
+   "Liebe Grüße",
+   "Madeleine"
+  ],
+  "bank": [
+   "DURFTE",
+   "EINIGE",
+   "GLEICHZEITIG",
+   "IHRE",
+   "KEINE",
+   "MUSSTE",
+   "NÄCHSTE",
+   "PAAR",
+   "SEIT",
+   "SIE",
+   "SONDERN",
+   "STATT",
+   "UNTERLAGEN",
+   "WÜRDEN",
+   "ZUSÄTZLICHE"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "MUSSTE"
+   },
+   {
+    "n": 2,
+    "answer": "SEIT"
+   },
+   {
+    "n": 3,
+    "answer": "KEINE"
+   },
+   {
+    "n": 4,
+    "answer": "PAAR"
+   },
+   {
+    "n": 5,
+    "answer": "GLEICHZEITIG"
+   },
+   {
+    "n": 6,
+    "answer": "SONDERN"
+   },
+   {
+    "n": 7,
+    "answer": "WÜRDEN"
+   },
+   {
+    "n": 8,
+    "answer": "ZUSÄTZLICHE"
+   },
+   {
+    "n": 9,
+    "answer": "UNTERLAGEN"
+   },
+   {
+    "n": 10,
+    "answer": "NÄCHSTE"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach2-20",
+  "level": "b1",
+  "part": "sprach2",
+  "type": "cloze_mc",
+  "title": "JAKOB2",
+  "source": "quiz/284.html",
+  "text": [
+   "Liebe Lara,",
+   "bitte verzeih mir, dass ich erst jetzt auf {1} Brief antworte. Ich hatte in den letzten Wochen praktisch keine freie Minute und kam einfach nicht dazu, dir zu schreiben. Jetzt aber tue ich es, {2} du wirklich tolle Neuigkeiten mitzuteilen hast.",
+   "Schon immer hast du von großen Abenteuern und Reisen in die Ferne geträumt. Ich weiß {3} gut, wie wir uns als Gymnasiasten fremde Länder ausgemalt haben. Nun verschlägt es dich und deine Familie also nach Dubai - und du sagst unserem Land für einige Zeit Adieu. Ich weiß, dass mit dieser Versetzung für dich ein Traum in Erfüllung geht. {4} deinen Neubeginn wünschen Peter und ich dir alles Gute. Wir freuen uns auch sehr, dass ihr alle gesund und munter seid und hoffen, dass das so bleibt.",
+   "Bei uns geht mehr oder weniger alles seinen gewohnten Gang. Robert gefällt es gut auf seiner {5} Stelle. Er muss sich einfach noch einarbeiten. Lorenz ist jetzt 15. Du weißt {6}, was das heißt. Er hält sich für den Größten und macht uns viele Schwierigkeiten.",
+   "Aber irgendwann geht auch das vorüber. Sandra ist jetzt auch schon in der dritten Klasse und bringt gute Noten nach Hause. {7} sind wir natürlich stolz.",
+   "Es {8} schön, wenn wir uns vor deiner Abreise noch einmal treffen würden. Vielleicht findet ihr {9} der Umzugsvorbereitungen noch Zeit. Wie wäre es mit einem gemeinsamen Sonntagsbrunch in unserem Garten? Bitte melde dich doch, damit wir etwas abmachen {10}.",
+   "Liebe Grüße",
+   "deine Vanessa"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "dein",
+     "deine",
+     "deinen"
+    ],
+    "answer": "deinen"
+   },
+   {
+    "n": 2,
+    "options": [
+     "denn",
+     "obwohl",
+     "weil"
+    ],
+    "answer": "weil"
+   },
+   {
+    "n": 3,
+    "options": [
+     "noch",
+     "schon",
+     "weiterhin"
+    ],
+    "answer": "noch"
+   },
+   {
+    "n": 4,
+    "options": [
+     "Für",
+     "Vor",
+     "Zu"
+    ],
+    "answer": "Für"
+   },
+   {
+    "n": 5,
+    "options": [
+     "neue",
+     "neuen",
+     "neuer"
+    ],
+    "answer": "neuen"
+   },
+   {
+    "n": 6,
+    "options": [
+     "bloß",
+     "ja",
+     "mal"
+    ],
+    "answer": "ja"
+   },
+   {
+    "n": 7,
+    "options": [
+     "Damit",
+     "Darauf",
+     "Darüber"
+    ],
+    "answer": "Darauf"
+   },
+   {
+    "n": 8,
+    "options": [
+     "ist",
+     "wäre",
+     "würde"
+    ],
+    "answer": "wäre"
+   },
+   {
+    "n": 9,
+    "options": [
+     "aufgrund",
+     "trotz",
+     "wegen"
+    ],
+    "answer": "trotz"
+   },
+   {
+    "n": 10,
+    "options": [
+     "können",
+     "könnten",
+     "konnten"
+    ],
+    "answer": "können"
+   }
+  ]
+ }
+]

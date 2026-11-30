@@ -1,0 +1,2957 @@
+[
+ {
+  "id": "b2-lesen2-01",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Puppenmacher",
+  "source": "quiz/4.html",
+  "heading": "Die Schaufensterpuppe",
+  "passage": [
+   "Die Schaufensterpuppe ist eine Pariserin und hatte erstmals 1849 in der Hauptstadt der Mode ihren Auftritt. Der französische Schneider Alexis Lavigne gilt als ihr Erfinder, auch wenn er damals seine Kleiderkreationen noch auf einer Schneiderpuppe vorführte. Bald schon taten es ihm andere Pariser Kollegen gleich. Sie begannen, ihre Modelle vor den Geschäften auszustellen, um die Passanten in die Verkaufsräume zu locken. Als Anfang des 20. Jahrhunderts die ersten großen Kaufhäuser eröffneten, erlebte die Schaufensterpuppe ihren Durchbruch. Der Puppenmacher Lester Gaba entwickelte in den 1930er Jahren das erste lebensecht wirkende Modell, Cynthia.",
+   "Sie durfte sogar mit auf Veranstaltungen, was beide berühmt machte. Fortan spiegelte die Schaufensterpuppe Zeitgeist und Schönheitsideale wider. Der Linzer Puppenmacher André Bauernfeind hat als Sammler begonnen, mittlerweile sind Schaufensterpuppen sein Beruf. Der 37-Jährige, der mehr als 1000 Modelle besitzt, ist österreichweit der Einzige, bei dem man sie reparieren lassen, aber auch mieten kann. Wer ihn an seinem Arbeitsplatz aufsucht, muss in den Keller.",
+   "Die Eisentür steht offen und lädt ein in sein großes Atelier voller Schaufensterpuppen: Kinder, Frauen und Männer, mit Perücke, geschminkt oder farblos, sitzend, liegend, stehend oder mollig, in Kisten verpackt oder in Einzelteilen von der Decke hängend. Während sich die Puppen in der Welt draußen perfekt präsentieren, wird hier in der Werkstatt mitunter ordentlich an ihrer Oberfläche gekratzt. Der 37-Jährige ist so etwas wie ein Schönheitschirurg für Schaufensterpuppen. Er macht sie wieder heil, verpasst ihnen aber auch Ganzkörper-Liftings, wenn gewünscht. Die bestehende Farbe wird dann entfernt, anschließend eine Grundierung und neue Farbe aufgetragen. Er klebt ihnen falsche Wimpern an und trägt mit einem Pinsel Schminke auf. Die Kosmetikprodukte kommen meistens aus der Drogerie, tragen aber manchmal auch Luxusnamen wie Armani oder Dior. Nur herkömmlichen Nagellack kann Bauernfeind nicht verwenden, weil dieser die Ölfarbe auflöst. Nicht selten fehlt den Puppen ein Finger, ein Ohr oder eine Nase. Dann greift der Linzer auf Modelliermasse zurück, deren Zusammensetzung streng geheim ist. Weniger geheim sind die Preise: Für 45 Euro fertigt er eine neue Nase, rekonstruiert ein Ohr oder auch ein Kinn. Wer allerdings einen Kopf modellieren lassen möchte, muss mit 2500 Euro und acht Wochen rechnen, für einen gesamten Körper mit 15.000 Euro und mehreren Monaten.",
+   "Obgleich er als Kind am liebsten mit Autos spielte, faszinierten ihn schon früh diese Mannequins in den Schaufenstern. Heute kommt er an keinem Schaufenster vorbei, ohne einen Blick hineinzuwerfen. ‚Ich erkenne schon an ihrem Standseil, um welchen Hersteller es sich handelt‘, sagt der gelernte Dekorateur. Sein erstes Exemplar kaufte er während seiner Ausbildung. 3500 Schilling wollte der Besitzer haben, man einigte sich auf Ratenzahlungen. Ein Jahr lang hat er sie abbezahlt. Die Puppe aus der Serie ‚Ragazza‘ mit der Nummer 9908 bekam bald Gesellschaft, die Sammlung vergrößerte sich sukzessive, zählte schon bald mehr als 100 Exponate. Aus dem Hobby wurde später ein Beruf. Bauernfeind verfeinerte sein Handwerk und übernahm schließlich ein altes Schaufensterpuppen-Unternehmen in Linz. Heute ist er Besitzer von 1200 Puppen, vermietet und repariert sie, stellt Sonderanfertigungen her. Bauernfeind verkauft auch für andere Hersteller. Er besitzt exklusiv die Handelsvertretung für eine belgische Schaufensterpuppenfirma. Alle anderen renommierten Hersteller aus Europa haben irgendwann ihre Produktion nach Asien verlagert. Qualität und Nachhaltigkeit sind ihm wichtig. Gemeinsam mit einem Farblieferanten hat er deshalb eine Farbe für Puppen entwickelt, die nicht nur ökologisch einwandfrei, sondern auch für den Menschen unbedenklich ist. Schließlich dringen die Farbstoffe in die Textilien ein. ‚Die Farbe könnte man sogar essen, und es würde nichts passieren‘."
+  ],
+  "questions": [
+   {
+    "q": "Die erste Schaufensterpuppe wurde",
+    "options": [
+     {
+      "key": "a",
+      "text": "von einem französischen Schneider erfunden."
+     },
+     {
+      "key": "b",
+      "text": "für die ersten großen Kaufhäuser."
+     },
+     {
+      "key": "c",
+      "text": "Anfang des 20. Jahrhunderts von einem Puppenmacher erschaffen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Bei der Restaurierung der Schaufensterpuppen",
+    "options": [
+     {
+      "key": "a",
+      "text": "verwendet Herr Bauernfeind nur billige Produkte."
+     },
+     {
+      "key": "b",
+      "text": "können keine Luxusmarken eingesetzt werden."
+     },
+     {
+      "key": "c",
+      "text": "darf er keinen normalen Nagellack auftragen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Der Puppenmacher",
+    "options": [
+     {
+      "key": "a",
+      "text": "organisierte eine Ausstellung mit Schaufensterpuppen."
+     },
+     {
+      "key": "b",
+      "text": "konnte seine erste Schaufensterpuppe nicht auf einmal zahlen."
+     },
+     {
+      "key": "c",
+      "text": "hat schon als Kind gerne mit Puppen gespielt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Herr Bauernfeind",
+    "options": [
+     {
+      "key": "a",
+      "text": "stellt heute keine Schaufensterpuppen mehr her."
+     },
+     {
+      "key": "b",
+      "text": "handelt mit Schaufensterpuppen anderer Produzenten."
+     },
+     {
+      "key": "c",
+      "text": "eröffnete die erste Linzer Firma für Schaufensterpuppen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Schaufensterpuppen",
+    "options": [
+     {
+      "key": "a",
+      "text": "sollen immer dieselbe Kleidergröße haben."
+     },
+     {
+      "key": "b",
+      "text": "sind nicht von Tendenzen der Mode abhängig."
+     },
+     {
+      "key": "c",
+      "text": "können mit umweltfreundlichen Farben bemalt werden."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-02",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Österreich",
+  "source": "quiz/5.html",
+  "heading": "Österreich Pool",
+  "passage": [
+   "Und das nicht nur in Seen, Teichen oder Freibädern, ein Blick über die Gartenzäune des Landes macht deutlich: Die Österreicher schwimmen zunehmend gerne zu Hause. Die Poolbranche schätzt die Anzahl der Poolbesitzer in Österreich auf etwa 90.000 bis 150.000. Im Vergleich zu Deutschland ist Österreich wesentlich dichter mit Polls besiedelt. Warum Swimmingpools so beliebt sind, darüber herrscht Uneinigkeit. Manche Vertreter der Branche sehen darin eine Reaktion auf wirtschaftlich unsichere Zeiten. Da investierten die Leute gerne in die eigenen vier Wände und in den Garten inklusive Pools, meinen sie. Andere sehen darin einen Ausdruck des allgemeinen Wellness-und Gesundheitstrends. Auch die Sehnsucht nach dem Meer wird bisweilen als Argument für den ausgeprägten Wunsch nach einem Pool vorgebracht. Das allein kann es aber wohl nicht sein, denn als stärkster Poolmarkt in Europa gilt nach wie vor Frankreich. Branchenkenner führen den Boom aber auch auf finanzielle Gründe zurück. Dass der Umsatz in den vergangenen Jahren stetig angestiegen ist, sehen viele im Angebot an preisgünstigen Pools begründet. Vor 20 Jahren sei ein eigenes Schwimmbad noch ein absolutes Luxusgut gewesen. Jetzt gebe es immer mehr Alternativen, die einen Pool erschwinglich machen. Welche Gründe auch ausschlaggebend sein mögen: Die Branche besitzt durchaus noch Potenzial, da sind sich alle einig. Laut einer kürzlich durchgeführten Studie träumt nämlich beinahe jeder zweite Österreicher von einem Pool. An erster Stelle der Wohnungswünsche steht er zwar nicht: So hat für 97 Prozent der befragten Österreicher die Traumimmobilie einen Balkon, eine Loggia oder eine Terrasse, und 92 Prozent wünschen sich eine Garage. 82 Prozent sehnen sich nach einem Garten, und 46 Prozent nach einem Swimmingpool - und zehn Prozent besitzen auch einen solchen. Dabei gibt es regionale Unter schiede. In absoluten Zahlen gibt es die meisten Pools in Wien und Niederösterreich. Pro Kopf gerechnet gibt es aber in Vorarlberg die meisten privaten Schwimmbäder. Einen nagelneuen Pool hat auch die 37-jährige Rija in ihrem neuen Zuhause. Die Wienerin ist mit ihrem Lebensgefährten vor kurzem nach Nieder Österreich gezogen. ‚Es war immer mein Traum, einen Pool zu haben‘, sagt sie. Nun kann sie den Sommer im eigenen Pool genießen. Neben der Entspannung und Abkühlung hat der Pool für sie noch einen weiteren Wert: ‚Der Pool hat Leben in den Garten gebracht. Es haben sich schon alle möglichen Bekannten zum Schwimmen angemeldet‘, sagt sie. ‚Denen drück ich aber vorher einen Spaten in die Hand - ein Teil vom Garten ist ja noch Baustelle.‘ Tatsächlich schweißt so ein Pool nicht nur die Nachbarschaft zusammen. Es ist auch die beste Werbung für weitere Becken. ‚Kaum hat einer in einer Siedlung einen Pool, hat der Nachbar spätestens nach zwei Jahren auch einen‘, meint ein Branchenvertreter. Besonders deutlich wird das in Kleingartensiedlungen, bei denen ein kleines Schwimmbecken schon beinahe zur Grundausstattung gehört. Doch manche Menschen bevorzugen naturnahe Schwimmteiche. Nach Schätzungen macht den Anteil der Schwimmteiche am Schwimmanlagen Markt rund 15 Prozent aus. In den vergangenen Jahren ist die Nachfrage nach Schwimmteichen stark gestiegen. Das hat auch zur Entwicklung von Naturpools geführt. Optisch ein klassischer Swimmingpool, kommt der Naturpool gänzlich ohne Chemikalien aus. Hier wird das Wasser durch Pumpen und Filtersysteme sauber gehalten. Bei der natürlichen Variante geht es übrigens bei 35.000 Euro los. Dafür spart man sich das jährliche Befüllen und Putzen. Das jährliche Befüllen von Pools aus den was Sehleistungen kann in manchen Regionen gelegentlich zu Wasserknappheit führen. Das betrifft aber meist nur jene Gemeinden, die von sehr kleinen Wassergenossenschaften versorgt werden. In Wien fällt die Befüllung der Pools kaum auf. Was den Leiter des Wiener Rohrnetzes eher stört, ist der Wasserdiebstahl über Hydranten, also über die Zapfstellen in den Straßen für Feuerwehr und Straßenreinigung. Denn wer es besonders eilig hat, kann seinen Pool auch über die Hydranten befüllen. Das geht schneller, muss aber angemeldet werden und kostet Geld. Generell gebe es aber keine Wasserknappheit. Es sei genug Wasser für alle da, so die Wasser Versorger. Fürs Auffüllen von Pools, aber auch fürs Blumengießen, zum Duschen - und auch zum Trinken, ‘Wir verwenden in Österreich nur ein Prozent der vorhandenen Wasserressourcen‘."
+  ],
+  "questions": [
+   {
+    "q": "Einige Vertreter der Poolbranche denken, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "es in Österreich bald mehr Pools gibt als in Frankreich."
+     },
+     {
+      "key": "b",
+      "text": "in unsicheren Zeiten weniger investiert wird."
+     },
+     {
+      "key": "c",
+      "text": "mehr Leute einen Pool bauen, weil Pools billiger geworden sind."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Rija ist der Meinung, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "ein Pool die Nachbarn neidisch macht."
+     },
+     {
+      "key": "b",
+      "text": "ihr Pool ein Anziehungspunkt für Freunde geworden ist."
+     },
+     {
+      "key": "c",
+      "text": "ihre Freunde beim Poolbau helfen sollen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Laut einer Studie",
+    "options": [
+     {
+      "key": "a",
+      "text": "möchten die meisten Befragten ein Heim mit Garage."
+     },
+     {
+      "key": "b",
+      "text": "steht ein Pool nicht an erster Stelle auf der Wunschliste."
+     },
+     {
+      "key": "c",
+      "text": "wünschen sich 10 Prozent der Österreicher einen Pool."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Naturpools",
+    "options": [
+     {
+      "key": "a",
+      "text": "brauchen keine chemischen Reinigungsmittel."
+     },
+     {
+      "key": "b",
+      "text": "müssen häufig geputzt werden."
+     },
+     {
+      "key": "c",
+      "text": "sehen genauso aus wie Schwimmteiche."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "In Wien",
+    "options": [
+     {
+      "key": "a",
+      "text": "darf man einen Pool nur mit Wasser aus der Leitung füllen."
+     },
+     {
+      "key": "b",
+      "text": "führt das Befüllen von Pools regelmäßig zu Wasserknappheit."
+     },
+     {
+      "key": "c",
+      "text": "wird manchmal Wasser zum Befüllen von Pools gestohlen."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-03",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Parkuhren",
+  "source": "quiz/6.html",
+  "heading": "Parkuhren",
+  "passage": [
+   "Es geschah am 1. Januar 1954. In Duisburg, einer Großstadt am Rhein zwischen Köln und der niederländischen Grenze am Rande des Ruhrgebiets, gab es für die Autofahrer, die in der Straße ‚Am Buchenbaum‘ ihre Autos parken wollten, eine Überraschung. 20 etwa 1,5 Meter hohe Metallstangen mit uhrenförmigen Aufsätzen standen am Straßenrand mit der unmissverständlichen Aufschrift: ‚Einwurf 10 Pfennig für eine Stunde‘. Die ersten Parkuhren in Deutschland waren aufgestellt. Nur Basel in der Schweiz und Stockholm in Schweden hatten vor Duisburg Parkuhren installiert, um Dauerparker aus den Stadtzentren zu vertreiben. Das eingenommene Geld wurde in Duisburg anfangs für gemeinnützige Zwecke ausgegeben: für Alte, Kranke Kriegsversehrte, für elternlose Kinder. Und die Stadtverwaltung war sich sicher, dass die Autofahrer Verständnis für die Parkuhren aufbringen würden, dienten sie doch einem guten Zweck. Doch bei dem Autofahren war man nicht so erfreut über diese neuen Apparate. ‚Groschengrab‘ wurden sie dann auch bald überall genannt: ein Apparat, in den man Groschen - wie die 10-Pfennig-Stücke damals genannt wurden - hineinwarf. Dieser schluckte zwar gnadenlos Zehner, gab aber zum Verdruss vieler trotzdem oft keine Parkzeit frei. Tat er dies, dann aber in der Regel nur für höchstens 60 Minuten. Viele Autofahrer waren außerdem verärgert, weil sie immer passendes Kleingeld dabeihaben mussten. Die ersten Parkuhren konnten nämlich nicht wechseln. Wer parkte, ohne zu zahlen, riskierte damals wie heute einen Strafbescheid, liebevoll „Knöllchen“ genannt. In allen anderen deutschen Städten erschienen nach und nach auch Parkuhren. Bald gehörten sie zu den Innenstädten wie das Rad zum Auto. Und das blieb so bis zum Ende der 1980er Jahre. Dann geschah so etwas wie eine Parkuhren-Revolution. Die guten, alten Parkuhren, die ein im Vergleich zu heute immer noch billigen Parks erlaubten, weil sie nicht beliebig oft auf neue Beträge umgestellt werden konnten, wurden mehr und mehr ersetzt durch die gerade neu entwickelten Parkscheinautomaten. Mit Solarenergie angetrieben, computergesteuert und beliebig programmierbar machten sie es nun möglich, ohne technische Beschränkungen die Preise und Zeiten für das Parken flexibel zu gestalten. Von Vorteil ist auch ihre Kundenfreundlichkeit: Die Zeiten, in denen nur Münzen als Zahlungsmittel akzeptiert wurden, sind passé; jetzt schlucken sie auch problemlos Papier- und Plastikgeld - und Wechselgeld wird ausgespuckt. Das Parken wurde immer teurer. Und längst dienten die eingenommenen Beträge nicht mehr gemeinnützigen Zwecken. Sie wurden vielmehr als Einnahmequelle entdeckt für die leeren Stadtkassen, die nach immer mehr Geld verlangten. Gut 2 Millionen Euro verdient zum Beispiel Duisburg in einem Jahr an den Parkgebühren. In Köln kommen etwa 10 Millionen Euro im Jahr zusammen. Noch einmal so viel Geld verdienen die Städte an den ‚Knöllchen‘ für falsches Parken. Aus 10 Pfennig für eine Stunde im Jahr 1954 - das wären heute etwa 5 Cents - sind inzwischen weit höhere Beträge geworden. Spitzenreiter in Deutschland sind Düsseldorf und Berlin mit mehreren Euro pro Stunde. Tendenz steigend. Doch aus dem Kölner Rathaus heißt es an alle sich beschwerenden Autofahrer gerichtet, das Geld werde selbstverständlich zweckgebunden verwendet: für den Bau neuer Straßen. An denen neue Parkscheinautomaten stehen?"
+  ],
+  "questions": [
+   {
+    "q": "Die ersten Parkuhren Europas standen",
+    "options": [
+     {
+      "key": "a",
+      "text": "in der Schweiz und in Deutschland."
+     },
+     {
+      "key": "b",
+      "text": "in der Schweiz und in Schweden."
+     },
+     {
+      "key": "c",
+      "text": "in Deutschland und in Schweden."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Früher wurden in Duisburg die Parkgebühren verwendet, um",
+    "options": [
+     {
+      "key": "a",
+      "text": "Bedürftige zu unterstützen."
+     },
+     {
+      "key": "b",
+      "text": "Dauerparker aus den Stadtzentren zu vertreiben."
+     },
+     {
+      "key": "c",
+      "text": "Löcher im städtischen Haushalt zu stopfen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die ersten Parkuhren",
+    "options": [
+     {
+      "key": "a",
+      "text": "funktionierten problemlos."
+     },
+     {
+      "key": "b",
+      "text": "gaben nur Groschen zurück."
+     },
+     {
+      "key": "c",
+      "text": "konnten nur Münzen annehmen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Die neuen Parkscheinautomaten",
+    "options": [
+     {
+      "key": "a",
+      "text": "funktionieren nur bargeldlos."
+     },
+     {
+      "key": "b",
+      "text": "geben kein Wechselgeld zurück."
+     },
+     {
+      "key": "c",
+      "text": "sind flexibel im Hinblick auf die Art der Bezahlung."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "In Berlin und in Düsseldorf",
+    "options": [
+     {
+      "key": "a",
+      "text": "fließen die Parkgebühren nur in den Straßenbau."
+     },
+     {
+      "key": "b",
+      "text": "nimmt die Zahl der Parkscheinautomaten zu."
+     },
+     {
+      "key": "c",
+      "text": "werden die höchsten Parkgebühren verlangt."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-04",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Traumfrau",
+  "source": "quiz/7.html",
+  "heading": "Traumfrau und Traummann gesucht",
+  "passage": [
+   "Den Partner für das Leben finden - für immer mehr Menschen wird dies offenbar immer schwieriger. Rund 31 Millionen Männer und Frauen in Deutschland, also mehr als ein Drittel der gesamten Bevölkerung, sind alleinstehend. Nicht dass Mann oder Frau wählerischer als in früheren Zeiten geworden wäre, es gibt scheinbar ganz einfach immer weniger Gelegenheiten, das Ziel einer Partnerschaft oder Ehe zu erreichen. Die Menschen haben einfach immer weniger Zeit, sich um ihre ganz natürlichen Wünsche zu kümmern. Viele arbeiten weit entfernt von ihrem Wohnort, wechseln die Arbeitsstätte in relativ kurzen Abständen, haben für das Privatleben ungünstige Arbeitszeiten mit wenig Freizeit - abgesehen vom alljährlichen Urlaub. Dazu kommt, dass eine beträchtliche Minderheit der Deutschen nicht bereit ist, sich längerfristig oder gar „lebenslänglich“ an einen bestimmten Partner zu binden. Immer mehr Menschen leben lieber mit ihren Lebensabschnittsgefährten zusammen oder sie bevorzugen saisonale Kurzbeziehungen nach dem Muster ‚öfter mal 'ne(n) Neue(n)‘. Und immer mehr von denen, die eine Partnerschaft anstreben, versuchen ihren Liebsten oder ihre Liebste nicht auf Partys, Kirmesfesten oder in Cafés und Kneipen zu finden, wie das bei ihren Großeltern noch üblich war, sondern sie schauen ins Internet oder in Zeitungen, um über Partnerschafts- oder Heiratsannoncen fündig zu werden. In Deutschland gibt es viele Radioprogramme, in denen täglich Dutzende ihre Heiratsabsichten kundtun. An Wochenenden gibt es sogar Fernsehsendungen, in denen Partnersuchende mit anderen Partnersuchenden quasi verkuppelt werden. Doch wie muss solch eine Kontaktanzeige aussehen, damit sie auch von Erfolg gekrönt ist? Denn nicht wenige Anzeigen bringen gar keinen oder nicht den erwünschten Erfolg. Dieser Frage hat sich nun der Kommunikationsexperte Jörg Stimpfling an der Universität Stuttgart gewidmet und seit mehr als zehn Jahren Kontaktanzeigen in den verschiedensten Medien gesammelt und analysiert. Das Ergebnis der umfangreichen Forschung: Viele Anzeigen sind zu oberflächlich formuliert oder bedienen sich althergebrachter Stereotypen. So beschreiben sich Frauen mit Synonymen für Schönheit oder Attraktivität, Männer bieten Sicherheit oder Status an, überholt geglaubte Klischees finden sich in den meisten Fällen. Ebenso fällt die Neigung auf, sich schöner, besser zu präsentieren, als man wirklich ist, so als biete man ein Produkt in der Konsumwerbung an. Man könnte fast meinen, viele suchen sich selbst wie ihr eigenes Zwillingsbild. Jörg Stimpfling und seine Kollegen empfehlen Partner suchenden Singles daher, sich erst einmal selbst kennen zu lernen, bevor sie sich an zukünftige Partnerinnen oder Partner wenden. Nur wer über sich selbst Bescheid weiß, kann den Partner finden, der zu ihm passt. Und das Zwillingsbild im Spiegel ist leider kaum als idealer Partner geeignet."
+  ],
+  "questions": [
+   {
+    "q": "Viele Menschen in Deutschland sind unverheiratet, weil",
+    "options": [
+     {
+      "key": "a",
+      "text": "die Ansprüche bei der Partnerwahl immer weiter steigen."
+     },
+     {
+      "key": "b",
+      "text": "die Lebensumstände es erschweren, den Partner oder die Partnerin fürs Leben zu finden."
+     },
+     {
+      "key": "c",
+      "text": "eine Mehrheit ohnehin lieber in zeitlich begrenzten Beziehungen lebt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Viele Singles suchen sich heute ihre Partner oder Partnerinnen",
+    "options": [
+     {
+      "key": "a",
+      "text": "am Arbeitsplatz."
+     },
+     {
+      "key": "b",
+      "text": "auf Festen."
+     },
+     {
+      "key": "c",
+      "text": "in den Medien."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Im Radio werden",
+    "options": [
+     {
+      "key": "a",
+      "text": "an Samstagen und Sonntagen Partner vermittelt."
+     },
+     {
+      "key": "b",
+      "text": "jeden Tag Heiratswünsche gesendet."
+     },
+     {
+      "key": "c",
+      "text": "täglich Hochzeitsglückwünsche gesendet."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "In Kontaktanzeigen",
+    "options": [
+     {
+      "key": "a",
+      "text": "beschreiben sich Partnersuchende oft im Rahmen konventioneller Rollenerwartungen."
+     },
+     {
+      "key": "b",
+      "text": "suchen die meisten Männer moderne, attraktive Frauen."
+     },
+     {
+      "key": "c",
+      "text": "werden recht häufig die passenden Partner fürs Leben gefunden."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Wer eine Kontaktanzeige aufgibt, sollte",
+    "options": [
+     {
+      "key": "a",
+      "text": "jemanden suchen mit möglichst ähnlichen Eigenschaften."
+     },
+     {
+      "key": "b",
+      "text": "sich werbewirksam präsentieren können."
+     },
+     {
+      "key": "c",
+      "text": "zunächst eine Selbstanalyse vornehmen."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-05",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Kaufentscheidungen",
+  "source": "quiz/13.html",
+  "heading": "Wie unsere Kaufentscheidungen beeinflusst werden.",
+  "passage": [
+   "Haben Sie schon einmal darüber nachgedacht, warum Sie manche Dinge kaufen und andere nicht? Warum Sie etwas einkaufen, das Sie gar nicht brauchen, obwohl Sie eigentlich aus einem ganz anderen Grund ins Geschäft gegangen sind? Die Ursache dafür liegt in unserem Körper. Er steuert unsere Entscheidungen viel stärker als bisher gedacht. Neue Forschungen setzen sich mit diesem Zusammenhang zwischen Körper, Kaufverhalten und Umweltbedingungen auseinander. Nachdem Forscher Studenten über Filme und ihr Fernsehverhalten befragt hatten, fanden Sie Beweise dafür, dass gefühlte Kälte (zum Beispiel im Winter) ein Bedürfnis nach psychologischer Wärme hervorruft. Vorangegangene Studien hatten sich mit der Psychologie der Liebe beschäftigt. Dabei konnte gezeigt werden, dass verliebte Menschen sehr häufig das Gefühl feuchter Hände, gesteigertes Herzklopfen und beschleunigte Atmung wahrnehmen. Das alles sind Anzeichen, die auch mit körperlich erlebter Wärme zusammenhängen. Wenn uns kalt ist, beeinflusst daher unser Bedürfnis nach Wärme zum Beispiel den Kauf von romantischen Filmen auf DVD. Um diesen Zusammenhang zu belegen, manipulierten Forscher in einer Reihe von Experimenten entweder die Temperatur von Tee oder die Raumtemperatur. Kalter Tee oder eine niedrige Raumtemperatur sorgten dafür, dass die Teilnehmer Romantikfilme reizvoller fanden. Dieser Effekt trat unabhängig von Geschlecht und Alter bei allen Menschen auf. Wenn Hersteller also romantische DVDs herausgeben oder Reiseveranstalter „kuschelige Angebote für Zwei“ verkaufen wollen, sollten sie damit bis zum Herbst oder Winter warten. Das Bedürfnis der Käufer nach diesen Waren ist dann ungleich größer. Aber wenn die Verkaufsräume eines Kaufhauses kühl klimatisiert sind, werden „wärmende“ Angebote wie zum Beispiel Tee auch im Sommer mehr gekauft. Andere Forschungen befassen sich mit dem Zusammenhang von Menge und Preis. Beim Erstellen von attraktiven Angeboten und Werbeveranstaltungen machen sich regelmäßig Menschen aus unterschiedlichen Bereichen, wie Marketing und Vertrieb, Gedanken über den richtigen Preis und die passenden Werbe-Botschaften. Bisher wenig beachtet wurde die Reihenfolge der Angabe von Preis und Menge. Neue Studien zeigen, dass Konsumenten auf Angebote extrem unterschiedlich reagieren, je nachdem, ob ihnen bei Sonderangeboten zuerst der Preis oder zuerst die Menge genannt wird. Eine neue Studie untersuchte nun die Reaktionen der Konsumenten auf genau diese Reihenfolge. Die Information über eine große Menge vor die Preisinformation zu setzen scheint deutlich reizvoller auf Konsumenten zu wirken als den Preis vor der Menge zu nennen. Außerdem wurde untersucht, was passiert, wenn die Packungen groß oder klein sind und wenn die Preise pro Stück leicht auszurechnen sind. Wenn die Packung groß und der Stückpreis schwierig auszurechnen ist, zeigen sich die Konsumenten eher bereit, die Packung zu kaufen, wenn zuerst die Menge genannt wird. Außerdem sind sie dann der Meinung, dass ein solches Angebot einen guten Einkauf darstelle. Wenn allerdings der Preis zuerst dargestellt wird oder er ein Vielfaches der Stückzahl ausmacht und somit leicht auszurechnen ist (z. B. 5 DVDs für 50 €), tritt das genaue Gegenteil ein. Dies liegt unter anderem daran, dass das menschliche Gehirn Schwierigkeiten hat, große Zahlen zu verarbeiten. Unter Zeitdruck erscheinen uns dann sogar vermeintlich einfache Berechnungen als schwierig. Dann nutzen wir hauptsächlich die erste Information, die wir wahrnehmen, um so den Kauf und seine Vorteile oder Nachteile für uns zu bewerten. Als Kunde begegnen wir also großen Packungen, bei denen zuerst die Menge mitgeteilt wird, und glauben, dass dies ein günstiges Angebot ist. Mit dem neuen Wissen über die Forschungsergebnisse sollten wir aber zumindest ab und zu beim Kauf von größeren Packungen innehalten und noch einmal überlegen, ob es sich wirklich um ein gutes Angebot handelt. Aus der Perspektive der Geschäfte muss die Schlussfolgerung allerdings wie folgt lauten: Große Angebote zusammenstellen und erst mit der Menge und dann mit dem Preis werben. Dass diese Strategie funktioniert, lässt sich Tag für Tag im Supermarkt beobachten."
+  ],
+  "questions": [
+   {
+    "q": "Es liegen Untersuchungen darüber vor,",
+    "options": [
+     {
+      "key": "a",
+      "text": "wie stark die Entscheidungen den Körper steuern."
+     },
+     {
+      "key": "b",
+      "text": "welche Einflüsse bestimmte Faktoren auf das Kaufverhalten haben."
+     },
+     {
+      "key": "c",
+      "text": "warum Menschen so viel über das eigene Einkaufsverhalten nachdenken."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Es gibt Hinweise darauf, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "man sich im Winter häufiger verliebt als im Sommer."
+     },
+     {
+      "key": "b",
+      "text": "Forscher bei ihren Experimenten die Konsumenten manipulierten."
+     },
+     {
+      "key": "c",
+      "text": "das Empfinden von Kälte zum Kauf romantischer Filme animiert."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Forscher haben untersucht,",
+    "options": [
+     {
+      "key": "a",
+      "text": "wie extrem günstige Angebote Konsumenten beeinflussen."
+     },
+     {
+      "key": "b",
+      "text": "welche Kunden bei Sonderangeboten größere Mengen kaufen."
+     },
+     {
+      "key": "c",
+      "text": "ob die Reihenfolge von Produktinformationen das Kaufverhalten beeinflusst."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Unser Gehirn",
+    "options": [
+     {
+      "key": "a",
+      "text": "verarbeitet beim Einkaufen hauptsächlich Preisangaben."
+     },
+     {
+      "key": "b",
+      "text": "nutzt unter Zeitdruck vor allem die erste Information einer Botschaft."
+     },
+     {
+      "key": "c",
+      "text": "kann unter Zeitdruck mathematische Aufgaben schneller lösen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Großpackungen können besser verkauft werden, wenn die",
+    "options": [
+     {
+      "key": "a",
+      "text": "enthaltene Stückzahl möglichst hoch ist."
+     },
+     {
+      "key": "b",
+      "text": "Produkte täglich beworben werden."
+     },
+     {
+      "key": "c",
+      "text": "Mengenangabe vor dem Preis genannt wird."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-06",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Millionäre",
+  "source": "quiz/15.html",
+  "heading": "Wie zwei US - Teenager Millionäre wurden.",
+  "passage": [
+   "Märchenwelt Web 2.0: Catherine und David Cook waren 15 und 16, als ihnen beim Blättern im Highschool - Jahrbuch eine Idee kam. Eine Internetseite, zum Flirten und Lästern, wie ein Schulhof für Ehemalige. Sie erfanden „MyYearbook.com“, die Seite, die sie reich gemacht hat. Es muss irgendwann zwischen Mathe - Hausaufgaben und Abendessen gewesen sein: Catherine Cook, 15, liegt auf dem Bett und blättert das aktuelle Jahrbuch ihrer Highschool in Skillman, New Jersey, durch. Sie schlägt die Seite auf, auf der ihr Schwarm zu sehen ist. Seit einem Jahr ist sie heimlich in ihn verliebt. Um seinen Kopf hat sie ein pink - farbenes Herz gemalt. Schon zig Mal hat sie diese Seite angeschaut, ganz abgegriffen ist das Papier. Jetzt ist er weg, hat seinen Abschluss gemacht, studiert an einem College. Seitdem hört sie nichts mehr von ihm, keine neuen Infos, keine neuen Fotos. Wie praktisch wäre ein digitales Jahrbuch - ein Netzwerk, in dem man den Weg der ehemaligen mit Schüler verfolgen, mit aktuellen Freunden chatten, den süßen Typ aus der Parallelklasse unverbindlich anschreiben und mit Freundinnen lästern kann... Catherine erzählt ihrem 16-jährigen Bruder David von der Idee. Er ist begeistert: ein Jahrbuch 2.0. Eine digitale Version der Kladde, die zum Schuljahr ende an die Schüler verkauft wird. Oder einfach: ein „Facebook“ für Highschool - Schüler. Sicher ist diese Idee dem einen oder anderen Schüler vorher auch schon gekommen. Aber Catherine und David Cook haben einen entscheidenden Vorteil: Geoffrey, den großen Bruder mit viel Geld. Sie erzählen ihm von ihrer Idee, er ist begeistert und investiert eine viertel Million Dollar. Noch am selben Abend beginnen die Geschwister das Design für die Seite auf Papier zu zeichnen. In den folgenden Nächten faxen sie die Entwürfe nach Indien zu den Programmierern, die der große Bruder Geoffrey für das Projekt angeheuert hat. „Das war eine spannende Zeit, die Küche unseres Elternhauses wurde zum Kommando zentrale. Die ganze Familie stand sofort hinter dem Projekt, alle haben mit überlegt“, sagt David. Wenige Wochen später, im Sommer 2005, geht die Seite online. Heute ist klar: Die Investition hat sich gelohnt. Die beiden Teenager Catherine, heute 17, und David, 19, sind zwar noch nicht volljährig in den USA, aber bereits Millionäre. Und der 29-jährige Geoffrey Cook, der schon als Student an der Universität Harvard mit dem Verkauf zweier Internetseiten seine erste Million verdient hatte, hat seine investierten 250.000 Dollar längst wieder raus. Er ist nun Firmenchef von „MyYearbook.com“. Die Seite ist die am schnellsten wachsende Internet Gemeinde in den USA, so das Ergebnis einer Erhebung des Instituts „com. Score“, das Besucherzahlen im Internet misst und regelmäßig veröffentlicht. Jeden Tag melden sich 15.000 neue Mitglieder an. Insgesamt sind es inzwischen vier Millionen Menschen zwischen 13 und 21 Jahren, die sich dort zum Chatten treffen, einfach Zeit verbringen - und was das Wichtigste für die Macher ist: Werbespots anschauen. Laut einer Schätzung von „com. Score“ sind mit sozialen Netzwerken wie „MyYearbook.com“ im Internet dieses Jahr 900 Millionen Dollar zu verdienen, allein in den USA. Einen Großteil davon streichen die Platz Hirsche „Myspace.com“ und „Facebook.com“ ein, aber auch „MyYearbook.com“ verdient ordentlich mit. Während einige US - Schulen die Rechner wieder in den Schrank verbannen, wird es bei den Schülern immer mehr zum Trend, ihre Freizeit mit Freunden virtuell zu verbringen, statt im Park um die Ecke auf morschen Tischtennisplatten zu hocken. Etwa 60 Prozent der 12- bis 17-Jährigen und gar 80 Prozent der 18- bis 21-Jährigen nutzen diese sozialen Netzwerke, so eine US - Studie des Forrester - Instituts. Auch in Deutschland legte das Portal „StudiVZ“ im letzten Jahr einen rasanten Erfolg hin. „MyYearbook.com“ ist ein Paradebeispiel einer solchen Netzwerkseite. Nirgendwo sonst kann man so viel loswerden wie hier, über sich und über andere: Man wählt den peinlichsten Lehrer, den größten Schwarm, das schönste Mädchen der Stufe und vieles mehr. Dass zwei Schüler die Seite entworfen haben, merkt man bei jedem Klick: Hier treten zum Beispiel zwei junge Frauen mit Fotos gegeneinander an, die Internet Gemeinde entscheidet, wer cooler ist und „Promqueen“ werden soll, also Abschlussball - Königin. Nebensächlich für Erwachsene - aber lebenswichtig für amerikanische Highschool - Schülerinnen! Diese ganze Highschool - Welt, die sich dem Europäer höchstens beim Schulaustausch in den Staaten oder in Highschool - Filmen wie „American Pie“ offenbart, gibt es hier in Reinform zu bestaunen. Man kann Mitschüler als Jungfrauen brandmarken, sein eigenes Outing im Internet vollziehen, einem Mädchen Blumen schicken, sich als Verehrer auf ihrer Seite eintragen – alles sichtbar für den Sitznachbarn aus dem Bio - Kurs und jeden anderen US - Schüler mit Account. Catherine ist sich sicher, dass dies das Geheimrezept von „MyYearbook.com“ ist. „Wir haben eine Internetgemeinde gegründet, in der es genauso abgeht wie auf dem Schulhof, das kommt an.“ Sie schwärmt inzwischen nicht mehr für süße Highschool - Jungs, sie ist nun selbst Absolventin. Zum kommenden Semester beginnt sie ihr BWL - Studium an der Georgetown University in Washington DC. Bei „MyYearbook.com“ bleibt sie trotzdem angemeldet - schon allein wegen der 3065 Jungs, die sich auf ihrer Profilseite als „Verehrer“ geoutet haben."
+  ],
+  "questions": [
+   {
+    "q": "Zwei US Highschool - Schüler sind",
+    "options": [
+     {
+      "key": "a",
+      "text": "mit dem Geld ihres Bruders reich geworden."
+     },
+     {
+      "key": "b",
+      "text": "durch eine einfache Idee reich geworden."
+     },
+     {
+      "key": "c",
+      "text": "durch eine einfache Idee und mit der finanziellen Hilfe ihres Bruders reich geworden."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Ähnliche Internetseiten sind heutzutage",
+    "options": [
+     {
+      "key": "a",
+      "text": "nur in den USA beliebt."
+     },
+     {
+      "key": "b",
+      "text": "sowohl in den USA als auch in Deutschland erfolgreich."
+     },
+     {
+      "key": "c",
+      "text": "überall sehr populär."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Idee von Catherine und David Cook wurde erfolgreich, weil",
+    "options": [
+     {
+      "key": "a",
+      "text": "sie Treffen für Ex - Schüler im Internet organisiert haben."
+     },
+     {
+      "key": "b",
+      "text": "sie eine Internetseite gegründet haben, die ihrem Schulhof ähnlich ist."
+     },
+     {
+      "key": "c",
+      "text": "alle für die Schüler wichtigen Sachen auf dieser Seite genauso passieren, als wäre es in der eigenen Schule."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Jugendlichen in den USA benutzen solche Netzwerke",
+    "options": [
+     {
+      "key": "a",
+      "text": "um über die Highschool - Welt informiert zu sein."
+     },
+     {
+      "key": "b",
+      "text": "um ihre Freizeit virtuell verbringen zu können."
+     },
+     {
+      "key": "c",
+      "text": "um mit Freunden chatten zu können."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Catherine ist",
+    "options": [
+     {
+      "key": "a",
+      "text": "als Studentin an der Georgetown University bereits Millionärin."
+     },
+     {
+      "key": "b",
+      "text": "noch immer an ihrer Seite angemeldet."
+     },
+     {
+      "key": "c",
+      "text": "mit den 3065 Jungs auf ihrer Profilseite beschäftis any.org."
+     }
+    ],
+    "answer": "b"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-07",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Gehirn",
+  "source": "quiz/19.html",
+  "heading": "Alles schon vergessen?",
+  "passage": [
+   "Melanie Hoffmann ist Gedächtnistrainerin. Seit fast zehn Jahren bietet sie nun schon Seminare an Volkshochschulen, in Altenheimen, in Banken und Industriebetrieben an, in denen die Seminarteilnehmer lernen sollen, wie sie Informationen besser im Gedächtnis behalten. Suma Hartmann ist 30 Jahre alt, Bürokauffrau und eine von Melanie Hoffmann Seminarteilnehmerinnen „An meinem Arbeitsplatz bekomme ich ständig Massen von neuen Informationen: Texte, die zu lesen sind, Termine, Anrufe, Anfragen von Kunden, Kurzinfos von Kollegen: Diese Informationsflut zu bewältigen und möglichst nichts zu vergessen, ist fast ausgeschlossen“, so Hartmann. Wie ihr geht es vielen Menschen in unserer Informationsgesellschaft – und das quer durch alle Altersstufen: vom Schüler bis zum Renter. Sie fühlen sich den Anforderungen an ihr Gedächtnis nicht mehr gewachsen, und unter daher besuchen sie Trainingskurse wie die von Melanie Hoffmann. Während jeder Sekunde, die Suma Hartmann im Trainingsseminar, am Arbeitsplatz oder zu Hause verbringt, nimmt sie über ihre „Eingangskanäle“ – die Augen, die Ohren, die Nase, den Mund, die Haut – um die zwei Millionen kleinste Informationen unbewusst auf. Jede kleinste Schwankung in der Licht- oder Farbintensität, Formen und Farben, Licht und Schatten, alle nur erdenklichen Geräusche von der Stimme der Seminarleiterin oder Kollegin bis zum draußen vorbeifahrenden Motorrad, verschiedenste Gerüche vom Schweiß bis zum teuren Parfüm, das Kratzen des Pullovers auf der Haut: All dies nimmt sie unbewusst wahr. Würde sie sich all diese Informationen bewusst merken wollen, wäre – wenn man die Sprache der Computerwelt zu Hilfe nimmt – innerhalb kürzester Zeit vor Speicher voll„. Damit dies nicht passiert, vergisst man fast alle Informationseinheiten innerhalb der nächsten 20 Sekunden wieder – und schafft damit Platz für neue Informationen. Ernst nach etwa 20 Minuten behalten wir etwas auf lange Zeit. Dann haben die Nervenzellen im Gehirn eine neue Verbindung hergestellt, eine Synapse gebildet – und wir behalten etwas, statt es gleich wieder zu vergessen. Die Trainerin Melanie Hoffmann sagt: “Starke Sinneseindrücke, die mit Emotionen behaftet sind, behält man ebenso wie das, was interessant ist oder lebensnotwendig. Ein Kind, das einmal eine heiße Herdplatte angefasst hat, vergisst nie mehr, was „heiß“ bedeutet. Ein Hobbyastronom, dem seine Freizeitbeschäftigung großen Spaß bereitet, kennt im Nu alle möglichen Namen von Sternen. Und ich habe noch keinen Seminarteilnehmer gehabt, der sich nicht mehr daran erinnern könnte, was am 11.September 2001 in Neu York passiert ist„. In unserer heutigen Informationsgesellschaft ist es wichtig, die auf uns einströmende Informationsflut zu bündeln. Daten und Begriffe zu gruppieren oder an Bildern oder Gegenständen festzumachen und sich so “Eselsbrücken„zu bauen, die dabei helfen, mehr im Gedächtnis zu behalten. Suma Hartmann “sortiert„jetzt im Geiste alle wichtigen Informationen in bestimmte Schubladen ihres Aktenschrankes in ihrem Büro: “Ich habe mir Zahlensymbole ausgedacht, mit denen ich die neuen Informationen bildlich verknüpfe: Die Eins wird zur Kerze, die Zwei zum Schwan usw. Wenn ich nun nicht vergessen möchte, um zwei Uhr eine bestimmte Konferenz vorzubereiten, denke ich mir meine Konferenzmappe im Schnabel des Schwans. Und es funktioniert: Ich vergesse viel weniger„"
+  ],
+  "questions": [
+   {
+    "q": "Melanie Hoffmanns Seminare besuchen",
+    "options": [
+     {
+      "key": "a",
+      "text": "ausschließlich Frauen, die im Büro arbeiten."
+     },
+     {
+      "key": "b",
+      "text": "junge und alte Menschen gleichermaßen."
+     },
+     {
+      "key": "c",
+      "text": "überwiegend alte Menschen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Teilnehmer besuchen Frau Hoffmanns Seminar, weil sie",
+    "options": [
+     {
+      "key": "a",
+      "text": "das Gefühl haben, dass ihr Gedächtnis schlechter wird."
+     },
+     {
+      "key": "b",
+      "text": "immer mehr vergessen."
+     },
+     {
+      "key": "c",
+      "text": "sich von den vielen Informationen überfordert fühlen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Jeder Mensch",
+    "options": [
+     {
+      "key": "a",
+      "text": "kann sich alle erdenklichen Geräusche und Gerüche merken."
+     },
+     {
+      "key": "b",
+      "text": "kann über einen Zeitraum von 20 Minuten alles behalten."
+     },
+     {
+      "key": "c",
+      "text": "vergisst die meisten Informationen innerhalb kürzester Zeit."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Besonders gut kann man sich",
+    "options": [
+     {
+      "key": "a",
+      "text": "als Kind etwas merken."
+     },
+     {
+      "key": "b",
+      "text": "an Daten und Begriffe erinnern."
+     },
+     {
+      "key": "c",
+      "text": "emotional aufgeladene Situationen merken."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Suma Hartmann",
+    "options": [
+     {
+      "key": "a",
+      "text": "lehrt andere, wie man sich „Eselsbrücken“ ausdenkt."
+     },
+     {
+      "key": "b",
+      "text": "verbindet Informationen mit Bildern."
+     },
+     {
+      "key": "c",
+      "text": "verwendet für ihre Aktenablage nur Tier Symbole."
+     }
+    ],
+    "answer": "b"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-08",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Verpackungen",
+  "source": "quiz/20.html",
+  "heading": "Verpackungen im Supermarkt: Geht’s auch ohne?",
+  "passage": [
+   "Auf dem Weg zum Supermarkt klappern bei manchen Kunden im Ruhrpott und in Baden-Württemberg seit kurzem die Plastikdosen in den Einkaufstaschen. Noch sind sie leer, denn die Kunden können sich nun an der Frischetheke Wurst und Käse in die mitgebrachte Dose packen lassen. Dieser Trend, der inzwischen auch von konventionellen Supermärkten aufgegriffen wird, wurde von den sogenannten „Unverpackt-Läden“ angestoßen, in denen man Lebensmittel in eigene Behälter füllen kann. Mittlerweile gibt es mehr als 50 dieser vollständig verpackungsfreien Geschäfte, in Deutschland meist in den Großstädten. Doch noch ist der Einkauf in diesen Läden oft teurer, da die Händler nicht zu den gleichen günstigen Konditionen einkaufen können wie die Großmärkte. Der Vorteil: Die Waren sind meist Bio und tragen unverpackt zur Reduzierung des Plastikmülls bei. Außerdem nimmt man für gewöhnlich nur so viel mit, wie man tatsächlich braucht, und verschwendet weniger Lebensmittel. Dieses Konzept interessiert zwar immer mehr Leute, die gerne ihren täglichen Müll verringern würden. Für viele sind Aufwand und Kosten aber bisher noch zu hoch. Also beginnt der Verzicht auf Plastik im Kleinen. Von einer Dokumentation über einen Unverpackt-Laden in Berlin hat sich auch Kaufmann Dieter Hieber inspirieren lassen. Er ist Inhaber von zwölf Supermärkten in Baden-Württemberg. Im vorigen Jahr hat er sich vorgenommen, in seinen Supermärkten Alternativen zu Plastikverpackungen anzubieten. In der Obst- und Gemüseecke sollen die Kunden ihre Einkäufe künftig in recycelten Netzen verstauen können und das Brot darf man in den eigenen Jutebeutel packen. Ware von der Frischetheke kann der Kunde in seine eigene mitgebrachte Dose einpacken lassen. „Ich habe noch nicht für alles eine Patentlösung“, sagt Hieber, „Aber ich möchte unbedingt in verschiedenen Bereichen plastikfreie Mehrweg-Verpackungen anbieten“. Der Weg ist jedoch weit, wenn Lebensmittel wieder in ihrer ursprünglichen Form angeboten werden sollen. Als Hieber die Ideen seinen Mitarbeitern vorstellte, waren diese zunächst schwer davon zu überzeugen: Das erlauben die Hygienebestimmungen nicht, wandten sie ein. Tatsächlich gibt es bundesweit aber gar keine einheitliche Empfehlung dazu, ob und in welcher Form die Dosen der Kunden angenommen werden dürfen. Ideen müssen individuell mit der örtlich zuständigen Lebensmittelüberwachung besprochen werden. „Die Lebensmittelunternehmen sind selbst verantwortlich für die Hygiene in ihren Märkten“, sagt eine Mitarbeiterin der Lebensmittelüberwachung im Kreis Wesel. Wie gut das Verfahren in der Praxis funktioniert, muss die Erfahrung zeigen. Ob Mitarbeiter zum Beispiel auch unsaubere Boxen annehmen, wie viele Kunden das Angebot überhaupt wahrnehmen und ob es nicht doch zu umständlich ist. Für Hieber ist der Verzicht auf Plastikmüll eher eine Frage der Überzeugung als des Gewinns. Obwohl die Reaktionen auf seine Vorhaben fast ausschließlich positiv waren, wird das Angebot noch kaum genutzt. Es ist nicht nur ein Kampf gegen Plastik, sondern auch ein Kampf gegen die Bequemlichkeit der Kunden. „Viele lassen sich erst im Geschäft inspirieren, was sie kaufen wollen und haben dann keine eigene Box dabei“. Von mehreren Tausend Kunden reichen am Tag nur fünf bis zehn ihre Plastikbox über die Theke. Auch Rabattaktionen oder Belohnungssysteme wie Stempelkarten mit Vorteilen haben nur sehr kurzfristig etwas gebracht. Deshalb sagt Hieber: „Man muss es den Leuten so einfach wie möglich machen“. Er überlegt, künftig zusätzlich Mehrwegbehälter im Pfandsystem anzubieten. Bei einem spontanen Einkauf können die Kunden eine Dose leihen und beim nächsten Mal wieder zurückgeben. Der Markt reinigt und spült die Dosen dann - dafür müsste Hieber jedoch nicht nur in Dosen, sondern auch in eine Spülstraße investieren. Der Einkauf ohne Verpackung wird also doch nicht flächendeckend möglich sein, da er auch längerfristig nicht leicht umzusetzen ist. Der Kompromiss heißt zumeist: Verpackungen reduzieren. Für die reinen Unverpackt-Läden sind die großen Supermarkt-Ketten noch keine Konkurrenz. Allerdings verlieren auch die Supermärkte noch keine Kunden durch das Unverpackt-Konzept. Und es bleibt festzustellen: Ob unverpackt einkaufen wird, hängt vor allem von der Kundschaft ab. Und da ist auch jeder einzelne gefragt. Bereits jetzt könnten viele Verpackungen vermieden werden. Der Kunde muss das aber auch wollen."
+  ],
+  "questions": [
+   {
+    "q": "Unverpackte Waren werden",
+    "options": [
+     {
+      "key": "a",
+      "text": "in Großmärkten zu günstigen Bedingungen verkauft."
+     },
+     {
+      "key": "b",
+      "text": "nur in speziellen Läden verkauft."
+     },
+     {
+      "key": "c",
+      "text": "von den Kunden meist vollständig verbraucht."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Supermarktinhaber Dieter Hieber",
+    "options": [
+     {
+      "key": "a",
+      "text": "konnte seine Angestellten sofort mit seinen Ideen begeistern."
+     },
+     {
+      "key": "b",
+      "text": "möchte mehr umweltfreundliche Verpackungen verwenden."
+     },
+     {
+      "key": "c",
+      "text": "will in seinen Supermärkten auf Einwegverpackungen ganz verzichten."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Verwendung von Frischhaltedosen in Supermärkten",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist eigentlich aus hygienischen Gründen verboten."
+     },
+     {
+      "key": "b",
+      "text": "könnte eine praktikable Möglichkeit sein, Müll zu vermeiden."
+     },
+     {
+      "key": "c",
+      "text": "wird genau durch gesetzliche Vorgaben geregelt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Hiebers Angebot, Mehrwegbehälter zu nutzen,",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist nun dank eines Bonussystems erfolgreicher."
+     },
+     {
+      "key": "b",
+      "text": "nehmen Kunden auch bei spontanen Einkäufen an."
+     },
+     {
+      "key": "c",
+      "text": "rief allgemeine Zustimmung hervor."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Das verpackungsfreie Einkaufen wird",
+    "options": [
+     {
+      "key": "a",
+      "text": "bald in allen Supermärkten Realität sein."
+     },
+     {
+      "key": "b",
+      "text": "künftig von allen Verbrauchern genutzt werden."
+     },
+     {
+      "key": "c",
+      "text": "sich nur langsam durchsetzen."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-09",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Kreditkarten",
+  "source": "quiz/21.html",
+  "heading": "Kreditkarten für Jugendliche.",
+  "passage": [
+   "Wer kennt sie nicht: Kreditkarten, mit denen man in der heimischen Stadt oder während des Urlaubs einkaufen kann. Fast jeder hat eine, und alles scheint ganz einfach zu sein: Kein Wunder, dass auch immer mehr Kinder und Jugendliche eine eigene Kreditkarte haben wollen. Sie sehen, wie ihre Eltern damit bezahlen, um möchte auch das praktische „Plastikgeld“. Aber Eltern sorgen sich: Ist das nicht zu gefährlich? Um das Risiko einer Überschuldung zu vermeiden, bieten Banken und alle Sparkassen Jugendlichen eine besondere Art von Kreditkarten an: die sogenannte Prepaid-Kreditkarte. Eine Prepaid-Kreditkarte ist mit einem Prepaid-Handy vergleichbar. Man kann sie nur einsetzen, wenn man zuvor Geld auf die Karte geladen hat. Ist das Guthaben verbraucht, kann man mit der Karte nicht mehr bezahlen und am Automaten kein Geld mehr abheben. Der Vorteil liegt auf der Hand: „Man kann nicht mehr Geld ausgeben, als man hat“, sagt Andreas Gernt, Finanzexperte der Verbraucherzentrale Niedersachsen in Hannover. Mit einer Prepaid-Kreditkarte kann daher niemand in die Schuldenfalle tappen. „Für Kinder und Jugendliche auf Reisen ist die Prepaid-Kreditkarte eine überlegenswerte Option“, sagt Gernt. Die daheimgebliebenen Eltern können Ihrem Kind von zu Hause aus Geld auf die Karte laden, wenn das Guthaben verbraucht ist. Zugleich können Sie die Kosten kontrollieren. „Die Prepaid-Kreditkarte ist eine Ausgabenschranke für den Verbraucher“, fasst Tanja Beller vom Bundesverband deutscher Banken in Berlin zusammen. So können Jugendliche den Umgang mit bargeldlosem Zahlungsverkehr lernen.",
+   "Verluste bei Diebstahl überschaubar.",
+   "Zugleich eignen sich die Karten aber auch für erwachsene Reisende mit einem größeren Sicherheitsbedürfnis. „Man ist mit einer Kreditkarte auf Reisen unabhängiger vom Bargeld“, erklärt Gernt. Die Prepaid-Karte bitte zwei Vorteile: Zum einen ist mit ihr das Reisebudget von Anfang an limitiert. Es kann nur das für Souvenirs ausgegeben werden, was vorher geladen wurde. Zum anderen sind damit auch die Verluste überschaubar, wenn die Karte gestohlen wird. Denn auch ein Dieb kann nur das Geld nutzen, das als Guthaben auf der Karte ist. Außerdem eignet sich die Prepaid Kreditkarte für Freiberufler und Selbständige - oder allgemeiner gefasst für Menschen mit einem unregelmäßigen oder geringen Einkommen, die dadurch keine gute Bonität haben. Denn die Prepaid-Kreditkarten sind im Gegensatz zur klassischen Kreditkarte nicht direkt an ein Gehaltskonto gebunden. Das ermöglicht auch Geringverdienern Einkäufe im Internet. Zugleich schützt die Guthabenkarte vor allzu großen Verlusten durch Missbrauch im Netz.",
+   "Die Angebote sollte man vergleichen.",
+   "„Bevor man sich aber für eine Prepaid-Karte entscheidet, sollte man ihre Akzeptanz überprüfen“, rät Beller. Denn gerade Prepaid-Karten sind nicht in jedem Land als Zahlungsmittel gern gesehen. Grundsätzlich sollte man auch bei Lock-Angeboten skeptisch sein, die als Werbung in den Briefkasten flattern. „Vielleicht verbirgt sich da etwas im Kleingedruckten“, warnt Gernt. Außerdem sollte man die Gebühren genau vergleichen und auf versteckte Kosten achten. Die Stiftung Warentest hat für ihre Zeitschrift „Finanztest“ die Bedingungen und Kosten von 24 Prepaid-Kreditkarten für Erwachsene und Jugendliche getestet. Die Tester stellten fest: Die Karten sind nicht teurer als klassische Kreditkarten, und auch die Nutzungsgebühren unterscheiden sich kaum.",
+   "Abheben ab fünf Euro.",
+   "Erwachsene bezahlen für Prepaid-Karten zwischen 29 und 39 Euro im Jahr. Karten für Jugendliche Kosten im Jahr höchstens 22 Euro. Bei vielen Banken sind sie bis zum 18. oder 21. Geburtstag kostenlos. Für das Geldabheben am Automaten berechnen die Banken meist einen Mindestbetrag zwischen 5,00 € und 7,50 Euro. Ansonsten fallen etwa zwei Prozent vom abgehobenen Betrag an. Zudem kostet das Abheben außerhalb des Euro-Raumes zwischen einem Prozent und 1,9 Prozent extra. Unter dem Strich kann die Prepaid Karte mit der klassischen Kreditkarte durchaus mithalten. Mit beiden Kartentypen kann man im Restaurant bezahlen, am Automaten Geld abheben oder im Internet shoppen."
+  ],
+  "questions": [
+   {
+    "q": "Eine Prepaid-Kreditkarte",
+    "options": [
+     {
+      "key": "a",
+      "text": "gibt es für Jugendliche schon bei zahlreichen Geldinstituten."
+     },
+     {
+      "key": "b",
+      "text": "können Jugendliche zusammen mit einer Handy-Prepaidkarte bekommen."
+     },
+     {
+      "key": "c",
+      "text": "macht es möglich, mit dem Handy zu bezahlen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Man hat Kontrolle über die Kosten,",
+    "options": [
+     {
+      "key": "a",
+      "text": "da nur der Karteninhaber seine Karte aufladen darf."
+     },
+     {
+      "key": "b",
+      "text": "denn die Eltern werden bei einer Aufladung benachrichtigt."
+     },
+     {
+      "key": "c",
+      "text": "weil die Ausgaben durch das Guthaben begrenzt sind."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Die Prepaid-Kreditkarte ist besonders geeignet für",
+    "options": [
+     {
+      "key": "a",
+      "text": "Angestellte mit einem guten Gehalt."
+     },
+     {
+      "key": "b",
+      "text": "Jugendliche ohne festes Einkommen."
+     },
+     {
+      "key": "c",
+      "text": "Menschen mit einem eigenen Bankkonto."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Prepaid-Karten",
+    "options": [
+     {
+      "key": "a",
+      "text": "kosten ähnlich viel wie klassische Kreditkarten."
+     },
+     {
+      "key": "b",
+      "text": "verursachen keine unerwarteten Kosten."
+     },
+     {
+      "key": "c",
+      "text": "werden als Zahlungsmittel ebenso akzeptiert wie klassische Kreditkarten."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Bei Prepaid-Karten zahlen",
+    "options": [
+     {
+      "key": "a",
+      "text": "Erwachsene ab 21 Jahren eine höhere Jahresgebühr als Jugendliche."
+     },
+     {
+      "key": "b",
+      "text": "Jugendliche unter 18 Jahren nur die Nutzungsgebühr am Geldautomaten."
+     },
+     {
+      "key": "c",
+      "text": "Kunden zwischen 18 und 21 Jahren noch nichts."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-10",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Krista die Kühe",
+  "source": "quiz/22.html",
+  "heading": "Krista, der tierische Star",
+  "passage": [
+   "Krista ist die schönste Kuh Deutschlands. Und jetzt auch noch ein Kinostar. Am letzten Donnerstag kam ein Film über die schwarz-weiß gefleckte Kuh und ihre Besitzer in einige norddeutsche Kinos. Wovon der Film handelt? Von Kristas Leben auf dem Hof der Familie Seeger in Bissel, einem kleinen Dorf in Norddeutschland. Antje Schneider und Carsten Waldbauer sind Filmemacher. Vor einigen Jahren hatten sie die Idee, eine Dokumentation über Kühe zu machen, genauer gesagt über Holstein-Rinder. Die Holstein-Rinder sind eine der wichtigsten Rinderrassen weltweit, kommen aber trotz des deutschen Namens aus Nordamerika. Diese Kühe werden überwiegend als Milchvieh gehalten. Die Holstein-Rinder sind so verbreitet, dass sie inzwischen andere Rassen fast vollständig verdrängt haben. Das gilt vor allem für die vielen Bauernhöfe in Deutschland, die ausschließlich Milch produzieren. Auf einem dieser Höfe wollten Antje Schneider und Carsten Waldbauer Aufnahmen für ihre Dokumentation machen, und die Wahl fiel auf den Hof der Familie Seeger. Doch als die beiden Filmemacher mit den Dreharbeiten beginnen wollten, sahen sie plötzlich - Krista. Krista änderte alles. Die Schönheit vom Lande beeindruckte Schneider und Waldbauer so sehr, dass sie den Plan für ihre Dokumentation gegen den Willen ihres Senders komplett änderten. Im Mittelpunkt sollte nun Krista stehen, die schönste Holstein-Kuh Deutschlands. Krista gehört zur Weltelite. Auf Veranstaltungen wird sie immer wieder ausgezeichnet. Bei einer Tierschau in Italien erhielt sie zwar nicht den ersten Preis, aber trotzdem war sie unter den schönsten Kühen Europas. Kristas Besitzer Jörg Seeger ist begeistert von seinem Star im Stall. Jörg und Janine Seeger erlauben dem Kinozuschauer interessante Einblicke in ihren Alltag auf dem Bauernhof. Die Kamera verfolgt zwar immer den Weg von Kuh Krista, aber zu sehen ist dabei natürlich auch die Arbeit der gesamten Familie auf dem Hof. Manchmal ist das auch ein romantisches Leben, es ist aber vor allem immer sehr arbeitsreich. „Für mich sind Kühe nicht nur Nutztiere“, sagt die Bäuerin Janine Seeger. Schon als Kind hätten ihr die Tiere Geborgenheit, manchmal Trost gespendet. Aber sie weiß, dass die Kühe Geld bringen müssen, entweder durch möglichst viel Milch oder durch viel Nachwuchs. Die kleinen Kälber lassen sich zu recht guten Preisen verkaufen, das lohnt sich für die Seegers. Krista kann zunächst aus gesundheitlichen Gründen keine Kälber bekommen. Auch diese Problematik wird im Film gezeigt. Der Zuschauer merkt, dass Jörg Seeger enttäuscht ist: Seine beste Kuh kann kein Kalb bekommen. Aber es geht gut aus, denn Krista wird operiert und nach Ende der Dreharbeiten klappt es dann doch mit dem Nachwuchs für die Kuh. Während der jahrelangen Dreharbeiten hat sich auch die Familie entwickelt. Mittlerweile haben die Seegers zwei Kinder. „Deshalb verändert sich im Film mein Gewicht etwas“, erzählt Janine Seeger und lacht. Und wie ist es so, vor der Kamera zu stehen? „Erst ungewohnt, dann irgendwie vertraut“, sagt die 32-Jährige. Zu den Filmemachern habe sich ein freundschaftliches Verhältnis entwickelt. „Wie schön, Carsten und Antje sind wieder da“, habe es dann nur noch geheißen, wenn das Team anrückte. Der Film zeigt aber auch, wie sich im Laufe der Jahre das Leben auf dem Hof der Seegers verändert hat und wie schwierig es auch hier geworden ist, mit Milchkühen Geld zu verdienen. Der Markt ist hart umkämpft und die Preise sinken immer weiter, denn die Verbraucher im Supermarkt greifen gerne zum günstigsten Produkt. Für viele ist es da nicht wichtig, wie die Milch produziert wurde. Auch das zeigt der Film, wenngleich eher nebenbei. Familie Segeer ist stolz drauf, dass ein Film über ihren Hof und über die schöne Kuh Krista gedreht wurde. So heißt nun übrigens auch der Film: „Die schöne Krista“. Am vergangenen Wochenende haben die Seegers den Film bei einem Hoffest gezeigt. Familie und Freunde sowie Nachbarn waren zu Gast, und alle haben sich über den Film gefreut. „Die schöne Krista“ ist auch die in die Auswahl für den Deutschen Filmpreis gekommen, als einer der fünfzehn besten Dokumentarfilme. Die 500 Filmkritiker, die diese 15 Filme ausgewählt haben, waren begeistert. Schwieriger sei es, so die Produktionsfirma, die Kinobetreiber vom Film zu überzeugen. „Was sollen wir mit einer Kuh?“, sei eine häufige Reaktion. Vielleicht würden sie ihre Meinung ändern, wenn Sie Krista einmal auf dem Hof gesehen hätten."
+  ],
+  "questions": [
+   {
+    "q": "Holstein-Rinder",
+    "options": [
+     {
+      "key": "a",
+      "text": "sind in der Milchproduktion beliebter als andere Rinderrassen."
+     },
+     {
+      "key": "b",
+      "text": "spielen in der Milchproduktion kaum eine Rolle."
+     },
+     {
+      "key": "c",
+      "text": "stammen aus Norddeutschland."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Kuh Krista",
+    "options": [
+     {
+      "key": "a",
+      "text": "hat bereits einige Preise gewonnen."
+     },
+     {
+      "key": "b",
+      "text": "war Siegerin bei einer Veranstaltung in Italien."
+     },
+     {
+      "key": "c",
+      "text": "wurde als schönste Kuh Europas ausgezeichnet."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Während der Filmaufnahmen",
+    "options": [
+     {
+      "key": "a",
+      "text": "bekam Krista ein Kalb."
+     },
+     {
+      "key": "b",
+      "text": "wäre Krista fast gestorben."
+     },
+     {
+      "key": "c",
+      "text": "wurde Krista operiert./ärztlich behandelt."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Die wirtschaftlichen Probleme von Milchbetrieben",
+    "options": [
+     {
+      "key": "a",
+      "text": "betreffen die Familie Seeger nicht."
+     },
+     {
+      "key": "b",
+      "text": "sind eine Folge des Verbraucherverhaltens."
+     },
+     {
+      "key": "c",
+      "text": "werden im Film ausführlich behandelt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "„Die schöne Krista“",
+    "options": [
+     {
+      "key": "a",
+      "text": "begeistert Kinobetreiber bislang nicht."
+     },
+     {
+      "key": "b",
+      "text": "könnte die Kritiker nicht überzeugen."
+     },
+     {
+      "key": "c",
+      "text": "wurde als beste Dokumentation ausgezeichnet."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-11",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Ernährung",
+  "source": "quiz/23.html",
+  "heading": "Die Deutschen und ihre Ernährung",
+  "passage": [
+   "Bei den Deutschen wächst das Bewusstsein für ihre gesunde Ernährung. Das geht aus einer kürzlich veröffentlichten Studie hervor, bei der 1000 Erwachsene in Deutschland zu Ehren Essverhalten befragt wurden. In dieser Untersuchung antworteten 45% der Befragten auf die Frage, worauf es ihnen bei ihrer Ernährung ankommt, dass sie vor allem gesund Essen möchten. Damit steht laut der Studie erstmal das Kriterium gesund vor lecker. In der vorhergehenden Umfrage war das Kriterium lecker dem Befragten noch am wichtigsten. Dennoch bleibt der Geschmack ein wichtiges Kriterium: für immerhin 41% aller Befragten kommt es beim Essen auf den Genuss an. Im Vergleich zur Voruntersuchung sind die beiden Kriterien „Hauptsache schnell 'und die Hauptsache günstig' weniger wichtig geworden: Die deutschen nehmen sich demnach etwas mehr Zeit für ihre Ernährung und sind auch eher bereit, mehr Geld für gute Lebensmittel auszugeben. Allerdings hat auch das Kriterium Kalorienarm an Bedeutung verloren. Nur mehr 5% gegenüber 9 % in der Voruntersuchung denken bei der Wahl von Lebensmitteln an die schlanke Linie. Dazu passt, dass knapp die Hälfte der Befragten selbst angibt, Übergewicht zu haben, bezeichnen sich sogar als stark Übergewicht Gesundheitspsychologen hören das darauf zurück, dass häufig die Zahl für den Einkauf und die Zubereitung von frischen Lebensmitteln fehlt die Menschen griffen dann aus Bequemlichkeit zu Fertiggerichten oder Snacks die häufig zu viel Fett, Salz oder Zuckerenthalten. Dabei ließen sich durch die Ernährung viele Risikofaktoren reduzieren, betonten den Experimenten. An mangelndem Wissen scheint das nicht zu liegen nur ein Viertel der Befragten gab an nicht genug über gesunde Ernährung zu wissen. Dennoch forderte einige Fachleute bessere Verbraucher Informationen. Sie warfen der Bundesregierung vor, es fehle offensichtlich an dem politischen Willen, sich mit der Branche anzulegen. Die gesunde Wahl wird unnötig schwer gemacht. Ein Großteil der Erfrischungsgetränke sei überzuckert die Kennzeichnung von Fett Zucker und Salz sei eine Zumutung und selbst Süßigkeiten wurden. Wie gesunde Produkte beworben “Das ist kein Bildungsproblem, sondern ein Problem des Angebotes, dass die Lebensmittel Wirtschaft uns vorgesetzt wird. Deshalb sehen diese Fachleute die Industrie und Politik in der Pflicht„wenn ich Licht und Lupe brauche um diese Liste lesen zu können läuft etwas falsch bringt einer von ihnen die Kritik auf den Punkt. Ihr Argument lautet das Problem ist nicht ob vegetarische Produkte Wurst oder Frikadelle heißen dürfen sondern ob der Verbraucher weiß, was an Zutat Stoffen in seiner vermeintlich gesunden alternative steckt. Die Studienergebnisse zeigen, dass es im Umgang mit Lebensmittel erhebliche unterschiedliche zwischen den Altersgruppen gibt. So herrscht bei jüngeren eine vergleichsweise starke Wegwerfmentalität. Bei 14% der 18- bis 25-Jährigen landet häufig oder sogar sehr häufig Essen im Müll nur jeden zweiten aus dieser Altersgruppe passiert das selten oder nie. Bei den älteren ab Mitte 60 entsorgen dagegen 86% selten oder nie Lebensmittel in den Müll insgesamt Werft mehr als jeder dritte Deutsche regelmäßig Lebensmittel weg. Auch der Fleischkonsum unterscheidet sich je nach Altersgruppe: Unter den 18- bis 39-jährigen ist der Anteil jener die auf Fleisch verzichten höher auf als in der Gesamt Bevölkerung. 3 % und Terrinen bezeichnen sich als Vegetarier und 2 % aus Veganer. In Deutschland bezeichnen sich 13% der Menschen Angst Flexitarier. Flexitarier kaufen meist selbst weder Fleisch noch Wurst, lehnen ist aber auch nicht vollständig auf, wenn es ihnen angeboten wird. Bioprodukte spielen mittlerweile eine große Rolle. Von den Befragten gaben 40% an bevorzugt Lebensmittel mit Bio-Siegel zu kaufen vor einigen Jahren gab nur ein Drittel der Befragten an, im Geschäft zu biologisch hergestellten Lebensmitteln zu greifen."
+  ],
+  "questions": [
+   {
+    "q": "Die meisten Befragten finden, dass das Essen",
+    "options": [
+     {
+      "key": "a",
+      "text": "früher besser war."
+     },
+     {
+      "key": "b",
+      "text": "gesund sein sollte."
+     },
+     {
+      "key": "c",
+      "text": "vor allem gut schmecken muss."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Das Kriterium kalorienarm",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist für die Hälfte der Befragten wichtig."
+     },
+     {
+      "key": "b",
+      "text": "steht bei Übergewichtigen an erster Stelle."
+     },
+     {
+      "key": "c",
+      "text": "war früher wichtiger."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Experten glauben, dass Menschen ungesund essen, weil",
+    "options": [
+     {
+      "key": "a",
+      "text": "ihnen Fett und Zucker gut schmecken."
+     },
+     {
+      "key": "b",
+      "text": "sie sich nicht genug informieren."
+     },
+     {
+      "key": "c",
+      "text": "zu viele ungesunde Lebensmittel auf dem Markt sind."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Das Wegwerfen von Lebensmitteln",
+    "options": [
+     {
+      "key": "a",
+      "text": "findet ein Drittel der Befragten in Ordnung."
+     },
+     {
+      "key": "b",
+      "text": "lehnen jüngere Menschen vollkommen ab."
+     },
+     {
+      "key": "c",
+      "text": "passiert bei älteren Menschen fast nie."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Der Fleischkonsum",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist nicht in allen Altersgruppen gleich."
+     },
+     {
+      "key": "b",
+      "text": "kommt für dreizehn Prozent der Jugendlichen nicht in Frage."
+     },
+     {
+      "key": "c",
+      "text": "nimmt mit dem Alter zu."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-12",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Kaffee",
+  "source": "quiz/24.html",
+  "heading": "Ein Leben für den Kaffee",
+  "passage": [
+   "Vor 50 Jahren gab es in der Hansestadt Bremen ungefähr 300 traditionelle Kaffeeröstereien. Diese importierten die Kaffeebohnen selbst, stellten den Kaffee tagefrisch her und verkauften ihn im eigenen Geschäft. Heute, da der Kaffee zumeist von internationalen Kaffeegesellschaften produziert und in Supermärkten verkauft wird, sind in Deutschland nur noch eine Handvoll Kleinröstereien übriggeblieben. Eine davon ist die Kaffeerösterei Münchhausen. Münchhausen importiert seinen Kaffee direkt von Kleinbauern in Lateinamerika. Dabei wird streng auf fairen Handel geachtet, das heißt, die Kaffeebauern werden für ihre anstrengende Arbeit angemessen entlohnt. Damit unterstützt der Importeur zugleich den Kaffeeanbau nach ökologischen Gesichtspunkten. Kaffee aus Großplantagen, oft mit Pestiziden und Insektiziden belastet, ist zwar billiger, aber Qualität und Reinheit des Kaffees werden bei der Kaffeerösterei Münchhausen ganz großgeschrieben. Der Kaffee wird nach alter Familientradition hergestellt. Die Rezeptur ist die gleiche wir vor einem halben Jahrhundert: Täglich werden die Kaffeebohnen in kleinen Mengen frisch geröstet, gerade so viele, wie an einem Tag verkauft werden. Denn nur so behalten sie ihr Aroma und der Kaffee verliert nicht an Geschmack. Zuerst werden die Kaffeebohnen in der in den 50er Jahren angeschafften Rösttrommel ungefähr zehn Minuten lang bei Temperaturen von über 200 Grad Celsius geröstet. Dabei verlieren die Kaffeebohnen zwar ein Sechstel ihres Gewichts, ihr Volumen vergrößert sich aber gleichzeitig um etwa ein Drittel. Sind die Bohnen dunkel genug - sie dürfen genauso wenig zu dunkel sein -, werden sie auf den Verlese Tisch geschüttet, wo von Hand die guten von den schlechten Kaffeebohnen getrennt werden. Danach erst werden aus den gerösteten Kaffeebohnen verschiedene Mischungen hergestellt, die dann im Kontor, dem Geschäftsraum der Rösterei, fast ausschließlich an langjährige Stammkunden verkauft werden. Aber auch über das Internet vertreibt die Kaffeerösterei Münchhausen ihr Kaffeeangebot deutschlandweit. Bis zu seinem Tod kurz vor seinem dreiundneunzigsten Geburtstag führte August Münchhausen seinen Familienbetrieb, dann übernahm seine Tochter die Firma, inzwischen ist auch die Enkelin beteiligt. Die Frauen planen, aus der Kaffeerösterei ein Museum zu machen, um der Nachwelt die traditionelle Kunst des Kaffeeröstens zeigen zu können. Dann hätte diese Institution eine reelle Chance, in Zukunft fortzubestehen und zukünftigen Generationen den Charme und die Technik der traditionellen Kaffeeherstellung zu erhalten. Selbstverständlich wird es auch in Zukunft möglich sein, im Museums-Bistro den Kaffee zu genießen oder für den häuslichen Bedarf zu erwerben."
+  ],
+  "questions": [
+   {
+    "q": "In Deutschland",
+    "options": [
+     {
+      "key": "a",
+      "text": "existiert eine Vielzahl von Kaffeeröstereien."
+     },
+     {
+      "key": "b",
+      "text": "gibt es nur noch wenige traditionelle Kaffeeröstereien."
+     },
+     {
+      "key": "c",
+      "text": "handeln nur noch internationale Gesellschaften mit Kaffee."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Für die Kaffeerösterei Münchhausen",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist es nicht von Bedeutung, ob der Kaffee von Kleinbauern oder Großplantagen kommt."
+     },
+     {
+      "key": "b",
+      "text": "spielt der günstige Einkaufspreis eine wichtige Rolle."
+     },
+     {
+      "key": "c",
+      "text": "steht eher die Qualität des Kaffees als der Preis im Vordergrund."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Kaffeebohnen",
+    "options": [
+     {
+      "key": "a",
+      "text": "dürfen nach dem Rösten zwar zu dunken sein, aber nicht zu hell."
+     },
+     {
+      "key": "b",
+      "text": "können nach der Röstung ohne Geschmacksverlust lange Zeit gelagert werden."
+     },
+     {
+      "key": "c",
+      "text": "müssen nach dem Rösten handverlesen werden, um eine gleichbleibend hohe Qualität zu gewährleisten."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Die gerösteten Kaffeebohnen werden",
+    "options": [
+     {
+      "key": "a",
+      "text": "im Kontor nur an Stammkunden angegeben."
+     },
+     {
+      "key": "b",
+      "text": "in Handarbeit gemischt."
+     },
+     {
+      "key": "c",
+      "text": "zusätzlich online vermarktet."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "In Zukunft wollen die Besitzer",
+    "options": [
+     {
+      "key": "a",
+      "text": "die Kaffeerösterei in ein Museum umwandeln."
+     },
+     {
+      "key": "b",
+      "text": "ein Museum über den Kaffeeanbau eröffnen."
+     },
+     {
+      "key": "c",
+      "text": "keinen Röstkaffee mehr verkaufen."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-13",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Kaffee 2",
+  "source": "quiz/134.html",
+  "heading": "Ein Leben für den Kaffee",
+  "passage": [
+   "Vor 50 Jahren gab es in der Hansestadt Bremen ungefähr 300 traditionelle Kaffeeröstereien. Diese importierten die Kaffeebohnen selbst, stellten den Kaffee tagefrisch her und verkauften ihn im eigenen Geschäft. Heute, da der Kaffee zumeist von internationalen Kaffeegesellschaften produziert und in Supermärkten verkauft wird, sind in Deutschland nur noch eine Handvoll Kleinröstereien übriggeblieben. Eine davon ist die Kaffeerösterei Münchhausen. Münchhausen importiert seinen Kaffee direkt von Kleinbauern in Lateinamerika. Dabei wird streng auf fairen Handel geachtet, das heißt, die Kaffeebauern werden für ihre anstrengende Arbeit angemessen entlohnt. Damit unterstützt der Importeur zugleich den Kaffeeanbau nach ökologischen Gesichtspunkten. Kaffee aus Großplantagen, oft mit Pestiziden und Insektiziden belastet, ist zwar billiger, aber Qualität und Reinheit des Kaffees werden bei der Kaffeerösterei Münchhausen ganz großgeschrieben. Der Kaffee wird nach alter Familientradition hergestellt. Die Rezeptur ist die gleiche wir vor einem halben Jahrhundert: Täglich werden die Kaffeebohnen in kleinen Mengen frisch geröstet, gerade so viele, wie an einem Tag verkauft werden. Denn nur so behalten sie ihr Aroma und der Kaffee verliert nicht an Geschmack. Zuerst werden die Kaffeebohnen in der in den 50er Jahren angeschafften Rösttrommel ungefähr zehn Minuten lang bei Temperaturen von über 200 Grad Celsius geröstet. Dabei verlieren die Kaffeebohnen zwar ein Sechstel ihres Gewichts, ihr Volumen vergrößert sich aber gleichzeitig um etwa ein Drittel. Sind die Bohnen dunkel genug - sie dürfen genauso wenig zu dunkel sein -, werden sie auf den Verlese Tisch geschüttet, wo von Hand die guten von den schlechten Kaffeebohnen getrennt werden. Danach erst werden aus den gerösteten Kaffeebohnen verschiedene Mischungen hergestellt, die dann im Kontor, dem Geschäftsraum der Rösterei, fast ausschließlich an langjährige Stammkunden verkauft werden. Aber auch über das Internet vertreibt die Kaffeerösterei Münchhausen ihr Kaffeeangebot deutschlandweit. Bis zu seinem Tod kurz vor seinem dreiundneunzigsten Geburtstag führte August Münchhausen seinen Familienbetrieb, dann übernahm seine Tochter die Firma, inzwischen ist auch die Enkelin beteiligt. Die Frauen planen, aus der Kaffeerösterei ein Museum zu machen, um der Nachwelt die traditionelle Kunst des Kaffeeröstens zeigen zu können. Dann hätte diese Institution eine reelle Chance, in Zukunft fortzubestehen und zukünftigen Generationen den Charme und die Technik der traditionellen Kaffeeherstellung zu erhalten. Selbstverständlich wird es auch in Zukunft möglich sein, im Museums-Bistro den Kaffee zu genießen oder für den häuslichen Bedarf zu erwerben."
+  ],
+  "questions": [
+   {
+    "q": "In Deutschland",
+    "options": [
+     {
+      "key": "a",
+      "text": "existiert eine Vielzahl von Kaffeeröstereien."
+     },
+     {
+      "key": "b",
+      "text": "eine geringe Zahl an Kaffeeröstereien."
+     },
+     {
+      "key": "c",
+      "text": "handeln nur noch internationale Gesellschaften mit Kaffee."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Für die Kaffeerösterei Münchhausen",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist es nicht von Bedeutung, ob der Kaffee von Kleinbauern oder Großplantagen kommt."
+     },
+     {
+      "key": "b",
+      "text": "spielt der günstige Einkaufspreis eine wichtige Rolle."
+     },
+     {
+      "key": "c",
+      "text": "stehen die Güte und Beschaffenheit des Kaffees im Vordergrund."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Kaffeebohnen",
+    "options": [
+     {
+      "key": "a",
+      "text": "dürfen nach dem Rösten zwar zu dunken sein, aber nicht zu hell."
+     },
+     {
+      "key": "b",
+      "text": "können nach der Röstung ohne Geschmacksverlust lange Zeit gelagert werden."
+     },
+     {
+      "key": "c",
+      "text": "müssen nach dem Rösten handverlesen werden, um eine gleichbleibend hohe Qualität zu gewährleisten."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Die gerösteten Kaffeebohnen werden",
+    "options": [
+     {
+      "key": "a",
+      "text": "im Kontor nur an Stammkunden angegeben."
+     },
+     {
+      "key": "b",
+      "text": "in Handarbeit gemischt."
+     },
+     {
+      "key": "c",
+      "text": "zusätzlich online vermarktet."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "In Zukunft wollen die Besitzer",
+    "options": [
+     {
+      "key": "a",
+      "text": "die Kaffeerösterei zu Bildungszwecken zur Verfügung stellen."
+     },
+     {
+      "key": "b",
+      "text": "ein Museum über den Kaffeeanbau eröffnen."
+     },
+     {
+      "key": "c",
+      "text": "keinen Röstkaffee mehr verkaufen."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-14",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Großraumbüros",
+  "source": "quiz/29.html",
+  "heading": "",
+  "passage": [
+   "Müdigkeit und juckende Augen - Arbeit in Großraumbüros.",
+   "Dieser Artikel entsteht unter katastrophalen Bedingungen. Links vom Autor, keinen halben Meter entfernt, diskutieren die Onlineredakteure gerade über portugiesische Bankgeschäfte. Von rechts eilt nun der befreundete Kollege heran: „Sag mal, hast du eine Ahnung, ob das Bayern-Spiel heute Abend live im Fernsehen übertragen wird?“ Und da, die Chefin, ganz aufgeregt winkt sie herüber: „Wann wir denn die Geschichte endlich fertig? Die hätte vor einer halben Stunde ins Korrektorat gemusst. Beeil dich bitte!“ Was wir Arbeitenden im Großraumbüro immer schon ahnten, haben Schweizer Forscher nun erstmals auf breiter wissenschaftlicher Basis nachgewiesen: Großraum ist schlecht. Zumindest für diejenigen, die im Großraum arbeiten müssen. Mag sein, dass die Chefs in ihren Einzelbüros da anderer Meinung sind. Gut 1200 Beschäftigte aus unterschiedlichsten Berufen hat die Hochschule in Luzern befragt. Die Ergebnisse der Erhebung sind eindeutig. Beispiel Lärm: In Büros mit mehr als 16 Mitarbeitern fühlen sich 80% der Befragten regelmäßig durch Gespräche oder Telefonate gestört - in Zweierbüros sind es nicht mal 30%. Auch was die alltäglichen Büro Probleme betrifft, ist der Großraum von Nachteil. Einerlei, wonach die Forscher nun fragten, ob nach Müdigkeit, Schweregefühl im Kopf, juckende Augen oder verstopfte Nase - immer litten Mitarbeiter im Großraumbüro am stärksten. Wundert da, dass vier von zehn Großraumbeschäftigten mit ihrer „Bürosituation im Allgemeinen“ sehr oder gar außerordentlich unzufrieden sind? Zum Vergleich: Acht von zehn Arbeitnehmern mit Einzelbüro geben an, sie seien ziemlich, sehr oder - fast 50% - außerordentlich zufrieden. „Einzelbüros für alle“ müsste die Lösung lauten, doch der Trend geht in die andere Richtung: Offene Raumstrukturen nehmen zu. Kritiker dieser Entwicklung sehen dahinter vor allem einen Grund: Arbeitgeber wollen die Mieten und Heizkosten niedrig halten. Aber zumindest ein Argument dürfte auch die Arbeitgeber interessieren: Der Schweizer Studie zufolge ist die Zahl der Krankheitstage bei Beschäftigten in Großraumbüros deutlich höher als bei anderen.",
+   "Die deutsche Sehnsucht nach dem Einzelbüro.",
+   "Mein Schreibtisch. Mein Computer. Mein Büro. Das Einzelzimmer war fester Bestandteil der deutschen Bürokultur. Aber auch heute haben es noch viele und wer keines hat, träumt zumindest davon. Diese Sehnsucht ist typisch deutsch. „Verglichen mit den Beschäftigten in anderen Ländern, sitzen wir sehr bequem. Auch wenn alle Mitarbeiter die gleiche Möblierung haben, sitzen wir alle doch an unseren eigenen Schreibtischen, benutzen unsere eigenen Aktienschränke und möchten am liebsten die Tür zu machen können“, sagt Robert Menke von der Immobilienberatung Kuschmann & Wakefield. Die hat eine Studie veröffentlicht, wonach deutsche Angestellte im internationalen Vergleich den meisten Platz haben: durchschnittlich 30 Quadratmeter Mietfläche pro Kopf. Damit ist natürlich nicht nur das Schreibtisch-Areal gemeint, auch der Flur oder Küchenzeilen sind - falls vorhanden - eingerechnet. Doch umso erstaunlicher sind die Quadratmeterzahlen am anderen Ende der Statistik: In einigen osteuropäischen Ländern, aber auch in Schottland kommt jeder Beschäftigte gerade mal auf 10 Quadratmeter, selbst in Österreich sind es nur zwölf. Im angelsächsischen Raum gibt es viel mehr Großraumbüros als bei uns. In London, wo Büroraum weltweit mit am teuersten ist, ist etwa eine Zusammenarbeit auf eine Fläche von 600 Quadratmetern und mehr ganz Normal. normal. „Häufig teilen sich sogar mehrere Mitarbeiter einen Arbeitsplatz. Statt eines festen Schreibtisches verfügt dann jeder über einen Rollcontainer. Der wird immer dorthin mitgenommen, wo gerade ein Arbeitsplatz frei ist. Das geht in der Regel über alle Hierarchiestufen“, sagt Menke. Robert Menke erkennt auch in Deutschland „in einigen Bereichen eine Amerikanisierung des Büroraumes“. Banken und Unternehmer im Telekommunikationssektor wären da vorne dabei. Doch das sind noch Ausnahmen. Nach wie vor arbeiten die meisten Angestellten entweder in kleinen Gruppen in etwas größeren Büros oder in „Einzelzellen“ wie Büros für eine Person in der Sprache der Immobilienmakler heißen. Laut der Studie überlegen zwar 40% der befragten Unternehmer, ihre Großraumflächen zu erweitern oder die Arbeitsplätze flexibel zu gestalten, aber „richtige Großraumbüros gibt es eher selten“, sagt Menke."
+  ],
+  "questions": [
+   {
+    "q": "Eine Studie aus der Schweiz",
+    "options": [
+     {
+      "key": "a",
+      "text": "belegt, dass die Mitarbeiter sich über Lärm im Großraumbüro beklagen."
+     },
+     {
+      "key": "b",
+      "text": "brachte keine eindeutigen Ergebnisse zur Zufriedenheit mit unterschiedlichen Büroformen."
+     },
+     {
+      "key": "c",
+      "text": "zeigt, dass Mitarbeiter in Großraumbüros seltener krank sind als andere."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Großraumbüros",
+    "options": [
+     {
+      "key": "a",
+      "text": "reduzieren den Krankenstand."
+     },
+     {
+      "key": "b",
+      "text": "sind kostengünstiger zu beheize."
+     },
+     {
+      "key": "c",
+      "text": "werden immer seltener."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die deutschen Angestellten",
+    "options": [
+     {
+      "key": "a",
+      "text": "bevorzugen Einzelbüros."
+     },
+     {
+      "key": "b",
+      "text": "genießen eine individuell ausgewählte Büromöblierung."
+     },
+     {
+      "key": "c",
+      "text": "leiden unter zu engen Einzelbüros."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Arbeitsplatzfläche",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist in Londoner Großraumbüros für den Chef größer als für andere Mitarbeiter."
+     },
+     {
+      "key": "b",
+      "text": "schließt die gemeinsam genutzten Flächen aus."
+     },
+     {
+      "key": "c",
+      "text": "wird in London oft unter mehreren Mitarbeitern aufgeteilt."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Großraumbüros",
+    "options": [
+     {
+      "key": "a",
+      "text": "gibt es vor allem in Banken und Telekommunikationsunternehmen."
+     },
+     {
+      "key": "b",
+      "text": "werden bald in 40% der deutschen Firmen eingeführt."
+     },
+     {
+      "key": "c",
+      "text": "werden meist in Einzelzellen unterteilt."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-15",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Familie",
+  "source": "quiz/44.html",
+  "heading": "Familienglück oder Generationskonflikte?",
+  "passage": [
+   "In der öffentlichen Beschreibung kennt man die Familie oft als Problemzone. Bestsellerautoren suggerieren der Öffentlichkeit, Eltern seien zum Erziehen heute kam noch in der Lage; Berichte übersteigende Scheidungsraten, Verwahrlosung und Jugendkriminalität verstärken ebenfalls den Eindruck, um die Familien sei es nicht gut bestellt. Tatsächlich hat sich Erziehung in den letzten Jahrzehnten grundlegend gewandelt. In vielerlei Hinsicht allerdings eher zum Guten als zum Schlechten. Wie lebt es sich heute in der Familie? Ausgesprochen gut, in den meisten Fällen sogar recht kuschelig. Das legen zumindest Umfragen und Statistiken über die Familienwirklichkeit nahe. Sie zeigen ein erfreulich positives Bild, nach dem sich die Familie in den vergangenen Jahrzehnten sehr gut entwickelt hat. Das gilt für die materiellen Bedingungen, in denen die meisten Eltern und Kinder heute leben, wie auch für das Ansehen, das die Familie in der Gesellschaft genießt. Den größten Fortschritt habe aber das gemeinsame Zusammenleben gemacht, sagen Experten: „Es gibt kaum noch wirkliche Konflikte zwischen den Generationen.“",
+   "Dass heute 67 Prozent der 16- bis 29-Jährigen angeben, sie hätten eine glückliche Kindheit, während es bei den über 60-Jährigen nur 50 Prozent sind, kann zwar sicher nicht nur auf den Wandel der Erziehung zurückgeführt werden. Schließlich war die Kindheit vieler von ihnen noch von Krieg und Not geprägt, während die Jüngeren in Wohlstand und Sicherheit aufwuchsen. Aber fast alle Jugendlichen geben heute an, dass sie ein gutes Verhältnis zu den Eltern haben. Außerdem orientieren sie sich stark an ihrer Familie. Gestützt unter anderem auf den emotionalen Rückhalt der Eltern blicken die allermeisten Jugendlichen optimistisch nach vorn. Fast 75 Prozent der Befragten würden ihre eigenen Kinder genauso erziehen, wie sie selbst erzogen wurden. Genauso viele glauben, dass man eine Familie braucht, um wirklich glücklich leben zu können. Die Eltern sehen es übrigens kaum anders. Von ihnen berichten 74 Prozent von Harmonie, Wärme und Geborgenheit im Zusammenlebe.",
+   "Vor 40 Jahren fanden viele Jugendliche ihre Eltern noch spießig, und Eltern konnten sich erregen über die Frisuren oder den Musikgeschmack des Nachwuchses. Heute gleichen sich die Lebensstile und die Wertvorstellungen. So entspannt ist der Umgang zwischen Jung und Alt geworden, dass man es schon wieder bedenklich finden kann. Ist es denn normal, dass Kinder als wichtigstes Vorbild die eigene Mutter nennen? Selbst Oma und Opa findet nur noch jeder fünfte Teenager altmodisch.",
+   "Gerade Großeltern haben noch nie zuvor für ihre Enken eine so große Bedeutung. Dank besserer Gesundheit und steigender Lebenserwartung verbringen sie mehr Zeit als früher mit ihren Enkeln. Der Kontakt ist persönlicher und er hält länger an. Heute sieht rund ein Drittel der Jugendlichen Oma und Opa mindestens einmal pro Woche, ein weiteres Drittel telefoniert wenigstens mit ihnen.",
+   "Mit den Lebenseinstellungen wandelten sich die Erziehungsvorstellungen. Erwachsene nehmen mehr Rücksicht auf die Bedürfnisse von Kindern. Statt eines autoritären Umgangs mit den Kindern pflegen die meisten Familien den Verhandlungsstil, wie es Pädagogen nennen. Der ist nicht selten anstrengend und wird mitunter übertrieben, ist aber am Ende zielführender als die familiären Kleinkriege, die früher das Klima in viele Familie bestimmten. Besonders Väter profitieren von der neuen Nähe zu ihren Kindern. Sie spielen heute häufiger mit ihnen als früher oder lesen ihnen vor – auch wenn weiterhin die Mütter den Großteil der Familienarbeit leisten.",
+   "Das führt zu Stress, da Mütter mit Kindern heute doppelt so häufig berufstätig sind wie noch vor 40 Jahren. Trotzdem haben sie nicht weniger Zeit für ihre Kinder, weil sie den Haushalt dank moderner Technik schneller erledigen. 1990 verbrachten Eltern mit ihren unter sechsjährigen Söhnen und Töchtern pro Tag vier Stunden und 52 Minuten. Heute ist es eine Dreiviertelstunde mehr.",
+   "Auch der Eindruck, dass Familien sich nicht mehr täglich um den gedeckten Tisch versammeln, um sich untereinander auszutauschen, stimmt nicht, haben Ernährungsforscher ermittelt. Heute dauern die bewusst inszenierten Zusammentreffen von Jung und Alt um Suppenschüssel oder Nudeltopf sogar länger als noch vor 20 Jahren."
+  ],
+  "questions": [
+   {
+    "q": "Etwa die Hälfte der Senioren über 60 gibt an, dass sie",
+    "options": [
+     {
+      "key": "a",
+      "text": "ihre Kinder strenger erziehen würden."
+     },
+     {
+      "key": "b",
+      "text": "die geänderten Erziehungsmethoden begrüßen."
+     },
+     {
+      "key": "c",
+      "text": "als Kind glücklich waren."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Die meisten Jugendlichen",
+    "options": [
+     {
+      "key": "a",
+      "text": "verstehen sich mit ihren Eltern gut."
+     },
+     {
+      "key": "b",
+      "text": "haben keine Meinung zu Erziehungsfragen."
+     },
+     {
+      "key": "c",
+      "text": "denken, dass man auch ohne Familie glücklich sein kann."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Heute gibt es zwischen Eltern und Kindern",
+    "options": [
+     {
+      "key": "a",
+      "text": "Konflikte wegen unterschiedlicher Werte."
+     },
+     {
+      "key": "b",
+      "text": "kaum Unterschiede in der Lebensart."
+     },
+     {
+      "key": "c",
+      "text": "immer wieder Probleme wegen zu engen Wohnraums."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Mütter haben heute mehr Zeit für ihre Kinder, weil",
+    "options": [
+     {
+      "key": "a",
+      "text": "sie in der Arbeit weniger Stress haben."
+     },
+     {
+      "key": "b",
+      "text": "Geräte die Hausarbeit leichter machen."
+     },
+     {
+      "key": "c",
+      "text": "die Großeltern ihnen Arbeit abnehmen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "In der Öffentlichkeit",
+    "options": [
+     {
+      "key": "a",
+      "text": "wird der Wandel in der Erziehung nicht wahrgenommen."
+     },
+     {
+      "key": "b",
+      "text": "ist das Thema Familie nicht interessant."
+     },
+     {
+      "key": "c",
+      "text": "entsteht oft ein falsches Bild der Familie."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-16",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Babys",
+  "source": "quiz/45.html",
+  "heading": "Wie Babys lernen",
+  "passage": [
+   "Bereits mit sechs Monaten können Babys zwischen möglichen und unmöglichen Ereignissen unterscheiden und denken über Ursache und Folge nach. Unglaubliche Ergebnisse sind das, bedenkt man, dass ein Säugling vor 50 Jahren noch als leeres Blatt gesehen wurde. Man glaubte, dass ein Säugling äußere Einflüsse nur bedingt wahrnehmen oder Empfindungen wie Schmerz nicht spüren kann. Inzwischen hat die Kleinstkind Forschung eine ganz andere Meinung und weiß: Babys bedienen sich sehr vieler komplizierter Forschungsmethoden. Sie lernen nicht nur, indem sie tun, was sie bei ihren Eltern sehen, sondern sie lernen mit Versuchen die Welt kennen. Eine der Fragen, die Babyforscher dabei beschäftigt, lautet: Wie viel Klugheit ist angeboren, wie viel erlernt? Lässt sich die Intelligenz also entwickeln? Wenn ja, welche Umwelt macht Babys intelligent?",
+   "Was die Forscher heute glauben.",
+   "Rund 50 Prozent unseres geistigen Könnens wurde von unseren Eltern vererbt, das heißt, die Hälfte unserer Intelligenz ist uns schon bei der Geburt mitgegeben. Die andere Hälfte wird durch Schule, Ausbildung, Freunde, Mutter, Vater, Geschwister, Großeltern, kurz: die Umwelt bestimmt. Aber dieses Verhältnis von Erbgut auf der einen und Umwelt auf der anderen Seite verändert sich im Lauf des Lebens. Bei Kleinkindern zum Beispiel sind die Umwelteinflüsse von größerer Bedeutung als im späteren Leben. Der US-Forscher Robert Plomin meint, dass die Umwelt in diesem Alter mit etwa 80 Prozent einen sehr hohen Stellenwert einnimmt. Mit zunehmendem Alter wird das Erbgut stärker sichtbar. Im Erwachsenenalter ist der Einfluss der Gene auf die Intelligenz mit etwa 60 Prozent deutlich größer als der der Umwelt. Um das Lernen zu lernen, brauchen kleine Kinder weder spezielle Programme noch intelligentes Spielzeug - sondern Menschen. Gut ist nach Meinung der Forscher zum Beispiel eine Familie, in der vorgelesen und gemeinsam gespielt wird.",
+   "Unsere Kinder werden immer klüger.",
+   "Dreibis Siebenjährige in Deutschland können heute mehr als noch vor 25 Jahren. Alle 10 Jahre nimmt die Intelligenz um rund 3 Prozent zu. Liegt das vielleicht daran, dass heute schon Kleinkinder vor Wissensvideos sitzen, dass Einjährige mit sprechenden Handys herumrennen und dass bei vielen noch vor dem Schulbeginn ein Lerncomputer auf dem Geburtstagstisch steht? Die Wissenschaftler glauben das nicht: „Intelligenz ist nicht gleich Wissen“, sagt Professor Ralph Dawirs, Neurobiologe an der Uniklinik Erlangen. Es gehe nicht darum, Wissen anzusammeln. „Verstehen heißt Verbindungen herstellen und auswählen“. Im Gehirn macht das der Stirnlappen. Das Stirnhirn ist bei der Geburt zwar organisch da, hat seine volle Funktion aber noch nicht erreicht. „Es braucht geistige Nahrung, Futter“, sagte Dawirs. Deshalb geht es im Kleinkindalter erst einmal darum, dass möglichst viele dem jeweiligen Entwicklungsstand angemessene Impulse verarbeitet werden. Eine Spielzeugente, die man anfassen kann und über die die Mutter vielleicht sagt: „Ja, das ist eine Ente. Schau, sie kann in der Badewanne schwimmen“, ist also ungleich mehr wert als die Spielzeugente, die auf einen Bildschirm erscheint. Sind Lerncomputer, Handy und Videos deshalb Teufelswerk? „Wenn man sie nur wenig benutzt, schaden sie nicht“, sagt Entwicklungsforscherin Pauen, „die Frage ist nur, ob sie nützen“. Die beste Unterstützung der Entwicklung sei immer noch menschliche Begleitung: „Man tut einem Baby keinen Gefallen damit, wenn man es mit einem Spielzeug alleine lässt. Besser ist, es beim Lernen beobachten, so wenig wie möglich stören, aber zu Hilfe zu kommen, wenn etwas nicht klappt“, so ihr Tipp für Eltern. Es ist besser, Kinder im Dreck spielen zu lassen und mit ihnen in die Natur zu gehen. Dort lernen sie viel mehr als mit dem besten Computerspiel."
+  ],
+  "questions": [
+   {
+    "q": "Man glaubte früher, dass Babys",
+    "options": [
+     {
+      "key": "a",
+      "text": "kaum auf ihre Umwelt reagieren."
+     },
+     {
+      "key": "b",
+      "text": "nur nachmachen, was ihre Eltern tun."
+     },
+     {
+      "key": "c",
+      "text": "sehr kompliziert denken."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Umwelt ist für die Entwicklung der Intelligenz",
+    "options": [
+     {
+      "key": "a",
+      "text": "im Erwachsenenalter besonders wichtig."
+     },
+     {
+      "key": "b",
+      "text": "im Kleinkindalter besonders wichtig."
+     },
+     {
+      "key": "c",
+      "text": "in jedem Alter gleich wichtig."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Bessere Entwicklungschancen haben Kinder, je",
+    "options": [
+     {
+      "key": "a",
+      "text": "früher sie den Umgang mit Computer erlernen."
+     },
+     {
+      "key": "b",
+      "text": "mehr altersgerechte Erfahrungen sie machen können."
+     },
+     {
+      "key": "c",
+      "text": "öfter sie beim Spielen auf sich gestellt sind."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Fernsehen und Computer sind",
+    "options": [
+     {
+      "key": "a",
+      "text": "für die geistige Entwicklung eher ungeeignet."
+     },
+     {
+      "key": "b",
+      "text": "geistige Nahrung für das Gehirn."
+     },
+     {
+      "key": "c",
+      "text": "sehr gute Hilfsmittel für das Lernen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Kontakt mit Menschen",
+    "options": [
+     {
+      "key": "a",
+      "text": "fördert die Intelligenz des Babys am besten."
+     },
+     {
+      "key": "b",
+      "text": "ist weniger wichtig als Erfahrungen in der freien Natur."
+     },
+     {
+      "key": "c",
+      "text": "wird unwichtig, wenn es gutes Spielzeug gibt."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-17",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Karneval von Unna",
+  "source": "quiz/46.html",
+  "heading": "Der Ein-Personen-Karneval von Unna",
+  "passage": [
+   "Als Helmut Scherer vor genau 50 Jahren zum ersten Mal mit seinem Bollerwagen durch die westfälische Kleinstadt Unna zog, wurde er von den Leuten ausgelacht. Heute aber ist eher eine städtische Berühmtheit und sogar weit über die Grenzen seiner Heimatstadt hinaus bekannt. Der 71-Jährige ist der einzige Teilnehmer des weltweit kleinsten Karnevalsumzugs. An Weiberfastnacht, dem letzten Donnerstag der Karnevalsperiode eines Jahres, zieht er mit seinem Handwagen los: Er selbst ist dann - dieses Jahr als blondes Schulmädchen - verkleidet und auf seinem Bollerwagen hat er aus Pappe und Gips Figuren aufgebaut, die humoristisch ein aktuelles gesellschaftliches Thema - diesmal die Schulreform - aufgreifen. So macht er sich nach alter karnevalistischer Tradition über Missstände lustig. Helmut Scherer legt natürlich Wert darauf, dass er von Karnevalsmusik begleitet wird, die jedoch nicht von einer Musikgruppe, sondern von einem Radiorekorder gespielt wird. Vor 50 Jahren kam Helmut Scherer aus dem katholisch geprägten Paderborn, wo er seine Kindheit und Jugend verbracht hatte, nach Unna, dessen überwiegend evangelische Bevölkerung sich recht kühl und nüchtern gibt und deshalb anfangs auch wenig Verständnis für den katholischen Karnevalsbrauch zeigte. „Die Leute haben mir einen Vogel gezeigt und den Kopf geschüttelt“, beschreibt der „Narr aus Überzeugung“ die Anfänge. Auch bei der Stadtverwaltung, wo Scherer für Weiberfastnacht seinen Umzug ordnungsgemäß anmeldete, stieß er zunächst auf Unverständnis. Aber da sein Karnevalszug niemanden behinderte und auch nicht zu befürchten war, dass Unnas öffentliche Ordnung gestört würde, bekam er die Erlaubnis, mit seinem humoristischen Handwagen loszumarschieren. Über 10 Jahre lang zog Scherer einsam, belächelt und verspottet durch Unna, weder eisige Kälte noch Schnee konnten ihn davon abhalten. Doch der Karneval blieb für lange Zeit sein Privatvergnügen. Als dann die lokale Presse anfing, ihn zu unterstützen, wandelte sich die Meinung der Öffentlichkeit. Der einst verspottete Karnevalist stieg langsam zum närrischen Wahrzeichen einer Stadt ohne Karneval auf. Für die Stadtoberen ist heute die „EinMann-Show“ die beste Werbung für Unna. Scherers Beharrlichkeit hat sich also ausgezahlt: Anlässlich seines fünfzigsten Karnevalsjubiläums wurde er sogar offiziell im Rathaus empfangen, um ihm - so wie es auch in den Karnevalshochburgen Köln, Düsseldorf und Mainz üblich ist - den goldenen Schlüssel des Rathauses zu übergeben. Obwohl er keinem Karnevalsverein angehört, wurde ihm die Ehre zuteil, als Karnevalsprinz in den Bund Deutscher Karneval aufgenommen zu werden; somit wurde es ihm möglich, auch bei den Rosenmontagszügen in den närrischen Hochburgen im Rheinland mitzuwirken. Weit über hundert Fans des standhaften Narren haben sich zu einem Fan-Club zusammengeschlossen, und etliche stehen beim jährlichen Umzug in Unna am Straßenrand und rufen statt „Spinner“ den rheinischen Karnevalsgruß „Helau“. Bei allem Fortschrittlichkeit soll aber eines so bleiben, wie es immer war - einen weiteren Teilnehmer am Zug duldet der Karnevalsprinz nicht: „Die Tradition soll aufrechterhalten bleiben“, sagt er schmunzelnd. „Aber nur solange mich die Füße tragen!“"
+  ],
+  "questions": [
+   {
+    "q": "Helmut Scherer",
+    "options": [
+     {
+      "key": "a",
+      "text": "führt in Unna einen kleinen Karnevalsumzug durch."
+     },
+     {
+      "key": "b",
+      "text": "ist in Unna seit 50 Jahren eine gefeierte Persönlichkeit."
+     },
+     {
+      "key": "c",
+      "text": "Veranstalter den einzigen Karnevalsumzug der Welt."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Auf seinem Handwagen",
+    "options": [
+     {
+      "key": "a",
+      "text": "fährt traditionell ein blondes Schulmädchen mit."
+     },
+     {
+      "key": "b",
+      "text": "präsentiert er kleine Szenen, die auf den Alltag Bezug nehmen."
+     },
+     {
+      "key": "c",
+      "text": "stellt er sozialkritische Themen auf witzige Art und Weise dar."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Die Bevölkerung von Unna",
+    "options": [
+     {
+      "key": "a",
+      "text": "hatte zunächst wenig Verständnis für Helmut Scherer."
+     },
+     {
+      "key": "b",
+      "text": "hielt anfangs Helmut Scherer für kühl und nüchtern."
+     },
+     {
+      "key": "c",
+      "text": "verhinderte Helmut Scherer ersten Karnevalsumzug."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Der kleinste Karnevalsumzug der Welt",
+    "options": [
+     {
+      "key": "a",
+      "text": "hat Helmut Scherer sogar Geld eingebracht."
+     },
+     {
+      "key": "b",
+      "text": "ist heute eine gute Reklame für die Stadt Unna."
+     },
+     {
+      "key": "c",
+      "text": "wird in Zukunft von einer ganzen Gruppe von Leuten durchgeführt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Helmut Scherer",
+    "options": [
+     {
+      "key": "a",
+      "text": "hat an Karnevalsumzügen in mehreren Städten teilgenommen."
+     },
+     {
+      "key": "b",
+      "text": "hat inzwischen in ganz Deutschland Fan-Clubs."
+     },
+     {
+      "key": "c",
+      "text": "sucht einen Nachfolger."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-18",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Mehrsprachige",
+  "source": "quiz/47.html",
+  "heading": "Mehrsprachige Erziehung",
+  "passage": [
+   "Für viele Eltern sind Fremdsprachenkenntnisse die Basis einer ordentlichen Karriere für Ihre Kinder. Aus entwicklungspsychologischer Sicht bringt die Mehrsprachigkeit im Kindesalter tatsächlich einige Vorteile mit sich: „Mehrsprachig erzogene Kinder lernen später auch andere Fremdsprachen leichter, weil sie schon früh ein Gefühl für die Systematik hinter einer Sprache entwickeln“, sagt Susanne Hilt, Psychologin für Sprachförderung in Neustadt. Außerdem falle es ihnen leichter, Dinge mit anderen Augen zu sehen und kreativ auf ihren Alltag zu reagieren. Auch die kommunikative Kompetenz ist laut Hilt bei mehrsprachig erzogenen Kindern meist ausgeprägter. Doch nicht jeder Sprachimpuls in der Kindheit ist positiv. Die gebürtige Schweizerin Hilt hat ihre eigenen Kinder dreisprachig erzogen. Sie ist sich sicher: „Die mehrsprachige Erziehung funktioniert nur dann, wenn das Kind eine emotionale Bindung zur jeweiligen Sprache aufbauen kann“. Sie rät daher Eltern, sich ehrlich zu fragen, welche Sprache ihnen selbst am ehesten liegt. Denn wer sich in der Fremdsprache nicht wohlfühle, könne sie auch nicht authentisch vermitteln. Die Expertin Hilt ist daher skeptisch, wenn Eltern ihre Kinder aus rein intellektuellen Gründen mehrsprachig erziehen möchten. „Schulische Erfolge sollte nicht der Hauptbeweggrund für die Multilingualität sein. Es ist viel wichtiger, dass die Sprache für das Kind emotional und sozial relevant ist“. So könnten zum Beispiel die Herkunft der Eltern, eine Tante in Frankreich oder eine fremdsprachige Erzieherin eine Basis bilden, durch die Kinder auch kulturell den Bezug zu einer weiteren Sprache finden. Der Kontakt mit einer zweiten oder dritten Sprache muss nach Auffassung von Hilt nicht unbedingt schon im Babyalter erfolgen. Man kann mit der mehrsprachigen Erziehung auch erst im Kindergartenalter beginnen. „Das Zeitfenster, in dem ein Kind eine Sprache noch durch zweisprachige Erziehung erlernen kann, ist nicht genau festlegbar. Aber ungefähr bis zum zehnten Lebensjahr sind die Chancen sehr gut“, sagt die Psychologin. Auch Sabine Füllgrabe-Amling, Leiterin einer deutsch-englischen Kindertagesstätte in Hamburg, sieht den Einstieg in die Multilingualität entspannt. In Hamburg gibt es in jeder Gruppe einen deutschen und einen englischen Muttersprachler unter den Erziehern, jeder wendet seine Sprache ganz selbstverständlich im Umgang mit den Kindern an. „Die meisten unserer Kinder nehmen die neue Sprache sehr gut an, weil sie eine starke emotionale Bindung zu den Erziehern haben“, sagt Füllgrabe-Amling. Sie rät Eltern, die mehrsprachige Erziehung ihrer Kinder ebenfalls wie selbstverständlich in den Alltag zu integrieren. „Es bringt nichts, wenn man zu Kindern sagt ‘Wiederhol das mal’ oder ‘Schau, Stuhl heißt auf Englisch chair’. Auch der Erwerb der Muttersprache funktioniert ja nicht auf diese Art“, sagt Füllgrabe-Amling. Die neue Sprache sollte ganz locker immer wieder auftauchen, so dass das Kind sie langsam annehmen kann. „Am besten ist es, wenn eine bestimmte Bezugsperson sich immer nur in der anderen Sprache mit dem Kind unterhält“, sagt Füllgrabe-Amling. Susanne Hilt hält auch andere Methoden für sinnvoll. „Jeder muss da sein eigenes System entwickeln“, sagt die Psychologin. Es sei auch denkbar, dass beispielsweise die kroatische Mutter mit ihrem Kind zu Hause immer nur Kroatisch spreche, unterwegs aber Deutsch. „Wichtig ist, dass eine Regelmäßigkeit für das Kind und für die Eltern erkennbar ist“, sagt Hilt. Eine Sprachverwirrung durch die Multilingualität oder gar eine Verzögerung in der Entwicklung des Kindes müssen Eltern nicht befürchten, meint Hilt. „Auch wenn der Kontakt mit der anderen Sprache nur alle paar Tage stattfindet, wird das Kind keinen Schaden nehmen. Auch diese kleinen Impulse können zumindest das Interesse für weitere Sprachen fördern“."
+  ],
+  "questions": [
+   {
+    "q": "Mehrsprachig erzogene Kinder sind meist",
+    "options": [
+     {
+      "key": "a",
+      "text": "kommunikativer."
+     },
+     {
+      "key": "b",
+      "text": "ideenreicher."
+     },
+     {
+      "key": "c",
+      "text": "sensibler."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Mehrsprachige Erziehung gelingt, wenn",
+    "options": [
+     {
+      "key": "a",
+      "text": "das Kind einen emotionalen Bezug zur Sprache hat."
+     },
+     {
+      "key": "b",
+      "text": "die Eltern aus dem Zielsprachenland kommen."
+     },
+     {
+      "key": "c",
+      "text": "die Eltern die Bildungsziele konsequent verfolgen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Damit ein Kind eine weitere Sprache zweisprachig erlernt,",
+    "options": [
+     {
+      "key": "a",
+      "text": "muss die Sprachvermittlung so früh wie möglich anfangen."
+     },
+     {
+      "key": "b",
+      "text": "reicht es, im Grundschulalter mit der Zweitsprache zu beginnen."
+     },
+     {
+      "key": "c",
+      "text": "sollte im Kindergarten mit der Sprachvermittlung begonnen werden."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Wechselt die Bezugsperson zwischen zwei Sprachen, lernt das Kind die Zweitsprache",
+    "options": [
+     {
+      "key": "a",
+      "text": "bei systematischer Vermittlung der Sprache."
+     },
+     {
+      "key": "b",
+      "text": "sofern es versteht, wann die Sprachen gewechselt werden."
+     },
+     {
+      "key": "c",
+      "text": "wahrscheinlich nicht."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Sollten Kinder nur alle paar Tage Kontakt zur Zweitsprache haben,",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist eine Entwicklungsverzögerung möglich."
+     },
+     {
+      "key": "b",
+      "text": "kann das Interesse an anderen Sprachen verloren gehen."
+     },
+     {
+      "key": "c",
+      "text": "schadet dies der Entwicklung der Zweitsprache nicht."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-19",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Gesundes Essen",
+  "source": "quiz/60.html",
+  "heading": "Gesundes Essen",
+  "passage": [
+   "Für Kinder sind regelmäßige Mahlzeiten wichtig, um volle Konzentrations- und Leistungsfähigkeit zu gewährleisten. Um gut in den Tag zu kommen, sollte jedes Schulkind mit einem ausgewogenen Frühstück starten. Aber eine Umfrage kam zu erschreckenden Ergebnissen: Jedes siebte Kind isst morgens nichts, bevor es in die Schule geht. Die Gründe dafür sind vielfältig: Jeder vierte Befragte gab an, dass sein Kind morgens keinen Appetit habe. Und sogar jede dritte Mutter und jeder dritte Vater sagten, dass morgens keine Zeit für Frühstück sei. Für eine gesunde Morgenmahlzeit sollte man jedoch immer Zeit freischaufeln, rät Ernährungswissenschaftlerin Alexandra Krotz. Mit leerem Magen können Körper und Geist keine Leistung erbringen. Die Folge: Die Kinder sind reizbar, nervös und können sich nicht richtig konzentrieren. Und das ist schon auf dem Schulweg wichtig: Kinder bewegen sich sicherer, wenn sie rechtzeitig aufgestanden sind und entspannt gefrühstückt haben. Zu einem gesunden Frühstück eignen sich an den besten Vollkornbroten mit fettarmer Wurst oder Käse, aber auch Müslis mit Milch oder Joghurt, Nüssen und frisches Obst. Wer morgens keinen Hunger hat, sollte wenigstens eine Kleinigkeit zu sich nehmen - etwa eine Banane essen und dazu einen Kakao trinken - und das ausgiebige Frühstück dann etwas später nachholen. In einigen Schulen wird gemeinsam gefrühstückt. Hier gilt es, je nach Vereinbarung mit Erziehern und Lehrern, ein leckeres Frühstück zusammenzustellen. Wer seinen Kindern ein zweites Frühstück einpackt, sollte auf Abwechslung und die geeignete Verpackung achten. Am besten eignet sich eine Brotdose - die spart Verpackungsmüll und vermeidet zermatschte Brote. Zudem lassen sich darin auch Obst und Gemüse sicher transportieren. Eine gute Ergänzung zu lecken belegten Vollkornbroten ist Rohkost. Dazu eignen sich besonders transportsichere feste Sorten wie Möhren, Kohlrabi, Cherrytomaten, Trauben oder Äpfel. Je nach Jahreszeit und Vorliebe der Kinder können Sie als Eltern hierbei für Abwechslung sorgen. Heutzutage wird Schulmilch leider nicht mehr in allen Schulen angeboten. Schade, denn Milch liefert wichtiges Calcium, Eiweiß und viele B-Vitamine. Wer als Kind die Möglichkeit hat, in der Schule Milch zu trinken, sollte darauf nicht verzichten. Und selbst Milchmuffel dürften zufrieden sein: Da Milch in vielen Varianten angeboten wird - von Erdbeermilch über Kakao zu Vanillemilch -, ist für jedes Kind das Richtige dabei. Generell ist der Wasserbedarf von Kindern im Verhältnis zum Körpergewicht höher als bei Erwachsenen. Trinken Kinder zu wenig, beeinträchtigt dies schneller die körperliche und geistige Leistungsfähigkeit. Kinder sollten deshalb je nach Alter mindestens 0,7 Liter bis 1,2 Liter trinken - Milch nicht mitgerechnet. Wenn das Kind viel Sport treibt oder tobt und bei besonders warmen Tagen brauchen die Kinder entsprechend mehr Flüssigkeit. Viele Kinder trinken zu wenig. Häufig vergessen sie ganz einfach zu trinken, wenn sie konzentriert spielen oder lernen. Ganz wichtig ist es daher, Kinder immer mal wieder zum Trinken aufzufordern und auch zwischen den Mahlzeiten den Durst zu löschen, auch während der Unterrichtsstunden. Am besten sind Wasser, Kräutertees und Saftschorlen geeignet. Übrigens: Fast ein Viertel aller Schüler in Deutschland trinkt vormittags nichts oder fast nichts. Das hat eine Untersuchung der Universität Paderborn zum Trinkverhalten vor und während der Unterrichtszeit ergeben. Die unzureichende Flüssigkeitsaufnahme führte dabei nachweislich zu Einschränkungen der geistigen und körperlichen Leistungsfähigkeit. Kinder mögen Süßes. Schokoriegel und Süßigkeiten sollten allerdings beim Pausenbrot nicht die Regel sein. Eine gute Alternative dazu sind Trockenfrüchte, Fruchtschnitten oder Studentenfutter. Sie liefern wichtige Vitamine und Mineralstoffe und sind als Energieschub zwischendurch geeignet. Aber Vorsicht: Sie enthalten auch viel Energie und sollten gerade von Kindern, die leichtes Übergewicht haben, nur in geringen Mengen gegessen werden. Viele Eltern nehmen sich morgens nicht die Zeit, mit ihren Kindern zu frühstücken, und geben Ihnen lieber Geld mit, damit sie sich auf dem Schulweg ein Frühstück kaufen können. Versuchen Sie, das zu vermeiden. Denn die meisten Kinder legen das Geld in Süßwaren oder Fast Food, Cola oder andere Süßgetränke an. Die Mittagsverpflegung in Schulen kann sehr unterschiedlich sein. Ein weiteres Pausenbrot wäre jedenfalls eine Zumutung für die Kinder. Deshalb gibt es verschiedene Systeme für die Versorgung am Mittag - Catering, kochende Eltern oder Profi-Küchen mit geschultem Personal. Klar ist: Für die Kinder sind Pausen und regelmäßige Mahlzeiten zur Aufrechterhaltung ihrer Leistungsfähigkeit wichtig. Daher sollte es im Interesse aller sein, den Kindern in der Schule eine geeignete Mittagsverpflegung zur Verfügung zu stellen."
+  ],
+  "questions": [
+   {
+    "q": "Einige Eltern",
+    "options": [
+     {
+      "key": "a",
+      "text": "haben selbst keinen Appetit auf ein Frühstück."
+     },
+     {
+      "key": "b",
+      "text": "lassen das Frühstück aus Zeitmangel ausfallen."
+     },
+     {
+      "key": "c",
+      "text": "schaufeln das Frühstück einfach in sich hinein."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Ein gesundes Frühstück",
+    "options": [
+     {
+      "key": "a",
+      "text": "erhöht auch die Sicherheit des Kindes auf dem Weg zur Schule."
+     },
+     {
+      "key": "b",
+      "text": "muss mindestens aus einem Glas Kakao oder Milch bestehen."
+     },
+     {
+      "key": "c",
+      "text": "sollte gemeinsam in der Schule angenommen werden."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Milch",
+    "options": [
+     {
+      "key": "a",
+      "text": "deckt den täglichen Flüssigkeitsbedarf."
+     },
+     {
+      "key": "b",
+      "text": "gehört zum Angebot der Schulkantinen."
+     },
+     {
+      "key": "c",
+      "text": "wird in verschiedenen Geschmacksrichtungen angeboten."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Kinder",
+    "options": [
+     {
+      "key": "a",
+      "text": "denken von alleine nicht immer daran, genug zu trinken."
+     },
+     {
+      "key": "b",
+      "text": "dürfen während des Unterrichts nichts trinken."
+     },
+     {
+      "key": "c",
+      "text": "können sich auch noch gut konzentrieren, wenn sie nicht genug getrunken haben."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Mittagessen",
+    "options": [
+     {
+      "key": "a",
+      "text": "sollte in der Schule angeboten werden."
+     },
+     {
+      "key": "b",
+      "text": "sollten die Kinder von zu Hause mitbringen."
+     },
+     {
+      "key": "c",
+      "text": "sollten Kinder bei den Eltern zu Hause bekommen."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-20",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Dienstmädchen",
+  "source": "quiz/61.html",
+  "heading": "Geschichte des Hauspersonals",
+  "passage": [
+   "Dienstmädchen war um1900 der am weitesten verbreiteten Beruf für Frauen. Aus heutiger Perspektive ist das verwunderlich, denn der Alltag eines Dienstmädchens war sehr hart. Was trieb also Frauen in diesen Beruf? Es waren vor allem Mädchen vom Land, die von ihren Eltern in die Stadt geschickt wurden, um dort zu arbeiten. Auf dem Land gab es kaum Stellen für Mädchen. Als Dienstmädchen, so hofften die Eltern, würden ihre Töchter wenigstens das Hauswirtschaften lernen - eine wichtige Fertigkeit als spätere Haus - und Ehefrau. Dabei war das enge Leben eines Dienstmädchens ohne viel Zeit genau das, was den Eltern gut an diesem Beruf erschien: da die Mädchen oft erst 14 oder 15 Jahre alt waren, waren sie in einer Familie behüteter als beispielsweise in der Fabrik. Allerdings kam es nicht selten vor, dass die Hoffnung auf eine Ausbildung enttäuscht wurde. Viele Mädchen wurden nicht eingearbeitet und angelernt, sondern mussten selber zusehen, wie sie das Arbeitspensum bewältigten. Leider verfügten die Eltern meist nicht über Kontakte in der Stadt. Die Mädchen fuhren mit dem Zug in die Fremde und mussten dann auf eigene Faust eine Stellung finden. Das machten sich auch dubiose Stellenvermittler an den Bahnöfen zu Nutze und verschafften den Mädchen Stellen in Kneipen als Kellnerinnen - damals eine Arbeit mit sehr schlechtem Ruf. Um diesen Missstand zu beenden, gründeten sich übrigens die Bahnhofsmissionen, die damals konfessionsübergreifend von den katholischen, evangelischen und jüdischen Gemeinden den ankommenden Mädchen erst einmal ein Bett bieten sollten. Wer etwas auf sich hielt, beschäftigte um 1900 ein Dienstmädchen: sowohl kleinbürgerliche Haushalte als auch großbürgerliche. Die unteren Schichten, also Handwerkerfamilien, eiferten den gehobeneren nach. Nach außen durfte es an nichts fehlen, auch wenn das Budget dafür knapp war. Gespart wurde da, wo es nicht sichtbar war: bei der Unterbringung und Ernährung der Dienstmädchen. In gehobeneren Schichten gab es gerne auch mehr Personal - ein Vorteil und Nachteil zugleich. Einerseits hatte das Dienstmädchen so mehr Gesellschaft und war weniger isoliert, anderseits gab es auch unter den Dienstboten eine Hierarchie und das Dienstmädchen war das unterste Glied. Anders als Fabrikarbeiter hatten Dienstboten keine geregelten Arbeitszeiten. Sie mussten, wenn nötig, ihren Dienstherren rund um die Uhr zur Verfügung stehen. Das Dienstmädchen stand als Erste auf, befeuerte den Ofen, machte das Wasser zum Waschen und fürs Frühstück warm, servierte die Mahlzeiten, räumte wieder ab, spülte und putzte. Das Einkaufen gehörte zu den beliebten Tätigkeiten, denn das erlaubte es den Mädchen, einmal ohne Aufsicht in der Stadt unterwegs zu sein, andere Dienstmädchen zu treffen und sich auszutauschen. Fließendes Wasser gehörte um die Jahrhundertwende nicht zum Standard, so musste das Dienstmädchen auch Wasser schleppen. Erst wenn alle Arbeit erledigt war, konnte das Dienstmädchen schlafen gehen. Die wenige freie Zeit am Abend reichten oft nur, um die eigene Kleidung auszubessern. Alle vierzehn Tage durften die Mädchen sonntags für zwei Stunden das Haus verlassen, das war der einzige Ausgang, den sie hatten. Der Lohn bestand im Wesentlichen aus Kost und Unterkunft. Etwas zurücklegen für später konnte kaum ein Mädchen. Auch die Unterbringung ließ zu wünschen übrig. Von Berliner Dienstmädchen weiß man, dass sie oft noch nicht einmal eine eigene Kammer hatten, sondern auf so genannten Hängeböden schliefen, eine kleine Fläche von vielleicht mal zwei Metern bei einer Raumhöhe von etwa 1,50 Meter. Wenig Schlaf, und dann auch noch schlechter Schlaf: Vielen Mädchen waren die Strapazen trotz ihres jungen Alters anzusehen. Für die meisten war es nur eine Zwischenstation. Heirateten sie, beendeten die jungen Mädchen dieses Arbeitsverhältnis und stattdessen war die junge Frau selber Hausfrau und Herrin eines eigenen Haushalts."
+  ],
+  "questions": [
+   {
+    "q": "Die Eltern ließen ihre Töchter als Dienstmädchen arbeiten,",
+    "options": [
+     {
+      "key": "a",
+      "text": "damit sie die Jahre bis zur Arbeit in der Fabrik überbrücken konnten."
+     },
+     {
+      "key": "b",
+      "text": "damit sie lernten, einen Haushalt zu führen."
+     },
+     {
+      "key": "c",
+      "text": "damit sie besser beaufsichtigt waren als zu Hause."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Stellen fanden die Mädchen zumeist",
+    "options": [
+     {
+      "key": "a",
+      "text": "durch Vermittler, die ins Dorf kamen."
+     },
+     {
+      "key": "b",
+      "text": "alleine."
+     },
+     {
+      "key": "c",
+      "text": "mit Hilfe ihrer Eltern."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Dienstmädchen gab es",
+    "options": [
+     {
+      "key": "a",
+      "text": "fast nur bei reicheren Leuten."
+     },
+     {
+      "key": "b",
+      "text": "auch bei den weniger reichen Leuten."
+     },
+     {
+      "key": "c",
+      "text": "in jedem Haus in der Stadt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Dienstmädchen",
+    "options": [
+     {
+      "key": "a",
+      "text": "mussten länger arbeiten als Fabrikarbeiter."
+     },
+     {
+      "key": "b",
+      "text": "konnten sich am Sonntag zwei Stunden mit anderen Dienstmädchen treffen."
+     },
+     {
+      "key": "c",
+      "text": "durften nicht alleine einkaufen gehen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Dienstmädchen bekamen",
+    "options": [
+     {
+      "key": "a",
+      "text": "fast kein Geld."
+     },
+     {
+      "key": "b",
+      "text": "ein eigenes Zimmer."
+     },
+     {
+      "key": "c",
+      "text": "Geld, um für später zu sparen."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-21",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Reitergruppe",
+  "source": "quiz/75.html",
+  "heading": "Korbjagd zu Pferde",
+  "passage": [
+   "Wer sich unter dem zweimal pro Woche stattfindenden Training auf dem Wiesbadener Hofgut Adamstal eine Art „Kuschelrunde“ vorgestellt hatte, der wird schnell eines Besseren belehrt, und der neugierige Betrachter fühlt sich eher auf einen Fußballplatz als in eine Reithalle versetzt. Die festliegenden Spielzüge, die es einzustudieren gilt, sind Bestandteil einer Sportart, die hierzulande allenfalls eine Randerscheinung ist: Horse-Ball. „Es kommen immer mehr Aktive dazu“, versichert jedoch Hans-Jürgen Faust (59), Hausherr auf Hofgut Adamstal und Präsident des Deutschen Horse-Ball-Verbandes. Irgendwo in Hagen, Düsseldorf, München oder Heidelberg soll es noch ein paar vereinzelte Akteure geben, das eigentliche Geschehen aber spielt sich hier ab, wo einer der wohl kleinsten Sportverbände Deutschlands vor 15 Jahren aus der Taufe gehoben wurde und wo die erste Mannschaft der Reitergruppe Wiesbaden (RGW) identisch ist mit der National-Auswahl. Aber diesen Sport betreiben nicht nur Erwachsene: Die jüngsten Spieler sind nicht älter als acht. Horse-Ball ist -vereinfacht gesagt - eine Art Basketball zu Pferde. An den beiden Enden des zirka 25 mal 70 Meter großen Spielfeldes sind die Korbringe nicht waagerecht, sondern senkrecht ausgerichtet und mit Fangnetzen versehen, in denen die Bälle nach einem gelungenen Spielzug landen. Keine leichte Aufgabe, wie die bereits erwähnten ersten Trainingseindrücke zeigen, aber Übung macht eben auch hier den Meister. Zumindest auf nationaler, sprich: Wiesbadener Ebene. Darüber hinaus gilt es, immer wieder Lehrgeld zu zahlen, vor allem bei Gastspielen im Heimatland Frankreich, wo Horse-Ball vor rund 25 Jahren erfunden wurde und einen viel höheren Stellenwert als hierzulande genießt. Sogar eine eigene Profiliga gibt es bei unseren südwestlichen Nachbarn, die bei den Mitte August anstehenden Europameisterschaften einmal mehr nicht nur Gastgeber, sondern auch wieder Anwärter auf den Titel sind. Wer es übrigens selbst einmal ausprobieren möchte: Im kommenden Monat bieten die Wiesbaden Buffalos für maximal zwölf Teilnehmer einen Einstiegs-Lehrgang an. Dabei mitzubringen sind reiterliche Grundkenntnisse und ein so genannter Dreipunkt- Helm. Alles andere wird - inklusive Vierbeiner - bei Bedarf gestellt. „Natürlich können auch eigene Pferde mitgebracht werden“, sagt Faust. Die Tiere müssen „sozialverträglich“ sein, erläutert der 59-Jährige, und das nicht nur im Umgang mit dem Reiter, sondern vor allem untereinander. „Im richtigen Wettkampf kann es auch schon mal zu Zusammenstößen kommen“, weiß Faust, für den Horse-Ball zu einem ganz persönlichen „Steckenpferd“ geworden ist, dass in der vielfältigen Angebotspalette des riesigen Hofguts eine Art Sonderstatus einnimmt. Damit es trotz unvermeidlichen Körperkontakts kaum einmal zu ernsthaften Verletzungen kommt, tragen nicht nur die Pferde vorgeschriebene Bandagen an den Beinen, sondern auch für die Reiter gibt es eine spezielle Vorrichtung: Ein Gurt, der unter dem Bauch der Tiere die beiden Steigbügel miteinander verbindet, gewährt selbst dann noch sicheren Halt, wenn sich der Spieler aus vollem Galopp heraus aus dem Sattel fallen lässt, um den Ball vom Boden aufnehmen zu können. Um die Handhabung dabei ein wenig zu vereinfachen, ist das runde Leder mit Fangriemen versehen, die ein sicheres Zugreifen auch mit einer Hand ermöglichen. Aber noch eine Besonderheit weist Horse-Ball auf: Es ist die einzige Pferdesportart, bei der der gebraucht einer Gerte (das ist ein kleiner Stock, mit dem das Pferd leicht geschlagen wird) ausdrücklich verboten ist, wie Faust betont. Damit tritt er auch etwaigen Befürchtungen entgegen, dass es zu Tierquälerei kommen könnte. Der Chef des Hofgut Adamstal: „Das Gegenteil ist der Fall. Die Tiere können beim Horse-Ball ihre natürlichen Verhaltensweisen ausleben und haben sogar Spaß dabei“. Zumindest mehr als der eine oder andere Reiter, wie es angesichts des strengen Trainings den Eindruck macht."
+  ],
+  "questions": [
+   {
+    "q": "Aktive der Wiesbadener Reitergruppe",
+    "options": [
+     {
+      "key": "a",
+      "text": "bilden die deutsche Nationalmannschaft."
+     },
+     {
+      "key": "b",
+      "text": "spielen schon als Achtjährige in der deutschen Nationalmannschaft mit."
+     },
+     {
+      "key": "c",
+      "text": "unterstützen die deutsche Nationalmannschaft."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Basketball-Körbe",
+    "options": [
+     {
+      "key": "a",
+      "text": "hängen wie beim normalen Basketball."
+     },
+     {
+      "key": "b",
+      "text": "sind mit dem Netz nach oben aufgehängt."
+     },
+     {
+      "key": "c",
+      "text": "sind so gedreht, dass ihre Öffnungen nach der Seite zeigen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Wer an einem Horse-Ball-Lehrgang teilnimmt,",
+    "options": [
+     {
+      "key": "a",
+      "text": "braucht ein eigenes Pferd."
+     },
+     {
+      "key": "b",
+      "text": "kann sein eigenes Pferd einsetzen."
+     },
+     {
+      "key": "c",
+      "text": "muss sein Pferd jedes Mal mitbringen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Beim Horse-Ball-Spiel",
+    "options": [
+     {
+      "key": "a",
+      "text": "wird ein Fußball verwendet."
+     },
+     {
+      "key": "b",
+      "text": "darf der Ball in die Hand genommen werden."
+     },
+     {
+      "key": "c",
+      "text": "darf der Ball nicht auf den Boden fallen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Das Training ist so streng, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "die Reiter oft mehr Stress zu empfinden scheinen als die Tiere."
+     },
+     {
+      "key": "b",
+      "text": "die Tiere ihre naturgegebenen Anlagen nicht ausleben können."
+     },
+     {
+      "key": "c",
+      "text": "es Pferden und Reitern oft kein Vergnügen macht."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-22",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Brigitte Vollmer",
+  "source": "quiz/77.html",
+  "heading": "Lehrkräftepreis: Lehrerin aus Frankfurt ausgezeichnet",
+  "passage": [
+   "Fast 3000 Jahre sind vergangen, seit der griechische Dichter Homer eines der berühmtesten Werke der Weltliteratur, die Ilias, niedergeschrieben haben soll. Bei Schülern dafür heutzutage noch Interesse zu wecken, ist gewiss für jeden Lehrer eine Herausforderung. Doch Brigitte Vollmer gelingt es, ihre Schüler für die alten Texte zu begeistern – so spannend und plastisch sind ihre Schilderungen, mit denen sie die Heldensagen der Antike zum Leben erweckt. Mehreren Generationen von Schülern hat die 66-Jährige diese Werke nahegebracht. Seit 38 Jahren unterrichtet sie Griechisch, Latein und Philosophie am Heinrich-von-Gagern-Gymnasium in Frankfurt – dort hat sie direkt nach ihrem Referendariat angefangen und ist geblieben. Seit 22 Jahren fungiert sie außerdem als Fachbereichsleiterin. Vor Kurzem, wenige Monate vor Ende ihres Berufslebens, hat sie für ihr pädagogisches Wirken den Deutschen Lehrkräftepreis erhalten, für den sie von ihren Schülerinnen und Schülern nominiert worden war. Es war ihre erste Nominierung bei einem Wettbewerb, und diese hatte gleich durchschlagenden Erfolg, obwohl über 6000 Bewerbungen eingegangen waren.",
+   "Ihre Liebe zu alten Sprachen wurde schon während ihrer Schulzeit in Marburg geweckt: „Ich hatte einen wunderbaren Griechischlehrer und einen fantastischen Lateinlehrer“, erzählt sie mit glänzenden Augen. Bald war ihr klar: „Wenn ich irgendwas studiere, dann diese Fächer.“ [...] „Obwohl meine Eltern von diesen Plänen zunächst alles andere als beglückt waren“, erinnert sie sich lachend. Sie müsse wohl irgendwann einen reichen Mann heiraten, um finanziell über die Runden zu kommen, hieß es in der Familie. Schließlich sahen schon damals die Berufsaussichten für Geisteswissenschaftler nicht immer rosig aus. Dabei wussten ihre Eltern genau, dass das Heiraten ihr damals noch gar nicht in den Sinn kam: „Meinen Mann habe ich erst kennengelernt, als ich 35 Jahre alt war – und die Hauptverdienerin in unserer Familie war dann immer ich“, schmunzelt sie.",
+   "Die Sorge ihrer Eltern, dass sie in eine finanziell prekäre Situation geraten könnte, war also unbegründet. Denn nachdem sie sich im Studium neben Griechisch und Latein auch noch der Philosophie, der Archäologie und der Kunstgeschichte gewidmet hatte, entschied sie sich für eine Schullaufbahn. Allerdings erst nach einigem Zögern und eigentlich nur aus Vernunftgründen. Vor Beginn ihres Referendariats in Darmstadt haben sie nämlich etliche Zweifel geplagt, erzählt sie: „Klar, Wissen vermitteln, anderen etwas erklären – das konnte ich. Aber ich habe mich daran erinnert, wie frech wir früher manchmal zu unseren Lehrern waren. Und ich dachte: Jetzt kriegst du das zurück.“ Doch weit gefehlt: Begeistert seien die Elft Klässler gewesen, die sie damals unterrichtete. Wohl auch deshalb, weil sie beeindruckt waren von ihrem Wissen – und vor allem von ihrer Leidenschaft für die Fächer, die sie unterrichtete.",
+   "Der Deutsche Lehrkräftepreis wird jährlich vergeben. Dank dieser Initiative können Schüler besondere Anerkennung und Dankbarkeit für einen Lehrer oder eine Lehrerin ihrer Wahl zum Ausdruck bringen. Die Lehrer werden von Schülern aus dem laufenden oder vorherigen Abschlussjahr vorgeschlagen und in Texten, Fotos oder Videos präsentiert. Die Schüler arbeiten dabei entweder allein oder in einem Team. Sechs Abiturienten meldeten Brigitte Vollmer gemeinsam bei dem Wettbewerb an. „Kurz vor der Abiturprüfung haben wir von dem Preis erfahren und dachten sofort, dass Frau Vollmer die Richtige dafür ist“, erzählt der 19-jährige Leon Walter. „Kein Lehrer hat uns so gut auf das Abitur vorbereitet wie sie, dafür sind wir ihr wirklich dankbar.“ Um die Jury mit ihrem Beitrag zu überzeugen, drehten die Schüler zusammen ein Video, in dem sie Frau Vollmer vorstellten.",
+   "„Über den Lehrkräftepreis habe ich mich riesig gefreut“, sagt sie. „Es ist für mich nicht leicht, dass ich mich nun in den Ruhestand verabschieden muss, aber das ist ein gelungener Abschluss meiner beruflichen Laufbahn.“ Auch wenn sie ihre Arbeit vermissen wird, blickt sie optimistisch in die Zukunft: Denn sie möchte nicht ganz mit dem Unterrichten aufhören, sondern unter anderem an der Volkshochschule Kurse geben. Ob sie nicht erst mal Urlaub machen wolle? „Danach steht mir jetzt eigentlich nicht der Sinn. Ich mache vielleicht ein paar kleine Wochenendausflüge, aber ich habe eigentlich ganz andere Pläne.“ Denn einige ihrer Abiturienten möchten mit ihr einen privaten Lesekreis organisieren – eine Idee, die sie begeistert. Die Werke der antiken Dichter werden sie also weiterhin begleiten."
+  ],
+  "questions": [
+   {
+    "q": "Brigitte Vollmer",
+    "options": [
+     {
+      "key": "a",
+      "text": "Erhielt kurz vor Eintritt in den Ruhestand einen Preis."
+     },
+     {
+      "key": "b",
+      "text": "Wechselte in ihrer beruflichen Laufbahn mehrmals die Schule."
+     },
+     {
+      "key": "c",
+      "text": "Wurde schon mehrfach für Auszeichnungen vorgeschlagen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Frau Vollmers Eltern vermuteten, dass ihre Tochter",
+    "options": [
+     {
+      "key": "a",
+      "text": "Am liebsten direkt nach dem Studium heiraten wolle."
+     },
+     {
+      "key": "b",
+      "text": "Mit ihrem Studium gute Perspektiven haben werde."
+     },
+     {
+      "key": "c",
+      "text": "Womöglich nicht genug für ihren Lebensunterhalt verdienen könne."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Frau Vollmer befürchtete, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "Die Schüler sich im Unterricht schlecht benehmen würden."
+     },
+     {
+      "key": "b",
+      "text": "Die Schüler wenig Interesse an ihren Fächern hätten."
+     },
+     {
+      "key": "c",
+      "text": "Nie kein Talent für das Unterrichten hätte."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Frau Vollmers Schüler",
+    "options": [
+     {
+      "key": "a",
+      "text": "Haben erst nach dem Abitur von dem Wettbewerb erfahren."
+     },
+     {
+      "key": "b",
+      "text": "Reichten für den Wettbewerb verschiedene Einzelbeiträge ein."
+     },
+     {
+      "key": "c",
+      "text": "Wollten ihr für die gelungene Prüfungsvorbereitung Anerkennung zeigen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Brigitte Vollmer freut sich darauf,",
+    "options": [
+     {
+      "key": "a",
+      "text": "Bald Zeit für ausgedehnte Reisen zu haben."
+     },
+     {
+      "key": "b",
+      "text": "Mit ehemaligen Schülern ein Projekt zu planen."
+     },
+     {
+      "key": "c",
+      "text": "Nun endlich in Pension gehen zu können."
+     }
+    ],
+    "answer": "b"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-23",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Nachtzug",
+  "source": "quiz/79.html",
+  "heading": "Im Nachtzug durch Europa",
+  "passage": [
+   "Nachtzüge wecken heute oft nostalgische Vorstellungen. Man denkt etwa an den Luxus des Orient Express, der seine meist gut betuchte Kundschaft innerhalb weniger Tage von Paris nach Istanbul brachte, an Landschaften, die an den Zugfenstern vorbeirauschen, und das sanfte Rattern eines Zuges, das einen in den Schlaf wiegt. Doch hält die Realität, was solche Bilder versprechen?",
+   "„Teilweise“, meint die Studentin Sofia Osterhagen. Sie ist schon im Nachtzug von München nach Florenz, von Oslo nach Bergen und von Stockholm nach Kiruna gereist. Bei ihrer ersten Fahrt habe sie vor Aufregung nicht geschlafen, erzählt sie. Und auch sonst seien die Nächte im Zug oft unruhig, dafür sorgten etwa schnarchende Passagiere. Natürlich wäre Fliegen schneller und auf vielen Strecken sogar günstiger. Doch die lange Anreise gebe ihr Zeit, sich mit Mitreisenden zu unterhalten. „Die Leute erzählen während einer Zugfahrt viel aus ihrem Leben. Man erfährt mehr, als es bei Zufallsbekanntschaften oft der Fall ist. Das fasziniert mich», erklärt sie.",
+   "Früher, als das Fliegen teuer und das Reisen beschwerlich war, waren Nachtzüge eine Notwendigkeit. Heute, im Zeitalter von Billigfliegern und ausgebauten Autobahnen, haben sie eher ein Nischendasein. Doch es gibt sie noch, die Liebhaber des langsamen Reisens. So wie Familie Schneider aus Bayern. Vater Thomas erinnert sich an eine besonders anstrengende Autofahrt mit seinen kleinen Kindern in den Urlaub. Sie quälten sich durch Staus, die Kinder stritten sich auf der Rückbank, und alle waren fix und fertig, als sie endlich ankamen. Für die Rückfahrt buchten sie kurzerhand einen Nachtzug. Und siehe da: Die Kinder schliefen tief und fest, die Eltern konnten sich entspannen und kamen völlig ausgeruht am Zielort an. Doch als sein jüngster Sohn die Augen öffnete, rief er: „Das war meine beste Reise! Ein fahrendes Bett! Ich will jetzt immer nur noch Nachtzug fahren!“ Vor allem der Kinder wegen haben die Schneiders auch für den diesjährigen Urlaub eine Fahrt im Nachtzug gebucht.",
+   "Dass die Nachtzüge, die durch Europa fahren, nicht immer sonderlich bequem sind, darüber wird häufig geklagt. Fahrgäste bemängeln, dass die Waggons teilweise sehr in die Jahre gekommen sind und nur wenige Annehmlichkeiten bieten. Ist vielleicht auch dies ein Grund, warum Geschäftsreisende diese Transportmöglichkeit nur selten in Betracht ziehen?",
+   "„Das würde für mich keine große Rolle spielen“, meint Florian Kirsch, Vertriebsleiter eines mittelständischen Unternehmens. Viel wichtiger sei der Faktor Zeit. „Wer will schon zwei Nächte im Zug verbringen, bloß weil er einen Termin in einer anderen Stadt hat?",
+   "Wenn Nachtzüge konkurrenzfähig sein wollen, müssen sie mehr Schnelligkeit bieten, erklärt Florian Kirsch. Er selbst nimmt für längere Geschäftsreisen ausschließlich des Flugzeugs. Trotz des Verzichts der DB auf eigene Nachtzüge plant sie nun, zusammen mit europäischen Partnern wie der ÖBB und der französischen SNCF, mehr Verbindungen über Nacht anzubieten – etwa durch Kooperationen, die den europäischen Nachtzugverkehr ausbauen sollen. Ein französisches Start-up setzt zudem auf moderne Züge mit viel Privatsphäre, um die Attraktivität zu steigern."
+  ],
+  "questions": [
+   {
+    "q": "Sofia Osterhagen fährt gerne mit dem Nachtzug, weil",
+    "options": [
+     {
+      "key": "a",
+      "text": "dieser im Vergleich zu Flugreisen oft billiger ist."
+     },
+     {
+      "key": "b",
+      "text": "man dort leicht mit anderen Fahrgästen ins Gespräch kommt."
+     },
+     {
+      "key": "c",
+      "text": "sie während der Fahrt meist gut schlafen kann."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Deutsche Bahn",
+    "options": [
+     {
+      "key": "a",
+      "text": "hat der Österreichischen Bundesbahn einige Züge abgekauft."
+     },
+     {
+      "key": "b",
+      "text": "möchte mehr Fahrten über Nacht anbieten."
+     },
+     {
+      "key": "c",
+      "text": "verzichtet aus ökonomischen Gründen auf eigene Nachtzüge."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Die Reise mit dem Nachtzug",
+    "options": [
+     {
+      "key": "a",
+      "text": "empfand Tom Schneider insgesamt als erholsam."
+     },
+     {
+      "key": "b",
+      "text": "hat Tom Schneiders Sohn begeistert."
+     },
+     {
+      "key": "c",
+      "text": "möchte Tom Schneider nicht wiederholen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Florian Kirsch verzichtet auf längere Zugreisen, weil",
+    "options": [
+     {
+      "key": "a",
+      "text": "er im Zug ungern arbeitet."
+     },
+     {
+      "key": "b",
+      "text": "er mit dem Flugzeug Zeit spart."
+     },
+     {
+      "key": "c",
+      "text": "es ihm an Bequemlichkeit fehlt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Züge des französischen Start-ups sollen",
+    "options": [
+     {
+      "key": "a",
+      "text": "den Fahrgästen viel Privatsphäre bieten."
+     },
+     {
+      "key": "b",
+      "text": "vor allem eine finanzkräftige Zielgruppe ansprechen."
+     },
+     {
+      "key": "c",
+      "text": "zunächst Zielorte nördlich von Frankreich anfahren."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-24",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Die ganze Welt",
+  "source": "quiz/102.html",
+  "heading": "Die ganze Welt auf dem eigenen PC",
+  "passage": [
+   "„Google Earth“ das digitale Abbild der Erde mit Satelliten- und Luftbildern, ist seit 2006 im Internet. Und es gibt auch eine deutsche Version. Ohne langes Training, gewissermaßen von einer Sekunde zur anderen, wird man mit „Google Earth“ zum Weltraumfahrer und Astronauten. Der Computer ersetzt das Weltraumschiff, die Computermaus den Steuerknüppel. Nutzer können sich auf einen Kontinent, ein Land, eine Stadt, sogar aufs eigene Haus oder in die Fußballstadien des Landes zoomen: inzwischen gibt es „Google Earth“ in einer völlig neuen Version - mit viermal mehr Daten als bisher und erstmals auch in deutscher Sprache. (http://earth.google.com).",
+   "„Deutschland ist unser wichtigster Standort“, sagte John Hanke, Leiter von Googles Keyhole-Gruppe. Keyhole, dessen Chef Hanke bis zur Übernahme durch Google im Oktober 2004 war, hat die Software für „Google Earth“ entwickelt. „Rund ein Fünftel der Erde - auf dieser Fläche wohnt fast die Hälfte der Weltbevölkerung - haben wir jetzt dargestellt. Viermal so viele Daten wie bisher“. Deutschland sei weltweit das einzige Land, für das komplett hochauflösendes, also besonders genau abbildendes Material zur Verfügung stand, erklärt Hanke. Ein Bildpunkt (Pixel) entspricht dabei 15 Metern auf der Erde. Größere deutsche Städte beispielsweise werden in der höchstmöglichen Auflösung sogar mit zehn Zentimetern pro Pixel dargestellt. Kleinere Städte jedoch, wie etwa Hameln, sind nach wie vor sehr grob dargestellt.",
+   "Neugierige Reporter, die über den Gartenzaun von Nachbarn oder bekannten Persönlichkeiten sehen wollen, haben Pech: „Google Earth“ bietet keine Livebilder. Die Daten stammen von Flugzeugen und drei Satelliten und können viele Monate alt sein. So kommt es, dass etwa ein Sportstadion in Hannover lange Zeit ohne Rasen zu sehen war - die Aufnahme stammt aus der Zeit der Renovierung.",
+   "Ursprünglich waren es nur Kunden aus dem Bereichen Militär und Immobilien, die sich für die verrückte Idee interessierten, die Erde im Internet nachzubilden. Doch aus Hankes „fixer Idee“ wurde ein Renner. Da es sich bei „Google Earth“ um einen offenen Standard handelt und nur die professionellen Produkte Geld kosten, entwickelt sich rundherum eine immer größer werdende Familie von Anwendern, die Möglichkeiten zur Nutzung der Bilder sehen. Künftig soll das Programm nach dem Prinzip der freien Enzyklopädie Wikipedia durch die Informationen und Beiträge alle Nutzer wachsen, sagt Hanke.",
+   "„Google Earth“ zählt inzwischen zu den weltweit am häufigsten angeklickten Internetseiten. Wenn TV-Stationen in den USA ihre Nachrichten beginnen, fliegen sie mit „Google Earth“ zum Ort des Geschehens. Wegen des riesigen Erfolges sind auch die Mitstreiter Yahoo und Microsoft auf den Zug gesprungen und versuchen, mit der Idee von „Google Earth“ Geld zu verdienen.",
+   "Das Spektrum neuer Anwendungen von „Google Earth“ reicht von nützlich bis negativ. So kann man sich die Standorte billiger Tankstellen oder Weltmeisterschafts- Stadien mit Zeittafeln der Fußballspiele genauso auf einer Karte anzeigen lassen wie die Wohnorte aller in Florida erfassten Verbrecher, Name, Adresse und Polizeifoto inklusive. Von Datenschutz kann dort also nicht die Rede sein. Die Kaufhauskette „Kaufhof“ und das Internet-Reisebüro lastminute.de sind die ersten deutschen Unternehmen, die sich die neue Technik zunutze gemacht haben.",
+   "Mit der neuen Version von „Google Earth“ öffnet sich auch ein völlig neues Kapitel der Routenplanung bei Reisen. Je mehr Informationen gesammelt und dargestellt werden, desto besser werden die Ergebnisse bei der lokalen Suche. Einige Gebäude - vor allem in den USA - lassen sich ganz realistisch darstellen. In Deutschland dauert es jedoch noch etwas."
+  ],
+  "questions": [
+   {
+    "q": "Das Besondere an der neuen Version von „Google Earth“ ist, dass es",
+    "options": [
+     {
+      "key": "a",
+      "text": "von der gesamten Erde ein genaues Abbild bietet."
+     },
+     {
+      "key": "b",
+      "text": "von einigen Ländern ein genaueres Abbild bietet als früher."
+     },
+     {
+      "key": "c",
+      "text": "zunächst nur in deutscher Sprache bedient werden kann."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Bilder von „Google Earth“",
+    "options": [
+     {
+      "key": "a",
+      "text": "sind aktuell, d.h., ich kann mich selbst im Garten sitzen sehen."
+     },
+     {
+      "key": "b",
+      "text": "sind alle nicht ganz neu."
+     },
+     {
+      "key": "c",
+      "text": "werden bald als aktuelle Bilder zu Verfügung stehen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Für „Google Earth“ interessieren sich heute",
+    "options": [
+     {
+      "key": "a",
+      "text": "insbesondere Militärs und Immobilienhändler."
+     },
+     {
+      "key": "b",
+      "text": "Menschen aus vielen Berufsgruppen."
+     },
+     {
+      "key": "c",
+      "text": "vorwiegend die Nutzer der Enzyklopädie „Wikipedia“."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Negativ an „Google Earth“ ist laut Text, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "die Daten kommerziell genutzt werden."
+     },
+     {
+      "key": "b",
+      "text": "persönliche Daten öffentlich verfügbar sind."
+     },
+     {
+      "key": "c",
+      "text": "Verbrecher es nutzen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Positiv an „Google Earth“ ist laut Text, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "Gebäude in Deutschland wirklichkeitsnah abgebildet werden."
+     },
+     {
+      "key": "b",
+      "text": "man damit Lokale suchen kann."
+     },
+     {
+      "key": "c",
+      "text": "man sich damit orientieren kann."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-25",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Kellner",
+  "source": "quiz/123.html",
+  "heading": "Noch ein Wasser, bitte!",
+  "passage": [
+   "Die Semesterferien sind zu Ende und diese Woche beginnt an der Universität das Sommersemester. Aber nicht nur Vorlesungen und Seminare gehen wieder los. 73 Prozent der Berliner Studenten müssen neben dem Studium auch noch Geld verdienen. Ein beliebter Studentenjob ist der des Kellners. Denn erstens arbeitet man meist am Abend, so dass es keine Terminkollisionen mit den Vorlesungs- und Seminarprogrammen gibt. Zweitens findet man leicht einen Job, da es in der Nähe von Universitäten häufig viele Cafés und Kneipen gibt, die sehr gut besucht sind. Und je mehr Gäste, desto höher natürlich die Chancen auf Trinkgelder. Das ist auch wichtig, denn nur so kommt man auf einen akzeptablen Stundenlohn. Allerdings ist es in manchen Restaurants auch üblich, dass die Trinkgelder gesammelt und am Ende dann an alle Kellner gleichmäßig verteilt werden. Davon profitieren dann auch diejenigen, die nicht so engagiert und motiviert arbeiten. Als Kellner braucht man starke Nerven, denn der Gast hat immer recht. Manche Gäste machen es einem Kellner mit zahlreichen Beschwerden und Extrawünschen wirklich nicht leicht. Denn der Keller ist die Person, die direkt mit dem Gast in Kontakt kommt. Wenn das Essen nicht schmeckt, kalt ist oder nicht schnell genug zubereitet wird, bekommt der Kellner den Unmut der Gäste zu spüren, obwohl die „Schuld“ beim Koch liegt. Wer ist für den Job als Kellner geeignet? Man sollte offen sein und den Kontakt mit Menschen mögen und auf jeden Fall geduldig sein. Natürlich ist es wichtig, immer freundlich und zuvorkommend zu bleiben. Denn wenn der Service stimmt und der Kellner kompetent und freundlich wirkt, dann sitzt auch das Trinkgeld lockerer.",
+   "Kellnern war gestern.",
+   "Neben den klassischen Studentenjobs wie Kellnern und Nachhilfe geben greifen manche aber auch zu eher ungewöhnlichen Jobs. Wie zum Beispiel Jan, der in Berlin als Fahrradkurier arbeitet, oder Stefanie, die Testkäuferin. Jan fährt im Auftrag von Apotheken, Filmverleihfirmen oder Pizzadiensten im Schnitt zwischen 50 km und 200 km pro Tag. Um diesen Job machen zu können, braucht er eine sehr gute Kondition. Denn manche Strecken sind lang, und oft gibt es Gegenwind. Er arbeitet wie die meisten Fahrradkuriere auf selbständiger Basis und kommt auf einen Stundenlohn von etwa 10 Euro. Jan meint: „Reich wird man damit zwar nicht, aber man kann sagen: Wer schnell ist und gut, verdient als Fahrradkurier nicht schlecht.“ Am liebsten würde Jan von einem Kurierdienst in einem klassischen Arbeitsverhältnis angestellt werden. Das ist in der Branche aber eher die Ausnahme. Wäre er Angestellte, würde er vom Kurierdienst ein Grundgehalt bekommen und für die gefahrenen Aufträge eine kleine Provision. Einen der größten Vorteile seines Jobs sieht Jan darin, dass er sich den ganzen Tag im Freien bewegt und so die Beiträge für das Fitnessstudio spart. Außerdem lernt man so eine Stadt sehr gut kennen. Ein Nachteil ist, dass man auch bei Wind und Wetter oder bei dichtem Verkehr fahren muss. Aber das nimmt Jan in Kauf. Denn Kellnern oder ein Büro-Job wären nichts für ihn. Der Job von Stefanie ist ein wahrer Glückstreffer: Sie darf den ganzen Tag einkaufen und wird dafür auch noch bezahlt. Stefanie arbeitet als Testkäuferin, um Beratung und Service von Verkäufern in Geschäften zu testen. Ein typischer Arbeitseinsatz sieht bei ihr so aus: Nach der letzten Vorlesung an der Uni geht sie zum Beispiel in einen Modeladen. Dort überprüft sie als Erstes den Eingang auf Sauberkeit, schlendert dann zu den Ständen mit Hosen und Blusen und schaut, ob alles ordentlich sortiert und beschildert ist. Dann spricht sie eine Verkäuferin an und sagt, dass sie eine Bluse sucht. Damit testet sie, ob sie als Kundin von der Verkäuferin angemessen beraten wird. Die Verkäuferin sollte nachfragen, für welchen Anlass und in welcher Farbe die Kundin eine Bluse sucht. Leider läuft es nicht immer so, wie er sein sollte. In 90 Prozent der Fälle gibt es Grund zur Beschwerde, weil die Verkäuferin entweder unfreundlich oder uninteressiert ist. Bevor Stefanie die Läden wieder verlässt, kommt das Beste: Sie muss etwas kaufen, um die Kasse zu testen. 20 Euro bekommt sie dafür pro Test. Außerdem darf sie das, was sie kaufen sollte, auch noch behalten."
+  ],
+  "questions": [
+   {
+    "q": "Der Nebenjob als Kellner...",
+    "options": [
+     {
+      "key": "a",
+      "text": "hat an Attraktivität deutlich verloren."
+     },
+     {
+      "key": "b",
+      "text": "ist insgesamt sehr gut bezahlt."
+     },
+     {
+      "key": "c",
+      "text": "lässt sich gut mit dem Studium vereinbaren."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Wer als Kellner arbeitet...",
+    "options": [
+     {
+      "key": "a",
+      "text": "muss bei Beschwerden den Kontakt zwischen Koch und Gast herstellen."
+     },
+     {
+      "key": "b",
+      "text": "muss das Trinkgeld mit den Kollegen teilen."
+     },
+     {
+      "key": "c",
+      "text": "sollte nicht aus der Ruhe zu bringen sein."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Jan arbeitet gern als Fahrradkurier...",
+    "options": [
+     {
+      "key": "a",
+      "text": "weil er außer dem Grundgehalt noch eine Provision bekommt."
+     },
+     {
+      "key": "b",
+      "text": "weil er dann fest angestellt ist."
+     },
+     {
+      "key": "c",
+      "text": "weil er mit dem Verdienst ganz zufrieden ist."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Jan sagte...",
+    "options": [
+     {
+      "key": "a",
+      "text": "dass er durch seinen Job keine Ausgaben für ein Fitnessstudio hat."
+     },
+     {
+      "key": "b",
+      "text": "dass er lieber im Büro arbeiten würde."
+     },
+     {
+      "key": "c",
+      "text": "dass ihm schlechtes Wetter gar nicht stört."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Stefanie muss als Testkäuferin...",
+    "options": [
+     {
+      "key": "a",
+      "text": "auch den Service in Cafés und Kneipen überprüfen."
+     },
+     {
+      "key": "b",
+      "text": "einige Waren selbst bezahlen."
+     },
+     {
+      "key": "c",
+      "text": "sich beim Einkauf an einen festen Ablauf halten."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-26",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Weniger Euro",
+  "source": "quiz/131.html",
+  "heading": "Weniger Euro-„Blüten“ in Deutschland und Europa",
+  "passage": [
+   "Frankfurt/Main/Brüssel (dpa) – jeder hat schon einmal von ihnen gehört: „Blüten“, ein Synonym für Falschgeld. Aber wie viel Falschgeld gibt es wirklich? Tatsächlich wurden im vergangenen Jahr weniger Euro-Scheine, aber mehr Falschmünzen in Umlauf gebracht als im Vorjahr. Die Zahl der entdeckten gefälschten Papierscheine sank in Europa um 5 Prozent auf 560.000 Scheine. In Deutschland sank gegenüber der restlichen Euro-Zone die Zahl der „Blüten“ noch deutlicher: Grund dafür: Im vergangenen Jahr konnte die Polizei in mehreren europäischen Ländern Fälscherwerkstätten aufspüren und Verteilerringe zerschlagen. Dennoch ist der wirtschaftliche Schaden insgesamt gestiegen, teilte die Europäische Zentralbank in Frankfurt und das Bundeskriminalamt in Deutschland mit. Die Polizei nahm im vergangenen Jahr rund 46.000 „Blüten“ aus dem Verkehr; der Schadensumme belief sich laut Bundesbank auf 3,2 Millionen Euro.",
+   "Am häufigsten wurden nach Angaben der Polizei 20-Euro-Scheine nachgemacht, gefolgt von 50-Euro-Scheinen. Während europaweit 20-Euro der beliebteste Schein für Fälscher ist (mit 36 Prozent am gesamten Falschgeldaufkommen), ist es in Deutschland der 50-Euro-Note (mit 41 Prozent). Einen deutlichen Rückgang verzeichneten die Fahnder derzeit bei 100-Euro-„Blüten“. „Die Fälscher suchen offenbar andere Werte auszuweichen“, sagte der Bundesbank-Sprecher. Die Notenbanken forderten die Bürger daher zu erhöhter Wachsamkeit auf. Bei kleinen Summen seien meist einfach Test (Fühlen-Kippen-Sehen) Fälschungen leicht von echten Banknoten zu unterscheiden.",
+   "Dagegen erreichte die Zahl falscher Münzen in Deutschland einen Rekord. Nach Angaben der EU-Kommission wurden im vergangenen Jahr fast 167.000 Euro-Münzen entdeckt – ein Zuwachs von 53 Prozent. Besonders beliebt waren bei den Fälschern 2-Euro-Stücke mit dem größten Anteil. Der Jahreswert der Anzeigen war 69 Millionen Euro. Münzen fast allen europäischen Mitgliedsstaaten, besteht laut den Behörden Grund zur Beunruhigung: selbst die EU-Behörden zogen 86 Prozent aller entdeckten falschen Münzen im 2-Euro-Stücke. Laut Kommission werden die nachgemachten Münzen qualitativ zwar immer besser, die höhere Zahl entdeckter Münzen belege aber auch die verbesserten Ermittlungen von Polizei und Behörden zurück.",
+   "Die Wahrscheinlichkeit, eine gefälschte Banknote in den Händen zu halten, ist trotz der geringen Zahl der Straftäter sehr gering: Derzeit sind insgesamt 16,5 Milliarden Banknoten in Umlauf, handelt es sich nur bei 6 von 100.000 Scheinen um Fälschungen. Die Mehrzahl werde außerdem nicht von Privatleuten, sondern von Kassenpersonal, Einzelhandelsgeschäften entdeckt und sichergestellt. „Eine “Blüte„findet, kann sie bei der Polizei oder in Banken abgeben. Einen Ersatz erhält man allerdings nicht.",
+   "Laut Europäischer Zentralbank werden es die Geldfälscher künftig noch schwerer haben. In den Laboren gibt es nach Auskunft der Notenbanken – zum Beispiel einem Münchener Unternehmen – besonders fälschungssichere Drucktechniken. Er beinhaltet die Seriennummer und Kern jeder Banknote. Diese Daten könnten zukünftig aber per Laser sichtbar gemacht und mit einer Bankverifikation überprüft werden. Insgesamt hat der Einbau fälschungssicherer Elemente, wie einer Farbwechsel-Farbe je nach Betrachtungsperspektive und Scannern oder Hologrammen, den Geldfälschern das Handwerk erschwert."
+  ],
+  "questions": [
+   {
+    "q": "Die Anzahl der",
+    "options": [
+     {
+      "key": "a",
+      "text": "entdeckten Euromünzen hat sich im letzten Kalenderjahr verdoppelt."
+     },
+     {
+      "key": "b",
+      "text": "gefälschten 50-Euro-Scheine ist in Deutschland besonders hoch."
+     },
+     {
+      "key": "c",
+      "text": "gefälschten Banknoten hat zugenommen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Es werden immer mehr Falschmünzen entdeckt, weil",
+    "options": [
+     {
+      "key": "a",
+      "text": "die Ermittler gründlicher suchen."
+     },
+     {
+      "key": "b",
+      "text": "die Qualität der Falschmünzen immer schlechter wird."
+     },
+     {
+      "key": "c",
+      "text": "es ein neues technisches Gerät dafür gibt."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die meisten gefälschten Geldscheine werden",
+    "options": [
+     {
+      "key": "a",
+      "text": "bereits bei den Fälschern gefunden."
+     },
+     {
+      "key": "b",
+      "text": "von Kassierern in Banken und Läden entdeckt."
+     },
+     {
+      "key": "c",
+      "text": "von Privatleuten am Geldautomaten entdeckt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Man bekommt Falschgeld nur selten zu sehen, da",
+    "options": [
+     {
+      "key": "a",
+      "text": "das Geld oft nur in Banktresoren liegt."
+     },
+     {
+      "key": "b",
+      "text": "die Fälscher mit Kassierern in Geschäften zusammenarbeiten."
+     },
+     {
+      "key": "c",
+      "text": "die Wahrscheinlichkeit sehr niedrig ist."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Künftig wird die Herstellung von Falschgeld noch schwieriger, weil",
+    "options": [
+     {
+      "key": "a",
+      "text": "an den Ladenkassen alle Scheine gescannt werden."
+     },
+     {
+      "key": "b",
+      "text": "beim Druck Farben verwendet werden, die man nicht kopieren kann."
+     },
+     {
+      "key": "c",
+      "text": "Münzen mit Mikrochips versehen werden."
+     }
+    ],
+    "answer": "b"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-27",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Volkskrankheit Rückenschmerz",
+  "source": "quiz/Volkskrankenheit.html",
+  "heading": "Volkskrankheit Rückenschmerzen",
+  "passage": [
+   "Rückenschmerzen sind zu einer teuren Volkskrankheit geworden. In Deutschland sind sie der zweithäufigste Grund für Arztbesuche. Statisch gesehen klagen etwa 2 7 Prozent der Männer und 40 Prozent der Frauen über Rückenschmerzen, etwa 70 Prozent geben an, mindestens einmal im Jahr darunter zu leiden. Wie entstehen Rückenschmerzen überhaupt? Meist sind die Knochen der Wirbelsäule nicht ursächlich für den Schmerz verantwortlich. So kommt es häufig durch Verrenkungen oder Fehlbelastungen wie z.B. Sitzende Schreibtätigkeit oder unsachgerechtes Tragen und Heben z u schmerzhaften Verspannungen der Rückenmuskulatur, wodurch benachbarte Nerven gereizt werden. Zunächst gelangt der akute Schmerzreiz über Nervenbahnen ins Rückenmark und von dort aus ins Gehirn, wo der Schmerz weiterverarbeitet wird. Beim nach einer bestimmten Zeit nicht beseitigt sind. Es gibt mehrere Krankheitsbilder, die häutiger auftreten wie etwa dieses: Kommt e s z u einem Austritt von Gallertmasse aus dem Bandscheibenkern, spricht man von einem Bandscheibenvorfall. In einem solchen Fall kann die Masse auf die Rückenmarksnerven drücken, und starke Schmerzen und gegebenenfalls Lähmungen und/oder Gefühlsstörungen verursachen. Die Ursachen für einen Bandscheibenvorfall sind vielfältig. Beispielsweise kann eine jahrelange Vorschädigung durch einseitige Belastung z u einem Bandscheibenvorfall führen, aber auch genetische oder muskuläre Schwächen können die Ursache sein. Bewegungsmangel und Fehlhaltungen sind in der heutigen Zeit Ursache für einen rasanten Anstieg an Bandscheibenvorfällen. Kreuzschmerzen i n der Lendenwirbelsäule werden medizinisch als Lumbago bezeichnet, treten sie plötzlich und heftig auf, spricht man von einem Hexenschuss. I n solch einem Fall ist die Bewegungsfähigkeit stark eingeschränkt, sogar Sitzen kann sehr schmerzhaft sein. Selbst geringste Bewegungen sind aufgrund der starken Schmerzen unmöglich. Rückenschmerzen können jedoch nicht nur durch eine Akte Entzündung hervorgerufen werden; häufig sind auch degenerative Abnutzungserscheinungen der Wirbelkörper- Knochen Grund für die Schmerzen. Eine überwiegend Frau betreffende Erkrankung ist die Osteoporose. Hier nimmt die Knochenmasse ab, die Reduzierung der Wirbelkörper-Höhe führt zu erheblichen Beschwerden. Verschleißerscheinungen sind aber nicht nur älteren Menschen vorbehalten, sie treten auch schon bei jungen Menschen auf. Eine häufige Krankheit bei ihnen ist die seitliche Krümmung der Wirbelsäule, Skoliose genannt. Diese entsteht während des Wachstums und verschlechtert sich in Zeiten verstärkten Körperwachstums, zum Beispiel i n der Pubertät. Wirbelfehlbildungen, Muskelerkrankungen und Beinlangendifferenzen können ebenso der Grund sein. Aber nicht immer sind körperliche Gebrechen Ursache für Rückenschmerzen. Auch Depressionen und psychischer Stress können ein Auslöser sein. Nicht umsonst klagen Menschen i n Trauersituationen oft über starke Schmerzen. Umgekehrt können dauerhafte Rückenschmerzen auch Einfluss auf die Psyche nehmen. Leidet ein Mensch jahrelang unter andauernden Schmerzen z.B. Durch einen Bandscheibenvorfall, kann ihn dies psychisch zermürben, e r wird zunehmend depressiv. Jeder Schritt tut weh, man wagt e s kaum noch, sich z u bewegen. Hinzu kommt die Angst um die körperliche Leistungsfähigkeit und den Job. Erfreulich ist jedoch, dass diese Symptome oft mit einer erfolgreichen Bandscheibenoperation verschwinden. Um Rückenschmerzen vorzubeugen oder die Behandlung z u unterstützen, müssen Sie Ihren Rücken auch im täglichen Leben trainieren. Sport stärkt die Muskeln und ist gut gegen Verspannungen. Besonders geeignet sind Schwimmen und Rad fahren. Viele Krankenkassen bieten mittlerweile Rückenkurse an, hier lernen die Teilnehmer das rückengerechte Heben, Bücken und Tragen sowie eine gesunde Körperhaltung. Ebenso gibt e s Kurse, i n denen man erfährt wie man durch eine gesunde Ernährung Rückenproblemen vor beugen oder Beschwerden lindern kann. Treten Rückenschmerzen aber häufiger auf, sollen Sie zum Arzt gehen. Dieser kann ausschließen, dass eine ernsthafte Erkrankung vorlegt, und die weitere Therapie mit Ihnen besprechen. Oft sind Massagen und Krankengymnastik effektive Maßnahmen, um die Schmerzen z u lindern und weiteren Beschwerden vorzubeugen."
+  ],
+  "questions": [
+   {
+    "q": "Die Volkskrankheit Rückenschmerzen",
+    "options": [
+     {
+      "key": "a",
+      "text": "befällt 70% der Bevölkerung mindestens einmal in ihrem Leben."
+     },
+     {
+      "key": "b",
+      "text": "kann durch eine Vielzahl von Faktoren ausgelöst werden."
+     },
+     {
+      "key": "c",
+      "text": "wird von meisten Patienten als Grund für einen Arztbesuch genannt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Rückenbeschwerden",
+    "options": [
+     {
+      "key": "a",
+      "text": "entstehen, weil angespannte Muskeln auf nahegelegene Nervenenden drücken."
+     },
+     {
+      "key": "b",
+      "text": "kommen in allen Altersstufen gleichmäßig vor."
+     },
+     {
+      "key": "c",
+      "text": "sind überwiegend auf Schäden am Skelett zurückzuführen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Bandscheibenvorfälle",
+    "options": [
+     {
+      "key": "a",
+      "text": "in der Lendenwirbelsäule haben in den letzten Jahren abgenommen."
+     },
+     {
+      "key": "b",
+      "text": "können zu Depressionen führen."
+     },
+     {
+      "key": "c",
+      "text": "wirken sich in der Regel nicht negativ auf die körperliche Leistungsfähigkeit."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Abnutzungserscheinungen am Skelett",
+    "options": [
+     {
+      "key": "a",
+      "text": "können durch verschiedene Erkrankungen hervorgerufen werden."
+     },
+     {
+      "key": "b",
+      "text": "lassen sich häufig auf eine falsche Ernährung zurückführen."
+     },
+     {
+      "key": "c",
+      "text": "treten heutzutage verstärkt bei Jugendlichen auf."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Wer Rückenschmerzen hat,",
+    "options": [
+     {
+      "key": "a",
+      "text": "sollte als Erstes einen Psychologen aufsuchen."
+     },
+     {
+      "key": "b",
+      "text": "sollte nicht zu lange mit dem Arztbesuch warten."
+     },
+     {
+      "key": "c",
+      "text": "wird von der Krankenkasse verpflichtet, an einer Rückenschule teilzunehmen."
+     }
+    ],
+    "answer": "b"
+   }
+  ]
+ },
+ {
+  "id": "b2-lesen2-28",
+  "level": "b2",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Volkskrankheit Rückenschmerz (معدل)",
+  "source": "quiz/Volkskrankenheit-معدل.html",
+  "heading": "Volkskrankheit Rückenschmerzen",
+  "passage": [
+   "Rückenschmerzen sind zu einer teuren Volkskrankheit geworden. In Deutschland sind sie der zweithäufigste Grund für Arztbesuche. Statisch gesehen klagen etwa 2 7 Prozent der Männer und 40 Prozent der Frauen über Rückenschmerzen, etwa 70 Prozent geben an, mindestens einmal im Jahr darunter zu leiden. Wie entstehen Rückenschmerzen überhaupt? Meist sind die Knochen der Wirbelsäule nicht ursächlich für den Schmerz verantwortlich. So kommt es häufig durch Verrenkungen oder Fehlbelastungen wie z.B. Sitzende Schreibtätigkeit oder unsachgerechtes Tragen und Heben z u schmerzhaften Verspannungen der Rückenmuskulatur, wodurch benachbarte Nerven gereizt werden. Zunächst gelangt der akute Schmerzreiz über Nervenbahnen ins Rückenmark und von dort aus ins Gehirn, wo der Schmerz weiterverarbeitet wird. Beim nach einer bestimmten Zeit nicht beseitigt sind. Es gibt mehrere Krankheitsbilder, die häutiger auftreten wie etwa dieses: Kommt e s z u einem Austritt von Gallertmasse aus dem Bandscheibenkern, spricht man von einem Bandscheibenvorfall. In einem solchen Fall kann die Masse auf die Rückenmarksnerven drücken, und starke Schmerzen und gegebenenfalls Lähmungen und/oder Gefühlsstörungen verursachen. Die Ursachen für einen Bandscheibenvorfall sind vielfältig. Beispielsweise kann eine jahrelange Vorschädigung durch einseitige Belastung z u einem Bandscheibenvorfall führen, aber auch genetische oder muskuläre Schwächen können die Ursache sein. Bewegungsmangel und Fehlhaltungen sind in der heutigen Zeit Ursache für einen rasanten Anstieg an Bandscheibenvorfällen. Kreuzschmerzen i n der Lendenwirbelsäule werden medizinisch als Lumbago bezeichnet, treten sie plötzlich und heftig auf, spricht man von einem Hexenschuss. I n solch einem Fall ist die Bewegungsfähigkeit stark eingeschränkt, sogar Sitzen kann sehr schmerzhaft sein. Selbst geringste Bewegungen sind aufgrund der starken Schmerzen unmöglich. Rückenschmerzen können jedoch nicht nur durch eine Akte Entzündung hervorgerufen werden; häufig sind auch degenerative Abnutzungserscheinungen der Wirbelkörper- Knochen Grund für die Schmerzen. Eine überwiegend Frau betreffende Erkrankung ist die Osteoporose. Hier nimmt die Knochenmasse ab, die Reduzierung der Wirbelkörper-Höhe führt zu erheblichen Beschwerden. Verschleißerscheinungen sind aber nicht nur älteren Menschen vorbehalten, sie treten auch schon bei jungen Menschen auf. Eine häufige Krankheit bei ihnen ist die seitliche Krümmung der Wirbelsäule, Skoliose genannt. Diese entsteht während des Wachstums und verschlechtert sich in Zeiten verstärkten Körperwachstums, zum Beispiel i n der Pubertät. Wirbelfehlbildungen, Muskelerkrankungen und Beinlangendifferenzen können ebenso der Grund sein. Aber nicht immer sind körperliche Gebrechen Ursache für Rückenschmerzen. Auch Depressionen und psychischer Stress können ein Auslöser sein. Nicht umsonst klagen Menschen i n Trauersituationen oft über starke Schmerzen. Umgekehrt können dauerhafte Rückenschmerzen auch Einfluss auf die Psyche nehmen. Leidet ein Mensch jahrelang unter andauernden Schmerzen z.B. Durch einen Bandscheibenvorfall, kann ihn dies psychisch zermürben, e r wird zunehmend depressiv. Jeder Schritt tut weh, man wagt e s kaum noch, sich z u bewegen. Hinzu kommt die Angst um die körperliche Leistungsfähigkeit und den Job. Erfreulich ist jedoch, dass diese Symptome oft mit einer erfolgreichen Bandscheibenoperation verschwinden. Um Rückenschmerzen vorzubeugen oder die Behandlung z u unterstützen, müssen Sie Ihren Rücken auch im täglichen Leben trainieren. Sport stärkt die Muskeln und ist gut gegen Verspannungen. Besonders geeignet sind Schwimmen und Rad fahren. Viele Krankenkassen bieten mittlerweile Rückenkurse an, hier lernen die Teilnehmer das rückengerechte Heben, Bücken und Tragen sowie eine gesunde Körperhaltung. Ebenso gibt e s Kurse, i n denen man erfährt wie man durch eine gesunde Ernährung Rückenproblemen vor beugen oder Beschwerden lindern kann. Treten Rückenschmerzen aber häufiger auf, sollen Sie zum Arzt gehen. Dieser kann ausschließen, dass eine ernsthafte Erkrankung vorlegt, und die weitere Therapie mit Ihnen besprechen. Oft sind Massagen und Krankengymnastik effektive Maßnahmen, um die Schmerzen z u lindern und weiteren Beschwerden vorzubeugen."
+  ],
+  "questions": [
+   {
+    "q": "Die Volkskrankheit Rückenschmerzen",
+    "options": [
+     {
+      "key": "a",
+      "text": "befällt 70% der Bevölkerung mindestens einmal in ihrem Leben."
+     },
+     {
+      "key": "b",
+      "text": "kann durch eine Vielzahl von Faktoren ausgelöst werden."
+     },
+     {
+      "key": "c",
+      "text": "wird von meisten Patienten als Grund für einen Arztbesuch genannt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Rückenbeschwerden",
+    "options": [
+     {
+      "key": "a",
+      "text": "entstehen, weil angespannte Muskeln auf nahegelegene Nervenenden drücken."
+     },
+     {
+      "key": "b",
+      "text": "kommen in allen Altersstufen gleichmäßig vor."
+     },
+     {
+      "key": "c",
+      "text": "sind überwiegend auf Schäden am Skelett zurückzuführen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Bandscheibenvorfälle",
+    "options": [
+     {
+      "key": "a",
+      "text": "in der Lendenwirbelsäule haben in den letzten Jahren abgenommen."
+     },
+     {
+      "key": "b",
+      "text": "können zu Depressionen führen."
+     },
+     {
+      "key": "c",
+      "text": "wirken sich in der Regel nicht negativ auf die körperliche Leistungsfähigkeit."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Abnutzungserscheinungen am Skelett",
+    "options": [
+     {
+      "key": "a",
+      "text": "können durch verschiedene Erkrankungen hervorgerufen werden."
+     },
+     {
+      "key": "b",
+      "text": "lassen sich häufig auf eine falsche Ernährung zurückführen."
+     },
+     {
+      "key": "c",
+      "text": "treten heutzutage verstärkt bei Jugendlichen auf."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Wer Rückenschmerzen hat,",
+    "options": [
+     {
+      "key": "a",
+      "text": "sollte als Erstes einen Psychologen aufsuchen."
+     },
+     {
+      "key": "b",
+      "text": "sollte nicht zu lange mit dem Arztbesuch warten."
+     },
+     {
+      "key": "c",
+      "text": "wird von der Krankenkasse verpflichtet, an einer Rückenschule teilzunehmen."
+     }
+    ],
+    "answer": "b"
+   }
+  ]
+ }
+]

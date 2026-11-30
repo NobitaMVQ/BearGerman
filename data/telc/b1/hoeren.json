@@ -1,0 +1,1345 @@
+[
+ {
+  "id": "b1-hoeren-01",
+  "level": "b1",
+  "part": "hoeren",
+  "type": "tf",
+  "title": "Teil 1",
+  "source": "quiz/271.html",
+  "groups": [
+   {
+    "title": "Arbeitsplatz für ihren Vater",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Sprecher versteht sich nicht gut mit seiner Mutter.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin ist am liebsten mit ihren Eltern zusammen.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin möchte nicht immer gestört werden.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin wünscht sich einen Arbeitsplatz für ihren Vater.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher ist kein besonders guter Schüler.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Einkaufe im Internet",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Herr Krause kauft seine Medikamente am liebsten in der nächsten Stadt.",
+      "answer": false
+     },
+     {
+      "text": "Frau Schmidt findet zu Hause nicht genug Ruhe, um im Internet einzukaufen.",
+      "answer": true
+     },
+     {
+      "text": "Herr Pawliczek erledigt alle seine Einkäufe im Internet.",
+      "answer": true
+     },
+     {
+      "text": "Frau Ruttnigg ist vom Einkaufen im Internet nicht überzeugt.",
+      "answer": false
+     },
+     {
+      "text": "Frau Zimmermann legt beim Einkaufen großen Wert auf persönlichen Kontakt.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Computer",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Sprecher benutzt den Computer nur am Arbeitsplatz.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin hat kein großes Vertrauen zu Computern.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin braucht den Computer im täglichen Leben.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin lehnt Computer ab.",
+      "answer": true
+     },
+     {
+      "text": "Der Sprecher hat zu Hause keinen Computer.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Einzelkind",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Die Sprecherin wäre lieber ein Einzelkind.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher hat heute ein gutes Verhältnis zu seinem Bruder.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin hat schon früh lernen müssen, dass man im Zusammenleben viel Rücksicht nehmen muss.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin würde heute gern noch eine Schwester haben.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin versteht sich sehr gut mit ihrem Bruder.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Sport als für Kultur",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Sprecher hört besonders gern moderne Musik.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher interessiert sich für Sport als für Kultur.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin hätte gerne mehr Zeit für die Kultur.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin geht so oft sie kann ins Theater.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin geht oft in Kunstausstellungen.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Bus zur Arbeit",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Sprecher fährt nie mit dem Auto zur Arbeit.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin könnte sich vorstellen, mit dem Bus zur Arbeit zu fahren.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin findet es gut, dass sie zur Arbeit ein Stück zu Fuß gehen kann.",
+      "answer": true
+     },
+     {
+      "text": "Für die Sprecherin ist der Firmenbus die einzige Möglichkeit zur Arbeit zu kommen.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher benutzt für den Weg zur Arbeit zurzeit verschiedene Verkehrsmittel.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Arbeit zu fahren",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Die Sprecherin geht gern zu Fuß.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin fährt jeden Tag mit ihrem Motorrad zur Arbeit.",
+      "answer": true
+     },
+     {
+      "text": "Der Sprecher könnte sich vorstellen, mit dem Bus zur Arbeit zu fahren.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin fährt immer mit dem Fahrrad zur Arbeit.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher findet es in Ordnung, dass seine Frau immer das Auto hat.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "In der Schule",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Sprecher möchte, dass sein Kind die eigenen Ideen realisieren kann.",
+      "answer": true
+     },
+     {
+      "text": "Für das Sprechen ist es unwichtig, ob ihre Kinder in der Schule gut sind.",
+      "answer": false
+     },
+     {
+      "text": "Es ist dem Sprecher wichtig, dass seine Kinder gesund leben.",
+      "answer": true
+     },
+     {
+      "text": "Der Sprecher findet es wichtig, dass Eltern immer für ihre Kinder da sind.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin glaubt, dass sie mehr mit ihrer Tochter sprechen müsste.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Bus zur Arbeit",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Für die Sprecherin ist der Firmenbus die einzige Möglichkeit zur Arbeit zu kommen.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher benutzt für den Weg zur Arbeit zurzeit verschiedene Verkehrsmittel.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin geht den ganzen Weg zur Arbeit zu Fuß.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin könnte sich vorstellen, mit dem Bus zur Arbeit zu fahren.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher fährt nie mit dem Auto zur Arbeit.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Urlaub",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Die Sprecherin hat die Ferien bei Verwandten verbracht.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher hat den Urlaub mit den Eltern gemeinsam geplant.",
+      "answer": true
+     },
+     {
+      "text": "Der Sprecher hätte gern Urlaub wie die anderen Kinder gemacht.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin hat mit ihren Eltern regelmäßig Fahrradausflüge gemacht.",
+      "answer": false
+     },
+     {
+      "text": "Dem Sprecher hat der Wanderurlaub nicht so gut gefallen.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Fremdsprache",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Sprecher findet es schade, dass er im Kindergarten keine Fremdsprache lernen konnte.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin meint, dass das Fremdsprachenlernen erst in der Schule beginnen sollte.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin ist dagegen, dass Kinder so früh eine Fremdsprache lernen.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher ist dagegen, dass Kinder schon früh Fremdsprache lernen.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin meint, dass das frühe Lernen einer Fremdsprache für viele Kinder Nachteile hat.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Handys",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Die Sprecherin findet Handys für Kinder nicht gut.",
+      "answer": true
+     },
+     {
+      "text": "Der Sprecher hätte auch gern ein Handy.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher ruft gerne seine Partnerin mit dem Handy an.",
+      "answer": false
+     },
+     {
+      "text": "Der Sprecher benützt das Handy für Gespräche mit Freunden.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin fühlt sich durch Handys gestört.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Radfahrer",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Sprecher denkt, dass Radfahrer auf der Straße den Verkehr behindern.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin meint, dass Radwege unnötig sind.",
+      "answer": false
+     },
+     {
+      "text": "Die Sprecherin möchte mehr Radwegen.",
+      "answer": false
+     },
+     {
+      "text": "Für den Sprecher haben Radwege Vorteile.",
+      "answer": true
+     },
+     {
+      "text": "Für den Sprecher machen Radwege das Radfahren sicherer.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Miroslav",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Mann sieht sich am liebsten lustige Filme an.",
+      "answer": true
+     },
+     {
+      "text": "Die Frau sieht sich am liebsten politische Sendungen an.",
+      "answer": false
+     },
+     {
+      "text": "Der Mann sieht gern Familienfilme.",
+      "answer": false
+     },
+     {
+      "text": "Das Kind sieht sich am liebsten spannende Krimis an.",
+      "answer": true
+     },
+     {
+      "text": "Die Sprecherin sieht sich am liebsten Liebes- und Familienfilme an.",
+      "answer": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b1-hoeren-02",
+  "level": "b1",
+  "part": "hoeren",
+  "type": "tf",
+  "title": "Teil 2",
+  "source": "quiz/285.html",
+  "groups": [
+   {
+    "title": "VEREIN",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Verein bietet auch die Organisation von Festen an.",
+      "answer": true
+     },
+     {
+      "text": "Kunden mit wenig Geld zahlen für den Service nichts.",
+      "answer": false
+     },
+     {
+      "text": "Frau Schäfer hat von dem Verein kurz nach der Gründung zum ersten Mal gehört.",
+      "answer": false
+     },
+     {
+      "text": "Die Mitglieder des Vereins wissen über Hausarbeit gut Bescheid.",
+      "answer": true
+     },
+     {
+      "text": "Der Verein vermittelt Senioren, die tagsüber Kinder betreuen.",
+      "answer": true
+     },
+     {
+      "text": "Vereinsmitglied kann nur werden, wer einen Beruf gelernt hat.",
+      "answer": true
+     },
+     {
+      "text": "Die Mitarbeiterinnen bekommen für ihre Arbeiten 10 Euro pro Stunde.",
+      "answer": false
+     },
+     {
+      "text": "Die Mitglieder des Vereins kommen aus ganz Deutschland.",
+      "answer": false
+     },
+     {
+      "text": "Im Verein werden oft Feste gefeiert.",
+      "answer": false
+     },
+     {
+      "text": "Laut Frau Schäfer vertrauen viele Familien den Mitarbeiterinnen des Vereins mehr als anderen.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Reisebüro",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Jährlich können 50 Jugendliche an einem Eignungstest teilnehmen.",
+      "answer": false
+     },
+     {
+      "text": "Auf Studienreisen besichtigt man viele Hotels.",
+      "answer": true
+     },
+     {
+      "text": "Herr Thurnherr ist Chef in einem großen Reisebüro in Bern.",
+      "answer": true
+     },
+     {
+      "text": "Das Reisebüro muss für die Fehler der Mitarbeitenden bezahlen.",
+      "answer": true
+     },
+     {
+      "text": "Während der Ausbildung kann man noch keine Studienreisen machen.",
+      "answer": false
+     },
+     {
+      "text": "Jährlich wollen über 100 Personen eine Ausbildung in einem Reisebüro machen.",
+      "answer": true
+     },
+     {
+      "text": "In einem Reisebüro muss man oft Überstunden machen.",
+      "answer": true
+     },
+     {
+      "text": "In einem Reisebüro verdient man gut.",
+      "answer": false
+     },
+     {
+      "text": "Im schriftlichen Teil des Tests wird vor allem politisches Wissen geprüft.",
+      "answer": false
+     },
+     {
+      "text": "Herr Thurnherr meint, die Arbeit in einem Reisebüro sei anstrengend.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Buch schreiben",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Herr Bachinger meint, dass Teilzeitarbeit für ihn das Beste sei.",
+      "answer": false
+     },
+     {
+      "text": "Er will erst wieder arbeiten gehen, wenn sein Sohn in die Schule kommt.",
+      "answer": true
+     },
+     {
+      "text": "Herr Bachinger hat gegen viele Vorurteile kämpfen müssen.",
+      "answer": false
+     },
+     {
+      "text": "Herr Bachinger hat ein Buch über Väter geschrieben.",
+      "answer": false
+     },
+     {
+      "text": "Herr Bachinger hat vor zehn Monaten geheiratet.",
+      "answer": false
+     },
+     {
+      "text": "Herr Bachinger konnte seinen Chef sofort überzeugen.",
+      "answer": true
+     },
+     {
+      "text": "Seine Kollegen haben ihn anfangs sehr vermisst.",
+      "answer": false
+     },
+     {
+      "text": "Hausarbeit war für Herrn Bachinger nichts Neues.",
+      "answer": true
+     },
+     {
+      "text": "Herr Bachinger meint, dass die Zeitungen mehr über moderne Familien berichten sollen.",
+      "answer": false
+     },
+     {
+      "text": "Herr Bachinger hat das Buch für andere Väter geschrieben.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Klassenfahrt",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Die Klassenfahrt wird von einer Lehrerin und einem Lehrer geleitet.",
+      "answer": true
+     },
+     {
+      "text": "Auf der Klassenfahrt darf nur mit Erlaubnis der Eltern geraucht werden.",
+      "answer": false
+     },
+     {
+      "text": "Die Lehrerin empfiehlt, dass die Kinder nicht mehr als 50 Euro Taschengeld mitnehmen.",
+      "answer": true
+     },
+     {
+      "text": "Die Klassenfahrt beginnt an einem Samstag.",
+      "answer": false
+     },
+     {
+      "text": "Das Haus, in dem die Schüler wohnen, gehört zu einem Hotel.",
+      "answer": false
+     },
+     {
+      "text": "Herrn Kühnes Sohn Martin wird bei Busfahrten oft schlecht.",
+      "answer": true
+     },
+     {
+      "text": "Herr Kühne hat den Brief der Lehrerin nicht erhalten.",
+      "answer": true
+     },
+     {
+      "text": "Die Lehrerin fährt mit ihrer Klasse und an die Nordsee.",
+      "answer": false
+     },
+     {
+      "text": "Katerina kann entweder mitfahren, oder in eine andere Klasse gehen.",
+      "answer": true
+     },
+     {
+      "text": "Die Fahrt mit dem Schiff dauert fünf bis sechs Stunden.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Frau Reiter - Lokführerin",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Frau Reiter muss manchmal Reparaturen machen.",
+      "answer": true
+     },
+     {
+      "text": "Frau Reiter macht gerne Nachtdienst.",
+      "answer": false
+     },
+     {
+      "text": "Sie wollte schon mit 10 Jahren Lokführerin werden.",
+      "answer": false
+     },
+     {
+      "text": "Frau Reiter hat nach der Schule eine Lehrstell als Elektronikerin gefunden.",
+      "answer": true
+     },
+     {
+      "text": "Frau Reiters Eltern waren mit der Berufswahl ihre Tochter einverstanden.",
+      "answer": true
+     },
+     {
+      "text": "Frau Reiter ist die einzige Lokführerin in Deutschland.",
+      "answer": false
+     },
+     {
+      "text": "Der Mann von Frau Reiter hat regelmäßige Arbeitszeiten.",
+      "answer": false
+     },
+     {
+      "text": "Von der Arbeit ist Frau Reiter oft müde.",
+      "answer": true
+     },
+     {
+      "text": "Nach der Lehre hat Frau Reiter als Automechanikerin gearbeitet.",
+      "answer": false
+     },
+     {
+      "text": "Frau Reiter möchte später Lokführer und Lokführerinnen ausbilden.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Deutschkurs",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Die Abendkurse für Berufstätige dauern neun Monate.",
+      "answer": true
+     },
+     {
+      "text": "Der Verein wendet sich besonders an internationale Manager, weil diese den Verein finanziell unterstützen.",
+      "answer": false
+     },
+     {
+      "text": "Frauen und Kinder lernen im Unterricht gemeinsam Deutsch.",
+      "answer": false
+     },
+     {
+      "text": "Sozialarbeiter helfen Ausländern bei Problemen mit Ämtern.",
+      "answer": true
+     },
+     {
+      "text": "Das Ziel des Vereins UKI ist, ausländische Bürger in Österreich zu unterstützen.",
+      "answer": false
+     },
+     {
+      "text": "Die Gesetze machen die Arbeit von Frau Böck schwerer.",
+      "answer": false
+     },
+     {
+      "text": "Es gibt auch Kurse, die nichts mit Deutschlernen zu tun haben.",
+      "answer": true
+     },
+     {
+      "text": "Es gibt einen speziellen Deutschkurs für Jugendliche, die eine österreichische Hauptschule besuchen wollen.",
+      "answer": true
+     },
+     {
+      "text": "Im Kurs werden Papiere für eine Bewerbung vorbereitet.",
+      "answer": true
+     },
+     {
+      "text": "Die Deutschlehrer sind gleichzeitig auch Sozialarbeiter.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Spielpark",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Eintritt in den Spielpark ist zurzeit frei.",
+      "answer": true
+     },
+     {
+      "text": "Das Spielen am Back kann für die Kinder gefährlich werden.",
+      "answer": false
+     },
+     {
+      "text": "Der Spielpark bietet den Kindern Spielmöglichkeiten, die sie zu Hause nicht haben.",
+      "answer": true
+     },
+     {
+      "text": "Im Spielpark können Kinder bis zum Alter von sieben von Aufsichtspersonen betreut werden.",
+      "answer": false
+     },
+     {
+      "text": "Die Kinder können im Spielpark auch selbst etwas bauen.",
+      "answer": true
+     },
+     {
+      "text": "Die Schlossführung bereitet Kindern und Erwachsenen viel Spaß.",
+      "answer": false
+     },
+     {
+      "text": "Beide Elternteile müssen auf die Kinder aufpassen.",
+      "answer": false
+     },
+     {
+      "text": "Den Spielpark Hartenfels gibt es schon seit vielen Jahren.",
+      "answer": false
+     },
+     {
+      "text": "Außerdem Spielpark gibt es in der Umgebung viele andere Freizeitmöglichkeiten für die Kinder.",
+      "answer": false
+     },
+     {
+      "text": "Viele Touristen besuchen Torgau wegen seiner historischen Sehenswürdigkeiten.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "TAXIFAHRER",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Beim Schwimmen kann sich Herr Schütz von einem anstrengenden Tag erholen.",
+      "answer": false
+     },
+     {
+      "text": "Herr Schütz arbeitet erst seit kurzer Zeit als Taxifahrer.",
+      "answer": false
+     },
+     {
+      "text": "Herr Schütz bekommt von den Fahrgästen manchmal auch einen Tipp.",
+      "answer": false
+     },
+     {
+      "text": "Herr Schütz hat sich entschieden, nur am Tag Taxi zu fahren.",
+      "answer": true
+     },
+     {
+      "text": "Nach Meinung von Herrn Schütz haben jüngere Taxifahrer weniger Angst, nachts zu an.",
+      "answer": false
+     },
+     {
+      "text": "In der Freizeit steht Sport für Herrn Schütz an erster Stelle.",
+      "answer": true
+     },
+     {
+      "text": "Herr Schütz hat sich schon einmal in einen Fahrgast verliebt.",
+      "answer": false
+     },
+     {
+      "text": "Männer sprechen oft über unpersönliche Dinge.",
+      "answer": false
+     },
+     {
+      "text": "Die Fahrgäste erzählen viel, weil sie den Taxifahrer nicht kennen.",
+      "answer": true
+     },
+     {
+      "text": "In der Kleinstadt hatte Herr Schütz keine Geschäftsleute als Kunden.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Praktikanten",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Herrn Mahlers Firma stellt alle Praktikanten nach der Ausbildung ein.",
+      "answer": false
+     },
+     {
+      "text": "Herr Mahler meint, dass die Ideen der Praktikanten bei der Arbeit stören.",
+      "answer": false
+     },
+     {
+      "text": "Herrn Mahlers Firma bietet jungen Leuten in verschiedenen Abteilungen ein Praktikum an.",
+      "answer": true
+     },
+     {
+      "text": "Für den Praktikanten ist es gut, wenn er Interesse an der Arbeit zeigt.",
+      "answer": true
+     },
+     {
+      "text": "Bei einer Bewerbung ist das Schulzeugnis für Herrn Mahler das Wichtigste.",
+      "answer": false
+     },
+     {
+      "text": "Herr Mahler legt großen Wert auf Teamarbeit.",
+      "answer": true
+     },
+     {
+      "text": "Praktikanten sollten selbst erkennen, wo man sie brauchen könnte.",
+      "answer": true
+     },
+     {
+      "text": "Mit einem Praktikum können sich Jugendliche auf das Studium vorbereiten.",
+      "answer": false
+     },
+     {
+      "text": "Herr Mahler empfiehlt den Praktikanten, das Team mit Fleiß und guter Laune zu unterstützen.",
+      "answer": true
+     },
+     {
+      "text": "Nach Frau Bachs Meinung verhalten sich Praktikanten im Betrieb oft wie in der Schule oder an der Universität.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Die Spitex",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "In Deutschland gibt es immer mehr Organisationen, die sich um alte und kranke Menschen.",
+      "answer": true
+     },
+     {
+      "text": "Die Krankenkassen geben den größten Teil ihres Geldes für die Spitex aus.",
+      "answer": true
+     },
+     {
+      "text": "Die Spitex hat zwei große Aufgabenbereiche.",
+      "answer": false
+     },
+     {
+      "text": "Die Spitex hat versorgt alte oder kranke Menschen im Krankenhaus.",
+      "answer": true
+     },
+     {
+      "text": "Die Spitex ist in der ganzen Schweiz eine private Organisation.",
+      "answer": false
+     },
+     {
+      "text": "Herr Maurer findet den Preis pro Stunde in Ordnung.",
+      "answer": true
+     },
+     {
+      "text": "Die Spitex kümmert sich nur um alte Leute.",
+      "answer": false
+     },
+     {
+      "text": "Die Spitex bekommt Geld von den Krankenkassen.",
+      "answer": false
+     },
+     {
+      "text": "In Zukunft betreut die Spitex auch die alten Menschen in Deutschland.",
+      "answer": false
+     },
+     {
+      "text": "Es gibt Aufgaben, die nur von einer Krankenschwester gemacht werden dürfen.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Filmbühne",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Die Freie Filmbühne wird geschlossen.",
+      "answer": true
+     },
+     {
+      "text": "Wo jetzt die Freie Filmbühne ist, sollen Wohnungen und ein Freizeitzentrum gebaut werden.",
+      "answer": true
+     },
+     {
+      "text": "Die Freie Filmbühne hat dieses Jahr zum ersten Mal einen Preis gewonnen.",
+      "answer": true
+     },
+     {
+      "text": "In der Nähe des Kinos kann man etwas trinken gehen.",
+      "answer": false
+     },
+     {
+      "text": "Es haben jetzt weniger Leute Interesse an der Freie Filmbühne als am Anfang.",
+      "answer": true
+     },
+     {
+      "text": "Frau Imbach möchte, dass die Freie Filmbühne umzieht.",
+      "answer": false
+     },
+     {
+      "text": "Das Kino Freie Filmbühne ist in Burgoberdorf.",
+      "answer": true
+     },
+     {
+      "text": "Das Haus, in dem die Freie Filmbühne jetzt ist, war früher eine Schule.",
+      "answer": false
+     },
+     {
+      "text": "Es wird wahrscheinlich zwei Jahre dauern, bis die neuen Gebäude fertig sind.",
+      "answer": false
+     },
+     {
+      "text": "Bis die Freie Filmbühne schließt, werden keine Filme mehr gezeigt.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Frau Wenger",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Frau Wenger wollte schon immer als Feuerwehrfrau arbeiten.",
+      "answer": false
+     },
+     {
+      "text": "Die Kleidung der Feuerwehrleute passt oft nur Männern.",
+      "answer": false
+     },
+     {
+      "text": "Die Ausbildung zur Feuerwehrfrau war sehr anstrengend.",
+      "answer": true
+     },
+     {
+      "text": "Frau Wenger möchte von ihren männlichen Kollegen anders behalten.",
+      "answer": false
+     },
+     {
+      "text": "Dass sie jederzeit zu Notfällen gerufen werden, kann ist für Frau Wenger.",
+      "answer": true
+     },
+     {
+      "text": "Als Feuerwehrfrau hat Frau Wenger schon viele Unfälle gesehen.",
+      "answer": false
+     },
+     {
+      "text": "Frau Wenger hat bereits einer Freundin geholfen, deren Wohnung brannte.",
+      "answer": false
+     },
+     {
+      "text": "Frau Wenger und ihr Freund haben nun eine gemeinsame Freizeitbeschäftigung.",
+      "answer": true
+     },
+     {
+      "text": "Interessenten sollen sich bei Frau Wenger melden.",
+      "answer": false
+     },
+     {
+      "text": "Problem mit Geräten werden im Team gelöst.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Frau Wallner",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Frau Wallner-Calletti lebt seit fünf Jahren in Italien.",
+      "answer": false
+     },
+     {
+      "text": "Sie wollen zuerst nur ein Jahr an einem italienischen Gymnasium unterrichten.",
+      "answer": true
+     },
+     {
+      "text": "Sie hat ihren Mann bei einem Italienischkurs kennengelernt.",
+      "answer": false
+     },
+     {
+      "text": "Sie eröffnete ein Wiener Restaurant in Rom.",
+      "answer": true
+     },
+     {
+      "text": "Sie hatte am Anfang große Probleme, da sie das Kochen erst lernen musste.",
+      "answer": false
+     },
+     {
+      "text": "Frau Wallner-Calletti besitzt inzwischen auch ein italienisches Weinlokal.",
+      "answer": false
+     },
+     {
+      "text": "Sie hatte immer große Schwierigkeiten mit den Behörden.",
+      "answer": false
+     },
+     {
+      "text": "Ihre Tochter lernt die deutsche und die italienische Sprache.",
+      "answer": true
+     },
+     {
+      "text": "Sie möchte bald eine Filiale des Wiener Café Central in Rom eröffnen.",
+      "answer": false
+     },
+     {
+      "text": "Sie glaubt, dass man überall Erfolg haben kann, wenn man sich bemüht.",
+      "answer": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b1-hoeren-03",
+  "level": "b1",
+  "part": "hoeren",
+  "type": "tf",
+  "title": "Teil 3",
+  "source": "quiz/275.html",
+  "groups": [
+   {
+    "title": "Georg und Claudia",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Die Schweizer geben für Urlaub mehr Geld aus als für ihre Gesundheit.",
+      "answer": false
+     },
+     {
+      "text": "Der Speisewagen befindet sich im hinteren Teil des Zuges.",
+      "answer": false
+     },
+     {
+      "text": "Sie sollen um 19:30 Uhr bei Georg und Claudia sein.",
+      "answer": false
+     },
+     {
+      "text": "Im südlichen Österreich ist es tagsüber sonnig, später windig und regnerisch.",
+      "answer": true
+     },
+     {
+      "text": "Der Sänger beginnt seine Konzertreise mit einer Vorstellung in Wien.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Ingolstadt",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Der Liederabend findet zu einem späteren Termin statt.",
+      "answer": true
+     },
+     {
+      "text": "Clara kann wegen einer Prüfung die Theaterkarten nicht abholen.",
+      "answer": false
+     },
+     {
+      "text": "Im Schwarzwald können die Straßen morgen glatt werden.",
+      "answer": true
+     },
+     {
+      "text": "Im Untergeschoss gibt es Winterkleidung zum halben Preis.",
+      "answer": false
+     },
+     {
+      "text": "Sie müssen in Ingolstadt die Regionalbahn nach Regensburg nehmen.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Der Fahrer",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Das Wetter ist am Abend noch gut.",
+      "answer": false
+     },
+     {
+      "text": "Der Gasthof Lindner ist neben einer Tankstelle.",
+      "answer": true
+     },
+     {
+      "text": "Die Firma liefert das bestellte Sofa am Dienstag ab drei Uhr nachmittags.",
+      "answer": false
+     },
+     {
+      "text": "Der Film Komiker läuft täglich um 20 Uhr.",
+      "answer": true
+     },
+     {
+      "text": "Der Fahrer des Wagens mit dem Kennzeichen HB-D 256 soll ins Erdgeschoss kommen.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Innenstadt",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Alle Kunden müssen an der Kasse nebenan bezahlen.",
+      "answer": false
+     },
+     {
+      "text": "Sie können mit dem Bus in die Innenstadt fahren.",
+      "answer": true
+     },
+     {
+      "text": "Die Polizei informiert, dass alle Parkhäuser bei der Ausstellung besetzt sind.",
+      "answer": false
+     },
+     {
+      "text": "Dr. Krausch ist ab dem 18. Oktober wieder in der Praxis.",
+      "answer": true
+     },
+     {
+      "text": "Sie können noch eine Stunde durch alle Geschäfte laufen.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Prag",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Das Hörspiel Katzen in der Nacht wird morgen um 20:30 Uhr gesendet.",
+      "answer": false
+     },
+     {
+      "text": "Montags bis freitags ab 8:00 Uhr kann man sich persönlich beraten lassen.",
+      "answer": true
+     },
+     {
+      "text": "Ihr Flug nach Prag ist nicht pünktlich.",
+      "answer": false
+     },
+     {
+      "text": "Das Flugzeug landet mit 20 Minuten Verspätung in Leipzig.",
+      "answer": true
+     },
+     {
+      "text": "Im Speisewagen kann man ins Internet gehen.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Hauptbahnhof",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Badezimmerspiegel finden Sie im Untergeschoss.",
+      "answer": true
+     },
+     {
+      "text": "Das Hallenbad schließt heute um 21:00 Uhr.",
+      "answer": true
+     },
+     {
+      "text": "Sie können gleich in Richtung Eilenburg umsteigen.",
+      "answer": true
+     },
+     {
+      "text": "Die Linie 2 fährt zum Hauptbahnhof.",
+      "answer": false
+     },
+     {
+      "text": "Sie können mit der S1 nach Hütteldorf fahren.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Griechenland",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Sie können zwei Flüge nach Griechenland gewinnen.",
+      "answer": false
+     },
+     {
+      "text": "Am besten fahren Sie ab Northeim mit dem Bus.",
+      "answer": true
+     },
+     {
+      "text": "Für Ihre Gruppe ist ein Wagen im Zug nach Aschaffenburg reserviert.",
+      "answer": true
+     },
+     {
+      "text": "Erst morgen Abend bildet sich Nebel.",
+      "answer": false
+     },
+     {
+      "text": "Auf der Internetseite kann man auch günstige Angebote für Haushaltsgerät.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Norddeutschland",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Hamburg hat öfter gewonnen als Stuttgart.",
+      "answer": true
+     },
+     {
+      "text": "Auf dem Mittleren Ring in München wird die Geschwindigkeit kontrolliert.",
+      "answer": false
+     },
+     {
+      "text": "In Norddeutschland steigen die Temperaturen morgen auf 5 bis 7 Grad.",
+      "answer": false
+     },
+     {
+      "text": "Nach zwei Monaten müssen Sie für die Zeitschrift bezahlen.",
+      "answer": true
+     },
+     {
+      "text": "Janas Geburtstagsfest findet nicht im LEO statt.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Füssen",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Im City-Kino werden im Untergeschoss alte Filme gezeigt.",
+      "answer": false
+     },
+     {
+      "text": "Die Großmutter kann heute nicht kommen.",
+      "answer": false
+     },
+     {
+      "text": "Der nächste Zug nach Füssen fährt um 10:56 Uhr.",
+      "answer": true
+     },
+     {
+      "text": "Die Firma befindet sich in der Bellmondstraße.",
+      "answer": false
+     },
+     {
+      "text": "Das Zugteam bringt Ihnen Südtiroler Käsespezialitäten an Ihren Platz.",
+      "answer": false
+     }
+    ]
+   },
+   {
+    "title": "Mannheim",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Dr. Hoffmann ist um Urlaub unter der Nummer 957 30 75 zu erreichen.",
+      "answer": false
+     },
+     {
+      "text": "Heute Abend beginnt es zu schneien.",
+      "answer": false
+     },
+     {
+      "text": "Sie können den Film das Leben ist schön um 18: 15 Uhr im Central sehen.",
+      "answer": false
+     },
+     {
+      "text": "Katrin hätte am Dreiundzwanzigsten Zeit.",
+      "answer": true
+     },
+     {
+      "text": "Der Zug nach Mannheim fährt um 13:14 Uhr ab.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Buchabteilung",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "In der Buchabteilung ist ein berühmter Autor zu Gast.",
+      "answer": true
+     },
+     {
+      "text": "Wegen des Nebels sollte man heute nicht nach München fahren.",
+      "answer": false
+     },
+     {
+      "text": "Der Zug nach Wein fährt heute von einem anderen Bahnsteig ab.",
+      "answer": false
+     },
+     {
+      "text": "Die Firma ist mit der Straßenbahn in Richtung Königsplatz zu erreichen.",
+      "answer": true
+     },
+     {
+      "text": "Ab nächsten Montag kann man wieder einen Termin vereinbaren.",
+      "answer": true
+     }
+    ]
+   },
+   {
+    "title": "Meissner",
+    "audio": null,
+    "testable": false,
+    "statements": [
+     {
+      "text": "Sie müssen Frau Meissner noch die Pläne für Ihr Wohnzimmer schicken.",
+      "answer": false
+     },
+     {
+      "text": "Die Schnellbahn S7 hat den ganzen Tag über Verspätung.",
+      "answer": false
+     },
+     {
+      "text": "Den Kunden werden heute die Computer der Firma Hypersoft besonders günstig angeboten.",
+      "answer": true
+     },
+     {
+      "text": "Das Wetter in Füssen-Reutte ist zum Schifahren besser als in Garmisch.",
+      "answer": true
+     },
+     {
+      "text": "Der Zug um 18:16 Uhr fahrt direkt nach München.",
+      "answer": false
+     }
+    ]
+   }
+  ]
+ }
+]

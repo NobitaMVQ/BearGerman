@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "b2-schreiben-01",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Faharradtour",
+  "source": "quizz/schreiben2_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Mehr bewegen - aber wie?",
+  "ad": [
+   "Es ist in aller Munde: Wir bewegen uns zu wenig. four das schadet unserer Gesundheit! Was können wir also tun?",
+   "Wir haben die Lösung! Jeden Abend und am Wochenende auch tagsüber, bieten wir „Radeln mit. Spall“ an. Freundliche junge Trainer begleiten Sie bei den Radtouren und gehen dabei gern auf Ihre Fragen rund um Sport und Gesundheit ein.",
+   "Ein großes Angebot an modernen Rädern steht bereit falls Sie kein eigenes Fahrrad haben.",
+   "Wir treffen uns jeden Abend ab 18 Uhr, am Samstag und am Sonntag ab 10 Uhr, auf unserem Vereinsgelände auf der Heidewiese. Einstündige Touren mit Trainer kosten EURO 5,00 oder Sie werden gleich Mitglied für EURO 25,00 pro Monat. Dann entfallen weitere Kosten.",
+   "Am Ende einer Tour werden Sie spüren, wie anstrengend es war. Aber gerade das ist gut für Ihre Gesundheit.",
+   "Kontakt: Radel dich munter e. V., Heidewiese 1, 44777 Heimerstädt.",
+   "E-Mail: info@radeldichmunter.de."
+  ],
+  "situation": [
+   "Sie haben an einer Fahrradtour mit Trainer teilgenommen. Leider waren Sie nicht zufrieden. Schreiben Sie an den Verein „Radel dich munter e. V.“. Beschweren Sie sich."
+  ],
+  "instruction": "Behandeln Sie entweder a) mindestens drei der folgenden Punkte oder b) mindestens zwei und einen weiteren Aspekt Ihrer Wahl:",
+  "points": [
+   "Warum Sie das Angebot sehr interessant hat.",
+   "Beschreiben Sie detailliert die Probleme.",
+   "Was Ihnen an der Fahrradtour gefallen hat.",
+   "Beschreiben Sie genau die Reaktion des Trainers auf Ihre Fragen."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-02",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Staubsaugroboter",
+  "source": "quizz/schreiben03_b2.html",
+  "kind": "Schreiben: Mängelrüge",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "SuperClean-Staubsaugroboter i",
+  "ad": [
+   "Schluss mit Schwitzen und Kriechen beim Staubsaugen SuperClean-Staubsaugroboter ist Ihr neuer Helfer im Haus.",
+   "Darf ich mich vorstellen? Mein Name ist SuperClean-Staubsaugroboter, Ich bin Ihr neuer Staubsaugroboter. Sis haben schon lange nach einem Helfer im Haushalt gesucht? Sie möchten nicht mehr selbst staubsaugen und trotzdem eine saubere Wohnung haben? Dann brauchen Sie meine Hilfe. Während Sie lesen oder kochen, bin ich für Sie in Ihrer Wohnung unterwegs. Ich sauge dort, wo Sie es nicht schaffen: unter den Betten, unter dem Sofa. Staubsaugen ist meine Passion.",
+   "SuperClean-Staubsaugroboter arbeitet, während Sie sich vergnügen. Am liebsten arbeite ich für Sie, wenn Sie nicht zu Hause sind dank App such ganz einfach von unterwegs zu starten und zu bedienen.",
+   "Was kann Ihr neuer Helfer und wie ist er?",
+   "Leistungsstark auf allen Böden.",
+   "Angenehm leise.",
+   "Sicheres Navigieren mit System.",
+   "Reinigt unter Betten, Sofas, Tischen und einfach überall.",
+   "geeignet auch für stark verschmutzte Flächen.",
+   "Ob Tierhaare oder Haushaltsmüll, von mir bleibt nichts verschont.",
+   "Rückerstattung des Kaufpreises, wenn Sie mit mir unzufrieden sind.",
+   "Mein Preis: 499,90 Euro.",
+   "Sie können mich direkt bei SuperClean-Staubsaugroboter GmbH bestellen.",
+   "SuperClean-Staubsaugroboter GmbH Adenauerstraße 12, 50000 Köln."
+  ],
+  "situation": [
+   "Sie haben den obengenannten Staubsauger erworben. Leider gibt es mehrere Probleme mit diesem Gerät.",
+   "Schreiben Sie eine Mängelrüge an den Hersteller, ohne gleich mit dem Anwalt zu drohen."
+  ],
+  "instruction": "Behandeln Sie darin entweder drei der folgenden Punkte oder zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl:",
+  "points": [
+   "Beschreiben Sie, was nicht zu Ihrer Zufriedenheit ausfällt.",
+   "Erklären Sie, warum Sie sich genau für dieses Gerät entschieden hatten.",
+   "Schreiben Sie, welche Schäden Ihnen durch dieses Gerät bereits entstanden sind.",
+   "Legen Sie dar, was Sie nun vom Hersteller verlangen."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-03",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Wohnen und Zeit",
+  "source": "quizz/schreiben4_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Wohnen auf Zeit in Oranienburg",
+  "ad": [
+   "Sie sind für ein paar Monate beruflich oder privat in Oranienburg? Sie möchten nicht in einem Hotel leben, aber auf Komfort nicht verzichten? In unserem Apartmenthaus, das im Stadtzentrum von Oranienburg liegt, finden Sie eine Unterkunft ganz nach Ihrem Geschmack.",
+   "Wir bieten Ihnen:",
+   "Voll ausgestattete, möblierte Wohnungen und Zimmer.",
+   "Handtücher und Bettwäsche inklusive.",
+   "Für Privatpersonen und Mitarbeiter von Firmen.",
+   "Mietdauer ab 1 Monat.",
+   "1- bis 4-Zimmer-Wohnungen ab 1200 € im Monat.",
+   "Serviceleistungen können dazugebucht werden, z. B. Parkplatz, Reinigung, Wäscheservice, Frühstück. Der Preis richtet sich nach der Mietdauer und den gewünschten Serviceleistungen. Wir beraten Sie per E-Mail, telefonisch sowie persönlich und vermitteln Ihnen eine Wohnung, die Ihren Wünschen entspricht. Mehr Informationen hier:",
+   "Kontakt: Apartmenthaus Oranienburg, Isoldenweg 19, 16125 Oranienburg.",
+   "E-Mail: apartmenthaus@oranienburg.de | www.apartmenthaus-oranienburg.de."
+  ],
+  "situation": [
+   "Sie mussten für ein paar Monate nach Oranienburg ziehen, wohnten in diesem Apartmenthaus und waren nicht zufrieden. Schreiben Sie eine Beschwerde an das Apartmenthaus."
+  ],
+  "instruction": "Behandeln Sie darin entweder a) drei der folgenden Punkte oder b) zwei Punkte und einen weiteren Aspekt Ihrer Wahl:",
+  "points": [
+   "Erklären Sie, warum Sie für ein paar Monate in Oranienburg waren.",
+   "Beschreiben Sie, welche Erfahrungen Sie früher mit ähnlichen Angeboten gemacht hatten.",
+   "Beschreiben Sie, welche Probleme Sie in dem Apartmenthaus hatten.",
+   "Machen Sie Verbesserungsvorschläge."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-04",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Autovermitung",
+  "source": "quizz/schreiben5_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Autovermietung Neustadt",
+  "ad": [
+   "Brauchen Sie ein Auto? Wir haben das passende Modell für Sie!",
+   "Preiswerte Kleinwagen.",
+   "Geräumige Kleinbusse, praktische Kombis.",
+   "Chice Cabrios.",
+   "Luxuriöse Oberklasse u.v.m.",
+   "Buchen Sie noch heute Ihr Wunschauto ganz bequem online!",
+   "Wir stellen Ihnen ein modernes, sicheres und sauberes Fahrzeug zur Verfügung. Mieten Sie Ihr Auto für wenige Stunden, ein Wochenende oder mehrere Tage. Bei Fragen und Problemen können Sie sich rund um die Uhr an unseren Service wenden. Unsere kompetenten Mitarbeiter helfen Ihnen gern.",
+   "Kontakt: info@autovermietung-neustadt.de."
+  ],
+  "situation": [
+   "Sie haben bei der Autovermietung Neustadt ein Auto fürs Wochenende gemietet. Leider waren Sie mit dem Auto und mit dem Service der Firma sehr unzufrieden. Das Auto war weder modern noch sauber und Sie konnten keinen Service-Mitarbeiter erreichen."
+  ],
+  "instruction": "Behandeln Sie darin entweder a) mindestens drei der folgenden Punkte oder b) mindestens zwei und einen weiteren Aspekt Ihrer Wahl:",
+  "points": [
+   "Schreiben Sie, warum Sie sich für die Autovermietung Neustadt entschieden haben.",
+   "Schreiben Sie, welche Probleme es mit dem Auto gab.",
+   "Erklären Sie, welche Probleme es mit dem Service der Firma gab.",
+   "Schreiben Sie, was Sie jetzt von der Autovermietung Neustadt erwarten."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-05",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Freizeitverein",
+  "source": "quizz/schreiben6_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Freizeitverein Mainz",
+  "ad": [
+   "Sie wollen in Ihrer Freizeit mehr erleben? Neue Leute aus Mainz kennenlernen? Am Wochenende nie mehr allein sein? Dann werden Sie Mitglied im Freizeitverein!",
+   "Wir organisieren verschiedene Aktivitäten in Mainz und Umgebung: Wanderungen, Restaurantbesuche, Ausflüge, Fahrradtouren, Museums- und Theaterbesuche, Spiele, und Kinoabende.......",
+   "Jede Woche stehen mindestens zwei unterschiedliche Angebote auf dem Programm. Ob Sport oder Kultur - bei uns kommt jeder auf seine Kosten. Sie können viel Neues ausprobieren und lernen dabei nette Leute kennen.",
+   "Unsere Mitglieder sind zwischen 25 und 80 Jahre alt. Bei uns ist jeder willkommen, ob Student oder Seniorin. Sie finden bei uns neue Freunde und Bekannte, mit denen Sie viel erleben können. Probieren Sie es doch einfach mal aus!",
+   "Die Mitgliedschaft kostet 20 € pro Monat.",
+   "Adresse: Freizeitverein Mainz, hohe Bleiche 10, 55126 Mainz."
+  ],
+  "situation": [
+   "Sie sind seit zwei Wochen Mitglied im Freizeitverein. Doch Sie sind nicht zufrieden. Schreiben Sie eine Beschwerde."
+  ],
+  "instruction": "Behandeln Sie darin entweder A) drei der folgenden Punkte oder B) zwei Punkte und einen weiteren Aspekt Ihrer Wahl:",
+  "points": [
+   "Erklären Sie, warum Sie mit dem Angebot des Freizeitvereins nicht zufrieden sind.",
+   "Erklären Sie, was Sie nach dem Lesen der Anzeige erwartet hatten.",
+   "Machen Sie Verbesserungsvorschläge zum Programm.",
+   "Erklären Sie, was Sie tun werden, wenn sich nichts ändert."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-06",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Engagement",
+  "source": "quizz/schreiben7_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Engagement für Jugendliche",
+  "ad": [
+   "Wie soll es nach dem Schulabschluss weitergehen? Was wäre der ideale Beruf? Wie findet man einen Ausbildungsplatz und wie bewirbt man sich? Wollen Sie Jugendlichen dabei helfen, die richtigen Antworten auf diese Fragen zu finden und so ihre Zukunftsperspektiven zu verbessern? Dann werden Sie Bildungspatin/Bildungspate.",
+   "Wir suchen Bildungspatinnen/Bildungspaten, die Schülerinnen und Schüler ab 14 Jahren unterstützen können:",
+   "Bei Problemen mit dem Schulabschluss.",
+   "Bei der Suche nach einem Ausbildungsplatz.",
+   "Beim Bewerbungsprozess.",
+   "Beim Berufseinstieg.",
+   "Sie helfen einer Schülerin/einem Schüler dabei, den Übergang zwischen Schule und Beruf zu meistern. In drei Wochenendseminaren bereiten wir Sie auf diese spannende und anspruchsvolle Aufgabe vor. Sie erhalten außerdem regelmäßig Beratung und Unterstützung durch unser erfahrenes Team.",
+   "Setzen Sie Ihre Zeit, Ihr Wissen und Ihr Engagement ein, um das Leben einer/eines Jugendlichen positiv zu beeinflussen!",
+   "Mehr Informationen: www.bildungspaten-fuer-jugendliche.net.",
+   "Bildungspaten für Jugendliche e. V., Hamburger Str. 112, 60824 Frankfurt am Main."
+  ],
+  "situation": [
+   "Sie wollten sich ehrenamtlich für Jugendliche engagieren, waren aber mit der Organisation unzufrieden. Schreiben Sie eine Beschwerde an den Verein."
+  ],
+  "instruction": "Behandeln Sie darin entweder a) drei der folgenden Punkte oder b) zwei Punkte und einen weiteren Aspekt Ihrer Wahl:",
+  "points": [
+   "Beschreiben Sie, welche Erfahrungen Sie bei Ihrem Engagement in dem Verein gemacht haben.",
+   "Erklären Sie, warum Sie Jugendlichen helfen wollten.",
+   "Beschreiben Sie, wie Sie sich die Mitarbeit im Verein vorgestellt haben.",
+   "Machen Sie Verbesserungsvorschläge."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-07",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Kursbeschreibung",
+  "source": "quizz/schreiben8_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Kursbeschreibung",
+  "ad": [
+   "Sie haben an einem zweitägigen Kurs teilgenommen, der 120 Euro kostete. Der Kurs umfasste am ersten Tag eine Schulung, in der Sie lernen, sich professionell vorzustellen und zu kommunizieren sowie Ihre körperliche Leistungsfähigkeit zu verbessern.",
+   "Am zweiten Tag absolvieren Sie ein Praktikum, um das Gelernte aus der Schulung anzuwenden."
+  ],
+  "situation": [
+   "Sie haben an einem Kurs teilgenommen, jedoch waren Sie leider nicht zufrieden."
+  ],
+  "instruction": "Behandeln Sie darin entweder:",
+  "points": [
+   "a) drei der folgenden Punkte oder.",
+   "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+   "Welche Erwartungen hatten Sie an den Kurs? Was haben Sie sich von der Teilnahme erhofft?",
+   "Warum waren Sie mit diesem Kurs unzufrieden.",
+   "Schreiben Sie einen Punkt Ihrer Wahl?"
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-08",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Hotel",
+  "source": "quizz/schreiben9_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Octavian-Therme mit Hotel und Frühstück",
+  "ad": [
+   "§ Wasser, Wärme, Wohlfühlen §.",
+   "Einfach mal raus aus dem Alltag? In den komfortablen Zimmern im Hotel an der Therme finden Sie Ruhe und Entspannung. Von Ihrem Balkon aus genießen Sie einen wunderschönen Blick in die Natur. Unser gut geschulter Service sorgt dafür, dass alle Gäste rundum wohlfühlen.",
+   "In der Octavian-Therme können Sie ein großes Schwimmbecken, ein Dampfbad, eine Saunalandschaft, ein hervorragendes gastronomisches Angebot und vor allem viel Ruhe genießen. Hier können Sie kurz allen Stress vergessen!",
+   "Angebot: 2 Übernachtungen im Doppelzimmer, Tageskarte für die Therme, Frühstück vom Buffet, frisches Obst auf dem Zimmer, kostenloser Parkplatz für 150 Euro pro Person.",
+   "Hotel an der Therme, Thermenallee 5, 61352 Bad Homburg."
+  ],
+  "situation": [
+   "Sie haben ein Wochenende in diesem Hotel verbracht und die Therme besucht. Leider waren Sie nicht zufrieden. Schreiben Sie eine Beschwerde."
+  ],
+  "instruction": "Behandeln Sie darin entweder A) drei der folgenden Punkte oder B) zwei Punkte und einen weiteren Aspekt:",
+  "points": [
+   "Schreiben Sie, was Sie von Ihrem Aufenthalt erwartet hätten.",
+   "Beschreiben Sie, wovon Sie sich erholen wollten.",
+   "Erläutern Sie, warum Sie unzufrieden sind.",
+   "Machen Sie Verbesserungsvorschläge."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-09",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Schmelzkäse",
+  "source": "quizz/schreiben10_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Schmelzkäse Alpengeschmack",
+  "ad": [
+   "Die Reinheit der Natur auf ihrem Teller!",
+   "Schmelzkäse ist eine besondere Spezialität unter den Käsen und wird aus gereiftem Schnittkäse oder Frischkäse auf Grundlage einer traditionellen Methode weiterverarbeitet und gleichzeitig haltbar gemacht.",
+   "Schmelzkäse Alpengeschmack ist in der modernen Küche besonders beliebt, da vielseitig einsetzbar: Er bindet Soßen und Suppen, verleiht den Gerichten eine feinwürzige Note, ist perfekt zum Überbacken geeignet und darf auf keinem Frühstücks- oder Abendbrottisch fehlen.",
+   "Zutaten: 50% Käse, Süßmolke, Butter, Schmelzsalze, Natriumphosphate, Natriumcitrate, Polyphosphate, Magermilch aus Kuhmilch, Milcheiweiß, Speisesalz. Farbstoffe: Paprikaextrakt, Carotin.",
+   "10 Scheiben, einzeln in Folie verpackt. Ungeöffnet mindestens 24 Tage haltbar. Nach dem Öffnen gekühlt lagern. Artikelnummer: 9977 8855.",
+   "Hersteller: Molkerei Alpengeschmack, Lindauer Straße 5, 87437 Kempten.",
+   "Tel. 0831-181921 | www.molkerei-alpengeschmack.de."
+  ],
+  "situation": [
+   "Sie haben dieses Produkt gekauft, es war aber verunreinigt. Der Käse enthielt Fremdkörper. Sie sind nach dem Essen erkrankt. Schreiben Sie einen Brief an den Hersteller, in dem Sie sich beschweren."
+  ],
+  "instruction": "Behandeln Sie mindestens drei der folgenden Punkte:",
+  "points": [
+   "Erläutern Sie, wozu Sie diesen Käse verwenden.",
+   "Beschreiben Sie, welche gesundheitlichen Beschwerden Sie nach dem Essen hatten.",
+   "Erklären Sie, warum die Fremdkörper gesundheitsgefährdend sind.",
+   "Beschreiben Sie, wen Sie außer dem Hersteller noch informiert haben."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-10",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Renovierungskurs",
+  "source": "quizz/schreiben11_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Renovierungskurs",
+  "ad": [
+   "Selbermachen will gelernt sein: Tapezieren und Streichen für Anfänger. Wochenendkurs im Urbi-Baumarkt.",
+   "Ihre Küche kann neue Farbe gebrauchen? Oder Sie möchten Ihr Wohnzimmer neu tapezieren und wissen nicht, wie das geht? Bei uns erfahren Sie alles, was Sie über das Renovieren wissen müssen.",
+   "Die Auswahl der richtigen Tapete.",
+   "Welches Werkzeug ist notwendig?",
+   "Welche Arbeiten sind vorher und nachher erforderlich?",
+   "Neue Streichtechniken kennen lernen.",
+   "Mit vielen praktischen Übungen!",
+   "Ihr Kursleiter: Teilnahmen mit Tipps und Expertenwissen zur Seite. Samstag und Sonntag von 14 bis 17 Uhr, maximal acht Teilnehmer.",
+   "Ort: Urbi-Baumarkt, Industriestraße 12, 56478 Montabaur."
+  ],
+  "situation": [
+   "Sie haben an diesem Wochenendkurs teilgenommen. Leider haben Sie nicht viel gelernt und sind unzufrieden."
+  ],
+  "instruction": "Behandeln Sie mindestens drei der folgenden Punkte:",
+  "points": [
+   "Beschreiben Sie, warum Sie sich für diesen Kurs entschieden haben.",
+   "Legen Sie dar, welche Probleme es im Kurs gab.",
+   "Berichten Sie von Ihren Erfahrungen mit ähnlichen Kursen.",
+   "Erklären Sie, wie der Kurs verbessert werden kann."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-11",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Naturmuseum",
+  "source": "quizz/schreiben12_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Naturmuseum",
+  "ad": [
+   "Sie sind mit ihren Sprachkurskollegen ins Naturmuseum gegangen.",
+   "Das Museum hat eine Fläche von etwa 4000 Quadratmetern.",
+   "Dort werden sie Naturphänomene und die Natur erkunden."
+  ],
+  "situation": [
+   "Sie haben mit Ihren Sprachkurskollegen ein Naturmuseum besucht. Leider waren Sie nicht zufrieden.",
+   "Beschreiben Sie Ihre Erfahrung mit anderen Naturmuseen, die Sie besucht haben, und was hat Ihnen in diesem Museum gefallen?",
+   "Was hat Ihnen in diesem Museum nicht gefallen und hat Ihre Erwartungen [nicht erfüllt]?",
+   "Welche Verbesserungsvorschläge haben Sie für das Museum?",
+   "Was würden Sie in diesem Fall tun und welche Beschwerden würden Sie [äußern]?"
+  ],
+  "instruction": "",
+  "points": [],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-12",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Appartement",
+  "source": "quizz/schreiben13_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Appartement-Haus",
+  "ad": [
+   "Suchen Sie eine komfortable und zentrale Unterkunft? Unser Appartementhaus bietet Ihnen modern eingerichtete Apartments in verschiedenen Größen, ideal für Geschäftsreisende, Paare und Familien.",
+   "Unsere Ausstattung:",
+   "Voll ausgestattete Küche.",
+   "Kostenloses WLAN.",
+   "Sat-TV.",
+   "Balkon oder Terrasse.",
+   "Waschmaschine und Trockner (gegen Gebühr)",
+   "Wöchentliche Reinigung.",
+   "Privatparkplatz.",
+   "Unsere Lage: In der Nähe von Restaurants, Geschäften und Sehenswürdigkeiten. Gute Anbindung an öffentliche Verkehrsmittel."
+  ],
+  "situation": [
+   "Sie haben ein Apartment gemietet (oder gekauft), jedoch entsprach es leider überhaupt nicht Ihren Erwartungen. Schreiben Sie eine Beschwerde."
+  ],
+  "instruction": "Behandeln Sie folgende Punkte:",
+  "points": [
+   "Erzählen Sie von den Problemen, die Sie im Haus/Apartment gefunden haben.",
+   "Erzählen Sie von einer früheren Erfahrung, die besser war als diese.",
+   "Erläutern Sie, warum Sie gerade in dieses Haus gezogen sind.",
+   "(Optional) Machen Sie Vorschläge zur Lösung der Situation."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-13",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Backstage Musical",
+  "source": "quizz/schreiben14_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Backstage Musical",
+  "ad": [
+   "Sie wollten schon immer einmal hinter die Kulissen eines Musicals schauen?",
+   "Entdecken Sie die Welt der Musicals und erfahren Sie, wie ein Casting abläuft.",
+   "Welche Regelungen es für Kinderdarsteller gibt,.",
+   "Wie ein Bühnenbild gebaut wird, wie die Maske abläuft oder woher die imposanten Kostüme der Shows kommen.",
+   "Außerdem können Sie erfahren, wie unsere Darsteller zu Musicaldarstellern wurden welche unserer Musicals Eigenproduktionen sind.",
+   "Oder welche Film-Musical Produktionen es gibt.",
+   "In unserem Musical-Archiv geben wir Ihnen einen Einblick in verschiedene Musicals Backstage Musical.",
+   "Beginn: am frühen Nachmittag | Preis: 45 €.",
+   "Infos: www.stage-entertainment.de | E-Mail: info@stage-entertainment.de."
+  ],
+  "situation": [
+   "Sie haben Geld bezahlt, um hinter die Kulissen zu schauen. Leider waren Sie mit der Veranstaltung überhaupt nicht zufrieden. Schreiben Sie eine Beschwerde."
+  ],
+  "instruction": "Behandeln Sie folgende Punkte:",
+  "points": [
+   "Erklären Sie, was Sie an diesem Angebot am meisten interessierte.",
+   "Beschreiben Sie, warum Sie unzufrieden waren.",
+   "Berichten Sie von Ihren Erfahrungen mit ähnlichen Veranstaltungen.",
+   "Erklären Sie, was Sie vom Veranstalter erwarten."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-14",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Meine Kiste",
+  "source": "quizz/schreiben15_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Meine Kiste: Obst und Gemüse im Abo bestellbar",
+  "ad": [
+   "Gesunde Ernährung – direkt an Ihre Haustür oder Ihren Arbeitsplatz geliefert. Wählen Sie wöchentlich eine unserer Kisten aus und erhalten Sie eine Zusammenstellung von biologisch angebautem Obst und Gemüse.",
+   "Sie können wählen zwischen:",
+   "Meine Kiste Single: 10 €.",
+   "Meine Kiste Familia: 20 €.",
+   "Meine Kiste Büro: 40 €.",
+   "Auf Wunsch liefern wir auch weitere regionale Produkte wie Backwaren, Eier, Käse und Getränke.",
+   "Vorteile Ihrer Kiste:",
+   "Kurze Transportwege, Produkte von regionalen Erzeugern, kontrollierter Anbau, Obst und Gemüse je nach Jahreszeit zusammengestellt, kostenlose Rezepte zur Zubereitung von Gemüse, Lieferung an Ihren Wunschort.",
+   "Bestellen Sie hier: www.diegesundeobstkiste.de | Tel: 212 771187677."
+  ],
+  "situation": [
+   "Sie haben sich Obst und Gemüse liefern lassen, aber Sie sind unzufrieden. Schreiben Sie eine Beschwerde."
+  ],
+  "instruction": "Behandeln Sie folgende Punkte:",
+  "points": [
+   "Schreiben Sie, warum Sie sich regelmäßig Obst und Gemüse liefern lassen möchten.",
+   "Erklären Sie, warum biologisch angebautes Obst und Gemüse aus der Region für Sie wichtig ist.",
+   "Erläutern Sie, warum Sie mit dem Service unzufrieden waren.",
+   "Machen Sie Verbesserungsvorschläge."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-15",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Apps",
+  "source": "quizz/schreiben16_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Kostenlose Apps für dein Handy",
+  "ad": [
+   "prima-app.net ist die Spaßseite für alle Smartphone-Nutzer!",
+   "Jede Menge Apps für Spiele, Sport-Live-Sendungen und Filme. Hol dir die aktuellsten Sportergebnisse, die neuesten Schlagzeilen, die lustigsten Witze oder wechsle schnell zu deinen Social Media.",
+   "Registriere dich jetzt und erhalte sofort unbegrenzten Zugang zu den Angeboten unserer Webseite: prima-app.net.",
+   "Kontakt: info@prima-app.net.",
+   "Anschrift: prima-app GmbH, Sommerweg 34-36, 37269 Eschwege.",
+   "* Dienste verfügbar gegen einen kleinen Monatsbeitrag."
+  ],
+  "situation": [
+   "Sie haben die Apps abonniert und waren damit nicht zufrieden. Schreiben Sie eine Beschwerde und beziehen Sie sich dabei auf die Anzeige."
+  ],
+  "instruction": "Behandeln Sie entweder a) drei der folgenden Punkte oder b) zwei Punkte und einen weiteren Aspekt Ihrer Wahl:",
+  "points": [
+   "Welche Probleme hatten Sie bei der Nutzung?",
+   "Welche Angebote wollten Sie nutzen?",
+   "Wie bewerten Sie das Preis-Leistungs-Verhältnis?",
+   "Welche Forderungen stellen Sie?",
+   "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge، Einleitung und Schluss. Vergessen Sie nicht: Absender, Anschrift, Datum, Betreff, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  ],
+  "reminder": ""
+ },
+ {
+  "id": "b2-schreiben-16",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Kultur",
+  "source": "quizz/schreiben17_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "KULTUR UND KULINARIK",
+  "ad": [
+   "Fahren Sie mit uns von Berlin „ins Blaue“",
+   "Verbringen Sie einen Tag in angenehmer Gesellschaft. Genießen Sie die Fahrt und schauen Sie sich die vorbeiziehende Landschaft in Ruhe an. Plaudern Sie mit den anderen Fahrgästen und lassen Sie sich auf ganzer Linie verwöhnen!",
+   "Wir bieten Ihnen für nur unglaubliche 18,99 €:",
+   "Frühstück: Frühstücksbuffet - frisch und reichhaltig.",
+   "Mittagessen: Berliner Spezialitäten so viel Sie essen können.",
+   "Kaffee: Kuchen und Torten - zur freien Auswahl.",
+   "Lassen Sie sich von unserem Programm überraschen:",
+   "Wir besichtigen unterwegs Kirchen, Kloster, Burgen oder Schlösser. Doch wir erklären Ihnen nicht nur die Sehenswürdigkeiten, sondern bieten Ihnen auch noch zusätzlich das ein oder andere Schnäppchen zum Kauf an! Setzen Sie sich einfach in unseren Bus und genießen Sie einen Tag unter Freunden.",
+   "Gute-Laune-Reisen, Vulkanstraße, 10315 Berlin-Lichtenberg.",
+   "Telefon: 030-85 95 65 | gute-laune-reisen@info.de."
+  ],
+  "situation": [
+   "Sie haben an dieser Fahrt teilgenommen und waren überhaupt nicht zufrieden. Nur der Reisebus hat Ihnen sehr gut gefallen. Schreiben Sie an den Reiseveranstalter und beschweren Sie sich."
+  ],
+  "instruction": "Behandeln Sie entweder a) drei der Punkte oder b) zwei Punkte und einen weiteren Aspekt:",
+  "points": [
+   "Beschreiben Sie, warum Sie sich für den Tagesausflug entschieden haben.",
+   "Erklären Sie, was Ihnen an dem Besichtigungsprogramm missfiel.",
+   "Beschreiben Sie die Reaktionen der anderen Fahrgäste.",
+   "Erläutern Sie, wie Sie die angebotenen Waren fanden."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-17",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Reisburo",
+  "source": "quizz/schreiben18_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Reisebüro Sonnenschein",
+  "ad": [
+   "Ihr Online-Reisebüro für Last Minute - Urlaub.",
+   "Verreisen Sie gerne spontan, ohne Monate vorher zu planen? Möchten Sie am liebsten schon morgen in den Urlaub fliegen? Dann sind unsere Reisen das Richtige für Sie.",
+   "Ob Strand, Großstadt oder Berge: Wir bieten Reisen mit bis zu 50 Prozent Rabatt! Finden Sie bei uns den passenden Urlaub.",
+   "Last- Minute- Reisen für Kurzentschlossene, zu den schönsten Urlaubszielen weltweit.",
+   "Kreuzfahrten, All-inclusive-Urlaub.",
+   "Pauschalreisen (Flug, Hotel und Transfer, Reiseleitung)",
+   "Buchung online unter: reisebuero-sonnenschein.net.",
+   "Anschrift: Reisebüro Sonnenschein, Käfergasse 5, 01109 Dresden."
+  ],
+  "situation": [
+   "Sie haben bei diesem Reisebüro eine Pauschalreise gebucht. Als Sie abends im Hotel ankamen, gab es kein freies Zimmer für Sie. Schreiben Sie eine Beschwerde an das Reisebüro."
+  ],
+  "instruction": "Behandeln Sie darin entweder:",
+  "points": [
+   "A) Drei der folgenden Punkte.",
+   "oder.",
+   "B) Zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl:",
+   "Berichten Sie, was Sie an diesem Abend gemacht haben.",
+   "Beschreiben Sie, wie der Reiseleiter reagiert hat.",
+   "Erläutern Sie, welche Erwartungen Sie vor dem Urlaub hatten.",
+   "Berichten Sie, wie der Urlaub insgesamt war.",
+   "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Ihren Absender, die Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  ],
+  "reminder": ""
+ },
+ {
+  "id": "b2-schreiben-18",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Schlaflos",
+  "source": "quizz/schreiben19_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "",
+  "ad": [],
+  "situation": [
+   "Nie mehr schlaflos in Deutschland!",
+   "Gönnen Sie sich ein neues Bett mit einer Komfort-Matratze und Sie schlafen auf Wolken! Kommen Sie zum Probeliegen in unsere Showrooms in 20 deutschen Innenstädten Oder bestellen Sie gleich online unter: www.baumeister-betten.de.",
+   "Wir bieten Ihnen eine große Auswahl an Betten, Lattenrosten und Matratzen wegen Räumung unsere Lager zu Sonderpreisen!",
+   "Bettgestelle: aus Holz oder Metall, Einzel oder Doppelbetten von 110 Euro bis 2000 Euro.",
+   "Matratzen: Taschenfederkern, Komfortschaum oder Kaltschaum je nach Größe 80/200cm, 90/200 cm oder 100/200 cm für nur 69 Euro bis 489 Euro.",
+   "Extra: Beim Kauf einer Matratze entsorgen wir auf Wunsch die alte gleich mit! Bei der kostenlosen Lieferung Ihrer Bestellung nimmt der Herold-Fahrer Ihre gebrauchten Teile im Tausch 1:1 gerne mit die Kostenpauschale in Höhe von 15 Euro pro Stück für Mitnahme und Entsorgung zahlen Sie bitte in bar bei unserem Fahrer.",
+   "Kontakt: baumeister-betten@info.de | Hotline: 0800-222333444.",
+   "Sie haben bei der Firma Baumeister-Betten eingekauft. Sie sind mit der Qualität und dem Service unzufrieden. Schreiben Sie eine Beschwerde."
+  ],
+  "instruction": "Behandeln Sie drei der folgenden Punkte:",
+  "points": [
+   "Beschreiben Sie, warum Sie sich für Produkte dieser Firma entschieden haben.",
+   "Erklären Sie, warum Sie mit der Warenqualität unzufrieden sind.",
+   "Beschreiben Sie Ihre Erfahrungen mit dem Service und der Hotline.",
+   "Vorschläge, wie die Firma kundenfreundlicher werden kann.",
+   "* Überlegen Sie eine passende Reihenfolge, Einleitung und Schluss. Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel."
+  ],
+  "reminder": ""
+ },
+ {
+  "id": "b2-schreiben-19",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Kino sonnental",
+  "source": "quizz/schreiben20_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "",
+  "ad": [],
+  "situation": [
+   "Kino Sonnental - Filmabend „KINDER...“.",
+   "Möchten Sie einen besonderen Kinoabend erleben? Dann kommen Sie ins Kino Sonnental!",
+   "Moderne, bequeme Kinosäle.",
+   "Gute Bild- und Tonqualität.",
+   "Freundliches Personal.",
+   "Snacks und Getränke.",
+   "Tickets bequem online buchen.",
+   "Ort: Kino Sonnental Sonnenstraße 12 | Kontakt: service@kino-sonnental.de.",
+   "Sie waren am Wochenende im Kino Sonnental und haben den Film „KINDER.“ gesehen. Leider war Sie mit der Vorstellung nicht zufrieden und möchten sich beschweren."
+  ],
+  "instruction": "Behandeln Sie folgende Punkte:",
+  "points": [
+   "Schildern Sie Ihre Erfahrung mit dem Filmabend.",
+   "Was hat Ihnen nicht gefallen? (z.B. Ton/Bild, Sauberkeit, Organisation).",
+   "Begründen Sie, warum Sie diesen Film ausgewählt haben.",
+   "Vorschläge zur Verbesserung des Kinoerlebnisses.",
+   "* Vergessen Sie nicht: Absender, Anschrift, Datum, Betreff, Anrede und Schlussformel."
+  ],
+  "reminder": ""
+ },
+ {
+  "id": "b2-schreiben-20",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Fotobuch",
+  "source": "quizz/schreiben21_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Fotobuch",
+  "ad": [
+   "Halten Sie Ihre schönsten Erinnerungen fest! Wir machen aus Ihren Fotos ein Meisterwerk!",
+   "Brillante Farben und gestochen scharfe Bilder.",
+   "Hochwertiges Papier und edle Einbände.",
+   "Kinderleichte Gestaltung mit unserer Software.",
+   "Blitzschnelle Lieferung innerhalb von 48 Stunden.",
+   "100% Zufriedenheitsgarantie und 24/7 Kundenservice.",
+   "Gestalten Sie noch heute Ihr persönliches Fotobuch! Wir garantieren Ihnen ein perfektes Ergebnis für Ihre Urlaubs-, Hochzeits- oder Familienfotos. Laden Sie einfach Ihre Bilder hoch und wir kümmern uns um den Rest. Bei Fragen und Problemen können Sie sich rund um die Uhr an unseren Service wenden. Unsere kompetenten Mitarbeiter helfen Ihnen gern."
+  ],
+  "situation": [
+   "Sie haben bei der Firma Premium-Fotobuch24 ein Fotobuch mit Ihren Urlaubsfotos bestellt. Leider waren Sie mit dem Produkt und dem Service der Firma sehr unzufrieden. Die Druckqualität war schlecht, die Lieferung kam viel zu spät, und Sie konnten keinen Service-Mitarbeiter erreichen. Schreiben Sie eine E-Mail, in der Sie sich über die Unannehmlichkeiten beschweren."
+  ],
+  "instruction": "Schreiben Sie eine Antwort. Behandeln Sie folgende Punkte:",
+  "points": [
+   "Erklären Sie, warum Sie sich für Premium-Fotobuch24 entschieden haben.",
+   "Beschreiben Sie, welche Probleme es mit dem Fotobuch gab.",
+   "Erläutern Sie, welche Probleme es mit dem Service der Firma gab.",
+   "Schreiben Sie, was Sie jetzt von der Firma erwarten."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-21",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Kosmetik-Shop",
+  "source": "quizz/schreiben22_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Ihr Kosmetik-Shop",
+  "ad": [
+   "Schönheit & Pflege für Sie!",
+   "Entdecken Sie die neuesten Kosmetik- und Pflegeprodukte – alles für Ihre Schönheit und Ihr Wohlbefinden in unserem Laden!",
+   "Große Auswahl an hochwertigen Kosmetikprodukten.",
+   "Namhafte Marken und exklusive Linien.",
+   "Natürlich und dermatologisch getestete Pflegeartikel.",
+   "Kompetente Beratung & individuelle Hautanalysen.",
+   "Luxuriöse Parfums, edles Make-Up und feine Düfte.",
+   "Entspannende Wellness-Produkte & Geschenke.",
+   "Besuchen Sie uns in der Schönheitsstraße 77 und lassen Sie sich von unseren Experten beraten! Unser freundliches Team hilft Ihnen gerne dabei, die passenden Produkte für Ihre Bedürfnisse zu finden. Genießen Sie ein einzigartiges Einkaufserlebnis voller Schönheit und Wohlgefühl! 100% ZUFRIEDENHEITS-GARANTIE!",
+   "Beauty & Pflege.",
+   "Kontakt: Schönheitsstraße 77, 98765 Schönstadt.",
+   "Tel: +49 1234 98765 | www.beautyundpflege.de."
+  ],
+  "situation": [
+   "Sie haben bei der Firma „Beauty & Pflege“ ein Kosmetikprodukt gekauft. Nach der Anwendung traten gesundheitliche Probleme auf und Sie fühlen sich krank und unwohl. Trotz Beschwerden wurde Ihr Problem nicht angemessen behandelt. Schreiben Sie eine Beschwerde und gehen Sie dabei auf die genannten Punkte ein."
+  ],
+  "instruction": "Schreiben Sie eine Beschwerde. Behandeln Sie folgende Punkte:",
+  "points": [
+   "Erklären Sie, warum Sie mit einem bei uns gekauften Produkt unzufrieden sind.",
+   "Beschreiben Sie, welche gesundheitlichen Probleme nach der Anwendung auftraten.",
+   "Erläutern Sie, wie die Firma auf Ihre Beschwerden reagiert hat.",
+   "Schreiben Sie, was Sie jetzt von der Firma erwarten."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-22",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Informatik-Shop",
+  "source": "quizz/schreiben23_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Online-Shop für Informatik",
+  "ad": [
+   "Ihr Experte für Computer & Technik!",
+   "Entdecken Sie die neuesten Computer & Technik – alles bequem in unserem Online-Shop!",
+   "Große Auswahl an PCs, Laptops, Tablets und Zubehör.",
+   "Top Marken zu günstigen Preisen.",
+   "Individuelle Beratung & Technik-Service.",
+   "Schneller Versand deutschlandweit.",
+   "Sicheres, einfaches & komfortables Online-Shopping.",
+   "Besuchen Sie unseren Online-Shop und finden Sie den perfekten PC oder Laptop für Ihre Bedürfnisse. Unser freundlicher Kundenservice steht Ihnen jederzeit zur Verfügung. Ob für Zuhause, Büro oder Gaming – wir haben die passende Lösung für Sie!",
+   "GARANTIERT ZUFRIEDENHEIT!",
+   "Kontakt: Informatik-Shop Müller Technikstraße 123, 12345 Technikhaven.",
+   "Tel: +49 1234 567890 | www.informatik-mueller.de."
+  ],
+  "situation": [
+   "Sie haben bei der Firma Informatik-Shop Müller einen neuen PC bestellt. Trotz Garantie konnten die Probleme Ihres Computers nicht behoben werden und Sie sind mit dem Gerät unzufrieden. Schreiben Sie eine Beschwerde und gehen Sie dabei auf die genannten Punkte ein."
+  ],
+  "instruction": "Schreiben Sie eine Beschwerde. Behandeln Sie folgende Punkte:",
+  "points": [
+   "Erklären Sie, warum Sie mit Ihrem PC unzufrieden sind.",
+   "Beschreiben Sie, welche Probleme es trotz Garantie mit Ihrem PC gab.",
+   "Erläutern Sie, wie die Firma erfolglos versucht hat, Ihren PC zu reparieren.",
+   "Schreiben Sie, was Sie jetzt von der Firma erwarten."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-23",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "TIKKI TAKKA",
+  "source": "quizz/schreiben24_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Abenteuer TIKKI TAKKA",
+  "ad": [
+   "Das Party-Abenteuer für Kinder!",
+   "Erleben Sie spannende Kinder-Partys mit TIKKI TAKKA!",
+   "Abenteuerliche Spiele und lustige Party-Animation.",
+   "Spaßige Schatzsuchen & spannende Entdeckungsreisen.",
+   "Zauberer, Clowns & Kinderschminken.",
+   "Tolle Party-Pakete für unvergessliche Erlebnisse.",
+   "TOLLE AKTIONSPREISE!",
+   "Kontakt: Abenteuer TIKKI TAKKA Birkenweg 5, 12345 Beispielstadt.",
+   "Tel: +49 1234 567890 | www.tikki-takka.de."
+  ],
+  "situation": [
+   "Sie haben bei der Firma Abenteuer TIKKI TAKKA eine Schatzsuche für den Geburtstag Ihres Kindes gebucht. Trotz günstiger Preise war die Geburtstagsfeier nicht so schön wie erwartet und Sie sind nicht damit zufrieden. Schreiben Sie eine Beschwerde und gehen Sie dabei auf die genannten Punkte ein."
+  ],
+  "instruction": "Schreiben Sie eine Beschwerde. Verbesserungsvorschläge:",
+  "points": [
+   "Welches Angebot haben Sie nicht zufrieden waren?",
+   "Erklären Sie, warum das Angebot nicht begeistert hat.",
+   "Vorschläge für Verbesserungen:",
+   "Was konnte TIKKI TAKKA Ihrer Meinung nach besser machen?"
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-24",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Partyservice",
+  "source": "quizz/schreiben25_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Partyservice Francke – Feiern ohne Küchenstress",
+  "ad": [
+   "Sie planen eine Feier? Ob Geburtstag, Hochzeit, Jubiläum oder geschäftliche Veranstaltung, wir bieten den passenden Service: Essen, Getränke, Geschirr, Personal, Tischdekoration. Wir erledigen alles ganz nach Ihren Wünschen, zuverlässig und in professioneller Qualität.",
+   "Unser Angebot:",
+   "Kaltes oder warmes Buffet · Salatbuffet · Spezialitäten aus der Region · Kuchen und Torten · Desserts · Auf- und Abbau des Buffets · Getränkeservice · Geschirrverleih · Servicepersonal für Ihre Feier · Raumund Tischdekoration auf Wunsch kochen wir auch rein vegetarisch. Für bis zu 150 Personen.",
+   "Wir machen Ihnen gerne ein individuelles Angebot.",
+   "Kontakt: Partyservice Francke, Veilchengasse 17, 20146 Hamburg."
+  ],
+  "situation": [
+   "Sie hatten eine große Familienfeier. Dafür hatten Sie beim Partyservice Francke Essen bestellt. Es gab jedoch viele Probleme und Sie beschweren sich."
+  ],
+  "instruction": "Behandeln Sie entweder:",
+  "points": [
+   "a) drei der folgenden Punkte.",
+   "oder.",
+   "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+   "Schreiben Sie, warum Sie unzufrieden sind.",
+   "Erklären Sie, warum Sie sich für diesen Partyservice entschieden hatten.",
+   "Erläutern Sie, warum die Feier für Sie besonders wichtig war.",
+   "Berichten Sie, wie Ihre Gäste reagiert haben."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-25",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Spiele aus aller Welt",
+  "source": "quizz/schreiben26_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Spiele aus aller Welt – für kleine und große Kinder...",
+  "ad": [
+   "„Menschen hören nicht auf zu spielen, weil sie alt werden, sie werden alt, weil sie aufhören zu spielen!“",
+   "Oliver Wendell Holmes (1809 - 1894) US-amerikanischer Arzt und Essayist.",
+   "Wir laden Sie und Ihre ganze Familie zu einer Entdeckungsreise um die ganze Welt ein: Einmal im Monat treffen wir uns in unserem Vereinsheim und spielen Spiele aus aller Welt. Wir freuen uns auch über Ihre Spielvorschläge!",
+   "Eintritt: frei.",
+   "Internationaler Kinderclub Magdeburg.",
+   "Bahnhofstraße 5b.",
+   "39104 Magdeburg.",
+   "Telefon: 0 391 - 59 23 29.",
+   "E-Mail: internationaler-kinderclub@magdeburg.de."
+  ],
+  "situation": [
+   "Sie und Ihre Familie sind an diesem Angebot interessiert. Schreiben Sie eine E-Mail an den internationalen Kinderclub und bitten Sie um weitere Informationen."
+  ],
+  "instruction": "Behandeln Sie entweder:",
+  "points": [
+   "a) drei der folgenden Punkte.",
+   "oder.",
+   "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+   "Fragen Sie nach weiteren Details.",
+   "Machen Sie Vorschläge, wie man ein Spiel selbst herstellen könnte.",
+   "Schlagen Sie selbst ein Spiel vor und erklären Sie, wie man es spielt.",
+   "Berichten Sie von Ihren Erfahrungen mit Aktivitäten in Gruppen."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-26",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Schlafen kann man lernen",
+  "source": "quizz/schreiben27_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Schlafen kann man lernen! Online-Training für guten Schlaf",
+  "ad": [
+   "Zu viel Stress? Eine unruhige Umgebung? Gesunder Schlaf ist wichtig, doch nicht immer kommt man leicht zur Ruhe... Unser Online-Training hilft Ihnen, Ihre Schlafqualität zu verbessern.",
+   "Das Programm wurde in Zusammenarbeit mit der Universität München entwickelt und wird seit zwei Jahren erfolgreich eingesetzt. Es funktioniert ganz einfach: Sie geben online Ihre Daten ein, beantworten Fragen zu Ihren Gewohnheiten und bekommen individuelle Übungen von Ihrem virtuellen Schlaftrainer.",
+   "Schon mehr als 10.000 zufriedene Teilnehmer!",
+   "Kontakt: info@endlich-besser-schlafen.net.",
+   "www.endlich-besser-schlafen.net.",
+   "Dormindo GmbH.",
+   "Sandmannweg 26.",
+   "45327 Essen."
+  ],
+  "situation": [
+   "In letzter Zeit haben Sie oft schlecht geschlafen. Sie interessieren sich für das Online-Training. Schreiben Sie eine E-Mail und bitten Sie um mehr Informationen."
+  ],
+  "instruction": "Behandeln Sie entweder:",
+  "points": [
+   "a) drei der folgenden Punkte.",
+   "oder.",
+   "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+   "Erklären Sie, warum Sie nicht mehr so gut schlafen können.",
+   "Beschreiben Sie, was Sie bisher gegen Ihren schlechten Schlaf unternommen haben.",
+   "Erklären Sie, welche Vorteile ein Online-Training für Sie hat."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-27",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Rundum sorglos unterwegs",
+  "source": "quizz/schreiben28_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Rundum sorglos unterwegs – die Securvia Reisegepäckversicherung",
+  "ad": [
+   "Sie reisen oft, per Bahn, Auto oder Flugzeug.",
+   "Doch was passiert, wenn Ihr Gepäck verloren geht oder gestohlen wird?",
+   "Wir sorgen dafür, dass Ihnen sofort geholfen wird. Ein Anruf genügt, und wir ersetzen die Reparaturkosten oder den Wert des Gepäcks. Wir sind auch für Sie da, wenn Ihre Reisedokumente oder Zahlungsmittel verloren gehen – unsere Hotline ist rund um die Uhr für Sie erreichbar. Sollte Ihr Reisegepäck bei einer Flugreise verspätet am Zielort ankommen, erstatten wir Ihnen 250 € für Ihre notwendigen Ersatzkäufe.",
+   "Wenn Sie mehr erfahren wollen, rufen Sie einfach an unter der.",
+   "Telefonnummer 0800 88300888.",
+   "Oder schreiben Sie uns eine E-Mail: info@securvia.de.",
+   "Securvia Deutschland AG · Hauptstr. 18 · 84489 Burghausen."
+  ],
+  "situation": [
+   "Sie haben eine Reisegepäckversicherung abgeschlossen. Auf Ihrer letzten Reise ist etwas mit Ihrem Gepäck passiert. Doch es gab Probleme mit der Versicherung. Schreiben Sie eine Beschwerde an die Versicherung."
+  ],
+  "instruction": "Behandeln Sie entweder:",
+  "points": [
+   "a) drei der folgenden Punkte.",
+   "oder.",
+   "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+   "Beschreiben Sie genau, was für eine Reise Sie unternommen haben.",
+   "Erklären Sie, was mit Ihrem Gepäck passiert ist.",
+   "Legen Sie dar, welche Probleme es mit der Versicherung gab.",
+   "Erläutern Sie, was Sie nun von dem Unternehmen fordern."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-28",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "DIGIBIKE",
+  "source": "quizz/schreiben29_b2.html",
+  "kind": "Schreiben: Informationsanfrage",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "DIGIBIKE – DAS SMARTE HIGHTECH-FAHRRAD",
+  "ad": [
+   "Programmierbare Kühlschränke, Smartphones mit künstlicher Intelligenz – aber Fahrradfahren wie im letzten Jahrhundert? Nicht mit dem Digibike!",
+   "Das Hightech-Fahrrad für den Alltagseinsatz hat einen Bordcomputer mit 2,4-Zoll-Display, der Sie mit nützlichen Informationen versorgt: Er zeigt Fahrdaten, Navigationshinweise, Wetterinformationen, Ihre Fitnessdaten und Smartphone-Nachrichten an.",
+   "Mit dem Digibike wird das Radfahren smarter, bequemer und sicherer!",
+   "Ab Oktober lieferbar! Mehr Informationen und Preisanfrage unter:",
+   "E-Mail: info@digibike.de.",
+   "Telefon: 0800 769239002.",
+   "Digibike Deutschland GmbH.",
+   "Sattelstraße 52.",
+   "70327 Stuttgart."
+  ],
+  "situation": [
+   "Sie interessieren sich für das Fahrrad. Schreiben Sie eine E-Mail und bitten Sie um mehr Informationen."
+  ],
+  "instruction": "Behandeln Sie entweder:",
+  "points": [
+   "a) drei der folgenden Punkte.",
+   "oder.",
+   "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+   "Für welche touren haben sie dieses Fahrrad genutzt haben.",
+   "Verbesserungsvorschläge.",
+   "Ihre Erfahrungen mit dem Kundendienst.",
+   "Beschreiben sie ihre Erfahrungen mit längeren Fahrradtouren."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-29",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "FITWATCH",
+  "source": "quizz/schreiben30_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "",
+  "ad": [
+   "FITWATCH.",
+   "Die smarte Uhr für Ihre Fitness.",
+   "Suchen Sie eine moderne Smartwatch, die Sie bei einem gesunden Lebensstil unterstützt?",
+   "Mit FITWATCH erhalten Sie eine Smartwatch, die Ihnen hilft, Ihre Fitness zu verbessern und Ihre Gesundheitsziele zu erreichen – alles in einem stilvollen Gerät am Handgelenk.",
+   "Wir bieten Ihnen:",
+   "Kalorienzähler und Bewegungserkennung.",
+   "Fortschritte bei Gesundheit und Fitness verfolgen.",
+   "Herzfrequenz-, Schritt- und Schlafüberwachung.",
+   "Wetter und Musik direkt am Handgelenk.",
+   "Diverse Sportmodi und tägliche Aktivitätsziele.",
+   "Elegantes Design und intuitive Bedienung.",
+   "Preis und weitere Informationen finden Sie auf unserer Website:",
+   "www.fitwatch.de.",
+   "Bestellen Sie jetzt und starten Sie Ihre Gesundheitsreise mit FITWATCH!"
+  ],
+  "situation": [
+   "Sie haben kürzlich eine FITWATCH Smartwatch gekauft und sind enttäuscht. Schreiben Sie eine Beschwerde."
+  ],
+  "instruction": "Behandeln Sie entweder:",
+  "points": [
+   "a) drei der folgenden Punkte.",
+   "oder.",
+   "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+   "Erklären Sie, warum Sie sich für die FITWATCH entschieden haben.",
+   "Beschreiben Sie, was Ihnen an ähnlichen Produkten anderer Firmen gefallen hat.",
+   "Machen Sie Verbesserungsvorschläge, z. B. für bessere Kalorienberechnung, genauere Bewegungsanalyse, leicht verständliche Anweisung.",
+   "Beschreiben Sie, welche Probleme Sie mit der FITWATCH hatten. Wo hat die FITWATCH Ihre Erwartungen nicht erfüllt?"
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ },
+ {
+  "id": "b2-schreiben-30",
+  "level": "b2",
+  "part": "schreiben",
+  "type": "schreiben",
+  "title": "Unsere Nachbarschaft vernetzt sich",
+  "source": "quizz/schreiben31_b2.html",
+  "kind": "Schreiben: Beschwerdebrief",
+  "minutes": 30,
+  "min_words": 150,
+  "ad_title": "Unsere Nachbarschaft vernetzt sich: Schon 656 Nachbarn machen mit!",
+  "ad": [
+   "Schenken, leihen, reparieren oder Dienste wie Baby- oder Hundesitting anbieten, Schreibarbeiten erledigen, Nachhilfe, Blumen gießen oder einfach nur mal Zucker ausleihen …",
+   "www.nachbarschaft.net ist ein Netzwerk zum Aufbau und zur Pflege einer guten Nachbarschaft. Mitglied kann man nur im eigenen oder angrenzenden Viertel werden. Inzwischen sind wir eine bundesweite Plattform.",
+   "Seid dabei! Macht mit! Sucht eure Stadt und euer Viertel! Werdet aktiv! Erkundigt euch! Wir freuen uns auf euch!",
+   "info@nachbarschaft.net.",
+   "www.nachbarschaft.net."
+  ],
+  "situation": [
+   "Sie haben sich bei dem Netzwerk angemeldet, weil Sie neue Kontakte knüpfen und aktiv werden wollten. Leider haben Sie sehr schlechte Erfahrungen gemacht. Schreiben Sie eine Beschwerde an die Betreiber der Website."
+  ],
+  "instruction": "Behandeln Sie entweder:",
+  "points": [
+   "a) drei der folgenden Punkte.",
+   "oder.",
+   "b) zwei der folgenden Punkte und einen weiteren Aspekt Ihrer Wahl.",
+   "Erklären Sie, warum Sie sich bei dem Netzwerk angemeldet haben.",
+   "Beschreiben Sie, welche Angebote oder Dienste Sie selbst anbieten wollten.",
+   "Legen Sie dar, welche Probleme Sie mit der Plattform oder den anderen Mitgliedern hatten.",
+   "Machen Sie den Betreibern Verbesserungsvorschläge."
+  ],
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+ }
+]

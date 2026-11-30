@@ -1,0 +1,1286 @@
+{
+ "b1": {
+  "hoeren": {
+   "file": "b1/hoeren.json",
+   "count": 3,
+   "items": [
+    {
+     "id": "b1-hoeren-01",
+     "title": "Teil 1"
+    },
+    {
+     "id": "b1-hoeren-02",
+     "title": "Teil 2"
+    },
+    {
+     "id": "b1-hoeren-03",
+     "title": "Teil 3"
+    }
+   ]
+  },
+  "lesen1": {
+   "file": "b1/lesen1.json",
+   "count": 19,
+   "items": [
+    {
+     "id": "b1-lesen1-01",
+     "title": "PETRA/JENNIFER"
+    },
+    {
+     "id": "b1-lesen1-02",
+     "title": "EVA/IRIS"
+    },
+    {
+     "id": "b1-lesen1-03",
+     "title": "SOPHIE/ANDREAS2"
+    },
+    {
+     "id": "b1-lesen1-04",
+     "title": "NADJA/CLAUDIA"
+    },
+    {
+     "id": "b1-lesen1-05",
+     "title": "NICOLE"
+    },
+    {
+     "id": "b1-lesen1-06",
+     "title": "ANDREAS"
+    },
+    {
+     "id": "b1-lesen1-07",
+     "title": "ANNIKA1"
+    },
+    {
+     "id": "b1-lesen1-08",
+     "title": "ANNIKA2/SONJA CORINA"
+    },
+    {
+     "id": "b1-lesen1-09",
+     "title": "CAROLINA/ALICIA"
+    },
+    {
+     "id": "b1-lesen1-10",
+     "title": "VERA"
+    },
+    {
+     "id": "b1-lesen1-11",
+     "title": "THOMAS"
+    },
+    {
+     "id": "b1-lesen1-12",
+     "title": "TAMARA/JAKOB PAUL"
+    },
+    {
+     "id": "b1-lesen1-13",
+     "title": "JAN"
+    },
+    {
+     "id": "b1-lesen1-14",
+     "title": "VIKTOR"
+    },
+    {
+     "id": "b1-lesen1-15",
+     "title": "ALEX & CORA"
+    },
+    {
+     "id": "b1-lesen1-16",
+     "title": "RITA"
+    },
+    {
+     "id": "b1-lesen1-17",
+     "title": "MIROSLAV"
+    },
+    {
+     "id": "b1-lesen1-18",
+     "title": "KARLA"
+    },
+    {
+     "id": "b1-lesen1-19",
+     "title": "MORITZ"
+    }
+   ]
+  },
+  "lesen2": {
+   "file": "b1/lesen2.json",
+   "count": 19,
+   "items": [
+    {
+     "id": "b1-lesen2-01",
+     "title": "Petra & ALICIA"
+    },
+    {
+     "id": "b1-lesen2-02",
+     "title": "EVA1"
+    },
+    {
+     "id": "b1-lesen2-03",
+     "title": "IRIS"
+    },
+    {
+     "id": "b1-lesen2-04",
+     "title": "SOPHIE"
+    },
+    {
+     "id": "b1-lesen2-05",
+     "title": "NADJA & CLAUDIA"
+    },
+    {
+     "id": "b1-lesen2-06",
+     "title": "NICOLE"
+    },
+    {
+     "id": "b1-lesen2-07",
+     "title": "ANDREAS"
+    },
+    {
+     "id": "b1-lesen2-08",
+     "title": "ANDREAS2 & CORINA ANNIKA(1&2)"
+    },
+    {
+     "id": "b1-lesen2-09",
+     "title": "CAROLINA/VERA"
+    },
+    {
+     "id": "b1-lesen2-10",
+     "title": "JENNIFER & TAMARA JAKOB/PAUL"
+    },
+    {
+     "id": "b1-lesen2-11",
+     "title": "THOMAS"
+    },
+    {
+     "id": "b1-lesen2-12",
+     "title": "JAN"
+    },
+    {
+     "id": "b1-lesen2-13",
+     "title": "VIKTOR"
+    },
+    {
+     "id": "b1-lesen2-14",
+     "title": "SONJA"
+    },
+    {
+     "id": "b1-lesen2-15",
+     "title": "ALEX & CORA"
+    },
+    {
+     "id": "b1-lesen2-16",
+     "title": "RITA"
+    },
+    {
+     "id": "b1-lesen2-17",
+     "title": "MIROSLAV & KARLA"
+    },
+    {
+     "id": "b1-lesen2-18",
+     "title": "MORITZ"
+    },
+    {
+     "id": "b1-lesen2-19",
+     "title": "MARA"
+    }
+   ]
+  },
+  "lesen3": {
+   "file": "b1/lesen3.json",
+   "count": 8,
+   "items": [
+    {
+     "id": "b1-lesen3-01",
+     "title": "Petra"
+    },
+    {
+     "id": "b1-lesen3-02",
+     "title": "EVA1"
+    },
+    {
+     "id": "b1-lesen3-03",
+     "title": "IRIS"
+    },
+    {
+     "id": "b1-lesen3-04",
+     "title": "SOPHIE"
+    },
+    {
+     "id": "b1-lesen3-05",
+     "title": "NADJA & CLAUDIA"
+    },
+    {
+     "id": "b1-lesen3-06",
+     "title": "ANDREAS1"
+    },
+    {
+     "id": "b1-lesen3-07",
+     "title": "ANDREAS2"
+    },
+    {
+     "id": "b1-lesen3-08",
+     "title": "CAROLINA"
+    }
+   ]
+  },
+  "sprach1": {
+   "file": "b1/sprach1.json",
+   "count": 19,
+   "items": [
+    {
+     "id": "b1-sprach1-01",
+     "title": "PETRA/NADJA2 CLAUDIA"
+    },
+    {
+     "id": "b1-sprach1-02",
+     "title": "EVA"
+    },
+    {
+     "id": "b1-sprach1-03",
+     "title": "IRIS"
+    },
+    {
+     "id": "b1-sprach1-04",
+     "title": "SOPHIE"
+    },
+    {
+     "id": "b1-sprach1-05",
+     "title": "NICOLE"
+    },
+    {
+     "id": "b1-sprach1-06",
+     "title": "ANDREAS"
+    },
+    {
+     "id": "b1-sprach1-07",
+     "title": "ANDREAS2/VIKTOR SONJA"
+    },
+    {
+     "id": "b1-sprach1-08",
+     "title": "ANNIKA1"
+    },
+    {
+     "id": "b1-sprach1-09",
+     "title": "ANNIKA2/JAN CORINA"
+    },
+    {
+     "id": "b1-sprach1-10",
+     "title": "CAROLINA/RITA"
+    },
+    {
+     "id": "b1-sprach1-11",
+     "title": "VERA/PAUL"
+    },
+    {
+     "id": "b1-sprach1-12",
+     "title": "THOMAS/ANNA"
+    },
+    {
+     "id": "b1-sprach1-13",
+     "title": "JENNIFER"
+    },
+    {
+     "id": "b1-sprach1-14",
+     "title": "TAMARA/JAKOB"
+    },
+    {
+     "id": "b1-sprach1-15",
+     "title": "ALEX & CORA"
+    },
+    {
+     "id": "b1-sprach1-16",
+     "title": "MIROSLAV"
+    },
+    {
+     "id": "b1-sprach1-17",
+     "title": "KARLA"
+    },
+    {
+     "id": "b1-sprach1-18",
+     "title": "MORITZ"
+    },
+    {
+     "id": "b1-sprach1-19",
+     "title": "ALICIA"
+    }
+   ]
+  },
+  "sprach2": {
+   "file": "b1/sprach2.json",
+   "count": 20,
+   "items": [
+    {
+     "id": "b1-sprach2-01",
+     "title": "PETRA/ALICIA"
+    },
+    {
+     "id": "b1-sprach2-02",
+     "title": "EVA"
+    },
+    {
+     "id": "b1-sprach2-03",
+     "title": "IRIS"
+    },
+    {
+     "id": "b1-sprach2-04",
+     "title": "SOPHIE"
+    },
+    {
+     "id": "b1-sprach2-05",
+     "title": "NICOLE"
+    },
+    {
+     "id": "b1-sprach2-06",
+     "title": "NADJA/CLAUDIA"
+    },
+    {
+     "id": "b1-sprach2-07",
+     "title": "ANDREAS"
+    },
+    {
+     "id": "b1-sprach2-08",
+     "title": "ANDREAS2/JAN"
+    },
+    {
+     "id": "b1-sprach2-09",
+     "title": "ANNIKA1&2"
+    },
+    {
+     "id": "b1-sprach2-10",
+     "title": "CAROLINA/CORINA"
+    },
+    {
+     "id": "b1-sprach2-11",
+     "title": "VERA"
+    },
+    {
+     "id": "b1-sprach2-12",
+     "title": "THOMAS/ANNA JENNIFER"
+    },
+    {
+     "id": "b1-sprach2-13",
+     "title": "TAMARA/JAKOB SONJA"
+    },
+    {
+     "id": "b1-sprach2-14",
+     "title": "VIKTOR"
+    },
+    {
+     "id": "b1-sprach2-15",
+     "title": "ALEX & CORA"
+    },
+    {
+     "id": "b1-sprach2-16",
+     "title": "PAUL"
+    },
+    {
+     "id": "b1-sprach2-17",
+     "title": "RITA"
+    },
+    {
+     "id": "b1-sprach2-18",
+     "title": "MIROSLAV"
+    },
+    {
+     "id": "b1-sprach2-19",
+     "title": "KARLA/MORITZ"
+    },
+    {
+     "id": "b1-sprach2-20",
+     "title": "JAKOB2"
+    }
+   ]
+  }
+ },
+ "b2": {
+  "hoeren": {
+   "file": "b2/hoeren.json",
+   "count": 6,
+   "items": [
+    {
+     "id": "b2-hoeren-01",
+     "title": "Teil 1"
+    },
+    {
+     "id": "b2-hoeren-02",
+     "title": "Teil 2"
+    },
+    {
+     "id": "b2-hoeren-03",
+     "title": "Teil 3"
+    },
+    {
+     "id": "b2-hoeren-04",
+     "title": "Teil 1"
+    },
+    {
+     "id": "b2-hoeren-05",
+     "title": "Teil 2"
+    },
+    {
+     "id": "b2-hoeren-06",
+     "title": "Teil 3"
+    }
+   ]
+  },
+  "lesen1": {
+   "file": "b2/lesen1.json",
+   "count": 44,
+   "items": [
+    {
+     "id": "b2-lesen1-01",
+     "title": "Umwelt"
+    },
+    {
+     "id": "b2-lesen1-02",
+     "title": "Impfung"
+    },
+    {
+     "id": "b2-lesen1-03",
+     "title": "Kinderhandy"
+    },
+    {
+     "id": "b2-lesen1-04",
+     "title": "Drogen"
+    },
+    {
+     "id": "b2-lesen1-05",
+     "title": "Tanzkurs"
+    },
+    {
+     "id": "b2-lesen1-06",
+     "title": "Limonade"
+    },
+    {
+     "id": "b2-lesen1-07",
+     "title": "Grundschule"
+    },
+    {
+     "id": "b2-lesen1-08",
+     "title": "Insekten"
+    },
+    {
+     "id": "b2-lesen1-09",
+     "title": "Österreich"
+    },
+    {
+     "id": "b2-lesen1-10",
+     "title": "Jugend forscht"
+    },
+    {
+     "id": "b2-lesen1-11",
+     "title": "Sport ist Gesund"
+    },
+    {
+     "id": "b2-lesen1-12",
+     "title": "Inseln"
+    },
+    {
+     "id": "b2-lesen1-13",
+     "title": "In den Alpen"
+    },
+    {
+     "id": "b2-lesen1-14",
+     "title": "In den Alpen 2"
+    },
+    {
+     "id": "b2-lesen1-15",
+     "title": "Kartoffel"
+    },
+    {
+     "id": "b2-lesen1-16",
+     "title": "Bilder"
+    },
+    {
+     "id": "b2-lesen1-17",
+     "title": "Licht"
+    },
+    {
+     "id": "b2-lesen1-18",
+     "title": "Spielen"
+    },
+    {
+     "id": "b2-lesen1-19",
+     "title": "Programmieren"
+    },
+    {
+     "id": "b2-lesen1-20",
+     "title": "Trampoline"
+    },
+    {
+     "id": "b2-lesen1-21",
+     "title": "Benzin"
+    },
+    {
+     "id": "b2-lesen1-22",
+     "title": "Kaffee"
+    },
+    {
+     "id": "b2-lesen1-23",
+     "title": "Bonbons"
+    },
+    {
+     "id": "b2-lesen1-24",
+     "title": "Geld"
+    },
+    {
+     "id": "b2-lesen1-25",
+     "title": "Auf dem Weg"
+    },
+    {
+     "id": "b2-lesen1-26",
+     "title": "Schlafzug 1"
+    },
+    {
+     "id": "b2-lesen1-27",
+     "title": "Schlafzug 2"
+    },
+    {
+     "id": "b2-lesen1-28",
+     "title": "Keine Zeit"
+    },
+    {
+     "id": "b2-lesen1-29",
+     "title": "Licht (NEUE)"
+    },
+    {
+     "id": "b2-lesen1-30",
+     "title": "Russische Frau"
+    },
+    {
+     "id": "b2-lesen1-31",
+     "title": "Farben"
+    },
+    {
+     "id": "b2-lesen1-32",
+     "title": "Löwen اسود"
+    },
+    {
+     "id": "b2-lesen1-33",
+     "title": "Fische-السمك"
+    },
+    {
+     "id": "b2-lesen1-34",
+     "title": "AlAtfal Wa AlMadaris-الاطفال و المدارس"
+    },
+    {
+     "id": "b2-lesen1-35",
+     "title": "Bäder"
+    },
+    {
+     "id": "b2-lesen1-36",
+     "title": "Baby Tv"
+    },
+    {
+     "id": "b2-lesen1-37",
+     "title": "Frauen im Arbeitsmarkt"
+    },
+    {
+     "id": "b2-lesen1-38",
+     "title": "Bienen - النحل"
+    },
+    {
+     "id": "b2-lesen1-39",
+     "title": "Wetter/الطقس"
+    },
+    {
+     "id": "b2-lesen1-40",
+     "title": "Computer/الحاسوب"
+    },
+    {
+     "id": "b2-lesen1-41",
+     "title": "Nordsee/ بحر الشمال"
+    },
+    {
+     "id": "b2-lesen1-43",
+     "title": "Evolution/ التطور"
+    },
+    {
+     "id": "b2-lesen1-44",
+     "title": "Gedächtnis/ذاكرة"
+    },
+    {
+     "id": "b2-lesen1-45",
+     "title": "Wohnen/السكن"
+    }
+   ]
+  },
+  "lesen2": {
+   "file": "b2/lesen2.json",
+   "count": 28,
+   "items": [
+    {
+     "id": "b2-lesen2-01",
+     "title": "Puppenmacher"
+    },
+    {
+     "id": "b2-lesen2-02",
+     "title": "Österreich"
+    },
+    {
+     "id": "b2-lesen2-03",
+     "title": "Parkuhren"
+    },
+    {
+     "id": "b2-lesen2-04",
+     "title": "Traumfrau"
+    },
+    {
+     "id": "b2-lesen2-05",
+     "title": "Kaufentscheidungen"
+    },
+    {
+     "id": "b2-lesen2-06",
+     "title": "Millionäre"
+    },
+    {
+     "id": "b2-lesen2-07",
+     "title": "Gehirn"
+    },
+    {
+     "id": "b2-lesen2-08",
+     "title": "Verpackungen"
+    },
+    {
+     "id": "b2-lesen2-09",
+     "title": "Kreditkarten"
+    },
+    {
+     "id": "b2-lesen2-10",
+     "title": "Krista die Kühe"
+    },
+    {
+     "id": "b2-lesen2-11",
+     "title": "Ernährung"
+    },
+    {
+     "id": "b2-lesen2-12",
+     "title": "Kaffee"
+    },
+    {
+     "id": "b2-lesen2-13",
+     "title": "Kaffee 2"
+    },
+    {
+     "id": "b2-lesen2-14",
+     "title": "Großraumbüros"
+    },
+    {
+     "id": "b2-lesen2-15",
+     "title": "Familie"
+    },
+    {
+     "id": "b2-lesen2-16",
+     "title": "Babys"
+    },
+    {
+     "id": "b2-lesen2-17",
+     "title": "Karneval von Unna"
+    },
+    {
+     "id": "b2-lesen2-18",
+     "title": "Mehrsprachige"
+    },
+    {
+     "id": "b2-lesen2-19",
+     "title": "Gesundes Essen"
+    },
+    {
+     "id": "b2-lesen2-20",
+     "title": "Dienstmädchen"
+    },
+    {
+     "id": "b2-lesen2-21",
+     "title": "Reitergruppe"
+    },
+    {
+     "id": "b2-lesen2-22",
+     "title": "Brigitte Vollmer"
+    },
+    {
+     "id": "b2-lesen2-23",
+     "title": "Nachtzug"
+    },
+    {
+     "id": "b2-lesen2-24",
+     "title": "Die ganze Welt"
+    },
+    {
+     "id": "b2-lesen2-25",
+     "title": "Kellner"
+    },
+    {
+     "id": "b2-lesen2-26",
+     "title": "Weniger Euro"
+    },
+    {
+     "id": "b2-lesen2-27",
+     "title": "Volkskrankheit Rückenschmerz"
+    },
+    {
+     "id": "b2-lesen2-28",
+     "title": "Volkskrankheit Rückenschmerz (معدل)"
+    }
+   ]
+  },
+  "lesen3": {
+   "file": "b2/lesen3.json",
+   "count": 30,
+   "items": [
+    {
+     "id": "b2-lesen3-01",
+     "title": "Fernsehprogramm"
+    },
+    {
+     "id": "b2-lesen3-02",
+     "title": "Sport ist Gesund"
+    },
+    {
+     "id": "b2-lesen3-03",
+     "title": "Kellner"
+    },
+    {
+     "id": "b2-lesen3-04",
+     "title": "Schwägerin"
+    },
+    {
+     "id": "b2-lesen3-05",
+     "title": "Schwägerin(das)"
+    },
+    {
+     "id": "b2-lesen3-06",
+     "title": "Dokumentarfilm"
+    },
+    {
+     "id": "b2-lesen3-07",
+     "title": "Wein und Insekten"
+    },
+    {
+     "id": "b2-lesen3-08",
+     "title": "Grundschule"
+    },
+    {
+     "id": "b2-lesen3-09",
+     "title": "Kein Zeit"
+    },
+    {
+     "id": "b2-lesen3-10",
+     "title": "Kein Zeit 2"
+    },
+    {
+     "id": "b2-lesen3-11",
+     "title": "Sport"
+    },
+    {
+     "id": "b2-lesen3-12",
+     "title": "Gärten"
+    },
+    {
+     "id": "b2-lesen3-13",
+     "title": "Apotheker"
+    },
+    {
+     "id": "b2-lesen3-14",
+     "title": "Urlaub"
+    },
+    {
+     "id": "b2-lesen3-15",
+     "title": "Anwalt"
+    },
+    {
+     "id": "b2-lesen3-16",
+     "title": "Anwalt 2"
+    },
+    {
+     "id": "b2-lesen3-17",
+     "title": "Der Hund"
+    },
+    {
+     "id": "b2-lesen3-18",
+     "title": "Musik"
+    },
+    {
+     "id": "b2-lesen3-19",
+     "title": "Haushalt"
+    },
+    {
+     "id": "b2-lesen3-20",
+     "title": "Musikinstrumente"
+    },
+    {
+     "id": "b2-lesen3-21",
+     "title": "Schiffsreise"
+    },
+    {
+     "id": "b2-lesen3-22",
+     "title": "Ausflug"
+    },
+    {
+     "id": "b2-lesen3-23",
+     "title": "Schwägerin Gesund"
+    },
+    {
+     "id": "b2-lesen3-24",
+     "title": "Au-pair-Mädchen"
+    },
+    {
+     "id": "b2-lesen3-25",
+     "title": "Tierdokumentationen"
+    },
+    {
+     "id": "b2-lesen3-26",
+     "title": "Schlafzug"
+    },
+    {
+     "id": "b2-lesen3-27",
+     "title": "Bonbons"
+    },
+    {
+     "id": "b2-lesen3-28",
+     "title": "Schränke"
+    },
+    {
+     "id": "b2-lesen3-29",
+     "title": "schnelle Wasserfahrzeuge - اعلانات الألوان"
+    },
+    {
+     "id": "b2-lesen3-30",
+     "title": "Möbel"
+    }
+   ]
+  },
+  "schreiben": {
+   "file": "b2/schreiben.json",
+   "count": 30,
+   "items": [
+    {
+     "id": "b2-schreiben-01",
+     "title": "Faharradtour"
+    },
+    {
+     "id": "b2-schreiben-02",
+     "title": "Staubsaugroboter"
+    },
+    {
+     "id": "b2-schreiben-03",
+     "title": "Wohnen und Zeit"
+    },
+    {
+     "id": "b2-schreiben-04",
+     "title": "Autovermitung"
+    },
+    {
+     "id": "b2-schreiben-05",
+     "title": "Freizeitverein"
+    },
+    {
+     "id": "b2-schreiben-06",
+     "title": "Engagement"
+    },
+    {
+     "id": "b2-schreiben-07",
+     "title": "Kursbeschreibung"
+    },
+    {
+     "id": "b2-schreiben-08",
+     "title": "Hotel"
+    },
+    {
+     "id": "b2-schreiben-09",
+     "title": "Schmelzkäse"
+    },
+    {
+     "id": "b2-schreiben-10",
+     "title": "Renovierungskurs"
+    },
+    {
+     "id": "b2-schreiben-11",
+     "title": "Naturmuseum"
+    },
+    {
+     "id": "b2-schreiben-12",
+     "title": "Appartement"
+    },
+    {
+     "id": "b2-schreiben-13",
+     "title": "Backstage Musical"
+    },
+    {
+     "id": "b2-schreiben-14",
+     "title": "Meine Kiste"
+    },
+    {
+     "id": "b2-schreiben-15",
+     "title": "Apps"
+    },
+    {
+     "id": "b2-schreiben-16",
+     "title": "Kultur"
+    },
+    {
+     "id": "b2-schreiben-17",
+     "title": "Reisburo"
+    },
+    {
+     "id": "b2-schreiben-18",
+     "title": "Schlaflos"
+    },
+    {
+     "id": "b2-schreiben-19",
+     "title": "Kino sonnental"
+    },
+    {
+     "id": "b2-schreiben-20",
+     "title": "Fotobuch"
+    },
+    {
+     "id": "b2-schreiben-21",
+     "title": "Kosmetik-Shop"
+    },
+    {
+     "id": "b2-schreiben-22",
+     "title": "Informatik-Shop"
+    },
+    {
+     "id": "b2-schreiben-23",
+     "title": "TIKKI TAKKA"
+    },
+    {
+     "id": "b2-schreiben-24",
+     "title": "Partyservice"
+    },
+    {
+     "id": "b2-schreiben-25",
+     "title": "Spiele aus aller Welt"
+    },
+    {
+     "id": "b2-schreiben-26",
+     "title": "Schlafen kann man lernen"
+    },
+    {
+     "id": "b2-schreiben-27",
+     "title": "Rundum sorglos unterwegs"
+    },
+    {
+     "id": "b2-schreiben-28",
+     "title": "DIGIBIKE"
+    },
+    {
+     "id": "b2-schreiben-29",
+     "title": "FITWATCH"
+    },
+    {
+     "id": "b2-schreiben-30",
+     "title": "Unsere Nachbarschaft vernetzt sich"
+    }
+   ]
+  },
+  "sprach1": {
+   "file": "b2/sprach1.json",
+   "count": 38,
+   "items": [
+    {
+     "id": "b2-sprach1-01",
+     "title": "Herr Martini"
+    },
+    {
+     "id": "b2-sprach1-02",
+     "title": "Judith oder Lina"
+    },
+    {
+     "id": "b2-sprach1-03",
+     "title": "Igor"
+    },
+    {
+     "id": "b2-sprach1-04",
+     "title": "Maria"
+    },
+    {
+     "id": "b2-sprach1-05",
+     "title": "Ida"
+    },
+    {
+     "id": "b2-sprach1-06",
+     "title": "Andrea"
+    },
+    {
+     "id": "b2-sprach1-07",
+     "title": "Andrea 2"
+    },
+    {
+     "id": "b2-sprach1-08",
+     "title": "Autorinnen und Autoren"
+    },
+    {
+     "id": "b2-sprach1-09",
+     "title": "Geissler oder Dippold"
+    },
+    {
+     "id": "b2-sprach1-10",
+     "title": "Herr Dr. Dobromil"
+    },
+    {
+     "id": "b2-sprach1-11",
+     "title": "Frau Szabo"
+    },
+    {
+     "id": "b2-sprach1-12",
+     "title": "Frau Szabo 2"
+    },
+    {
+     "id": "b2-sprach1-13",
+     "title": "Corinna"
+    },
+    {
+     "id": "b2-sprach1-14",
+     "title": "Justus oder Juhannas"
+    },
+    {
+     "id": "b2-sprach1-15",
+     "title": "Justus oder Juhannas 2"
+    },
+    {
+     "id": "b2-sprach1-16",
+     "title": "Ferdinand, Phillip, Christopher"
+    },
+    {
+     "id": "b2-sprach1-17",
+     "title": "Liebe Paola"
+    },
+    {
+     "id": "b2-sprach1-18",
+     "title": "Liebe Julian"
+    },
+    {
+     "id": "b2-sprach1-19",
+     "title": "Liebe Lara"
+    },
+    {
+     "id": "b2-sprach1-20",
+     "title": "Lieber David"
+    },
+    {
+     "id": "b2-sprach1-21",
+     "title": "Liebe Maria, Lieber Timur"
+    },
+    {
+     "id": "b2-sprach1-22",
+     "title": "Liebe Vanessa"
+    },
+    {
+     "id": "b2-sprach1-23",
+     "title": "Frau Goronsksa"
+    },
+    {
+     "id": "b2-sprach1-24",
+     "title": "Liebe Karin"
+    },
+    {
+     "id": "b2-sprach1-25",
+     "title": "Liebe Jutta"
+    },
+    {
+     "id": "b2-sprach1-26",
+     "title": "Liebe Meike"
+    },
+    {
+     "id": "b2-sprach1-27",
+     "title": "Liebe Leon"
+    },
+    {
+     "id": "b2-sprach1-28",
+     "title": "Liebe Clara"
+    },
+    {
+     "id": "b2-sprach1-29",
+     "title": "Lieber Thomas"
+    },
+    {
+     "id": "b2-sprach1-30",
+     "title": "Dr. Moosberger"
+    },
+    {
+     "id": "b2-sprach1-31",
+     "title": "Lina & Florian"
+    },
+    {
+     "id": "b2-sprach1-32",
+     "title": "Liebe Agnieszka"
+    },
+    {
+     "id": "b2-sprach1-33",
+     "title": "Jens"
+    },
+    {
+     "id": "b2-sprach1-34",
+     "title": "Frau Melchior"
+    },
+    {
+     "id": "b2-sprach1-35",
+     "title": "Herr Wensel"
+    },
+    {
+     "id": "b2-sprach1-36",
+     "title": "Liebe Anna"
+    },
+    {
+     "id": "b2-sprach1-37",
+     "title": "Liebe Sandra"
+    },
+    {
+     "id": "b2-sprach1-38",
+     "title": "Liebes Julian - المعدل"
+    }
+   ]
+  },
+  "sprach2": {
+   "file": "b2/sprach2.json",
+   "count": 32,
+   "items": [
+    {
+     "id": "b2-sprach2-01",
+     "title": "Theater für Kinder und Jugendliche"
+    },
+    {
+     "id": "b2-sprach2-02",
+     "title": "Im Restaurant"
+    },
+    {
+     "id": "b2-sprach2-03",
+     "title": "Das Fahrrad: ernsthafte Konkurrenz fürs Auto?"
+    },
+    {
+     "id": "b2-sprach2-04",
+     "title": "Haustieren"
+    },
+    {
+     "id": "b2-sprach2-05",
+     "title": "Liebesgrüße aus der Kühltruhe"
+    },
+    {
+     "id": "b2-sprach2-06",
+     "title": "Braunbären"
+    },
+    {
+     "id": "b2-sprach2-07",
+     "title": "Ausbildung"
+    },
+    {
+     "id": "b2-sprach2-08",
+     "title": "Skipiste"
+    },
+    {
+     "id": "b2-sprach2-09",
+     "title": "Jugend diskutiert"
+    },
+    {
+     "id": "b2-sprach2-10",
+     "title": "Manipulierte Bilder"
+    },
+    {
+     "id": "b2-sprach2-11",
+     "title": "Haustieren"
+    },
+    {
+     "id": "b2-sprach2-12",
+     "title": "Schwarzarbeit"
+    },
+    {
+     "id": "b2-sprach2-13",
+     "title": "Handschrift"
+    },
+    {
+     "id": "b2-sprach2-14",
+     "title": "Schulweg"
+    },
+    {
+     "id": "b2-sprach2-15",
+     "title": "Höflichkeit"
+    },
+    {
+     "id": "b2-sprach2-16",
+     "title": "Obst und Gemüse"
+    },
+    {
+     "id": "b2-sprach2-17",
+     "title": "TV-Bilder"
+    },
+    {
+     "id": "b2-sprach2-18",
+     "title": "Freund des Menschen"
+    },
+    {
+     "id": "b2-sprach2-19",
+     "title": "BIO"
+    },
+    {
+     "id": "b2-sprach2-20",
+     "title": "Erfolg"
+    },
+    {
+     "id": "b2-sprach2-21",
+     "title": "Deutschland"
+    },
+    {
+     "id": "b2-sprach2-22",
+     "title": "Joggen"
+    },
+    {
+     "id": "b2-sprach2-23",
+     "title": "Maßgeschneidert"
+    },
+    {
+     "id": "b2-sprach2-24",
+     "title": "Der Hund"
+    },
+    {
+     "id": "b2-sprach2-25",
+     "title": "Online—Sprachkurse"
+    },
+    {
+     "id": "b2-sprach2-26",
+     "title": "Fische"
+    },
+    {
+     "id": "b2-sprach2-27",
+     "title": "Man(n) kocht selbst"
+    },
+    {
+     "id": "b2-sprach2-28",
+     "title": "Schönschrift"
+    },
+    {
+     "id": "b2-sprach2-29",
+     "title": "Kaffee und Kuchen"
+    },
+    {
+     "id": "b2-sprach2-30",
+     "title": "Städte vor dem Infarkt"
+    },
+    {
+     "id": "b2-sprach2-31",
+     "title": "Lernen ist kein Privileg der Jugend"
+    },
+    {
+     "id": "b2-sprach2-32",
+     "title": "Teleshopping"
+    }
+   ]
+  },
+  "sprechen": {
+   "file": "b2/sprechen.json",
+   "count": 3,
+   "items": [
+    {
+     "id": "b2-sprechen-01",
+     "title": "Teil 1"
+    },
+    {
+     "id": "b2-sprechen-02",
+     "title": "Teil 2 + 3"
+    },
+    {
+     "id": "b2-sprechen-03",
+     "title": "Struktur 2 + 3"
+    }
+   ]
+  }
+ }
+}

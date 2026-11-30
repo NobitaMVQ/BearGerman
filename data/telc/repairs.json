@@ -1,0 +1,18 @@
+[
+ [
+  "b1-lesen3-07",
+  "Lesen 3: keyed situation (Wandern in den Bergen) was missing from the situation list; re-added it and removed the unkeyed extra distractor so the set is the standard 10."
+ ],
+ [
+  "b1-sprach1-16",
+  "Sprachbausteine 1, blank 10: options were [welche, welche, welches] but the key is \"welcher\"; restored the missing option."
+ ],
+ [
+  "b2-sprach1-21",
+  "Sprachbausteine 1, blank 5: key \"verwandeten\" is not a German word; \"alle Freunde und ___\" needs \"Verwandte\". Key set to \"verwandte\"."
+ ],
+ [
+  "b2-sprach1-33",
+  "Sprachbausteine 1, blank 9: key was \"totalem\" but \"in einem ___ Chaos\" requires \"totalen\" (dative, weak declension after \"einem\")."
+ ]
+]

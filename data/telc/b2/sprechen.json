@@ -1,0 +1,29 @@
+[
+ {
+  "id": "b2-sprechen-01",
+  "level": "b2",
+  "part": "sprechen",
+  "type": "pdf",
+  "title": "Teil 1",
+  "source": "quizz/sprechen1.pdf",
+  "file": "sprechen/sprechen1.pdf"
+ },
+ {
+  "id": "b2-sprechen-02",
+  "level": "b2",
+  "part": "sprechen",
+  "type": "pdf",
+  "title": "Teil 2 + 3",
+  "source": "quizz/sprechen2.pdf",
+  "file": "sprechen/sprechen2.pdf"
+ },
+ {
+  "id": "b2-sprechen-03",
+  "level": "b2",
+  "part": "sprechen",
+  "type": "pdf",
+  "title": "Struktur 2 + 3",
+  "source": "quizz/sprechen3.pdf",
+  "file": "sprechen/sprechen3.pdf"
+ }
+]

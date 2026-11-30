@@ -1,0 +1,2058 @@
+[
+ {
+  "id": "b1-sprach1-01",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "PETRA/NADJA2 CLAUDIA",
+  "source": "quiz/209.html",
+  "text": [
+   "Sehr geehrter Herr Meyerhofer,",
+   "wie Sie wissen, miete ich nun schon seit drei Jahren eine Wohnung in {1} Haus. Ich {2} die ganze Zeit sehr zufrieden, denn im Haus war es immer ruhig, sauber und sicher. In der Zwischenzeit {3} sich die Wohnqualität durch die Eröffnung des Restaurants im Erdgeschoss aber deutlich verschlechtert. {4} spät abends höre ich nun täglich {5} Lärm der Restaurantgäste im Garten, die Mülleimer im Hof sind immer überfüllt, die Parkplätze vor dem Haus, {6} eigentlich für die Mieter reserviert sind, sind immer besetzt, und das Treppenhaus ist ständig verschmutzt. Außerdem fühle ich mich {7} Haus nicht mehr sicher, weil das Restaurant oft die ganze Nacht {8} hat. Ich möchte Sie dringend bitten, such um diese {9} zu kümmern und mit den Restaurantbesitzern zu sprechen. Vielleicht könnte {10} gemeinsam eine Lösung finden.",
+   "Mit freundlichen Grüßen",
+   "Ihre Anneliese Kühne"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "Ihr",
+     "Ihrem",
+     "Ihren"
+    ],
+    "answer": "Ihrem"
+   },
+   {
+    "n": 2,
+    "options": [
+     "war",
+     "wäre",
+     "würde"
+    ],
+    "answer": "war"
+   },
+   {
+    "n": 3,
+    "options": [
+     "hat",
+     "ist",
+     "wurde"
+    ],
+    "answer": "hat"
+   },
+   {
+    "n": 4,
+    "options": [
+     "Bis",
+     "Nach",
+     "Von"
+    ],
+    "answer": "Bis"
+   },
+   {
+    "n": 5,
+    "options": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "answer": "den"
+   },
+   {
+    "n": 6,
+    "options": [
+     "denen",
+     "die",
+     "diese"
+    ],
+    "answer": "die"
+   },
+   {
+    "n": 7,
+    "options": [
+     "im",
+     "in",
+     "ins"
+    ],
+    "answer": "im"
+   },
+   {
+    "n": 8,
+    "options": [
+     "geöffnet",
+     "öffnen",
+     "öffnet"
+    ],
+    "answer": "geöffnet"
+   },
+   {
+    "n": 9,
+    "options": [
+     "Problem",
+     "Probleme",
+     "Problemen"
+    ],
+    "answer": "Probleme"
+   },
+   {
+    "n": 10,
+    "options": [
+     "er",
+     "man",
+     "wir"
+    ],
+    "answer": "man"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-02",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "EVA",
+  "source": "quiz/211.html",
+  "text": [
+   "Sehr geehrter Herr Buschhaus,",
+   "schade, {1} Sie CHIP nicht weiter beziehen {2}. Die Belieferung beenden wir mit unserem {3} Heft. Sie erhalten daher die darauffolgende Ausgabe nicht {4}. Wir {5} Sie natürlich nur ungern als Abonnenten und würden uns freuen, wenn Sie CHIP {6} ab und zu am Kiosk kaufen. Vielleicht gelingt es uns, {7} wieder von der Qualität von CHIP zu überzeugen. {8} Sie noch Fragen haben oder sich wieder für ein Abonnement entscheiden, stehen wir Ihnen gerne unter {9} Nummer 0781/639 6259 von montags bis freitags von 8 bis 18 Uhr zur Verfügung.",
+   "Mit {10} Grüßen",
+   "Ihr CHIP-Aboservice"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "darum",
+     "dass",
+     "weil"
+    ],
+    "answer": "dass"
+   },
+   {
+    "n": 2,
+    "options": [
+     "möchte",
+     "möchten",
+     "möchtest"
+    ],
+    "answer": "möchten"
+   },
+   {
+    "n": 3,
+    "options": [
+     "nächste",
+     "nächsten",
+     "nächstes"
+    ],
+    "answer": "nächsten"
+   },
+   {
+    "n": 4,
+    "options": [
+     "mehr",
+     "noch",
+     "nur"
+    ],
+    "answer": "mehr"
+   },
+   {
+    "n": 5,
+    "options": [
+     "verlieren",
+     "verliert",
+     "verloren"
+    ],
+    "answer": "verlieren"
+   },
+   {
+    "n": 6,
+    "options": [
+     "obwohl",
+     "trotz",
+     "trotzdem"
+    ],
+    "answer": "trotzdem"
+   },
+   {
+    "n": 7,
+    "options": [
+     "Ihnen",
+     "sie",
+     "Sie"
+    ],
+    "answer": "Sie"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Aber",
+     "Falls",
+     "Wann"
+    ],
+    "answer": "Falls"
+   },
+   {
+    "n": 9,
+    "options": [
+     "das",
+     "der",
+     "die"
+    ],
+    "answer": "der"
+   },
+   {
+    "n": 10,
+    "options": [
+     "freundlich",
+     "freundlichem",
+     "freundlichen"
+    ],
+    "answer": "freundlichen"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-03",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "IRIS",
+  "source": "quiz/213.html",
+  "text": [
+   "Liebe Maria,",
+   "danke vielmals für die Einladung. Nächste Woche werde ich also {1} dir in Berlin sein. Ich freue mich schon sehr {2}, denn schließlich haben wir uns fast ein {3} Jahr nicht gesehen. Wie du ja weißt, wohne ich jetzt auf dem Land hier in der Nähe von Hamburg und das finde ich ganz toll. {4} ich würde gern auch mal wieder in eine richtige Disko gehen. Mal wieder eine ganze Nacht tanzen, das {5} mein Traum! Und zu zwei macht es viel {6} Spaß!",
+   "Weißt du eigentlich, ob die Disko am Wittenberger Platz {7} existiert?",
+   "Leider habe ich noch keine Ahnung, {8} ich in Berlin ankommen werde. Jedenfalls {9} ich versuchen, eine Mitfahrgelegenheit zu finden. Es gibt ja im Internet die Mitfahrzentrale, {10} so etwas organisiert. Also mache dir keine Sorgen, wenn ich etwas später komme!",
+   "Ich freue mich sehr auf dich!",
+   "Alexandra"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "bei",
+     "nach",
+     "zu"
+    ],
+    "answer": "bei"
+   },
+   {
+    "n": 2,
+    "options": [
+     "darauf",
+     "darum",
+     "dazu"
+    ],
+    "answer": "darauf"
+   },
+   {
+    "n": 3,
+    "options": [
+     "halbe",
+     "halben",
+     "halbes"
+    ],
+    "answer": "halbes"
+   },
+   {
+    "n": 4,
+    "options": [
+     "Aber",
+     "Sondern",
+     "Trotzdem"
+    ],
+    "answer": "Aber"
+   },
+   {
+    "n": 5,
+    "options": [
+     "hätte",
+     "wäre",
+     "würde"
+    ],
+    "answer": "wäre"
+   },
+   {
+    "n": 6,
+    "options": [
+     "am meisten",
+     "ganz",
+     "mehr"
+    ],
+    "answer": "mehr"
+   },
+   {
+    "n": 7,
+    "options": [
+     "auch",
+     "noch",
+     "nur"
+    ],
+    "answer": "noch"
+   },
+   {
+    "n": 8,
+    "options": [
+     "als",
+     "wann",
+     "wenn"
+    ],
+    "answer": "wann"
+   },
+   {
+    "n": 9,
+    "options": [
+     "darf",
+     "soll",
+     "will"
+    ],
+    "answer": "will"
+   },
+   {
+    "n": 10,
+    "options": [
+     "das",
+     "die",
+     "der"
+    ],
+    "answer": "die"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-04",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "SOPHIE",
+  "source": "quiz/250.html",
+  "text": [
+   "Liebe Vollzwinkler,",
+   "wir wohnen jetzt schon {1} sechs Wochen in unserer neuen Wohnung. Zwar ist immer noch nicht alles so eingerichtet, wie Wir {2} das wünschen. Aber wir wussten ja, dass das einige Zeit {3} würde, bis alles fertig ist. Natürlich haben wir uns zuerst um das Kinderzimmer gekümmert. Unsere beiden Kinder durften sich die Farben für die Wände selbst {4}. Sie haben sich für Blau und Gelb entschieden. Meinem Mann {5} das am Anfang gar nicht gefallen, aber jetzt hat er sich {6} gewöhnt. Jetzt fehlt eigentlich nur noch das Wohnzimmer.",
+   "Wir warten auf die neuen Möbel, {7} wir gekauft haben. In der {8} Woche kommen sie endlich. Dann können auch wieder Gäste zu uns kommen. Wir würden uns alle sehr freuen, wenn Sie und Ihr Mann uns sehr bald besuchen {9}. Wir waren schließlich fünf Jahre lang Nachbarn! Und trotz {10} schönen neuen Wohnung sind wir ein bisschen traurig, dass wir nicht mehr neben Ihnen wohnen.",
+   "Viele Liebe Grüße",
+   "Ihre Edeltraut Augenthaler"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "ab",
+     "seit",
+     "vor"
+    ],
+    "answer": "seit"
+   },
+   {
+    "n": 2,
+    "options": [
+     "ihnen",
+     "sich",
+     "uns"
+    ],
+    "answer": "uns"
+   },
+   {
+    "n": 3,
+    "options": [
+     "dauern",
+     "dauert",
+     "gedauert"
+    ],
+    "answer": "dauern"
+   },
+   {
+    "n": 4,
+    "options": [
+     "ausgesucht",
+     "aussuchen",
+     "aussuchten"
+    ],
+    "answer": "aussuchen"
+   },
+   {
+    "n": 5,
+    "options": [
+     "hat",
+     "ist",
+     "wird"
+    ],
+    "answer": "hat"
+   },
+   {
+    "n": 6,
+    "options": [
+     "daran",
+     "darüber",
+     "davon"
+    ],
+    "answer": "daran"
+   },
+   {
+    "n": 7,
+    "options": [
+     "das",
+     "den",
+     "die"
+    ],
+    "answer": "die"
+   },
+   {
+    "n": 8,
+    "options": [
+     "nächsten",
+     "nächster",
+     "nächstes"
+    ],
+    "answer": "nächsten"
+   },
+   {
+    "n": 9,
+    "options": [
+     "worden",
+     "wurden",
+     "würden"
+    ],
+    "answer": "würden"
+   },
+   {
+    "n": 10,
+    "options": [
+     "unser",
+     "unserer",
+     "unseres"
+    ],
+    "answer": "unserer"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-05",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "NICOLE",
+  "source": "quiz/251.html",
+  "text": [
+   "Genuss mit Kaffee Partner",
+   "Sehr geehrte Frau Thoma,",
+   "schade, {1} Sie bisher noch nicht Kunde bei Kaffee Partner {2}. Vielleicht liegt das an uns, weil wir {3} nicht das richtige Angebot gemacht haben, seit wir uns vor einiger Zeit in Köln auf der ANUGA, der großen Messe für Nahrung und Genussmittel, {4} haben. Wir {5} das jetzt mit dem aktuellen Katalog nachholen, den Sie heute erhalten. Sie {6} darin viele nützliche und attraktive Dinge rund um das Thema Kaffee und Trinkwasser {7} Mitarbeiter und Besucher. Aber auch Tee, kleine Leckereien und nette Kalender für Büro und Zuhause {8} Ihnen unser Geschenkkatalog.",
+   "Viel Spaß beim Blättern und Aussuchen. Wir freuen {9} auf Sie!",
+   "{10} Grüße aus Wallenhorst",
+   "Ihr Kaffee Partner-Team",
+   "Manfred Pflüger"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "dass",
+     "darum",
+     "weil"
+    ],
+    "answer": "dass"
+   },
+   {
+    "n": 2,
+    "options": [
+     "seid",
+     "sein",
+     "sind"
+    ],
+    "answer": "sind"
+   },
+   {
+    "n": 3,
+    "options": [
+     "euch",
+     "Ihnen",
+     "Sie"
+    ],
+    "answer": "Ihnen"
+   },
+   {
+    "n": 4,
+    "options": [
+     "kennen gelernt",
+     "kennen lernen",
+     "kennen lernte"
+    ],
+    "answer": "kennen gelernt"
+   },
+   {
+    "n": 5,
+    "options": [
+     "mochten",
+     "möchten",
+     "mögen"
+    ],
+    "answer": "möchten"
+   },
+   {
+    "n": 6,
+    "options": [
+     "fanden",
+     "finden",
+     "findet"
+    ],
+    "answer": "finden"
+   },
+   {
+    "n": 7,
+    "options": [
+     "für",
+     "von",
+     "wegen"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 8,
+    "options": [
+     "gezeigt",
+     "zeigen",
+     "zeigt"
+    ],
+    "answer": "zeigt"
+   },
+   {
+    "n": 9,
+    "options": [
+     "mich",
+     "sich",
+     "uns"
+    ],
+    "answer": "uns"
+   },
+   {
+    "n": 10,
+    "options": [
+     "Freundlich",
+     "Freundliche",
+     "Freundlichen"
+    ],
+    "answer": "Freundliche"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-06",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "ANDREAS",
+  "source": "quiz/254.html",
+  "text": [
+   "Liebe Jelena,",
+   "ich hab dir doch schon vom Deutschkurs erzählt, {1} ich hier besuche. Der ist wirklich ganz gut. Wir haben jetzt eine neue Aufgabe bekommen. Wir müssen Informationen {2} Thema Gesundheit und Ernährung suchen und schauen, was es dazu Interessantes {3} Internet gibt. Die interessanteste Internetseite, die ich finden {4}, ist www.gesund.ch.",
+   "Diese Seite ist für {5} Leute gemacht, die gern mehr über gesunde Ernährung erfahren möchten. Fachleute beschreiben hier genau, {6} Lebensmittel für unseren Körper wichtig und gesund sind und wie oft und wie viel man pro Tag essen sollte. Außerdem kann man {7} seinen persönlichen Speiseplan selbst erstellen und dafür passende Rezepte {8}.",
+   "Für Menschen, {9} ein paar Kilos zu viel haben, gibt es auch Tipps zum Abnehmen und Links zu verschiedenen Fitnesszentren in der Schweiz. Und was gibt es bei dir Neues?",
+   "{10} mir doch möglichst bald zurück!",
+   "Bis dann und viele Grüße",
+   "Paola"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "das",
+     "den",
+     "der"
+    ],
+    "answer": "den"
+   },
+   {
+    "n": 2,
+    "options": [
+     "zu",
+     "zum",
+     "zur"
+    ],
+    "answer": "zum"
+   },
+   {
+    "n": 3,
+    "options": [
+     "am",
+     "im",
+     "mit"
+    ],
+    "answer": "im"
+   },
+   {
+    "n": 4,
+    "options": [
+     "können",
+     "könnten",
+     "konnte"
+    ],
+    "answer": "konnte"
+   },
+   {
+    "n": 5,
+    "options": [
+     "junge",
+     "jungen",
+     "junges"
+    ],
+    "answer": "junge"
+   },
+   {
+    "n": 6,
+    "options": [
+     "welche",
+     "welchen",
+     "welcher"
+    ],
+    "answer": "welche"
+   },
+   {
+    "n": 7,
+    "options": [
+     "mir",
+     "dir",
+     "sich"
+    ],
+    "answer": "sich"
+   },
+   {
+    "n": 8,
+    "options": [
+     "fand",
+     "finden",
+     "gefunden"
+    ],
+    "answer": "finden"
+   },
+   {
+    "n": 9,
+    "options": [
+     "denen",
+     "deren",
+     "die"
+    ],
+    "answer": "die"
+   },
+   {
+    "n": 10,
+    "options": [
+     "Schreibe",
+     "Schreiben",
+     "Schreibt"
+    ],
+    "answer": "Schreibe"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-07",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "ANDREAS2/VIKTOR SONJA",
+  "source": "quiz/257.html",
+  "text": [
+   "Liebe Dominique,",
+   "da ich dich telefonisch nicht erreiche, auch nicht per E-Mail, schreibe ich dir einen Brief. Es ist nämlich etwas ganz Besonderes {1}: Stelle {2} vor, ich habe die Stelle bei der EU in Brüssel bekommen!",
+   "Du weißt noch: Es gab ungefähr 300 Bewerber, und unter denen {3} die besten ausgesucht. Ich hatte mich auf das Vorstellungsgespräch schon {4} Zeit vorher vorbereitet. Trotzdem – ohne meine Sprachkenntnisse und meine Auslandserfahrung {5} ich die Stelle sicher nicht bekommen. Aber ein bisschen Glück braucht man auch, {6} so etwas gelingt.",
+   "Nun bitte ich dich {7} ein paar gute Tipps. Vielleicht kennst du auch jemanden, von {8} ich Informationen über das Leben in Belgien bekommen kann? Ich würde dich am liebsten kurz {9}, um mit dir persönlich zu sprechen. Geht das vielleicht {10} zwei Wochen, Z.B. am übernächsten Wochenende? Bitte gib mir Beschreiben.",
+   "Herzlich Grüße",
+   "Katie"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "geschah",
+     "geschehen",
+     "geschiehtder"
+    ],
+    "answer": "geschehen"
+   },
+   {
+    "n": 2,
+    "options": [
+     "dich",
+     "dir",
+     "du"
+    ],
+    "answer": "dir"
+   },
+   {
+    "n": 3,
+    "options": [
+     "halten",
+     "wären",
+     "wurden"
+    ],
+    "answer": "wurden"
+   },
+   {
+    "n": 4,
+    "options": [
+     "lange",
+     "langem",
+     "langer"
+    ],
+    "answer": "lange"
+   },
+   {
+    "n": 5,
+    "options": [
+     "habe",
+     "hätte",
+     "würde"
+    ],
+    "answer": "hätte"
+   },
+   {
+    "n": 6,
+    "options": [
+     "als",
+     "damit",
+     "ob"
+    ],
+    "answer": "damit"
+   },
+   {
+    "n": 7,
+    "options": [
+     "für",
+     "über",
+     "um"
+    ],
+    "answer": "um"
+   },
+   {
+    "n": 8,
+    "options": [
+     "dem",
+     "den",
+     "denen"
+    ],
+    "answer": "dem"
+   },
+   {
+    "n": 9,
+    "options": [
+     "getroffen",
+     "treffe",
+     "treffen"
+    ],
+    "answer": "treffen"
+   },
+   {
+    "n": 10,
+    "options": [
+     "bis",
+     "in",
+     "an"
+    ],
+    "answer": "in"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-08",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "ANNIKA1",
+  "source": "quiz/259.html",
+  "text": [
+   "Liebe Frau Grenzacker,",
+   "leider habe ich Sie vor den Feiertagen nicht mehr angetroffen. {1} schreibe ich Ihnen nun aus dem Skiparadies Obergurgl, {2} ich jetzt mit einigen Freunden die Winter Ferien verbringe.",
+   "Nochmals vielen Dank für die selbst gebackenen Kekse, die Sie mir bei unserem letzten Treffen {3} die Reise mitgegeben haben. Sie schmecken köstlich zu unserem Glühwein, den wir abends in gemütlicher Runde trinken. Im Skikurs mache ich langsam Fortschritte, aber es ist gar nicht so einfach {4} es aussieht. Ich möchte übrigens erst am Montag direkt zur Präsentation {5} Projekts in Wien zurück sein.",
+   "In {6} Fällen würde ich aber auch schon früher abreisen. Allerdings {7} ich telefonisch nur über Handy erreichbar. Im Notfall müssten Sie {8} eine SMS oder eine E-Mail schicken. meine Handynummer und Email Adresse {9} Sie ja. Ich hoffe, dass auch SIE mit Ihrer Familie {10} erholsamen Urlaub verbracht haben!",
+   "Mit lieben Grüßen",
+   "Ihre Monika Riedel"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "daher",
+     "denn",
+     "weil"
+    ],
+    "answer": "daher"
+   },
+   {
+    "n": 2,
+    "options": [
+     "wo",
+     "woher",
+     "wohin"
+    ],
+    "answer": "wo"
+   },
+   {
+    "n": 3,
+    "options": [
+     "an",
+     "für",
+     "in"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 4,
+    "options": [
+     "als",
+     "wie",
+     "wo"
+    ],
+    "answer": "wie"
+   },
+   {
+    "n": 5,
+    "options": [
+     "unser",
+     "unseren",
+     "unseres"
+    ],
+    "answer": "unseres"
+   },
+   {
+    "n": 6,
+    "options": [
+     "dringende",
+     "dringenden",
+     "dringender"
+    ],
+    "answer": "dringenden"
+   },
+   {
+    "n": 7,
+    "options": [
+     "bin",
+     "werde",
+     "würde"
+    ],
+    "answer": "bin"
+   },
+   {
+    "n": 8,
+    "options": [
+     "meiner",
+     "mich",
+     "mir"
+    ],
+    "answer": "mir"
+   },
+   {
+    "n": 9,
+    "options": [
+     "kenne",
+     "kennen",
+     "kennt"
+    ],
+    "answer": "kennen"
+   },
+   {
+    "n": 10,
+    "options": [
+     "ein",
+     "einem",
+     "einen"
+    ],
+    "answer": "einen"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-09",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "ANNIKA2/JAN CORINA",
+  "source": "quiz/261.html",
+  "text": [
+   "An alle Kunden",
+   "Gewinnen",
+   "Sehr geehrter Herr Schröder,",
+   "zum Start {1} das neue Geschäftsjahr haben wir uns für Sie etwas ganz Besonders ausgedacht: einen attraktiven Gewinn! {2} dem Beginn des neuen Geschäftsjahres feiern wir unsere erfolgreiche Buchidee. Machen Sie mit! Es warten auf Sie sehr {3} Gewinne im Wert von vielen Tausend Euro.",
+   "Mit ihrer Kundennummer können Sie an einem Preisausschreiben teilnehmen. Senden Sie uns {4} das beigefügte Antwortschreiben zurück und bestellen Sie damit – ohne Risiko – das Buch des Monats. Sie erhalten dieses Buch mit {5} Versprechen, es nach 10 Tage zurückgeben zu können, sollte Ihnen das Buch nicht gefallen. Ohne irgendetwas zu zahlen! Behalten Sie das Buch, was wir {6} hoffen, zahlen Sie nur 50 Prozent des sonst üblichen Preises in einer Buchhandlung. Gleichzeitig nehmen Sie an einem Preisausschreiben {7}.",
+   "Bitte bedanken Sie: sollte Ihre Kundennummer {8} den richtigen Zahlen sein, haben Sie die Chance, ein Auto eine Reise und viele weitere Preise zu erhalten. Antworten Sie {9} noch diese Woche! Dann haben Sie in jedem Fall die Chance auf den Hauptgewinn - einen Mercedes der S-Klasse. Wenn Sie innerhalb der kommenden vier Wochen antworten, nehmen Sie immer {10} an unserer Gewinnverteilung teil – vorausgesetzt, Sie haben die richtige Kundennummer.",
+   "Mit lieben Grüßen",
+   "Petra Obermoser",
+   "Leiterin der Abteilung Marketing"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "auf",
+     "in",
+     "über"
+    ],
+    "answer": "in"
+   },
+   {
+    "n": 2,
+    "options": [
+     "Mit",
+     "Von",
+     "Zwischen"
+    ],
+    "answer": "Mit"
+   },
+   {
+    "n": 3,
+    "options": [
+     "schöne",
+     "schönen",
+     "schönes"
+    ],
+    "answer": "schöne"
+   },
+   {
+    "n": 4,
+    "options": [
+     "einfach",
+     "immer",
+     "noch"
+    ],
+    "answer": "einfach"
+   },
+   {
+    "n": 5,
+    "options": [
+     "unsere",
+     "unseren",
+     "unserem"
+    ],
+    "answer": "unserem"
+   },
+   {
+    "n": 6,
+    "options": [
+     "natürlich",
+     "schön",
+     "viele"
+    ],
+    "answer": "natürlich"
+   },
+   {
+    "n": 7,
+    "options": [
+     "mit",
+     "teil",
+     "zu"
+    ],
+    "answer": "teil"
+   },
+   {
+    "n": 8,
+    "options": [
+     "unter",
+     "neben",
+     "vor"
+    ],
+    "answer": "unter"
+   },
+   {
+    "n": 9,
+    "options": [
+     "bald",
+     "bereits",
+     "unbedingt"
+    ],
+    "answer": "unbedingt"
+   },
+   {
+    "n": 10,
+    "options": [
+     "noch",
+     "schon",
+     "schnell"
+    ],
+    "answer": "noch"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-10",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "CAROLINA/RITA",
+  "source": "quiz/262.html",
+  "text": [
+   "Liebe Catherine,",
+   "seit ich dir letzte Mal von meinem Sprachhaufenhalt in der Schweiz {1} habe, ist viel passiert. Ich kenne {2} Land jetzt schon recht gut. Die Schweiz ist ja wirklich nicht groß. {3} in jeder Gegend wird ein anderer Dialekt oder gar eine andere Sprache gesprochen.",
+   "Das ist {4} mich fast unglaublich! Bei uns in Australien fährt man mit dem Auto 24 Stunden lang geradeaus, und {5} man ankommt, dann sprechen die Leute dort immer noch dieselbe Sprache. Am Anfang hat mich das Sprachgemisch {6} sehr verwirrt, aber {7} verstehe ich fast alles, wenn jemand auf Schweizerdeutsch zu mir spricht. Ich kann aber nur auf Hochdeutsch antworten.",
+   "Zwischen der Schule hier und unserem Schulsystem in Australien gibt es einige {8}: In der Schweiz sprechen die Lehrer viel und die Schüler {9} Vieles im Kopf behalten oder aufschreiben. In Australien arbeiten wir meistens im Rahmen von Projekten und machen eigentlich alle Aufgaben auf {10} Computer.",
+   "Viele Grüße",
+   "Jack"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "erzähle",
+     "erzählen",
+     "erzählt"
+    ],
+    "answer": "erzählt"
+   },
+   {
+    "n": 2,
+    "options": [
+     "diese",
+     "diesen",
+     "dieses"
+    ],
+    "answer": "dieses"
+   },
+   {
+    "n": 3,
+    "options": [
+     "aber",
+     "obwohl",
+     "sondern"
+    ],
+    "answer": "aber"
+   },
+   {
+    "n": 4,
+    "options": [
+     "an",
+     "für",
+     "vor"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 5,
+    "options": [
+     "als",
+     "wann",
+     "wenn"
+    ],
+    "answer": "wenn"
+   },
+   {
+    "n": 6,
+    "options": [
+     "denn",
+     "ganz",
+     "schon"
+    ],
+    "answer": "schon"
+   },
+   {
+    "n": 7,
+    "options": [
+     "früher",
+     "jetzt",
+     "seit"
+    ],
+    "answer": "jetzt"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Unterschied",
+     "Unterschiede",
+     "Unterschieden"
+    ],
+    "answer": "Unterschiede"
+   },
+   {
+    "n": 9,
+    "options": [
+     "brauchen",
+     "haben",
+     "müssen"
+    ],
+    "answer": "müssen"
+   },
+   {
+    "n": 10,
+    "options": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "answer": "dem"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-11",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "VERA/PAUL",
+  "source": "quiz/264.html",
+  "text": [
+   "Liebe Beatrice,",
+   "wie du ja weißt, sind meine Eltern seit Anfang Mai in einem Haus {1} Mittelnehmer in Spanien. Zuerst wollen meine Eltern warten, bis ich mit dem Gymnasium fertig bin. Aber dann sind sie doch {2} früher gefahren.",
+   "Als ich im Sommer 18 wurde, wollte ich mit {3} älteren Bruder zusammen eine kleine Wohnung mieten. Das hat aber nicht geklappt. Eine Freundin hat {4} dann ein Zimmer in ihrer Wohngemeinschaft angeboten. Ich wohne jetzt mit drei {5} zusammen in der Innenstadt. Ich bin sehr zufrieden, {6} mein Zimmer recht klein ist. In der Schule habe ich keine Probleme. Ich staune selbst über meine Noten, wenn ich {7} denke, wie {8} Zeit ich mir für Hausaufgaben nehme.",
+   "Manchmal schicken mir meine Eltern eine E-Mail. {9} sie rufen an. {10} jetzt habe ich jede Woche von ihnen gehört.",
+   "Das war’s für heute, bis bald und liebe Grüße",
+   "Saskia"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "am",
+     "in",
+     "zum"
+    ],
+    "answer": "am"
+   },
+   {
+    "n": 2,
+    "options": [
+     "bloß",
+     "erst",
+     "schon"
+    ],
+    "answer": "schon"
+   },
+   {
+    "n": 3,
+    "options": [
+     "mein",
+     "meinem",
+     "meinen"
+    ],
+    "answer": "meinem"
+   },
+   {
+    "n": 4,
+    "options": [
+     "ihr",
+     "mich",
+     "mir"
+    ],
+    "answer": "mir"
+   },
+   {
+    "n": 5,
+    "options": [
+     "Freund",
+     "Freundin",
+     "Freundinnen"
+    ],
+    "answer": "Freundinnen"
+   },
+   {
+    "n": 6,
+    "options": [
+     "aber",
+     "obwohl",
+     "trotz"
+    ],
+    "answer": "obwohl"
+   },
+   {
+    "n": 7,
+    "options": [
+     "daran",
+     "darauf",
+     "darüber"
+    ],
+    "answer": "daran"
+   },
+   {
+    "n": 8,
+    "options": [
+     "wenig",
+     "wenigen",
+     "weniger"
+    ],
+    "answer": "wenig"
+   },
+   {
+    "n": 9,
+    "options": [
+     "Damit",
+     "Oder",
+     "Sondern"
+    ],
+    "answer": "Oder"
+   },
+   {
+    "n": 10,
+    "options": [
+     "Ab",
+     "Bis",
+     "Seit"
+    ],
+    "answer": "Bis"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-12",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "THOMAS/ANNA",
+  "source": "quiz/266.html",
+  "text": [
+   "Sehr geehrter Herr Samir,",
+   "im Mai habe ich bei {1} für mich und meine Familie Flugtickets nach Indien bestellt und diese zwei Tage vor Abflug am 27. Juni auch erhalten. Leider entsprachen die Tickets überhaupt nicht dem, was zuvor bei der Buchung am Telefon ausgemacht worden {2}.",
+   "{3} ich ausdrücklich einen Direktflug nach Mumbai bestellt hatte, haben Sie mir Tickets {4} Zwischenstopp in Delhi ausgestellt. Wir mussten eine Nacht in Delhi verbringen und kamen so erst einen Tag {5} als geplant in Mumbai an. Doch damit nicht genug. Die Tickets waren nämlich nicht nur anders als vereinbart, {6} auch noch viel teurer. Statt der erwarteten 640 Euro kosteten {7} Tickets 720 Euro.",
+   "Ich darf Sie daher {8} Rückzahlung der zu viel verrechneten Kosten auf mein Konto bei der Bank of India in Mumbai bitten. Meine Bankdaten finden Sie unten. Ich bitte {9}, die Angelegenheit zu klären und mir {10} zu antworten",
+   "Mit freundlichen Grüßen",
+   "Luisa Martin"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "ihnen",
+     "Ihnen",
+     "Sie"
+    ],
+    "answer": "Ihnen"
+   },
+   {
+    "n": 2,
+    "options": [
+     "hat",
+     "war",
+     "wäre"
+    ],
+    "answer": "war"
+   },
+   {
+    "n": 3,
+    "options": [
+     "Danach",
+     "Obwohl",
+     "Nämlich"
+    ],
+    "answer": "Obwohl"
+   },
+   {
+    "n": 4,
+    "options": [
+     "für",
+     "mit",
+     "zu"
+    ],
+    "answer": "mit"
+   },
+   {
+    "n": 5,
+    "options": [
+     "spät",
+     "spätestens",
+     "später"
+    ],
+    "answer": "später"
+   },
+   {
+    "n": 6,
+    "options": [
+     "besonders",
+     "sondern",
+     "sonst"
+    ],
+    "answer": "sondern"
+   },
+   {
+    "n": 7,
+    "options": [
+     "den",
+     "der",
+     "die"
+    ],
+    "answer": "die"
+   },
+   {
+    "n": 8,
+    "options": [
+     "für",
+     "um",
+     "zu"
+    ],
+    "answer": "um"
+   },
+   {
+    "n": 9,
+    "options": [
+     "Ihnen",
+     "Sie",
+     "sie"
+    ],
+    "answer": "Sie"
+   },
+   {
+    "n": 10,
+    "options": [
+     "bald",
+     "vorher",
+     "oder"
+    ],
+    "answer": "bald"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-13",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "JENNIFER",
+  "source": "quiz/268.html",
+  "text": [
+   "Liebe Olivia,",
+   "wie du ja weißt, mache ich gerade Urlaub auf Fehmarn. Und dass ich mein Fahrrad mitgenommen habe, war wirklich eine gute Idee. Radfahren macht hier nämlich viel Spaß trotz {1} Windes. Und es gibt auch Angebote für Radfahrer wie {2}, die sich vor allem erholen und nicht besonders anstrengen wollen.",
+   "So kann man hier zum Beispiel {3} Fahrkarten kaufen, um mit dem Bus in einen anderen Ort zu fahren und mit dem Rad zurück. Oder es gibt Angebote mit Schiffen, die das Rad {4} wenig Geld transportieren.",
+   "Besonders {5} hat mich aber die Stadt Burg auf Fehmarn. Schon {6} Hafen sind mir die vielen Fahrräder aufgefallen. {7} gibt es Markierungen auf den Straßen, die den Radfahrern {8}, sich bei roten Ampeln vor die Autos zu stellen. {9} Ampeln schalten für Radfahrer sogar früher auf Grün als für Autos. Du siehst also: Es hat sich gelohnt, das Fahrrad {10}.",
+   "Liebe Grüße",
+   "Lutz"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "den",
+     "der",
+     "des"
+    ],
+    "answer": "des"
+   },
+   {
+    "n": 2,
+    "options": [
+     "mein",
+     "mich",
+     "mir"
+    ],
+    "answer": "mich"
+   },
+   {
+    "n": 3,
+    "options": [
+     "besondere",
+     "besonderem",
+     "besonderen"
+    ],
+    "answer": "besondere"
+   },
+   {
+    "n": 4,
+    "options": [
+     "durch",
+     "für",
+     "mit"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 5,
+    "options": [
+     "beeindrucken",
+     "beeindruckend",
+     "beeindruckt"
+    ],
+    "answer": "beeindruckt"
+   },
+   {
+    "n": 6,
+    "options": [
+     "am",
+     "im",
+     "zum"
+    ],
+    "answer": "am"
+   },
+   {
+    "n": 7,
+    "options": [
+     "Aber",
+     "Außer",
+     "Außerdem"
+    ],
+    "answer": "Außerdem"
+   },
+   {
+    "n": 8,
+    "options": [
+     "erlauben",
+     "erlaubt",
+     "erlaubte"
+    ],
+    "answer": "erlauben"
+   },
+   {
+    "n": 9,
+    "options": [
+     "Einige",
+     "Einigen",
+     "Einiges"
+    ],
+    "answer": "Einige"
+   },
+   {
+    "n": 10,
+    "options": [
+     "mitgenommen",
+     "mitnehmen",
+     "mitzunehmen"
+    ],
+    "answer": "mitzunehmen"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-14",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "TAMARA/JAKOB",
+  "source": "quiz/269.html",
+  "text": [
+   "Sehr geehrter Herr Schmidt,",
+   "im Januar hatte ich bei {1} für mich und meine Familie einen Flug nach Indien gebucht. Leider entsprach unser Flug überhaupt nicht dem, {2} bei der Buchung am Telefon ausgemacht worden war. {3} ich ausdrücklich einen Direktflug nach Mumbai bestellt hatte, haben Sie mir einen Flug {4} Zwischenstopp in Delhi ausgestellt. Wir mussten eine Nacht in Delhi verbringen und kamen so {5} einen Tag später als geplant in Mumbai an. Doch damit nicht genug. Der Flug war nicht nur anders als vereinbart, {6} auch noch viel teurer. statt {7} erwarteten 640 Euro kostete der Flug 720 Euro.",
+   "Ich darf Sie daher {8} Rückzahlung der zu viel verrechneten Kosten auf mein Konto {9} der Deutschen Bank in Mumbai bitten. Meine Bankdaten haben Sie bereits.",
+   "Ich bitte Sie, die Angelegenheit bald zu klären und {10} dann zu antworten.",
+   "Mit freundlichen Grüßen",
+   "Harish Khurana"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "ihnen",
+     "Ihnen",
+     "Sie"
+    ],
+    "answer": "Ihnen"
+   },
+   {
+    "n": 2,
+    "options": [
+     "das",
+     "was",
+     "wie"
+    ],
+    "answer": "was"
+   },
+   {
+    "n": 3,
+    "options": [
+     "Danach",
+     "Obwohl",
+     "Nämlich"
+    ],
+    "answer": "Obwohl"
+   },
+   {
+    "n": 4,
+    "options": [
+     "zu",
+     "für",
+     "mit"
+    ],
+    "answer": "mit"
+   },
+   {
+    "n": 5,
+    "options": [
+     "erst",
+     "jetzt",
+     "schon"
+    ],
+    "answer": "erst"
+   },
+   {
+    "n": 6,
+    "options": [
+     "besonders",
+     "sondern",
+     "sonst"
+    ],
+    "answer": "sondern"
+   },
+   {
+    "n": 7,
+    "options": [
+     "der",
+     "deren",
+     "die"
+    ],
+    "answer": "der"
+   },
+   {
+    "n": 8,
+    "options": [
+     "für",
+     "um",
+     "zu"
+    ],
+    "answer": "um"
+   },
+   {
+    "n": 9,
+    "options": [
+     "an",
+     "bei",
+     "vor"
+    ],
+    "answer": "bei"
+   },
+   {
+    "n": 10,
+    "options": [
+     "mich",
+     "mir",
+     "sich"
+    ],
+    "answer": "mir"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-15",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "ALEX & CORA",
+  "source": "quiz/273.html",
+  "text": [
+   "Schaffhausen, den...",
+   "Hallo Isabelle,",
+   "wie geht es dir? Hast du deine Prüfungen geschafft?",
+   "Wie du ja weißt, {1} ich seit zwei Monaten in einem Altersheim {2} der Nähe von Schaffhausen. Die Arbeit in {3} Haus gefällt mir gut, obwohl es manchmal auch sehr stressig ist. Besonders schön ist der enge {4} zu einigen der alten Menschen. Eine Frau, Anna Ringier, mag ich {5} gern. Sie ist schon 96 Jahre alt und sitzt im Rollstuhl, aber sie ist immer fröhlich. Gestern hat sie mir {6} ganzes Leben erzählt. Sie hat bis zum 84. Lebensjahr {7} gearbeitet. Schon als achtjähriges Mädchen musste sie bei einem Bauern arbeiten, {8} ihre Eltern die neunköpfige Familie nicht ernähren konnten. Später arbeitete Anna als Schneiderin.",
+   "Neben ihrer Arbeit hat Anna {9} auf eine Sache nie verzichtet: das Bergsteigen! Das war immer ihre große Leidenschaft. Diese Frau ist wirklich sehr beeindruckend!",
+   "Aber du {10} bestimmt auch viel erlebt. Ich würde mich sehr freuen, wenn du mir bald wieder einmal schreibst!",
+   "Herzliche Grüße",
+   "deine Julie"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "arbeite",
+     "arbeiten",
+     "arbeiteten"
+    ],
+    "answer": "arbeite"
+   },
+   {
+    "n": 2,
+    "options": [
+     "auf",
+     "bei",
+     "in"
+    ],
+    "answer": "in"
+   },
+   {
+    "n": 3,
+    "options": [
+     "diesem",
+     "diesen",
+     "dieses"
+    ],
+    "answer": "diesem"
+   },
+   {
+    "n": 4,
+    "options": [
+     "Kontakt",
+     "Kontakte",
+     "Kontakten"
+    ],
+    "answer": "Kontakt"
+   },
+   {
+    "n": 5,
+    "options": [
+     "besondere",
+     "besonderes",
+     "besonders"
+    ],
+    "answer": "besonders"
+   },
+   {
+    "n": 6,
+    "options": [
+     "ihr",
+     "ihre",
+     "ihres"
+    ],
+    "answer": "ihr"
+   },
+   {
+    "n": 7,
+    "options": [
+     "hart",
+     "harte",
+     "härter"
+    ],
+    "answer": "hart"
+   },
+   {
+    "n": 8,
+    "options": [
+     "daher",
+     "deshalb",
+     "weil"
+    ],
+    "answer": "weil"
+   },
+   {
+    "n": 9,
+    "options": [
+     "aber",
+     "als",
+     "wie"
+    ],
+    "answer": "aber"
+   },
+   {
+    "n": 10,
+    "options": [
+     "bist",
+     "hast",
+     "wirst"
+    ],
+    "answer": "hast"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-16",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "MIROSLAV",
+  "source": "quiz/278.html",
+  "text": [
+   "Liebes Globetrotter-Redaktionsteam,",
+   "während der letzten zehn Jahre habe ich mit viel Begeisterung jeden Monat {1} Reisezeitschrift gelesen. Oft und gerne habe ich {2} die schönen Bilder angeschaut, und die Lektüre der spannenden Reiseberichte hat mich immer wieder beeindruckt. {3} Ihr Magazin habe ich jedes {4} Ideen für neue Reisen bekommen, und ich habe so viel Schönes entdeckt und erlebt. Besonders hilfreich waren auch die Reisetipps - durch sie war ich immer {5} informiert als andere Reisende und auch auf mögliche unangenehme Zwischenfälle vorbereitet.",
+   "Nun hat sich aber endlich mein größter Wunsch {6}: Ich unternehme eine zweijährige Weltreise, {7} ich meine Wohnung aufgeben muss. Aus diesem Grund muss ich leider auch mein Globetrotter-Abonnement zum Jahresende kündigen. Nach meiner Rückkehr {8} ich das Abo natürlich sofort wieder erneuern und Ihnen einen Bericht {9} meiner Reise senden, {10} dann vielleicht auch im Globetrotter erscheint.",
+   "Ich wünsche Ihnen weiterhin alles Gute für Ihr Magazin!",
+   "Mit freundlichen Grüßen",
+   "Lisa Baumler"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "Ihr",
+     "Ihre",
+     "Ihren"
+    ],
+    "answer": "Ihre"
+   },
+   {
+    "n": 2,
+    "options": [
+     "mich",
+     "mir",
+     "sich"
+    ],
+    "answer": "mir"
+   },
+   {
+    "n": 3,
+    "options": [
+     "bei",
+     "durch",
+     "mit"
+    ],
+    "answer": "durch"
+   },
+   {
+    "n": 4,
+    "options": [
+     "Jahr",
+     "Jahre",
+     "Jahren"
+    ],
+    "answer": "Jahr"
+   },
+   {
+    "n": 5,
+    "options": [
+     "besser",
+     "besten",
+     "bestens"
+    ],
+    "answer": "besser"
+   },
+   {
+    "n": 6,
+    "options": [
+     "erfüllen",
+     "erfüllt",
+     "erfüllte"
+    ],
+    "answer": "erfüllt"
+   },
+   {
+    "n": 7,
+    "options": [
+     "deshalb",
+     "deswegen",
+     "weshalb"
+    ],
+    "answer": "weshalb"
+   },
+   {
+    "n": 8,
+    "options": [
+     "werde",
+     "wird",
+     "wurde"
+    ],
+    "answer": "werde"
+   },
+   {
+    "n": 9,
+    "options": [
+     "auf",
+     "über",
+     "von"
+    ],
+    "answer": "von"
+   },
+   {
+    "n": 10,
+    "options": [
+     "welche",
+     "welcher",
+     "welches"
+    ],
+    "answer": "welcher"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-17",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "KARLA",
+  "source": "quiz/280.html",
+  "text": [
+   "Hallo Kathrin,",
+   "wir sind heute wieder mit unseren Enkeln unterwegs. Für diese {1} Reise haben wir uns die Stadt Porto ausgesucht. Vor zehn Jahren waren wir auch schon mal {2} Motorrädern hier. Nun {3} wir einfach nur Porto genießen.",
+   "Die Wettervorhersage hört sich gut an.",
+   "Die Flüge von Hannover {4} Frankfurt waren verspätet, aber wir sind gut angekommen. Die Verspätung wurde durch Nebel und technische Probleme verursacht. {5} wir in Porto landeten, schien zum Glück wieder die Sonne.",
+   "Wir sind sehr zufrieden mit {6} Unterkunft. Es gibt zwei Zimmer mit einer gut eingerichteten Küche, sogar eine Waschmaschine {7} vorhanden.",
+   "Morgen werden wir {8} Ruhe die Stadt erkunden. Wir haben uns ein kleines Programm {9}, das wir gerne in den nächsten Tagen machen wollen. Die Reihenfolge haben wir aber {10} nicht festgelegt. Da sind wir flexibel.",
+   "Viele Grüße",
+   "..."
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "kurze",
+     "kurzen",
+     "kurzes"
+    ],
+    "answer": "kurze"
+   },
+   {
+    "n": 2,
+    "options": [
+     "bei",
+     "mit",
+     "ohne"
+    ],
+    "answer": "mit"
+   },
+   {
+    "n": 3,
+    "options": [
+     "haben",
+     "müssen",
+     "wollen"
+    ],
+    "answer": "wollen"
+   },
+   {
+    "n": 4,
+    "options": [
+     "aus",
+     "unter",
+     "über"
+    ],
+    "answer": "über"
+   },
+   {
+    "n": 5,
+    "options": [
+     "Als",
+     "Wann",
+     "Wenn"
+    ],
+    "answer": "Als"
+   },
+   {
+    "n": 6,
+    "options": [
+     "deiner",
+     "meiner",
+     "unserer"
+    ],
+    "answer": "unserer"
+   },
+   {
+    "n": 7,
+    "options": [
+     "hat",
+     "ist",
+     "wird"
+    ],
+    "answer": "ist"
+   },
+   {
+    "n": 8,
+    "options": [
+     "in",
+     "mit",
+     "zu"
+    ],
+    "answer": "in"
+   },
+   {
+    "n": 9,
+    "options": [
+     "überlegen",
+     "überlegt",
+     "überlegte"
+    ],
+    "answer": "überlegt"
+   },
+   {
+    "n": 10,
+    "options": [
+     "noch",
+     "nur",
+     "schon"
+    ],
+    "answer": "noch"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-18",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "MORITZ",
+  "source": "quiz/282.html",
+  "text": [
+   "Liebe Lisa,",
+   "ich hoffe, es geht dir gut! Wir {1} viel zu lange nichts mehr voneinander gehört. Seit wir {2} das letzte Mal gesehen haben, warst du mit Severin {3} New York und ich bin mit Maurizio durch Slowenien gereist.",
+   "Du {4} mir unbedingt erzählen, was ihr alles erlebt habt. Wart ihr auch im Central Park spazieren? {5} würde ich ja so gerne mal machen!",
+   "Uns hat es in Slowenien unglaublich gut gefallen. Wandern konnten wir leider {6} meiner Verletzung nicht. Dafür haben wir gut gegessen, jeden Abend am Feuer gesessen und {7} Ruhe genossen. Stell dir vor, in unserer {8} hatten wir kein Internet. Und auch mit {9} Handy hatte ich keinen Netzempfang. Diese {10} Pause hat sehr gut getan. Jetzt bin ich wirklich erholt.",
+   "Bis hoffentlich bald!",
+   "Deine Ruth"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "habe",
+     "haben",
+     "habt"
+    ],
+    "answer": "haben"
+   },
+   {
+    "n": 2,
+    "options": [
+     "mich",
+     "sie",
+     "uns"
+    ],
+    "answer": "uns"
+   },
+   {
+    "n": 3,
+    "options": [
+     "aus",
+     "auf",
+     "in"
+    ],
+    "answer": "in"
+   },
+   {
+    "n": 4,
+    "options": [
+     "brauchst",
+     "hast",
+     "musst"
+    ],
+    "answer": "musst"
+   },
+   {
+    "n": 5,
+    "options": [
+     "Das",
+     "Was",
+     "Welches"
+    ],
+    "answer": "Das"
+   },
+   {
+    "n": 6,
+    "options": [
+     "außer",
+     "trotz",
+     "wegen"
+    ],
+    "answer": "wegen"
+   },
+   {
+    "n": 7,
+    "options": [
+     "der",
+     "die",
+     "eine"
+    ],
+    "answer": "die"
+   },
+   {
+    "n": 8,
+    "options": [
+     "Unterkunft",
+     "Unterkünfte",
+     "Unterkünften"
+    ],
+    "answer": "Unterkunft"
+   },
+   {
+    "n": 9,
+    "options": [
+     "deinem",
+     "ihrem",
+     "meinem"
+    ],
+    "answer": "meinem"
+   },
+   {
+    "n": 10,
+    "options": [
+     "digital",
+     "digitale",
+     "digitalen"
+    ],
+    "answer": "digitale"
+   }
+  ]
+ },
+ {
+  "id": "b1-sprach1-19",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "ALICIA",
+  "source": "quiz/283.html",
+  "text": [
+   "Liebe Catherine,",
+   "seit ich dir letzte Mal von meinem Sprachhaufenhalt in der Schweiz {1} habe, ist viel passiert. Ich kenne {2} Land jetzt schon recht gut. Die Schweiz ist ja wirklich nicht groß. {3} in jeder Gegend wird ein anderer Dialekt oder gar eine andere Sprache gesprochen.",
+   "Das ist {4} mich fast unglaublich! Bei uns in Australien fährt man mit dem Auto 24 Stunden lang geradeaus, und {5} man ankommt, dann sprechen die Leute dort immer noch dieselbe Sprache. Am Anfang hat {6} das Sprachgemisch schon sehr verwirrt, aber jetzt verstehe ich fast alles, wenn jemand auf Schweizerdeutsch {7} mir spricht. Ich kann aber nur auf Hochdeutsch antworten.",
+   "{8} der Schule hier und unserem Schulsystem in Australien gibt es einige Unterschiede: In der Schweiz sprechen die Lehrer viel und die Schüler {9} Vieles im Kopf behalten oder aufschreiben. In Australien arbeiten wir meistens im Rahmen von Projekten und machen eigentlich {10} Aufgaben auf dem Computer.",
+   "Viele Grüße",
+   "Jack"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "erzähle",
+     "erzählen",
+     "erzählt"
+    ],
+    "answer": "erzählt"
+   },
+   {
+    "n": 2,
+    "options": [
+     "diese",
+     "diesen",
+     "dieses"
+    ],
+    "answer": "dieses"
+   },
+   {
+    "n": 3,
+    "options": [
+     "aber",
+     "denn",
+     "sondern"
+    ],
+    "answer": "aber"
+   },
+   {
+    "n": 4,
+    "options": [
+     "bei",
+     "für",
+     "zu"
+    ],
+    "answer": "für"
+   },
+   {
+    "n": 5,
+    "options": [
+     "damit",
+     "weil",
+     "wenn"
+    ],
+    "answer": "wenn"
+   },
+   {
+    "n": 6,
+    "options": [
+     "dich",
+     "mich",
+     "sich"
+    ],
+    "answer": "mich"
+   },
+   {
+    "n": 7,
+    "options": [
+     "an",
+     "bei",
+     "mit"
+    ],
+    "answer": "mit"
+   },
+   {
+    "n": 8,
+    "options": [
+     "neben",
+     "unter",
+     "zwischen"
+    ],
+    "answer": "zwischen"
+   },
+   {
+    "n": 9,
+    "options": [
+     "brauchen",
+     "haben",
+     "müssen"
+    ],
+    "answer": "müssen"
+   },
+   {
+    "n": 10,
+    "options": [
+     "alle",
+     "allen",
+     "alles"
+    ],
+    "answer": "alle"
+   }
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+[
+  {"id": "b2-sprach2-15", "find": "classen", "replace": "lassen", "note": "answer key typo; 'lassen' is in the word bank"},
+  {"id": "b2-sprach2-15", "find": "Verlustüberholter", "replace": "Verlust überholter"},
+  {"id": "b2-sprach2-15", "find": "Wert Auf Pünktlichkeit", "replace": "Wert auf Pünktlichkeit"},
+  {"id": "b2-sprach2-15", "find": "stellt sich freilich Die Frage", "replace": "stellt sich freilich die Frage"}
+]
