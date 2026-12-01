@@ -30,6 +30,11 @@
   "reason": "toy-industry text has lost words in the middle"
  },
  {
+  "id": "b2-lesen1-40",
+  "title": "Computer/الحاسوب",
+  "reason": "the headlines belong to a different exercise (cars, travel, sharing): four of the five computer texts have no matching headline, so the keys cannot be right"
+ },
+ {
   "id": "b2-lesen1-45",
   "title": "Wohnen/السكن",
   "reason": "text has lost words and a figure in the first paragraph (assisted-living text)"

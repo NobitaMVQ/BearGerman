@@ -1263,9 +1263,9 @@
    "Auf dem Weg zu internationalen Wettkämpfen.",
    "Durch Wassergymnastik Verspannungen lösen.",
    "Ein tierischer Lernspaß für alle.",
-   "Fit und gesund auch nach der Pensionierung Gefahren beim Tauchen.",
+   "Fit und gesund auch nach der Pensionierung.",
    "Gefahren beim Tauchen.",
-   "Mit dem eigenen Pferd zu Olympia Muskeln wie ein Gewichtheber.",
+   "Mit dem eigenen Pferd zu Olympia.",
    "Muskeln wie ein Gewichtheber.",
    "Neueröffnetes Internat für Jungen Sporttaucher.",
    "Schlank, fit und glücklich im Flug.",
@@ -1302,6 +1302,9 @@
     ],
     "answer": 9
    }
+  ],
+  "key_notes": [
+   "Headlines 4 and 6 had the start of the next headline glued to their end (extraction error); the glued words were removed. The keys did not change."
   ]
  },
  {
@@ -1841,7 +1844,6 @@
    "Naturkosmetik aus Geschwisterhand",
    "Kinder bekommen immer mehr Medikamente",
    "Studie: Schulkinder treiben zu wenig Sport",
-   "SCHLECHTE NOTEN FÜRS BABY-TV",
    "Kinder und Jugendliche: Risikofaktor Übergewicht",
    "Neueste Forschungsergebnisse zur Wirkung von Ginseng"
   ],
@@ -1874,8 +1876,11 @@
     "paras": [
      "Kinder essen zu viel Fast Food, aber zu wenig Obst und Gemüse, so eine Expertin vom Deutschen Institut für Ernährungsmedizin und Diätetik (D.I.E.T.) in Bad Aachen. Nach Angabe der Deutschen Gesellschaft für Ernährung sind 10 bis 20 Prozent aller Schulkinder und Jugendlichen übergewichtig, Tendenz steigend. Übergewicht kann schon im frühen Alter zu Folgeerkrankungen wie Hypertonie, Fettstoffwechselstörungen, Diabetes oder Gallensteinleiden führen. Zu den Ursachen gehören eine oftmals zu hohe tägliche Energie- und Fettzufuhr und mangelnde Bewegung. Gerade bei einer genetischen Vorbelastung führt das zu einer Zunahme der Fettmasse des Körpers. Das D.I.E.T. rät daher allen Eltern, ihren Kindern von klein auf eine gesunde Kost zu bieten. Durch einen regelmäßigen Mahlzeitenrhythmus im Tagesablauf kann außerdem unkontrolliertes Zwischendurchessen vermieden werden. Ein kompletter Verzicht auf Süßes ist aus psychologischen Gründen nicht empfehlenswert, ein vernünftiger Umgang mit Süßigkeiten muss erlernt werden. Durch vermehrte körperliche Aktivität wird der Energieverbrauch erhöht. Eltern sollten versuchen, bei ihren Kindern sportliche Interessen zu wecken und Hobbys zu fördern."
     ],
-    "answer": 8
+    "answer": 7
    }
+  ],
+  "key_notes": [
+   "Headline 8 was an exact duplicate of headline 1 (SCHLECHTE NOTEN FÜRS BABY-TV) and could never be the right answer, so it was removed; later headlines moved up one place and the keys were moved with them."
   ]
  },
  {
@@ -2084,6 +2089,10 @@
     ],
     "answer": 0
    }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "the headlines belong to a different exercise (cars, travel, sharing): four of the five computer texts have no matching headline, so the keys cannot be right"
   ]
  },
  {

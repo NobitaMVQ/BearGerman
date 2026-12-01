@@ -14,6 +14,7 @@ DAMAGED = [
     ('Freund wollen einen Sprachkurs in Spanien', 'the ads and the situations come from different exercises: most situations (car repair, TV repair, video course, children\'s doctor, tennis injury) have no matching ad, so the answer list is wrong'),
     ('Wildes Wetter, Teil2', 'the keys contradict the ads: two situations fit each of the crime ad (C) and the weather ad (D), and the Australia-immigration situation is keyed to a fiction series, so the answer list cannot be trusted'),
     ('Projekt Sonnenhalde richtet sich', 'question 3 has three correct options (the text supports all three), so its key cannot be trusted'),
+    ('Auf meinen elektronischen Steuerberater', 'the headlines belong to a different exercise (cars, travel, sharing): four of the five computer texts have no matching headline, so the keys cannot be right'),
     ('Münzen fast allen europäischen Mitgliedsstaaten', 'banknote forgery text has garbled sentences in its last three paragraphs'),
 ]
 found = []
