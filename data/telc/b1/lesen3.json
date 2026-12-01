@@ -1550,8 +1550,11 @@
    },
    {
     "text": "Sie möchten im August eine Woche in den Bergen wandern und brauchen eine erfahren Person, die mit Ihnen geht.",
-    "answer": "g"
+    "answer": null
    }
+  ],
+  "key_notes": [
+   "Situation 10 (a week of mountain hiking with an experienced guide) has no matching ad. The source keyed it to G (children's maths lecture), which does not fit, so the key is now X."
   ]
  },
  {

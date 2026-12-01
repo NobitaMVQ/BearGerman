@@ -131,8 +131,11 @@
    },
    {
     "text": "Sie möchten im nächsten Urlaub bergsteigen und sich über die Risiken informieren.",
-    "answer": null
+    "answer": "g"
    }
+  ],
+  "key_notes": [
+   "Situation 10 (climbing, risks) matches ad G (Montblanc climbers, fatal accidents). The source site left ad G unmatched, which is a source error."
   ]
  },
  {
