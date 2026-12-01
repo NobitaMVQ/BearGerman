@@ -266,6 +266,21 @@ D['indirect-q'] = ('Indirect questions', [
     ('Sie weiß nicht, ___.', ['wie das Wort heißt', 'wie heißt das Wort', 'das Wort wie heißt'], 0, 'Subject before the verb, verb last.'),
 ])
 
+D['gender'] = ('Recognising der / die / das', [
+    ('___ Zeitung liegt auf dem Tisch.', ['der', 'die', 'das'], 1, '-ung is a feminine ending: die Zeitung.'),
+    ('___ Mädchen spielt im Garten.', ['der', 'die', 'das'], 2, '-chen makes a noun neuter, even for a girl: das Mädchen.'),
+    ('___ Frühling ist meine Lieblingsjahreszeit.', ['der', 'die', 'das'], 0, 'Seasons are masculine, and -ling is masculine too.'),
+    ('___ Bäckerei öffnet um sechs Uhr.', ['der', 'die', 'das'], 1, '-ei is a feminine ending: die Bäckerei.'),
+    ('___ Ergebnis war überraschend.', ['der', 'die', 'das'], 2, '-nis is mostly neuter: das Ergebnis (but die Erlaubnis, so check the word).'),
+    ('___ Computer ist kaputt.', ['der', 'die', 'das'], 0, '-er for devices and doers is mostly masculine: der Computer.'),
+    ('___ Gold ist sehr teuer.', ['der', 'die', 'das'], 2, 'Metals are neuter: das Gold.'),
+    ('___ Universität ist groß.', ['der', 'die', 'das'], 1, '-tät is a feminine ending: die Universität.'),
+    ('___ Handbuch liegt im Regal.', ['der', 'die', 'das'], 2, 'Compounds take the gender of the last part: das Buch → das Handbuch.'),
+    ('___ Montag ist mein freier Tag.', ['der', 'die', 'das'], 0, 'Days of the week are masculine.'),
+    ('___ Haustür ist offen.', ['der', 'die', 'das'], 1, 'Compounds take the gender of the last part: die Tür → die Haustür.'),
+    ('___ Kind schläft noch.', ['der', 'die', 'das'], 2, 'Young people and animals are neuter: das Kind.'),
+])
+
 # tag used on Sprachbausteine gaps -> drill id
 TAG_DRILL = {
     'art-case': 'def-art', 'adj-ending': 'adj-mixed', 'pers-pron': 'personal', 'reflexive': 'reflexive-verbs', 'rel-pron': 'rel-ext',

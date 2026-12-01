@@ -19,13 +19,13 @@ LAYER = {l['id']: l for l in layers}
 PLACE = [  # (new topic, layer, insert after this topic; None = end of the layer)
     ('imperative', 'verbs', 'separable'), ('reflexive-verbs', 'verbs', 'imperative'), ('lassen-werden', 'verbs', 'modal'),
     ('plusquam', 'verbs', 'praeteritum'), ('passiv-ext', 'verbs', 'passiv'), ('konj2-past', 'verbs', 'konjunktiv'),
-    ('nouns-plural', 'articles', 'poss-art'), ('n-decl', 'articles', 'nouns-plural'),
+    ('gender', 'articles', 'poss-art'), ('nouns-plural', 'articles', 'gender'), ('n-decl', 'articles', 'nouns-plural'),
     ('participles', 'adj-endings', None), ('nominalisation', 'adj-endings', None), ('dative-verbs', 'cases', 'dativ'),
     ('verb-prep', 'prepositions', None), ('da-wo', 'prepositions', None), ('time-expr', 'prepositions', None),
     ('verb-position', 'sentence', 'word-order'), ('indirect-q', 'sentence', 'questions'), ('conj-pairs', 'sentence', 'conjunctions'),
     ('connectors', 'sentence', 'conj-pairs'), ('wenn-als-ob', 'sentence', 'connectors'), ('rel-ext', 'sentence', 'rel-clauses'),
 ]
-assert len(PLACE) == len(NEW) == 20 and {p[0] for p in PLACE} == set(NEW), (len(PLACE), len(NEW))
+assert len(PLACE) == len(NEW) == 21 and {p[0] for p in PLACE} == set(NEW), (len(PLACE), len(NEW))
 for tid, lid, after in PLACE:
     sec = NEW[tid]
     if after is None:
@@ -85,7 +85,7 @@ BACK = {
     'questions': [('indirect-q', 'Indirect questions')],
     'komparativ': [('wenn-als-ob', 'als vs wie')],
     'dativ': [('dative-verbs', 'Verbs with Dativ')],
-    'def-art': [('n-decl', 'N-Deklination'), ('nouns-plural', 'Plural and gender')],
+    'def-art': [('gender', 'Recognising der / die / das'), ('n-decl', 'N-Deklination'), ('nouns-plural', 'Plural forms')],
     'modal': [('lassen-werden', 'lassen and werden')],
     'word-order': [('verb-position', 'Verb position overview')],
 }

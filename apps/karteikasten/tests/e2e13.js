@@ -12,7 +12,7 @@ const att={kind:'mock',id:'a1',ts:Date.now()-86400000,lv:'b1',mode:'sprach1',i:0
    if(fs.existsSync(f)&&fs.statSync(f).isFile())r.fulfill({status:200,contentType:CT[path.extname(f)]||'application/octet-stream',body:fs.readFileSync(f)});else r.fulfill({status:404,body:'nf'})});
  const pg=await ctx.newPage();const errs=[];pg.on('pageerror',e=>errs.push(e.message));
  await pg.goto('http://test.local/index.html#grammar');await pg.waitForSelector('#grRoot .g-sec');
- const n=await pg.$$eval('#grRoot .g-dbtn[data-gr=drill]',x=>x.length);ok(n===26,'26 topics have a "Practise" button: '+n);
+ const n=await pg.$$eval('#grRoot .g-dbtn[data-gr=drill]',x=>x.length);ok(n===27,'27 topics have a "Practise" button: '+n);
  // full drill on one topic, answering everything correctly via the data
  await pg.click('#g-conj-pairs .g-sh');await pg.click('#g-conj-pairs [data-gr=drill]');
  await pg.waitForSelector('#g-conj-pairs .g-dq');
