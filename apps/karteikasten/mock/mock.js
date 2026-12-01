@@ -96,7 +96,7 @@ function mkRecord(R,final){
 
 /* scoring */
 const mkGapPar=(text,n)=>(text.find(p=>p.includes('{'+n+'}'))||'');
-function mkReviseChip(g){const t=typeof GR_TAG!=='undefined'&&GR_TAG[g];return t&&t[0]?`<button type="button" class="grchip" data-act="gr" data-t="${t[0]}">Revise: ${esc(t[1])}</button>`:''}
+function mkReviseChip(g){const t=typeof GR_TAG!=='undefined'&&GR_TAG[g];return t&&t[0]?`<button type="button" class="grchip" data-act="gr" data-t="${t[0]}">Revise: ${esc(t[1])}</button>${GR_TAG_DRILL[g]?`<button type="button" class="grchip" data-act="grpr" data-t="${GR_TAG_DRILL[g]}">Practise</button>`:''}`:''}
 function mkScore(p){
   const it=p.item,a=p.ans,rows=[];
   if(p.part==='lesen1'){
@@ -336,7 +336,7 @@ async function mkFillGrammar(){
   }
   const rows=Object.entries(agg).filter(([t,e])=>e.n>=3&&typeof GR_TAG!=='undefined'&&GR_TAG[t]&&GR_TAG[t][0]).map(([t,e])=>({t,n:e.n,ok:e.ok,pct:Math.round(e.ok/e.n*100)})).sort((x,y)=>x.pct-y.pct||y.n-x.n).slice(0,6);
   if(!rows.length){el.hidden=true;return}
-  el.innerHTML=`<h3>Grammar to revise</h3><p class="phint" style="margin:0">From the ${total} Sprachbausteine gaps you have answered, tagged by grammar topic. Lowest accuracy first, topics with at least 3 gaps.</p>`+rows.map(r=>`<div class="mkgt"><div class="mkch"><span>${esc(GR_TAG[r.t][1])}</span><b>${r.ok} of ${r.n} right<small> · ${r.pct}%</small></b></div><div class="mkbar ${r.pct>=MK_PASS?'ok':'no'}"><i style="width:${r.pct}%"></i></div><button type="button" class="ghost" data-act="gr" data-t="${GR_TAG[r.t][0]}">Revise this topic</button></div>`).join('');
+  el.innerHTML=`<h3>Grammar to revise</h3><p class="phint" style="margin:0">From the ${total} Sprachbausteine gaps you have answered, tagged by grammar topic. Lowest accuracy first, topics with at least 3 gaps.</p>`+rows.map(r=>`<div class="mkgt"><div class="mkch"><span>${esc(GR_TAG[r.t][1])}</span><b>${r.ok} of ${r.n} right<small> · ${r.pct}%</small></b></div><div class="mkbar ${r.pct>=MK_PASS?'ok':'no'}"><i style="width:${r.pct}%"></i></div><div class="acts" style="padding:0"><button type="button" class="ghost" data-act="gr" data-t="${GR_TAG[r.t][0]}">Revise this topic</button>${GR_TAG_DRILL[r.t]?`<button type="button" class="pri" data-act="grpr" data-t="${GR_TAG_DRILL[r.t]}">Practise</button>`:''}</div></div>`).join('');
   el.hidden=false;
 }
 async function mkFillTitles(){
@@ -492,6 +492,7 @@ $('v-mock').addEventListener('click',async e=>{
   else if(a==='quit'){mkLeave();mkSaveDraft();MK.view='setup';MK.run=null;MK.note='Your answers were kept. Resume the test below.';MK.err=false;mkRender();window.scrollTo({top:0})}
   else if(a==='back'||a==='again'){MK.view='setup';MK.run=null;MK.note='';mkRender();if(a==='again')mkStart();window.scrollTo({top:0})}
   else if(a==='gr'){grOpen(b.dataset.t)}
+  else if(a==='grpr'){grPractise(b.dataset.t)}
   else if(a==='bar'){const id=b.dataset.id;MK.sel.has(id)?MK.sel.delete(id):MK.sel.add(id);mkRender()}
   else if(a==='barclear'){MK.sel.clear();mkRender()}
   else if(a==='open'){MK.open=MK.open===b.dataset.id?null:b.dataset.id;mkRender()}

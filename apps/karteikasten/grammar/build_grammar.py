@@ -5,6 +5,8 @@ import re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bs4 import BeautifulSoup
 from grammar_b1 import B1_LAYERS
+from drills_data import D as DRILLS, TAG_DRILL
+import json
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(HERE, 'german-grammar-a1-b2.html'), encoding='utf8').read()
@@ -40,11 +42,22 @@ for l in layers:
         body['class'] = ['sb2', 'hide']
     root.append(l)
 
+# practice button at the end of every topic that has a drill
+for l in layers:
+    for sec in l.select('div.sec'):
+        d = DRILLS.get(sec['id'])
+        if d:
+            n = len(d[1])
+            sec.select_one('div.sb2').append(BeautifulSoup(
+                f'<div class="drillrow"><button type="button" class="dbtn" data-gr="drill" data-t="{sec["id"]}">Practise this topic · {n} questions</button>'
+                f'<span class="dscore" data-d="{sec["id"]}"></span></div><div class="dpanel" data-d="{sec["id"]}" hidden></div>', 'html.parser'))
+
 # legend + filter bar
 head = BeautifulSoup('''
 <div class="bar"><input type="search" id="grQ" placeholder="Search grammar (relative, Dativ, wenn, passive…)" aria-label="Search grammar">
 <div class="lvs" role="group" aria-label="Level"><button type="button" data-gr="lv" data-v="all" class="on">All</button><button type="button" data-gr="lv" data-v="a1">A1</button><button type="button" data-gr="lv" data-v="a2">A2</button><button type="button" data-gr="lv" data-v="b1">B1</button><button type="button" data-gr="lv" data-v="b2">B2</button></div>
-<div class="acts"><button type="button" data-gr="all" data-v="1">Expand all</button><button type="button" data-gr="all" data-v="0">Collapse all</button></div>
+<div class="acts"><button type="button" data-gr="mix" class="pri">Quick mix · 10 questions</button><button type="button" data-gr="all" data-v="1">Expand all</button><button type="button" data-gr="all" data-v="0">Collapse all</button></div>
+<div class="dpanel" id="grMix" hidden></div>
 <p class="gcount" id="grCount" aria-live="polite"></p></div>
 <div class="legend"><b>Colours:</b> <span class="art">Article</span> <span class="adj">Adjective</span> <span class="noun">Noun</span> <span class="verb">Verb</span> <span class="prep">Preposition</span> <span class="conj">Conjunction</span></div>
 <div class="layers-nav" id="grNav"></div>
@@ -76,7 +89,7 @@ for t in root.find_all('table'):
 for tag in root.find_all(True):
     if tag.has_attr('class'):
         tag['class'] = ['g-' + c for c in tag['class']]
-    if tag.has_attr('id') and tag['id'] not in ('grRoot', 'grQ', 'grCount', 'grNav'):
+    if tag.has_attr('id') and tag['id'] not in ('grRoot', 'grQ', 'grCount', 'grNav', 'grMix'):
         tag['id'] = 'g-' + tag['id']
     if tag.has_attr('style'):
         st = tag['style']
@@ -87,3 +100,7 @@ out = str(root)
 out = out.replace('&amp;amp;', '&amp;')
 open(os.path.join(HERE, 'grammar_fragment.html'), 'w', encoding='utf8').write(out)
 print('layers', len(layers), 'sections', secs, 'bytes', len(out.encode('utf8')))
+
+js = 'const GR_DRILLS=' + json.dumps({k: {'title': v[0], 'items': [{'t': t, 'o': o, 'a': a, 'e': e} for t, o, a, e in v[1]]} for k, v in DRILLS.items()}, ensure_ascii=False, separators=(',', ':')) + ';\nconst GR_TAG_DRILL=' + json.dumps(TAG_DRILL) + ';\n'
+open(os.path.join(HERE, 'drills.js'), 'w', encoding='utf8').write(js)
+print('drills.js', len(js.encode('utf8')), 'bytes,', sum(len(v[1]) for v in DRILLS.values()), 'questions')

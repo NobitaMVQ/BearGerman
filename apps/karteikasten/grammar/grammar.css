@@ -67,3 +67,29 @@
 #v-grammar table.g-stack td::before{content:attr(data-l);display:block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
 #v-grammar table.g-stack td.g-hl{font-size:15px}
 }
+
+/* mini drills */
+#v-grammar .g-drillrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:14px}
+#v-grammar .g-dbtn,#v-grammar .g-acts .g-pri{min-height:44px;padding:8px 16px;border:0;border-radius:10px;background:var(--pick);color:var(--mstink);font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+#v-grammar .g-dscore{font-size:12.5px;color:var(--mute)}
+#v-grammar .g-dpanel{margin:10px 0 4px;padding:12px;border:1px solid var(--edge);border-radius:12px;background:var(--soft)}
+#v-grammar #grMix{margin-bottom:12px}
+#v-grammar .g-dhead{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute);margin-bottom:6px}
+#v-grammar .g-dhead b{color:var(--ink)}
+#v-grammar .g-dq{font-size:18px;font-weight:600;line-height:1.45;margin:6px 0 12px}
+#v-grammar .g-gap{display:inline-block;min-width:3.2em;border-bottom:2px solid var(--pick);color:var(--pick);text-align:center}
+#v-grammar .g-fill{color:var(--das)}
+#v-grammar .g-dopts{display:grid;gap:8px}
+#v-grammar .g-dopts button,#v-grammar .g-dacts button:not(.g-dbtn){min-height:48px;padding:10px 14px;border:1px solid var(--edge);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:16px;text-align:left;cursor:pointer}
+#v-grammar .g-dopts button:disabled{cursor:default;opacity:1}
+#v-grammar .g-dopts button.g-right{border-color:var(--das);background:color-mix(in srgb,var(--das) 16%,var(--card))}
+#v-grammar .g-dopts button.g-wrong{border-color:var(--die);background:color-mix(in srgb,var(--die) 14%,var(--card))}
+#v-grammar .g-dfb p{margin:10px 0 8px;font-size:14.5px}
+#v-grammar .g-yes b{color:var(--das)}#v-grammar .g-no b{color:var(--die)}
+#v-grammar .g-dres{font-size:20px;margin:6px 0}
+#v-grammar .g-dsub{margin:8px 0 4px;font-size:13px;color:var(--mute)}
+#v-grammar .g-dmiss{list-style:none;padding:0;margin:0 0 10px}
+#v-grammar .g-dmiss li{padding:8px 0;border-top:1px solid var(--edge)}
+#v-grammar .g-dmiss small{display:block;color:var(--mute);margin-top:2px}
+#v-grammar .g-dlink{display:inline-block;margin-top:4px;font-size:13px;color:var(--pick);cursor:pointer;text-decoration:underline}
+#v-grammar .g-dacts{display:flex;flex-wrap:wrap;gap:8px}
