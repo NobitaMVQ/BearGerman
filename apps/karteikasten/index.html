@@ -396,6 +396,14 @@ select.dup{border-color:var(--die);box-shadow:inset 0 0 0 1px var(--die)}
 .mkqn{flex:none;min-width:1.6em;height:1.6em;display:inline-grid;place-items:center;border-radius:999px;background:var(--soft);color:var(--mute);font-size:14px}
 .mkfs label{border-top:1px solid var(--edge)}
 .mkfs label:first-of-type{border-top:0}
+
+/* trend bars are buttons: tap to filter the part averages */
+.mktrend .mkbt{flex:1 1 0;max-width:34px;height:100%;display:flex;align-items:flex-end;padding:0;margin:0;border:0;background:none;cursor:pointer;border-radius:5px 5px 0 0}
+.mktrend .mkbt i{display:block;width:100%;border-radius:5px 5px 0 0;background:var(--die);min-height:3px}
+.mktrend .mkbt.ok i{background:var(--das)}
+.mktrend.hasel .mkbt:not(.sel){opacity:.35}
+.mktrend .mkbt.sel i{outline:2px solid var(--ink,currentColor);outline-offset:1px}
+.mktrend .mkbt:focus-visible{outline:2px solid var(--ink,currentColor);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -1245,7 +1253,7 @@ const MK_HELP={
   sprach2:'Fill each gap with a word from the list. A word fits at most one gap.',
   hoeren:'Press play, listen, then mark each statement richtig or falsch. You can replay a recording; the real exam plays it once or twice.',
   schreiben:'Write your letter or email. Cover every point and reach the minimum word count.'};
-const MK={db:null,uid:null,hist:[],idx:null,data:{},run:null,view:'setup',lv:'b1',mode:'full',timer:true,busy:false,note:'',err:false,tick:0,open:null,added:new Set(),confirm:false,stems:null,ready:false,picked:false};
+const MK={db:null,uid:null,hist:[],idx:null,data:{},run:null,view:'setup',lv:'b1',mode:'full',timer:true,busy:false,note:'',err:false,tick:0,open:null,added:new Set(),confirm:false,stems:null,ready:false,picked:false,sel:new Set()};
 const mkId=()=>'m'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const mkParas=a=>(a||[]).map(s=>`<p>${esc(s)}</p>`).join('');
 const mkWc=s=>(s.trim().match(/\S+/g)||[]).length;
@@ -1499,10 +1507,11 @@ function mkHistoryHtml(h){
   if(!h.length)return`<div class="mkbox"><h3>Your ${lv} results</h3><p class="phint" style="margin:0">No finished ${lv} test yet. Your scores, time per part and wrong answers will be kept here.</p></div>`;
   const pcts=h.map(a=>a.pct),avg=Math.round(pcts.reduce((s,x)=>s+x,0)/pcts.length),best=Math.max(...pcts),passN=pcts.filter(x=>x>=MK_PASS).length;
   const recent=h.slice(0,12).reverse();
-  const per=MK_PARTS.map(([k,n])=>{let s=0,m=0,c=0;h.forEach(a=>(a.parts||[]).forEach(p=>{if(p.p===k&&p.max){s+=p.score;m+=p.max;c++}}));return c?{k,n,pct:Math.round(s/m*100),c}:null}).filter(Boolean);
+  const selIds=[...MK.sel].filter(id=>h.some(a=>a.id===id)),hs=selIds.length?h.filter(a=>selIds.includes(a.id)):h;
+  const per=MK_PARTS.map(([k,n])=>{let s=0,m=0,c=0;hs.forEach(a=>(a.parts||[]).forEach(p=>{if(p.p===k&&p.max){s+=p.score;m+=p.max;c++}}));return c?{k,n,pct:Math.round(s/m*100),c}:null}).filter(Boolean);
   let o=`<div class="mkbox"><h3>Your ${lv} results</h3><div class="figs" style="margin:0">${[[h.length,'tests taken'],[avg+'%','average'],[best+'%','best'],[passN+'/'+h.length,'passed ('+MK_PASS+'%)']].map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div>`;
-  o+=`<div><b>Last ${recent.length} tests</b><p class="phint">Each bar is one test, oldest on the left. Green means at or above the ${MK_PASS}% pass mark (dashed line).</p><div class="mktrend" role="img" aria-label="Scores of your last ${recent.length} tests">${recent.map(a=>`<i class="${a.pct>=MK_PASS?'ok':''}" style="height:${Math.max(3,a.pct)}%" title="${esc(new Date(a.ts).toLocaleDateString('en-GB'))}: ${a.pct}%"></i>`).join('')}</div></div>`;
-  o+=`<div><b>Average by part</b>${per.map(p=>`<div class="mkbr"><span>${esc(p.n)}</span><div class="mkbar ${p.pct>=MK_PASS?'ok':'no'}"><i style="width:${p.pct}%"></i></div><b>${p.pct}%</b></div>`).join('')}</div>`;
+  o+=`<div><b>Last ${recent.length} tests</b><p class="phint">Each bar is one test, oldest on the left. Green means at or above the ${MK_PASS}% pass mark (dashed line).</p><div class="mktrend${selIds.length?' hasel':''}">${recent.map(a=>{const d=new Date(a.ts).toLocaleDateString('en-GB'),on=selIds.includes(a.id);return`<button type="button" class="mkbt${on?' sel':''}${a.pct>=MK_PASS?' ok':''}" data-act="bar" data-id="${esc(a.id)}" aria-pressed="${on}" aria-label="Test of ${esc(d)}, ${a.pct}%" title="${esc(d)}: ${a.pct}%"><i style="height:${Math.max(3,a.pct)}%"></i></button>`}).join('')}</div><p class="phint" style="margin:6px 0 0">Tap a bar to see only that test in the part averages below. Tap more bars to compare several.</p></div>`;
+  o+=`<div><b>Average by part</b> <span class="phint">${selIds.length?`· ${selIds.length} selected test${selIds.length>1?'s':''} <button type="button" class="link" data-act="barclear" style="min-height:44px">Show all tests</button>`:`· all ${h.length} tests`}</span>${per.length?'':'<p class="phint">The selected test has no scored parts.</p>'}${per.map(p=>`<div class="mkbr"><span>${esc(p.n)}</span><div class="mkbar ${p.pct>=MK_PASS?'ok':'no'}"><i style="width:${p.pct}%"></i></div><b>${p.pct}%</b></div>`).join('')}</div>`;
   o+=mkPracticeHtml(h)+`<ul class="mkhist">${h.slice(0,30).map(a=>{const open=MK.open===a.id,when=new Date(a.ts).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}),secs=(a.parts||[]).reduce((s,p)=>s+(p.secs||0),0);
     return`<li><button class="mkhrow" type="button" data-act="open" data-id="${esc(a.id)}" aria-expanded="${open}"><span>${esc(when)} · ${a.mode==='full'?'Full test':a.mode==='retake'?'Retake':esc(MK_NAME[a.mode]||a.mode)}</span><small>${a.score}/${a.max} points · ${mkFmt(secs)}</small><span class="mkflag ${a.pct>=MK_PASS?'ok':'no'}">${a.pct}%</span></button>${open?`<div class="mkdet">${(a.parts||[]).map(p=>`<div class="mkbr"><span>${esc(MK_NAME[p.p]||p.p)}</span><div class="mkbar ${p.max&&p.score/p.max*100>=MK_PASS?'ok':'no'}"><i style="width:${p.max?Math.round(p.score/p.max*100):0}%"></i></div><b>${p.max?p.score+'/'+p.max:'–'}</b></div>`).join('')}<div class="acts"><button class="ghost" type="button" data-act="del" data-id="${esc(a.id)}">Delete</button><button class="ghost" type="button" data-act="retake" data-id="${esc(a.id)}">Retake test</button>${(a.parts||[]).some(p=>p.max&&p.score/p.max*100<MK_PASS)?`<button class="ghost" type="button" data-act="retryfail" data-id="${esc(a.id)}">Retake failed parts</button>`:''}<button class="pri" type="button" data-act="review" data-id="${esc(a.id)}">Review answers</button></div></div>`:''}</li>`}).join('')}</ul></div>`;
   return o;
@@ -1690,6 +1699,8 @@ $('v-mock').addEventListener('click',async e=>{
   else if(a==='finish')mkFinish();
   else if(a==='quit'){mkLeave();mkSaveDraft();MK.view='setup';MK.run=null;MK.note='Your answers were kept. Resume the test below.';MK.err=false;mkRender();window.scrollTo({top:0})}
   else if(a==='back'||a==='again'){MK.view='setup';MK.run=null;MK.note='';mkRender();if(a==='again')mkStart();window.scrollTo({top:0})}
+  else if(a==='bar'){const id=b.dataset.id;MK.sel.has(id)?MK.sel.delete(id):MK.sel.add(id);mkRender()}
+  else if(a==='barclear'){MK.sel.clear();mkRender()}
   else if(a==='open'){MK.open=MK.open===b.dataset.id?null:b.dataset.id;mkRender()}
   else if(a==='review')mkOpenAttempt(b.dataset.id);
   else if(a==='retake')mkRetake(b.dataset.id,null);
