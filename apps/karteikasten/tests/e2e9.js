@@ -22,11 +22,11 @@ const mk=(i,mode,parts)=>{const ps=parts.map(([p,item,score])=>({p,secs:60,score
  ok(cov.length===5,'coverage lists the 5 B1 parts');
  ok(/Lesen 1.*1 of 17/.test(cov[0]),'Lesen 1: 1 of 17 tried -> '+cov[0]);
  ok(/Lesen 2.*2 of 19/.test(cov[1]),'Lesen 2: 2 of 19 (single-part try counts) -> '+cov[1]);
- ok(/Lesen 3.*1 of 8/.test(cov[2]),'Lesen 3: 1 of 8 -> '+cov[2]);
+ ok(/Lesen 3.*1 of 7/.test(cov[2]),'Lesen 3: 1 of 8 -> '+cov[2]);
  const green=await pg.$$eval('.mkcov .mkstack i.g',x=>x.map(e=>e.style.width));
  ok(green[0]!=='0%'&&green[0]!==undefined,'bars show passed share in green: '+green.join(','));
  const figs=await pg.$$eval('.figs b',x=>x.map(e=>e.textContent));ok(figs.slice(0,4).join('|')==='2|70%|85%|1/2','result tiles count the 2 full tests only: '+figs.slice(0,4));
- ok(figs.slice(4).join('|')==='4/82|5%|3/82|78','coverage tiles (newest Lesen 1 try passed, so 3 passed): '+figs.slice(4));
+ ok(figs.slice(4).join('|')==='4/81|5%|3/81|77','coverage tiles (newest Lesen 1 try passed, so 3 passed): '+figs.slice(4));
  ok(await pg.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no horizontal overflow');
  await pg.locator('.mkcov').first().scrollIntoViewIfNeeded();await pg.evaluate(()=>window.scrollBy(0,-160));await pg.screenshot({path:SHOTS+'/coverage.png'});
  console.log(log.join('\n'));console.log('pageerrors:',errs.length?errs.join(';'):'none');await b.close();

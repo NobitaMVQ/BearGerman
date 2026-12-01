@@ -18,6 +18,8 @@ for lv in ('b1', 'b2'):
         out[lv][part] = {'count': n, 'testable': t}
 out['sprechen'] = [{'file': 'sprechen/sprechen1.pdf', 'title': 'Sprechen 1'}, {'file': 'sprechen/sprechen2.pdf', 'title': 'Sprechen 2'},
                    {'file': 'sprechen/sprechen3_1.pdf', 'title': 'Sprechen 3 (part 1)'}, {'file': 'sprechen/sprechen3_2.pdf', 'title': 'Sprechen 3 (part 2)'}]
+out['damaged'] = sorted(i['id'] for lv in ('b1', 'b2') for part in ('lesen1', 'lesen2', 'lesen3', 'sprach1', 'sprach2')
+                        if os.path.exists(f'{D}/{lv}/{part}.json') for i in json.load(open(f'{D}/{lv}/{part}.json', encoding='utf8')) if i.get('damaged'))
 json.dump(out, open(f'{S}/art/exam/index.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 # validate structure of what the page reads
 bad = 0

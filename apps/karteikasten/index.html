@@ -1525,8 +1525,8 @@ function mkHistoryHtml(h){
 }
 function mkCoverageHtml(h){
   const idx=MK.idx&&MK.idx[MK.lv];if(!idx)return'';
-  const last=new Map();
-  [...h].reverse().forEach(a=>(a.parts||[]).forEach(p=>{if(!p.max)return;const pc=Math.round(p.score/p.max*100);
+  const last=new Map(),dm=new Set(idx.damaged||[]);
+  [...h].reverse().forEach(a=>(a.parts||[]).forEach(p=>{if(!p.max||(p.item&&dm.has(p.item)))return;const pc=Math.round(p.score/p.max*100);
     if(p.g)p.g.forEach(g=>last.set(p.p+'|'+g,pc));else last.set(p.p+'|'+p.item,pc)}));
   const rows=mkParts(MK.lv).map(([k,n])=>{const tot=idx[k].testable;let ok=0,low=0;
     last.forEach((pc,key)=>{if(key.startsWith(k+'|')){pc>=MK_PASS?ok++:low++}});
@@ -1560,8 +1560,9 @@ function mkLeave(){const R=MK.run;if(!R||R.partT==null)return;const p=R.parts[R.
 const mkCleanT=s=>String(s||'').replace(/[؀-ۿ]+/g,'').replace(/\s*\|?\s*code\s*:?\s*\d+.*$/i,'').replace(/[\s–-]+$/,'').trim();
 function mkPracticed(h){
   const m=new Map();
+  const dm=new Set((MK.idx&&MK.idx.damaged)||[]);
   [...h].reverse().forEach(a=>(a.parts||[]).forEach(p=>{
-    if(!p.max)return;const key=p.p+'|'+(p.g?p.g.join(','):p.item),pc=Math.round(p.score/p.max*100),e=m.get(key)||{key,part:p.p,n:0,best:0,t:''};
+    if(!p.max||(p.item&&dm.has(p.item)))return;const key=p.p+'|'+(p.g?p.g.join(','):p.item),pc=Math.round(p.score/p.max*100),e=m.get(key)||{key,part:p.p,n:0,best:0,t:''};
     e.n++;e.best=Math.max(e.best,pc);e.last=pc;e.ts=a.ts;e.id=a.id;if(p.t)e.t=p.t;m.set(key,e)}));
   return[...m.values()].sort((x,y)=>y.ts-x.ts);
 }
@@ -1587,10 +1588,14 @@ async function mkRetake(id,only){
   MK.busy=true;MK.note='';mkRender();
   try{
     const R=await mkRebuild(sel);R.parts=R.parts.filter(p=>!(p.item&&p.item.damaged));
+    const seen=mkSeen(),swapped=[],ordered=[];
+    for(const o of sel.parts){let p=R.parts.find(x=>x.part===o.p);if(!p){p=await mkBuild(rec.lv,o.p,seen);swapped.push(MK_NAME[o.p]||o.p)}ordered.push(p)}
+    R.parts=ordered;
     if(!R.parts.length)throw 0;
     R.parts.forEach(p=>{p.ans={};p.secs=0;delete p.fb});
     Object.assign(R,{id:mkId(),ts:Date.now(),i:0,partT:Date.now(),timer:MK.timer,mode:'retake',retakeOf:rec.id,saved:false});
     MK.run=R;MK.lv=rec.lv;MK.picked=true;MK.view='run';MK.confirm=false;MK.added=new Set();mkSaveDraft();
+    MK.note=swapped.length?`${swapped.join(', ')}: the original exercise was taken out of the library because its answer list was wrong, so you got a new one in its place.`:'';MK.err=false;
   }catch(e){MK.note='This test could not be reopened because its exam data is no longer available.';MK.err=true;MK.view='setup';MK.run=null}
   MK.busy=false;mkRender();window.scrollTo({top:0});
 }
