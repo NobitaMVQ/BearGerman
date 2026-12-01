@@ -42,6 +42,35 @@ for l in layers:
         body['class'] = ['sb2', 'hide']
     root.append(l)
 
+# back-links from the original topics to the new B1 topics (so the logic runs both ways)
+BACK = {
+    'perfekt': [('plusquam', 'Plusquamperfekt'), ('konj2-past', 'Konjunktiv II in the past')],
+    'praeteritum': [('plusquam', 'Plusquamperfekt')],
+    'passiv': [('passiv-ext', 'Passive: modal, state, no subject')],
+    'konjunktiv': [('konj2-past', 'Konjunktiv II in the past'), ('connectors', 'als ob')],
+    'rel-clauses': [('rel-ext', 'Relative clauses with prepositions, Genitiv, wo, was')],
+    'rel-pron': [('rel-ext', 'Relative clauses with prepositions')],
+    'conjunctions': [('connectors', 'More connectors'), ('conj-pairs', 'Two-part conjunctions'), ('wenn-als-ob', 'wenn / als / ob')],
+    'infinitive': [('connectors', 'damit vs um … zu')],
+    'reflexive': [('reflexive-verbs', 'Reflexive verbs (Akkusativ and Dativ)')],
+    'prep-akk': [('verb-prep', 'Verbs with fixed prepositions'), ('time-expr', 'Time prepositions')],
+    'prep-dat': [('verb-prep', 'Verbs with fixed prepositions'), ('time-expr', 'Time prepositions')],
+    'prep-gen': [('time-expr', 'Time prepositions')],
+    'questions': [('indirect-q', 'Indirect questions')],
+    'komparativ': [('wenn-als-ob', 'als vs wie')],
+    'dativ': [('dative-verbs', 'Verbs with Dativ')],
+    'def-art': [('n-decl', 'N-Deklination'), ('nouns-plural', 'Plural and gender')],
+    'modal': [('lassen-werden', 'lassen and werden')],
+    'word-order': [('verb-position', 'Verb position overview')],
+}
+for l in layers:
+    for sec in l.select('div.sec'):
+        for tid, label in [] if sec['id'] not in BACK else BACK[sec['id']][:0]:
+            pass
+        if sec['id'] in BACK:
+            links = ' · '.join(f'<a data-gr="go" data-t="{i}">{t}</a>' for i, t in BACK[sec['id']])
+            sec.select_one('div.sb2').append(BeautifulSoup(f'<p class="see">B1 follow-up: {links}</p>', 'html.parser'))
+
 # practice button at the end of every topic that has a drill
 for l in layers:
     for sec in l.select('div.sec'):
@@ -109,6 +138,6 @@ out = out.replace('&amp;amp;', '&amp;')
 open(os.path.join(HERE, 'grammar_fragment.html'), 'w', encoding='utf8').write(out)
 print('layers', len(layers), 'sections', secs, 'bytes', len(out.encode('utf8')))
 
-js = 'const GR_DRILLS=' + json.dumps({k: {'title': v[0], 'items': [{'t': t, 'o': o, 'a': a, 'e': e} for t, o, a, e in v[1]]} for k, v in DRILLS.items()}, ensure_ascii=False, separators=(',', ':')) + ';\nconst GR_TAG_DRILL=' + json.dumps(TAG_DRILL) + ';\n'
+js = 'const GR_DRILLS=' + json.dumps({k: {'title': v[0], 'items': [dict({'t': it[0], 'o': it[1], 'a': it[2], 'e': it[3]}, **({'l': it[4]} if len(it) > 4 else {})) for it in v[1]]} for k, v in DRILLS.items()}, ensure_ascii=False, separators=(',', ':')) + ';\nconst GR_TAG_DRILL=' + json.dumps(TAG_DRILL) + ';\n'
 open(os.path.join(HERE, 'drills.js'), 'w', encoding='utf8').write(js)
 print('drills.js', len(js.encode('utf8')), 'bytes,', sum(len(v[1]) for v in DRILLS.values()), 'questions')

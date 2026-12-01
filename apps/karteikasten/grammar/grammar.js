@@ -64,6 +64,7 @@ function grDrillStart(id){
   const sec=p.closest('.g-sec');if(sec)grOpenSec(sec,true);
   p.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
+function grTopicName(id){const el=document.querySelector('#g-'+id+' .g-sh-title');if(!el)return GR_DRILLS[id]?GR_DRILLS[id].title:id;const c=el.cloneNode(true);c.querySelectorAll('.g-badge').forEach(b=>b.remove());return c.textContent.trim()}
 const grTitle=id=>id==='mix'?'Quick mix':GR_DRILLS[id].title;
 const grFill=(t,a)=>grEsc(t).replace('___','<b class="g-fill">'+grEsc(a)+'</b>');
 function grDrillRender(){
@@ -72,7 +73,7 @@ function grDrillRender(){
     const n=R.items.length;
     if(R.id!=='mix'){const st=grLoad(),o=st[R.id]||{best:0,n:0};st[R.id]={last:R.ok,best:Math.max(o.best||0,R.ok),of:n,n:(o.n||0)+1,ts:Date.now()};grSave(st);grScores()}
     p.innerHTML=`<div class="g-dhead"><b>${grEsc(grTitle(R.id))}</b><span>Result</span></div><p class="g-dres"><b>${R.ok} / ${n}</b> correct${R.ok===n?' — perfect.':''}</p>`
-      +(R.miss.length?`<p class="g-dsub">Review these:</p><ul class="g-dmiss">${R.miss.map(it=>`<li><span lang="de">${grFill(it.t,it.o[it.a])}</span><small>${grEsc(it.e)}</small>${R.id==='mix'&&GR_DRILLS[it.k]?`<a data-gr="go" data-t="${it.k}" class="g-dlink">Open topic: ${grEsc(GR_DRILLS[it.k].title)}</a>`:''}</li>`).join('')}</ul>`:'')
+      +(R.miss.length?`<p class="g-dsub">Review these:</p><ul class="g-dmiss">${R.miss.map(it=>`<li><span lang="de">${grFill(it.t,it.o[it.a])}</span><small>${grEsc(it.e)}</small>${(R.id==='mix'||(it.l&&it.l!==R.id))?`<a data-gr="go" data-t="${it.l||it.k}" class="g-dlink">Open topic: ${grEsc(grTopicName(it.l||it.k))}</a>`:''}</li>`).join('')}</ul>`:'')
       +`<div class="g-dacts"><button type="button" class="g-dbtn" data-gr="${R.id==='mix'?'mix':'drill'}" data-t="${R.id}">${R.id==='mix'?'New mix':'Practise again'}</button><button type="button" data-gr="dclose">Close</button></div>`;
     return;
   }

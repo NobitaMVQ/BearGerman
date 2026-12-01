@@ -58,14 +58,14 @@ D['rel-ext'] = ('Relative pronouns', [
 ])
 
 D['prep-dat'] = ('Prepositions and case', [
-    ('Ich gehe durch ___ Park.', ['den', 'dem', 'der'], 0, 'durch + Akkusativ.'),
+    ('Ich gehe durch ___ Park.', ['den', 'dem', 'der'], 0, 'durch + Akkusativ.', 'prep-akk'),
     ('Sie wohnt bei ___ Eltern.', ['ihren', 'ihre', 'ihrem'], 0, 'bei + Dativ plural: ihren (+n on the noun).'),
-    ('Wir warten auf ___ Bus.', ['den', 'dem', 'der'], 0, 'warten auf + Akkusativ.'),
-    ('Das Buch liegt auf ___ Tisch.', ['dem', 'den', 'der'], 0, 'Wechselpräposition, position (wo?): Dativ.'),
-    ('Ich lege das Buch auf ___ Tisch.', ['den', 'dem', 'der'], 0, 'Wechselpräposition, movement (wohin?): Akkusativ.'),
-    ('Trotz ___ Regens gehen wir spazieren.', ['des', 'dem', 'den'], 0, 'trotz + Genitiv.'),
+    ('Wir warten auf ___ Bus.', ['den', 'dem', 'der'], 0, 'warten auf + Akkusativ.', 'verb-prep'),
+    ('Das Buch liegt auf ___ Tisch.', ['dem', 'den', 'der'], 0, 'Wechselpräposition, position (wo?): Dativ.', 'prep-wechsel'),
+    ('Ich lege das Buch auf ___ Tisch.', ['den', 'dem', 'der'], 0, 'Wechselpräposition, movement (wohin?): Akkusativ.', 'prep-wechsel'),
+    ('Trotz ___ Regens gehen wir spazieren.', ['des', 'dem', 'den'], 0, 'trotz + Genitiv.', 'prep-gen'),
     ('Nach ___ Essen gehen wir spazieren.', ['dem', 'den', 'das'], 0, 'nach + Dativ.'),
-    ('Er geht ohne ___ Jacke aus dem Haus.', ['eine', 'einer', 'einem'], 0, 'ohne + Akkusativ.'),
+    ('Er geht ohne ___ Jacke aus dem Haus.', ['eine', 'einer', 'einem'], 0, 'ohne + Akkusativ.', 'prep-akk'),
 ])
 
 D['verb-prep'] = ('Verbs with prepositions', [
@@ -136,8 +136,8 @@ D['konjunktiv'] = ('Konjunktiv II', [
     ('Ich ___ gern einen Kaffee.', ['hätte', 'habe', 'hatte'], 0, 'Polite wish: hätte gern.'),
     ('Wenn ich mehr Zeit ___, würde ich öfter Sport machen.', ['hätte', 'habe', 'hatte'], 0, 'Unreal condition: hätte.'),
     ('An deiner Stelle ___ ich das nicht machen.', ['würde', 'werde', 'wurde'], 0, 'Advice: würde + infinitive.'),
-    ('Wenn ich das gewusst ___, wäre ich nicht gekommen.', ['hätte', 'habe', 'hatte'], 0, 'Past unreal: hätte + Partizip II.'),
-    ('Er tut so, als ob er alles ___.', ['wüsste', 'weiß', 'wusste'], 0, 'als ob + Konjunktiv II.'),
+    ('Wenn ich das gewusst ___, wäre ich nicht gekommen.', ['hätte', 'habe', 'hatte'], 0, 'Past unreal: hätte + Partizip II.', 'konj2-past'),
+    ('Er tut so, als ob er alles ___.', ['wüsste', 'weiß', 'wusste'], 0, 'als ob + Konjunktiv II.', 'connectors'),
     ('Ich wünschte, ich ___ mehr Zeit.', ['hätte', 'habe', 'hatte'], 0, 'A wish: Konjunktiv II.'),
 ])
 
@@ -156,8 +156,8 @@ D['perfekt'] = ('Verb forms and tenses', [
     ('Sie ___ das Buch gelesen.', ['hat', 'ist', 'wird'], 0, 'lesen uses haben.'),
     ('Wir haben das Museum ___.', ['besucht', 'gebesucht', 'besuchen'], 0, 'Inseparable prefix be-: no ge-.'),
     ('Er hat mich gestern ___.', ['angerufen', 'geanruft', 'anrufen'], 0, 'Separable verb: an + ge + rufen + en.'),
-    ('Als wir ankamen, ___ der Film schon begonnen.', ['hatte', 'war', 'wurde'], 0, 'Plusquamperfekt: hatte + Partizip II.'),
-    ('Nachdem er gegessen ___, ging er spazieren.', ['hatte', 'hat', 'wurde'], 0, 'nachdem + Plusquamperfekt.'),
+    ('Als wir ankamen, ___ der Film schon begonnen.', ['hatte', 'war', 'wurde'], 0, 'Plusquamperfekt: hatte + Partizip II.', 'plusquam'),
+    ('Nachdem er gegessen ___, ging er spazieren.', ['hatte', 'hat', 'wurde'], 0, 'nachdem + Plusquamperfekt.', 'plusquam'),
     ('Ich habe lange Deutsch ___.', ['gelernt', 'lernt', 'lernen'], 0, 'Partizip II of a regular verb: ge- … -t.'),
     ('Sie ist nach Hause ___.', ['gefahren', 'gefahrt', 'fahren'], 0, 'fahren → gefahren (irregular).'),
 ])
@@ -177,8 +177,8 @@ D['komparativ'] = ('Comparison', [
     ('Dieses Auto ist ___ als das andere.', ['besser', 'guter', 'gutter'], 0, 'Irregular: gut → besser.'),
     ('Er läuft so schnell ___ ich.', ['wie', 'als', 'wenn'], 0, 'so … wie for equal degree.'),
     ('Sie ist ___ als ihre Schwester.', ['größer', 'größte', 'am größten'], 0, 'Komparativ + als.'),
-    ('Das ist ___ Berg der Welt.', ['der höchste', 'höher', 'am höchsten'], 0, 'Attributive superlative: der höchste.'),
-    ('Von allen Sportarten spiele ich ___ Tennis.', ['am liebsten', 'lieber', 'gerner'], 0, 'Superlative of gern: am liebsten.'),
+    ('Das ist ___ Berg der Welt.', ['der höchste', 'höher', 'am höchsten'], 0, 'Attributive superlative: der höchste.', 'superlativ'),
+    ('Von allen Sportarten spiele ich ___ Tennis.', ['am liebsten', 'lieber', 'gerner'], 0, 'Superlative of gern: am liebsten.', 'superlativ'),
     ('In Wien ist es ___ als in Berlin.', ['wärmer', 'warmer', 'am wärmsten'], 0, 'Komparativ of warm: wärmer.'),
 ])
 
