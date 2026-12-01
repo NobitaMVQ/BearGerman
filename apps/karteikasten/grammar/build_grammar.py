@@ -4,7 +4,7 @@ Output: grammar_fragment.html (all classes and ids prefixed with g-, sections co
 import re, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bs4 import BeautifulSoup
-from grammar_b1 import B1_LAYERS
+from grammar_b1 import B1_LAYERS, tbl, V
 from drills_data import D as DRILLS, TAG_DRILL
 import json
 
@@ -13,8 +13,34 @@ src = open(os.path.join(HERE, 'german-grammar-a1-b2.html'), encoding='utf8').rea
 soup = BeautifulSoup(src, 'html.parser')
 layers = soup.select('main#main div.layer')
 assert len(layers) == 8, len(layers)
-for l in BeautifulSoup(B1_LAYERS, 'html.parser').find_all('div', class_='layer', recursive=False):
-    layers.append(l)
+# the B1 topics are not separate layers: each one goes into the original layer it belongs to, next to its related topic
+NEW = {x['id']: x for x in BeautifulSoup(B1_LAYERS, 'html.parser').select('div.sec')}
+LAYER = {l['id']: l for l in layers}
+PLACE = [  # (new topic, layer, insert after this topic; None = end of the layer)
+    ('imperative', 'verbs', 'separable'), ('reflexive-verbs', 'verbs', 'imperative'), ('lassen-werden', 'verbs', 'modal'),
+    ('plusquam', 'verbs', 'praeteritum'), ('passiv-ext', 'verbs', 'passiv'), ('konj2-past', 'verbs', 'konjunktiv'),
+    ('nouns-plural', 'articles', 'poss-art'), ('n-decl', 'articles', 'nouns-plural'),
+    ('participles', 'adj-endings', None), ('nominalisation', 'adj-endings', None), ('dative-verbs', 'cases', 'dativ'),
+    ('verb-prep', 'prepositions', None), ('da-wo', 'prepositions', None), ('time-expr', 'prepositions', None),
+    ('verb-position', 'sentence', 'word-order'), ('indirect-q', 'sentence', 'questions'), ('conj-pairs', 'sentence', 'conjunctions'),
+    ('connectors', 'sentence', 'conj-pairs'), ('wenn-als-ob', 'sentence', 'connectors'), ('rel-ext', 'sentence', 'rel-clauses'),
+]
+assert len(PLACE) == len(NEW) == 20 and {p[0] for p in PLACE} == set(NEW), (len(PLACE), len(NEW))
+for tid, lid, after in PLACE:
+    sec = NEW[tid]
+    if after is None:
+        LAYER[lid].append(sec)
+    else:
+        anchor = next(x for x in LAYER[lid].select('div.sec') if x.get('id') == after)
+        anchor.insert_after(sec)
+
+# the original Konjunktiv II topic gets a table by person
+kj = next(x for x in LAYER['verbs'].select('div.sec') if x.get('id') == 'konjunktiv')
+kj.select_one('div.sb2').append(BeautifulSoup('<h3>Konjunktiv II by person</h3>' + tbl(['Person', 'würde + Inf.', 'wäre', 'hätte', 'könnte'], [
+    ['ich', f'{V("würde")} gehen', V('wäre'), V('hätte'), V('könnte')], ['du', f'{V("würdest")} gehen', V('wärst'), V('hättest'), V('könntest')],
+    ['er / sie / es', f'{V("würde")} gehen', V('wäre'), V('hätte'), V('könnte')], ['wir', f'{V("würden")} gehen', V('wären'), V('hätten'), V('könnten')],
+    ['ihr', f'{V("würdet")} gehen', V('wärt'), V('hättet'), V('könntet')], ['sie / Sie', f'{V("würden")} gehen', V('wären'), V('hätten'), V('könnten')],
+]) + '<p>müsste, dürfte (with umlaut) and sollte, wollte follow the same endings as <em>könnte</em>: -e, -(e)st, -e, -en, -(e)t, -en.</p>', 'html.parser'))
 
 root = BeautifulSoup('<div id="grRoot"></div>', 'html.parser').div
 VARS = {'--text2': '--mute', '--acc': '--pick', '--bg3': '--soft', '--border': '--edge', '--art': '--g-art', '--adj': '--g-adj',

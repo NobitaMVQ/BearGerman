@@ -10,7 +10,7 @@ const log=[];const ok=(c,m)=>log.push((c?'PASS ':'FAIL ')+m);
  await pg.goto('http://test.local/index.html#grammar');await pg.waitForSelector('#grRoot .g-sec');
  ok(await pg.isVisible('#v-grammar'),'Grammar tab opens by hash');
  ok((await pg.$$('#grRoot .g-sec')).length===56,'56 topics rendered');
- ok((await pg.$$('#grRoot .g-layer')).length===12,'12 layers (8 original + 4 B1 extension)');
+ ok((await pg.$$('#grRoot .g-layer')).length===8,'8 layers (the B1 topics sit inside the original layers)');
  ok(await pg.$$eval('#grRoot .g-sb2',x=>x.every(e=>e.classList.contains('g-hide'))),'all topics start collapsed');
  ok((await pg.textContent('#grCount')).startsWith('56'),'count line: '+await pg.textContent('#grCount'));
  ok(await pg.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no horizontal overflow (grammar, 390px)');

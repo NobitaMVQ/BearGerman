@@ -1,8 +1,8 @@
 /* Grammar tab: toggles, level filter, search, deep links, mini drills. Exposes grOpen(topicId), grPractise(topicId) and the gap-tag map used by the mock test. */
 const GR={lv:'all',q:'',pending:null,pendingDrill:null};
 const GR_TAG={
-  'art-case':['def-art','Articles and case endings'],'adj-ending':['adj-endings','Adjective endings'],'pers-pron':['personal','Personal pronouns'],
-  'reflexive':['reflexive-verbs','Reflexive pronouns and verbs'],'rel-pron':['rel-ext','Relative pronouns and clauses'],'prep':['prepositions','Prepositions and case'],
+  'art-case':['def-art','Articles and case endings'],'adj-ending':['adj-mixed','Adjective endings'],'pers-pron':['personal','Personal pronouns'],
+  'reflexive':['reflexive-verbs','Reflexive pronouns and verbs'],'rel-pron':['rel-ext','Relative pronouns and clauses'],'prep':['prep-dat','Prepositions and case'],
   'da-compound':['verb-prep','Verbs with prepositions and da-/wo- compounds'],'conj':['connectors','Conjunctions and connectors'],'conj-pair':['conj-pairs','Two-part conjunctions'],
   'wenn-als':['wenn-als-ob','wenn / als / wann / da'],'modal':['modal','Modal verbs'],'konj2':['konjunktiv','Konjunktiv II'],'aux':['passiv-ext','Perfekt, Passiv and auxiliary verbs'],
   'verb-form':['perfekt','Verb forms and tenses'],'question-word':['questions','Question words'],'comparison':['komparativ','Comparison'],'negation':['negation','Negation'],
