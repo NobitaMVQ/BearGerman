@@ -16,6 +16,10 @@ def tbl(head, rows, hl=True):
     return f'<table><tr>{h}</tr>{r}</table>'
 
 
+def merge(rows):
+    return [[r[0], r[1] + '<br><i>' + r[2] + '</i>'] for r in rows]
+
+
 def sec(id, title, lv, *blocks):
     return (f'<div class="sec" id="{id}"><div class="sh"><div class="sh-title">{title} <span class="badge {lv.lower()}">{lv}</span></div>'
             f'<span class="chev">▾</span></div><div class="sb2">{"".join(blocks)}</div></div>')
@@ -35,7 +39,7 @@ L9 = layer(9, 'Verbs with Prepositions — Verben mit Präpositionen',
     'Many verbs, nouns and adjectives need one fixed preposition. The preposition decides the case. Learn each pair as one unit.',
     sec('verb-prep', 'Verbs with fixed prepositions', 'B1',
         p('The preposition is part of the verb and is not chosen by meaning. Learn <strong>verb + preposition + case</strong> together. Wrong preposition or wrong case is the most common error in Sprachbausteine.'),
-        tbl(['Preposition + case', 'Verbs', 'Example'], [
+        tbl(['Preposition + case', 'Verbs and example'], merge([
             ['auf + Akk', 'warten auf, sich freuen auf (future), hoffen auf, achten auf, antworten auf, sich verlassen auf, verzichten auf, sich vorbereiten auf', f'Ich {V("warte")} {P("auf")} den Bus.'],
             ['an + Akk', 'denken an, sich erinnern an, sich gewöhnen an, glauben an, sich wenden an, schreiben an', f'Ich {V("denke")} oft {P("an")} dich.'],
             ['über + Akk', 'sich ärgern über, sich freuen über (present, past), sprechen über, nachdenken über, lachen über, sich unterhalten über, sich beschweren über', f'Er {V("ärgert")} sich {P("über")} den Lärm.'],
@@ -50,7 +54,7 @@ L9 = layer(9, 'Verbs with Prepositions — Verben mit Präpositionen',
             ['nach + Dat', 'fragen nach, suchen nach, sich erkundigen nach, riechen nach', f'Er {V("fragt")} {P("nach")} dem Weg.'],
             ['bei + Dat', 'sich bedanken bei, sich entschuldigen bei, sich beschweren bei', f'Ich {V("bedanke")} mich {P("bei")} dir.'],
             ['aus + Dat', 'bestehen aus', f'Das Team {V("besteht")} {P("aus")} zehn Personen.'],
-        ]),
+        ])),
         tip('Two prepositions, two meanings', 'Some verbs change meaning with the preposition: <em>sich freuen <b>auf</b></em> a future event, <em>sich freuen <b>über</b></em> something present or past. <em>sprechen <b>mit</b></em> a person, <em>sprechen <b>über</b></em> a topic.'),
         ex(f'Wir {V("freuen")} uns {P("auf")} den Urlaub.', 'We are looking forward to the holiday. (future)'),
         ex(f'Wir {V("freuen")} uns {P("über")} das schöne Wetter.', 'We are happy about the nice weather. (present)'),
@@ -194,11 +198,11 @@ L11 = layer(11, 'Verbs — More Forms &amp; Uses',
     sec('reflexive-verbs', 'Reflexive verbs — Akkusativ and Dativ', 'B1',
         p('The reflexive pronoun is <strong>Akkusativ</strong> by default. It is <strong>Dativ</strong> when the verb already has an Akkusativ object (usually a thing).'),
         tbl(['', 'Akkusativ', 'Dativ'], [['ich', 'mich', 'mir'], ['du', 'dich', 'dir'], ['er / sie / es', 'sich', 'sich'], ['wir', 'uns', 'uns'], ['ihr', 'euch', 'euch'], ['sie / Sie', 'sich', 'sich']]),
-        tbl(['Type', 'Verbs', 'Example'], [
+        tbl(['Type', 'Verbs and example'], merge([
             ['Always reflexive (Akk)', 'sich beeilen, sich freuen, sich erinnern, sich entscheiden, sich entschuldigen, sich verabschieden, sich setzen', f'Wir müssen {V("uns")} beeilen.'],
             ['Reflexive with Dativ', 'sich etwas vorstellen, sich etwas kaufen, sich etwas ansehen, sich etwas wünschen, sich Sorgen machen, sich die Zähne putzen', f'Ich stelle {V("mir")} das schwierig vor.'],
             ['Either', 'sich waschen, sich anziehen, sich kämmen', f'Ich wasche {V("mich")}. / Ich wasche {V("mir")} die Hände.'],
-        ]),
+        ])),
         ex(f'Er hat {V("sich")} ein neues Auto gekauft.', 'He bought himself a new car. (Akk object "Auto" → Dativ reflexive)'),
         see(('reflexive', 'Reflexive pronouns'), ('verb-prep', 'Verbs with fixed prepositions'), ('imperative', 'Imperative'))),
     sec('passiv-ext', 'Passive — with modals, state passive, no subject', 'B1',

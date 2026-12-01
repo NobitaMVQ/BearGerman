@@ -74,16 +74,24 @@ for l in layers:
     b.string = f'{num} · {title.split("—")[0].strip()}'
     nav.append(b)
 
-# tables with up to three columns stack into labelled cards on phones; wider ones scroll sideways
+# short paradigm tables stay real tables; only text-heavy ones (long example cells) stack into cards on phones
 for t in root.find_all('table'):
     rows = t.find_all('tr')
     heads = [th.get_text(' ', strip=True) for th in rows[0].find_all('th')] if rows and rows[0].find('th') else []
-    if heads and len(heads) <= 3:
+    cells = [td.get_text(' ', strip=True) for r in rows[1:] for td in r.find_all('td')]
+    longest = max((len(c) for c in cells), default=0)
+    avg = sum(len(c) for c in cells) / len(cells) if cells else 0
+    wrap = soup.new_tag('div')
+    wrap['class'] = ['tw']
+    if heads and len(heads) == 3 and longest > 100:
         t['class'] = t.get('class', []) + ['stack']
         for r in rows[1:]:
             for i, td in enumerate(r.find_all('td')):
                 if i < len(heads) and heads[i]:
                     td['data-l'] = heads[i]
+    if len(heads) >= 6:
+        t['class'] = t.get('class', []) + ['wide']
+    t.wrap(wrap)
 
 # prefix every class and id
 for tag in root.find_all(True):

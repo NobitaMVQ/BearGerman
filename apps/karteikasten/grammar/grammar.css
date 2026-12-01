@@ -34,8 +34,9 @@
 :root[data-theme=dark] #v-grammar .g-a1{color:#6fd69c}:root[data-theme=dark] #v-grammar .g-a2{color:#86a8ff}:root[data-theme=dark] #v-grammar .g-b1{color:#c8a0f5}:root[data-theme=dark] #v-grammar .g-b2{color:#ff8f86}
 #v-grammar p{margin:8px 0;font-size:14.5px;line-height:1.55}
 #v-grammar h3{margin:14px 0 6px;font-size:15px}
-#v-grammar table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0;display:block;overflow-x:auto}
-#v-grammar th{background:var(--soft);padding:6px 8px;text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);white-space:nowrap}
+#v-grammar .g-tw{overflow-x:auto;margin:10px 0}
+#v-grammar table{width:100%;border-collapse:collapse;font-size:13.5px;margin:0}
+#v-grammar th{background:var(--soft);padding:6px 8px;text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
 #v-grammar td{padding:6px 8px;border-top:1px solid var(--edge);vertical-align:top}
 #v-grammar td.g-hl{font-weight:700;color:var(--g-art)}
 #v-grammar .g-ex{background:var(--soft);border-left:3px solid var(--pick);border-radius:0 8px 8px 0;padding:8px 12px;margin:6px 0}
@@ -60,7 +61,7 @@
 @media (max-width:600px){#v-grammar .g-cols2{grid-template-columns:1fr}#v-grammar .g-lsub{padding-left:0}}
 
 @media (max-width:600px){
-#v-grammar table.g-stack{display:block;overflow:visible}
+#v-grammar table.g-stack,#v-grammar table.g-stack tbody{display:block}
 #v-grammar table.g-stack tr:first-child{display:none}
 #v-grammar table.g-stack tr{display:block;border:1px solid var(--edge);border-radius:10px;background:var(--soft);margin:8px 0;padding:6px 10px}
 #v-grammar table.g-stack td{display:block;border:0;padding:3px 0}
@@ -93,3 +94,5 @@
 #v-grammar .g-dmiss small{display:block;color:var(--mute);margin-top:2px}
 #v-grammar .g-dlink{display:inline-block;margin-top:4px;font-size:13px;color:var(--pick);cursor:pointer;text-decoration:underline}
 #v-grammar .g-dacts{display:flex;flex-wrap:wrap;gap:8px}
+
+@media (max-width:600px){#v-grammar .g-sb2{padding:4px 10px 12px}#v-grammar td{padding:6px 4px}#v-grammar th{padding:6px 4px;font-size:10px;letter-spacing:.02em}#v-grammar table{font-size:13px}#v-grammar td.g-hl{padding-left:2px}#v-grammar table.g-wide{font-size:12px}#v-grammar table.g-wide td,#v-grammar table.g-wide th{padding:5px 3px}}
