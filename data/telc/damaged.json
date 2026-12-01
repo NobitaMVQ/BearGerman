@@ -10,6 +10,11 @@
   "reason": "Christmas market text has lost words"
  },
  {
+  "id": "b1-lesen2-19",
+  "title": "MARA",
+  "reason": "question 3 has three correct options (the text supports all three), so its key cannot be trusted"
+ },
+ {
   "id": "b1-sprach2-12",
   "title": "THOMAS/ANNA JENNIFER",
   "reason": "word list was cut to the 10 answers (no distractors) and the key for gaps 6-8 does not fit the sentence (\"Nun haben wir nun Bitte\")"

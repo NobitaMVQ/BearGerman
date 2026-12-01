@@ -13,6 +13,7 @@ DAMAGED = [
     ('Nun haben wir {7} Bitte', 'word list was cut to the 10 answers (no distractors) and the key for gaps 6-8 does not fit the sentence ("Nun haben wir nun Bitte")'),
     ('Freund wollen einen Sprachkurs in Spanien', 'the ads and the situations come from different exercises: most situations (car repair, TV repair, video course, children\'s doctor, tennis injury) have no matching ad, so the answer list is wrong'),
     ('Wildes Wetter, Teil2', 'the keys contradict the ads: two situations fit each of the crime ad (C) and the weather ad (D), and the Australia-immigration situation is keyed to a fiction series, so the answer list cannot be trusted'),
+    ('Projekt Sonnenhalde richtet sich', 'question 3 has three correct options (the text supports all three), so its key cannot be trusted'),
     ('Münzen fast allen europäischen Mitgliedsstaaten', 'banknote forgery text has garbled sentences in its last three paragraphs'),
 ]
 found = []

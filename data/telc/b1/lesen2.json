@@ -1376,7 +1376,7 @@
       "text": "Materialien für neue Bauprojekte zu entwickeln."
      }
     ],
-    "answer": "c"
+    "answer": "a"
    },
    {
     "q": "Die Leute, die sich beraten lassen wollen,",
@@ -1394,7 +1394,7 @@
       "text": "schicken Frau Eigenmann zuerst einen Plan der Wohnung."
      }
     ],
-    "answer": "b"
+    "answer": "a"
    },
    {
     "q": "Die Firmenkunden von Frau Eigenmann",
@@ -1432,6 +1432,10 @@
     ],
     "answer": "b"
    }
+  ],
+  "key_notes": [
+   "Question 2: the text says her job is to make people feel comfortable in homes and offices (option a). The source keyed option c (building materials), which the text only mentions in passing.",
+   "Question 3: the text says customers first talk through their wishes with her and only then send a floor plan (option a). The source keyed option b."
   ]
  },
  {
@@ -2095,6 +2099,10 @@
     ],
     "answer": "b"
    }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "question 3 has three correct options (the text supports all three), so its key cannot be trusted"
   ]
  }
 ]
