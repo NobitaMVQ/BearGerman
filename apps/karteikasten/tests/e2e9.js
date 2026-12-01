@@ -1,0 +1,33 @@
+const {chromium}=require('playwright');const fs=require('fs'),path=require('path');
+const ROOT=process.argv[2],SHOTS=process.argv[3];
+const CT={'.html':'text/html','.json':'application/json','.mp3':'audio/mpeg','.pdf':'application/pdf'};
+const log=[];const ok=(c,m)=>log.push((c?'PASS ':'FAIL ')+m);
+// a0 full: lesen1 it0 (90% pass), lesen2 it0 (80% pass); a1 single part lesen2 it1 (30% fail); a2 full: lesen1 it0 again (40%) + lesen3 it0 (70%)
+const mk=(i,mode,parts)=>{const ps=parts.map(([p,item,score])=>({p,secs:60,score,max:10,t:'x',item}));
+  const score=ps.reduce((s,x)=>s+x.score,0),max=ps.length*10;
+  return {kind:'mock',id:'a'+i,ts:Date.now()-i*86400000,lv:'b1',mode,i:0,parts:ps,score,max,pct:Math.round(score/max*100),done:1}};
+(async()=>{
+ const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2});
+ const hist=[mk(0,'full',[['lesen1','x1',9],['lesen2','y1',8]]),mk(1,'lesen2',[['lesen2','y2',3]]),mk(2,'full',[['lesen1','x1',4],['lesen3','z1',7]])];
+ await ctx.addInitScript(h=>{try{if(!localStorage.getItem('seeded')){localStorage.setItem('telc-mock-v1',JSON.stringify(h));localStorage.setItem('seeded','1')}}catch(e){}},hist);
+ await ctx.route('http://test.local/**',r=>{let p=new URL(r.request().url()).pathname;if(p==='/')p='/index.html';const f=path.join(ROOT,decodeURIComponent(p));
+   if(fs.existsSync(f)&&fs.statSync(f).isFile())r.fulfill({status:200,contentType:CT[path.extname(f)]||'application/octet-stream',body:fs.readFileSync(f)});else r.fulfill({status:404,body:'nf'})});
+ const pg=await ctx.newPage();const errs=[];pg.on('pageerror',e=>errs.push(e.message));
+ await pg.goto('http://test.local/index.html#mock');await pg.waitForSelector('.mktrend .mkbt');await pg.waitForSelector('.mkcov');
+ ok((await pg.$$('.mktrend .mkbt')).length===2,'trend chart shows full tests only (2 of 3 attempts)');
+ ok(/all 2 full tests/.test(await pg.textContent('#mkRoot')),'part-average header says all 2 full tests');
+ const per=await pg.$$eval('.mkbr:not(.mkcov) > b',x=>x.map(e=>e.textContent));
+ ok(per.includes('80%'),'Lesen 2 average ignores the single-part try (80%, not 55%): '+per.join(','));
+ const cov=await pg.$$eval('.mkcov',r=>r.map(x=>x.textContent.replace(/\s+/g,' ').trim()));
+ ok(cov.length===5,'coverage lists the 5 B1 parts');
+ ok(/Lesen 1.*1 of 17/.test(cov[0]),'Lesen 1: 1 of 17 tried -> '+cov[0]);
+ ok(/Lesen 2.*2 of 19/.test(cov[1]),'Lesen 2: 2 of 19 (single-part try counts) -> '+cov[1]);
+ ok(/Lesen 3.*1 of 8/.test(cov[2]),'Lesen 3: 1 of 8 -> '+cov[2]);
+ const green=await pg.$$eval('.mkcov .mkstack i.g',x=>x.map(e=>e.style.width));
+ ok(green[0]!=='0%'&&green[0]!==undefined,'bars show passed share in green: '+green.join(','));
+ const figs=await pg.$$eval('.figs b',x=>x.map(e=>e.textContent));ok(figs.slice(0,4).join('|')==='2|70%|85%|1/2','result tiles count the 2 full tests only: '+figs.slice(0,4));
+ ok(figs.slice(4).join('|')==='4/82|5%|3/82|78','coverage tiles (newest Lesen 1 try passed, so 3 passed): '+figs.slice(4));
+ ok(await pg.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no horizontal overflow');
+ await pg.locator('.mkcov').first().scrollIntoViewIfNeeded();await pg.evaluate(()=>window.scrollBy(0,-160));await pg.screenshot({path:SHOTS+'/coverage.png'});
+ console.log(log.join('\n'));console.log('pageerrors:',errs.length?errs.join(';'):'none');await b.close();
+})().catch(e=>{console.log(log.join('\n'));console.log('CRASH',e.message);process.exit(1)});

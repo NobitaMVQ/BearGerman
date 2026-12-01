@@ -16,7 +16,7 @@ const mk=(i,pcts)=>{const parts=Object.keys(pcts).map(p=>({p,secs:60,score:pcts[
  const avg=async()=>pg.$$eval('.mkbox > div .mkbr b',x=>x.map(e=>e.textContent));
  const all=await avg();
  ok((await pg.$$('.mktrend .mkbt')).length===3,'3 bars rendered');
- ok(/all 3 tests/.test(await pg.textContent('#mkRoot')),'header says all 3 tests');
+ ok(/all 3 full tests/.test(await pg.textContent('#mkRoot')),'header says all 3 tests');
  // bars oldest on the left: a2 (oldest) first
  await pg.locator('.mktrend .mkbt').nth(2).click(); // newest = a0 => 10,9,8 => 100,90,80
  const one=await avg();ok(JSON.stringify(one.slice(0,3))===JSON.stringify(['100%','90%','80%']),'click newest bar: averages = that test only '+one.slice(0,3));
