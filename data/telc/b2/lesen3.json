@@ -788,6 +788,10 @@
     "text": "Ein Mann interessiert sich für das Bauernleben und sucht deshalb eine passende Sendung.",
     "answer": "k"
    }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "the keys contradict the ads: two situations fit each of the crime ad (C) and the weather ad (D), and the Australia-immigration situation is keyed to a fiction series, so the answer list cannot be trusted"
   ]
  },
  {
@@ -1155,7 +1159,7 @@
    },
    {
     "text": "Sie lieben künstlerische Vielfalt und Vielseitigkeit und wollen Weihnachten ausgehen.",
-    "answer": null
+    "answer": "l"
    },
    {
     "text": "Sie möchten an einem Abend alte und neue Weihnachtslieder hören.",
@@ -1185,6 +1189,9 @@
     "text": "Sie wollen mit Bekannten ausgehen um mal wieder so richtig lachen.",
     "answer": "k"
    }
+  ],
+  "key_notes": [
+   "Situation 3 (artistic variety, going out at Christmas) matches ad L, the Christmas variety show (acrobatics, juggling, live music). The source site left L unmatched, which is a source error."
   ]
  },
  {
@@ -3762,7 +3769,7 @@
    },
    {
     "text": "Sie fahren gerne Ski und möchten mit Ihrer Familie Wintersport machen.",
-    "answer": "g"
+    "answer": null
    },
    {
     "text": "Sie möchten mit Ihrem zwölfjährigen Sohn eine Ausstellung besuchen. Er interessiert sich für Tiere.",
@@ -3772,6 +3779,9 @@
     "text": "Sie treffen sich an einem Sonntagnachmittag mit einer Freundin, die sich gerne mit Mode und ihrer Geschichte beschäftigt. Sie möchten mit ihr etwas unternehmen.",
     "answer": "c"
    }
+  ],
+  "key_notes": [
+   "Situation 8 (the family skis and wants to do winter sports) has no matching ad. Ad G is an exhibition about the history of winter sports, not a place to ski, so the key is now X. The source keyed it to G."
   ]
  },
  {
