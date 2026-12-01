@@ -89,6 +89,87 @@ function grPick(k){
   p.querySelector('.g-dfb').innerHTML=`<p class="${right?'g-yes':'g-no'}"><b>${right?'Correct.':'Not quite.'}</b> ${right?'':`The answer is <b lang="de">${grEsc(it.o[it.a])}</b>. `}${grEsc(it.e)}</p><button type="button" class="g-dbtn" data-gr="dnext">${R.i+1>=R.items.length?'See result':'Next'}</button>`;
   const nb=p.querySelector('[data-gr=dnext]');if(nb)nb.focus({preventScroll:true});
 }
+
+/* ---------- gender trainer: real nouns from the Wortschatz list, with the clue that predicts the article ---------- */
+const GG_STORE='telc-gender-v1';
+const GG_MEANING=[
+  [/^(Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|Frühling|Sommer|Herbst|Winter|Morgen|Mittag|Abend|Norden|Süden|Osten|Westen)$/,'der','days, months, seasons, parts of the day, directions','sure'],
+  [/^(Gold|Silber|Eisen|Kupfer|Zink|Blei|Zinn|Aluminium)$/,'das','metals','sure']
+];
+const GG_RULES=[ // [ending, article, label, strength (sure / tendency / weak), nouns where the ending does not mean what it usually means]
+  [/(chen|lein)$/i,'das','-chen / -lein','sure',/(kuchen|drachen|rachen|rechen|sachen)$/i],[/(heit|keit)$/i,'die','-heit / -keit','sure'],[/schaft$/i,'die','-schaft','sure'],[/ung$/i,'die','-ung','sure'],
+  [/tät$/i,'die','-tät','sure'],[/ion$/i,'die','-ion','sure'],[/(or|eur)$/i,'der','-or / -eur','sure'],[/ik$/i,'die','-ik','sure',/streik$/i],[/ur$/i,'die','-ur','sure'],[/ie$/i,'die','-ie','sure'],
+  [/ei$/i,'die','-ei','sure',/(^ei|schrei|osterei|papagei|brei)$/i],[/(enz|anz)$/i,'die','-enz / -anz','sure'],[/(erin|istin|entin|antin|freundin|köchin)$/i,'die','-in (female person)','sure'],
+  [/ling$/i,'der','-ling','sure'],[/ismus$/i,'der','-ismus','sure'],[/ment$/i,'das','-ment','sure'],[/tum$/i,'das','-tum','sure'],[/um$/i,'das','-um','sure',/aum$/i],
+  [/(ig|ich)$/i,'der','-ig / -ich','sure'],[/o$/i,'das','-o','tendency',/(zoo|tango|mango|nato|euro)$/i],[/ma$/i,'das','-ma','tendency',/(firma|mama|oma)$/i],
+  [/(ist|ant|ent)$/i,'der','-ist / -ant / -ent','weak'],[/^Ge.{3,}/,'das','Ge-','weak'],
+  [/e$/i,'die','-e','tendency'],[/(er|el)$/i,'der','-er / -el','weak'],[/en$/i,'der','-en','weak']
+];
+function ggRuleFor(word){
+  for(const r of GG_MEANING)if(r[0].test(word))return{art:r[1],label:r[2],strength:r[3]};
+  for(const r of GG_RULES)if(r[0].test(word)&&!(r[4]&&r[4].test(word)))return{art:r[1],label:r[2],strength:r[3]};
+  return null;
+}
+function ggPool(lv){return V.filter(v=>gender(v)&&!v.w.includes('/')&&(lv==='ALL'||v.lv===lv))}
+function ggLoad(){try{const o=JSON.parse(localStorage.getItem(GG_STORE)||'{}');return{words:o.words||{},rules:o.rules||{},rounds:o.rounds||0}}catch(e){return{words:{},rules:{},rounds:0}}}
+function ggSave(o){try{localStorage.setItem(GG_STORE,JSON.stringify(o))}catch(e){}}
+let GG=null;
+const ggPanel=()=>document.getElementById('grGen');
+function ggOpen(){
+  const p=ggPanel();if(!p)return;
+  grRoot().querySelectorAll('.g-dpanel').forEach(x=>{if(x!==p){x.hidden=true;x.innerHTML=''}});GR_RUN=null;
+  const lvs=(typeof lvList==='function'?lvList():['A1','A2','B1']);
+  if(!V.length){p.innerHTML='<div class="g-dhead"><b>Gender trainer</b></div><p>The word list is still loading. Try again in a moment.</p>';p.hidden=false;return}
+  const cur=GG&&GG.lv||(S.s.level==='ALL'?'ALL':S.s.level),st=ggLoad();
+  const rows=Object.entries(st.rules).filter(([k,v])=>v[1]>=3).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1]).slice(0,8);
+  p.innerHTML=`<div class="g-dhead"><b>Gender trainer</b><span>${st.rounds} round${st.rounds===1?'':'s'} done</span></div>`
+    +`<p class="g-dsub">Nouns from your Wortschatz list. You see the noun and its meaning, pick der, die or das, and learn which clue predicts it. Words you got wrong come back first.</p>`
+    +`<div class="g-glv" role="group" aria-label="Level">${['ALL',...lvs].map(l=>`<button type="button" data-gr="glv" data-v="${l}" class="${l===cur?'on':''}">${l==='ALL'?'All levels':l} · ${ggPool(l).length}</button>`).join('')}</div>`
+    +`<div class="g-dacts"><button type="button" class="g-dbtn" data-gr="gstart" data-v="${cur}">Start · 10 words</button><button type="button" data-gr="dclose">Close</button></div>`
+    +(rows.length?`<p class="g-dsub">Your accuracy by clue (3+ answers, weakest first):</p><div class="g-tw"><table><tr><th>Clue</th><th>Right</th><th>Accuracy</th></tr>${rows.map(([k,v])=>`<tr><td class="g-hl">${grEsc(k)}</td><td>${v[0]} / ${v[1]}</td><td>${Math.round(v[0]/v[1]*100)}%</td></tr>`).join('')}</table></div>`:'');
+  GG=Object.assign(GG||{},{lv:cur,items:null});p.hidden=false;p.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function ggStart(lv){
+  const st=ggLoad(),pool=ggPool(lv);if(!pool.length)return;
+  const w=v=>st.words[v.w]||[0,0],weak=grShuffle(pool.filter(v=>w(v)[1]>w(v)[0])).slice(0,4);
+  const rest=grShuffle(pool.filter(v=>!weak.includes(v)));
+  const items=grShuffle([...weak,...rest.slice(0,10-weak.length)]);
+  GG={lv,items,i:0,ok:0,miss:[],picked:null};ggRender();
+}
+function ggRender(){
+  const p=ggPanel(),R=GG;if(!p||!R||!R.items)return;
+  if(R.i>=R.items.length){
+    const st=ggLoad();st.rounds++;ggSave(st);
+    const byRule={};R.miss.forEach(m=>{const k=m.rule?m.rule.label:'no clue';byRule[k]=(byRule[k]||0)+1});
+    p.innerHTML=`<div class="g-dhead"><b>Gender trainer</b><span>Result</span></div><p class="g-dres"><b>${R.ok} / ${R.items.length}</b> correct${R.ok===R.items.length?' — perfect.':''}</p>`
+      +(R.miss.length?`<p class="g-dsub">Review these:</p><ul class="g-dmiss">${R.miss.map(m=>`<li><b lang="de">${gramHtml(m.v.g)}</b> <span class="g-mean">${grEsc(m.v.en)}</span><small>${grEsc(m.why)}</small></li>`).join('')}</ul>`:'')
+      +`<div class="g-dacts"><button type="button" class="g-dbtn" data-gr="gstart" data-v="${R.lv}">New round</button><button type="button" data-gr="gmenu">Stats and level</button><button type="button" data-gr="dclose">Close</button></div>`;
+    return;
+  }
+  const v=R.items[R.i];
+  p.innerHTML=`<div class="g-dhead"><b>Gender trainer · ${R.lv==='ALL'?'all levels':R.lv}</b><span>${R.i+1} / ${R.items.length}</span></div>`
+    +`<p class="g-dq" lang="de"><span class="g-gap">___</span> ${grEsc(v.w)}</p><p class="g-mean">${grEsc(v.en)}</p>`
+    +`<div class="g-dopts g-gart" role="group" aria-label="Choose the article">${['der','die','das'].map(a=>`<button type="button" data-gr="gpick" data-a="${a}">${a}</button>`).join('')}</div><div class="g-dfb" aria-live="polite"></div>`;
+}
+function ggWhy(v,art){
+  const r=ggRuleFor(v.w);
+  if(!r)return{rule:null,text:`No simple clue for this one: learn it as “${v.g.split(',')[0]}”.`};
+  const tag=r.strength==='sure'?'a reliable clue':r.strength==='tendency'?'only a tendency':'a weak clue, right only about half of the time';
+  if(r.art===art)return{rule:r,text:`Clue: ${r.label} → ${r.art} (${tag}).`};
+  return{rule:r,text:`Exception: ${r.label} usually means ${r.art} (${tag}), but this noun is ${art}.`};
+}
+function ggPick(a){
+  const R=GG;if(!R||!R.items||R.picked!==null)return;const p=ggPanel(),v=R.items[R.i],art=gender(v),right=a===art,why=ggWhy(v,art);
+  R.picked=a;if(right)R.ok++;else R.miss.push({v,rule:why.rule,why:why.text});
+  const st=ggLoad(),w=st.words[v.w]||[0,0];w[right?0:1]++;st.words[v.w]=w;
+  const k=why.rule?why.rule.label:'no clue',rr=st.rules[k]||[0,0];rr[1]++;if(right)rr[0]++;st.rules[k]=rr;ggSave(st);
+  p.querySelectorAll('.g-gart button').forEach(b=>{b.disabled=true;if(b.dataset.a===art)b.classList.add('g-right');else if(b.dataset.a===a)b.classList.add('g-wrong')});
+  p.querySelector('.g-dfb').innerHTML=`<p class="${right?'g-yes':'g-no'}"><b>${right?'Correct.':'Not quite.'}</b> <span lang="de">${gramHtml(v.g)}</span></p><p>${grEsc(why.text)}</p>`
+    +(v.x&&v.x[0]&&v.x[0][0]?`<p class="g-dsub" lang="de">${grEsc(v.x[0][0])}</p>`:'')
+    +`<button type="button" class="g-dbtn" data-gr="gnext">${R.i+1>=R.items.length?'See result':'Next'}</button> <a data-gr="go" data-t="gender" class="g-dlink">Open the gender hints</a>`;
+  const nb=p.querySelector('[data-gr=gnext]');if(nb)nb.focus({preventScroll:true});
+}
+
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-gr]');if(!b||!b.closest('#v-grammar'))return;
   const a=b.dataset.gr;
@@ -100,7 +181,13 @@ document.addEventListener('click',e=>{
   else if(a==='mix'){grDrillStart('mix')}
   else if(a==='dpick'){grPick(+b.dataset.k)}
   else if(a==='dnext'){GR_RUN.i++;GR_RUN.picked=null;grDrillRender();const p=grPanel(GR_RUN.id);if(p)p.scrollIntoView({block:'nearest'})}
-  else if(a==='dclose'){const p=grPanel(GR_RUN.id);if(p){p.hidden=true;p.innerHTML=''}GR_RUN=null}
+  else if(a==='dclose'){const p=GR_RUN?grPanel(GR_RUN.id):(b.closest('.g-dpanel'));if(p){p.hidden=true;p.innerHTML=''}GR_RUN=null;if(b.closest('#grGen'))GG=null}
+  else if(a==='gen'){ggOpen()}
+  else if(a==='glv'){GG=Object.assign(GG||{},{lv:b.dataset.v});ggOpen()}
+  else if(a==='gstart'){ggStart(b.dataset.v)}
+  else if(a==='gpick'){ggPick(b.dataset.a)}
+  else if(a==='gnext'){GG.i++;GG.picked=null;ggRender();ggPanel().scrollIntoView({block:'nearest'})}
+  else if(a==='gmenu'){ggOpen()}
 });
 document.addEventListener('keydown',e=>{
   if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('#v-grammar .g-sh')){e.preventDefault();e.target.click()}

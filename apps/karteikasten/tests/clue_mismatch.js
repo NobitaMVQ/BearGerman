@@ -1,0 +1,11 @@
+const {chromium}=require('playwright');const fs=require('fs'),path=require('path');const ROOT=process.argv[2];
+const CT={'.html':'text/html','.json':'application/json'};
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext();
+ await ctx.route('http://test.local/**',r=>{let p=new URL(r.request().url()).pathname;if(p==='/')p='/index.html';const f=path.join(ROOT,decodeURIComponent(p));
+   if(fs.existsSync(f)&&fs.statSync(f).isFile())r.fulfill({status:200,contentType:CT[path.extname(f)]||'application/octet-stream',body:fs.readFileSync(f)});else r.fulfill({status:404,body:'nf'})});
+ const pg=await ctx.newPage();await pg.goto('http://test.local/index.html#grammar');
+ await pg.waitForFunction(()=>typeof ggPool==='function'&&ggPool('ALL').length>500,null,{timeout:20000});
+ const out=await pg.evaluate(()=>{const m={};ggPool('ALL').forEach(v=>{const r=ggRuleFor(v.w);if(!r)return;const a=gender(v);if(r.art!==a)(m[r.label]=m[r.label]||[]).push(a+' '+v.w)});return m});
+ for(const [k,v] of Object.entries(out)) if(!['-e','-er / -el','-en','Ge-'].includes(k)) console.log(k,'->',v.join(', '));
+ console.log('-e exceptions ->',out['-e'].slice(0,40).join(', '));
+ await b.close()})();

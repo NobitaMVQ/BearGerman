@@ -107,12 +107,16 @@ for l in layers:
                 f'<div class="drillrow"><button type="button" class="dbtn" data-gr="drill" data-t="{sec["id"]}">Practise this topic · {n} questions</button>'
                 f'<span class="dscore" data-d="{sec["id"]}"></span></div><div class="dpanel" data-d="{sec["id"]}" hidden></div>', 'html.parser'))
 
+gsec = next(x for l in layers for x in l.select('div.sec') if x.get('id') == 'gender')
+gsec.select_one('div.sb2').append(BeautifulSoup('<div class="drillrow"><button type="button" class="dbtn" data-gr="gen">Gender trainer with your Wortschatz words</button><span class="dscore">real nouns, with the clue that predicts each article</span></div>', 'html.parser'))
+
 # legend + filter bar
 head = BeautifulSoup('''
 <div class="bar"><input type="search" id="grQ" placeholder="Search grammar (relative, Dativ, wenn, passive…)" aria-label="Search grammar">
 <div class="lvs" role="group" aria-label="Level"><button type="button" data-gr="lv" data-v="all" class="on">All</button><button type="button" data-gr="lv" data-v="a1">A1</button><button type="button" data-gr="lv" data-v="a2">A2</button><button type="button" data-gr="lv" data-v="b1">B1</button><button type="button" data-gr="lv" data-v="b2">B2</button></div>
-<div class="acts"><button type="button" data-gr="mix" class="pri">Quick mix · 10 questions</button><button type="button" data-gr="all" data-v="1">Expand all</button><button type="button" data-gr="all" data-v="0">Collapse all</button></div>
+<div class="acts"><button type="button" data-gr="mix" class="pri">Quick mix · 10 questions</button><button type="button" data-gr="gen" class="pri">Gender trainer · your words</button><button type="button" data-gr="all" data-v="1">Expand all</button><button type="button" data-gr="all" data-v="0">Collapse all</button></div>
 <div class="dpanel" id="grMix" hidden></div>
+<div class="dpanel" id="grGen" hidden></div>
 <p class="gcount" id="grCount" aria-live="polite"></p></div>
 <div class="legend"><b>Colours:</b> <span class="art">Article</span> <span class="adj">Adjective</span> <span class="noun">Noun</span> <span class="verb">Verb</span> <span class="prep">Preposition</span> <span class="conj">Conjunction</span></div>
 <div class="layers-nav" id="grNav"></div>
@@ -152,7 +156,7 @@ for t in root.find_all('table'):
 for tag in root.find_all(True):
     if tag.has_attr('class'):
         tag['class'] = ['g-' + c for c in tag['class']]
-    if tag.has_attr('id') and tag['id'] not in ('grRoot', 'grQ', 'grCount', 'grNav', 'grMix'):
+    if tag.has_attr('id') and tag['id'] not in ('grRoot', 'grQ', 'grCount', 'grNav', 'grMix', 'grGen'):
         tag['id'] = 'g-' + tag['id']
     if tag.has_attr('style'):
         st = tag['style']

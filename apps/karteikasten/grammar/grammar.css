@@ -96,3 +96,14 @@
 #v-grammar .g-dacts{display:flex;flex-wrap:wrap;gap:8px}
 
 @media (max-width:600px){#v-grammar .g-sb2{padding:4px 10px 12px}#v-grammar td{padding:6px 4px}#v-grammar th{padding:6px 4px;font-size:10px;letter-spacing:.02em}#v-grammar table{font-size:13px}#v-grammar td.g-hl{padding-left:2px}#v-grammar table.g-wide{font-size:12px}#v-grammar table.g-wide td,#v-grammar table.g-wide th{padding:5px 3px}}
+
+/* gender trainer */
+#v-grammar #grGen{margin-bottom:12px}
+#v-grammar .g-glv{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#v-grammar .g-glv button{min-height:40px;padding:6px 12px;border:1px solid var(--edge);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+#v-grammar .g-glv button.on{background:var(--pick);border-color:var(--pick);color:var(--mstink)}
+#v-grammar .g-mean{margin:0 0 10px;color:var(--mute);font-size:14.5px}
+#v-grammar .g-gart{grid-template-columns:repeat(3,1fr)}
+#v-grammar .g-gart button{text-align:center;font-weight:700;font-size:18px}
+#v-grammar .g-gart button[data-a=der]{border-color:var(--der)}#v-grammar .g-gart button[data-a=die]{border-color:var(--die)}#v-grammar .g-gart button[data-a=das]{border-color:var(--das)}
+#v-grammar .g-dmiss .g-mean{margin:0 0 0 6px}
