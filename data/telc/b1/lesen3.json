@@ -599,6 +599,10 @@
     "text": "Sie haben sich beim Tennis den Fuß verletzt und brauchen einen Arzt.",
     "answer": "i"
    }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "the ads and the situations come from different exercises: most situations (car repair, TV repair, video course, children's doctor, tennis injury) have no matching ad, so the answer list is wrong"
   ]
  },
  {

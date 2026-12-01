@@ -11,6 +11,7 @@ DAMAGED = [
     ('ange Tir es für Milch', 'glass-bottle text ends in unreadable fragments'),
     ('quilt kaum ein Regeln', 'toy-industry text has lost words in the middle'),
     ('Nun haben wir {7} Bitte', 'word list was cut to the 10 answers (no distractors) and the key for gaps 6-8 does not fit the sentence ("Nun haben wir nun Bitte")'),
+    ('Freund wollen einen Sprachkurs in Spanien', 'the ads and the situations come from different exercises: most situations (car repair, TV repair, video course, children\'s doctor, tennis injury) have no matching ad, so the answer list is wrong'),
     ('Münzen fast allen europäischen Mitgliedsstaaten', 'banknote forgery text has garbled sentences in its last three paragraphs'),
 ]
 found = []
