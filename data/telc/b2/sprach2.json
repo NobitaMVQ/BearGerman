@@ -32,43 +32,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "sondern"
+    "answer": "sondern",
+    "g": "conj-pair"
    },
    {
     "n": 2,
-    "answer": "seit"
+    "answer": "seit",
+    "g": "conj"
    },
    {
     "n": 3,
-    "answer": "wegen"
+    "answer": "wegen",
+    "g": "prep"
    },
    {
     "n": 4,
-    "answer": "ab"
+    "answer": "ab",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "am"
+    "answer": "am",
+    "g": "prep"
    },
    {
     "n": 6,
-    "answer": "es"
+    "answer": "es",
+    "g": "pers-pron"
    },
    {
     "n": 7,
-    "answer": "da"
+    "answer": "da",
+    "g": "wenn-als"
    },
    {
     "n": 8,
-    "answer": "darum"
+    "answer": "darum",
+    "g": "conj"
    },
    {
     "n": 9,
-    "answer": "auf"
+    "answer": "auf",
+    "g": "prep"
    },
    {
     "n": 10,
-    "answer": "um"
+    "answer": "um",
+    "g": "prep"
    }
   ]
  },
@@ -106,43 +116,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "gehören"
+    "answer": "gehören",
+    "g": "verb-form"
    },
    {
     "n": 2,
-    "answer": "behält"
+    "answer": "behält",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "mancher"
+    "answer": "mancher",
+    "g": "art-case"
    },
    {
     "n": 4,
-    "answer": "mit"
+    "answer": "mit",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "dagegen"
+    "answer": "dagegen",
+    "g": "da-compound"
    },
    {
     "n": 6,
-    "answer": "wink"
+    "answer": "wink",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "fertig"
+    "answer": "fertig",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "Takt"
+    "answer": "Takt",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "klar"
+    "answer": "klar",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "was"
+    "answer": "was",
+    "g": "rel-pron"
    }
   ]
  },
@@ -182,47 +202,58 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "kaum"
+    "answer": "kaum",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "auf"
+    "answer": "auf",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "zumeist"
+    "answer": "zumeist",
+    "g": "vocab"
    },
    {
     "n": 4,
-    "answer": "vorbei"
+    "answer": "vorbei",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "statt"
+    "answer": "statt",
+    "g": "prep"
    },
    {
     "n": 6,
-    "answer": "innerhalb"
+    "answer": "innerhalb",
+    "g": "prep"
    },
    {
     "n": 7,
-    "answer": "müssen"
+    "answer": "müssen",
+    "g": "modal"
    },
    {
     "n": 8,
-    "answer": "an"
+    "answer": "an",
+    "g": "prep"
    },
    {
     "n": 9,
-    "answer": "sollen"
+    "answer": "sollen",
+    "g": "modal"
    },
    {
     "n": 10,
-    "answer": "dann"
+    "answer": "dann",
+    "g": "conj"
    },
    {
     "n": 11,
-    "answer": "denn"
+    "answer": "denn",
+    "g": "conj"
    }
   ]
  },
@@ -259,43 +290,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "als"
+    "answer": "als",
+    "g": "wenn-als"
    },
    {
     "n": 2,
-    "answer": "vergangenen"
+    "answer": "vergangenen",
+    "g": "verb-form"
    },
    {
     "n": 3,
-    "answer": "zwar"
+    "answer": "zwar",
+    "g": "conj-pair"
    },
    {
     "n": 4,
-    "answer": "durch"
+    "answer": "durch",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "dieselbe"
+    "answer": "dieselbe",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "wurden"
+    "answer": "wurden",
+    "g": "aux"
    },
    {
     "n": 7,
-    "answer": "geringeres"
+    "answer": "geringeres",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "weniger"
+    "answer": "weniger",
+    "g": "comparison"
    },
    {
     "n": 9,
-    "answer": "deutlich"
+    "answer": "deutlich",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "Gegenteil"
+    "answer": "Gegenteil",
+    "g": "vocab"
    }
   ]
  },
@@ -332,43 +373,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "anhand"
+    "answer": "anhand",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "von"
+    "answer": "von",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "sowie"
+    "answer": "sowie",
+    "g": "vocab"
    },
    {
     "n": 4,
-    "answer": "aus"
+    "answer": "aus",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "auf"
+    "answer": "auf",
+    "g": "prep"
    },
    {
     "n": 6,
-    "answer": "anstrengend"
+    "answer": "anstrengend",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "folglich"
+    "answer": "folglich",
+    "g": "conj"
    },
    {
     "n": 8,
-    "answer": "eher"
+    "answer": "eher",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "zu"
+    "answer": "zu",
+    "g": "prep"
    },
    {
     "n": 10,
-    "answer": "wohl"
+    "answer": "wohl",
+    "g": "vocab"
    }
   ]
  },
@@ -405,43 +456,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "während"
+    "answer": "während",
+    "g": "conj"
    },
    {
     "n": 2,
-    "answer": "dadurch"
+    "answer": "dadurch",
+    "g": "da-compound"
    },
    {
     "n": 3,
-    "answer": "dass"
+    "answer": "dass",
+    "g": "conj"
    },
    {
     "n": 4,
-    "answer": "um"
+    "answer": "um",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "nachkommen"
+    "answer": "nachkommen",
+    "g": "verb-form"
    },
    {
     "n": 6,
-    "answer": "dafür"
+    "answer": "dafür",
+    "g": "da-compound"
    },
    {
     "n": 7,
-    "answer": "denn"
+    "answer": "denn",
+    "g": "conj"
    },
    {
     "n": 8,
-    "answer": "eingriffe"
+    "answer": "eingriffe",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "noch"
+    "answer": "noch",
+    "g": "conj-pair"
    },
    {
     "n": 10,
-    "answer": "ging"
+    "answer": "ging",
+    "g": "vocab"
    }
   ]
  },
@@ -477,43 +538,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "denn"
+    "answer": "denn",
+    "g": "conj"
    },
    {
     "n": 2,
-    "answer": "möchte"
+    "answer": "möchte",
+    "g": "konj2"
    },
    {
     "n": 3,
-    "answer": "da"
+    "answer": "da",
+    "g": "conj"
    },
    {
     "n": 4,
-    "answer": "Chance"
+    "answer": "Chance",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "warum"
+    "answer": "warum",
+    "g": "question-word"
    },
    {
     "n": 6,
-    "answer": "übernehmen"
+    "answer": "übernehmen",
+    "g": "verb-form"
    },
    {
     "n": 7,
-    "answer": "könnten"
+    "answer": "könnten",
+    "g": "konj2"
    },
    {
     "n": 8,
-    "answer": "Verfügung"
+    "answer": "Verfügung",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "trotzdem"
+    "answer": "trotzdem",
+    "g": "conj"
    },
    {
     "n": 10,
-    "answer": "sondern"
+    "answer": "sondern",
+    "g": "conj-pair"
    }
   ]
  },
@@ -550,43 +621,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "rechnen"
+    "answer": "rechnen",
+    "g": "verb-form"
    },
    {
     "n": 2,
-    "answer": "gültig"
+    "answer": "gültig",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "vorsehen"
+    "answer": "vorsehen",
+    "g": "verb-form"
    },
    {
     "n": 4,
-    "answer": "sollte"
+    "answer": "sollte",
+    "g": "modal"
    },
    {
     "n": 5,
-    "answer": "so"
+    "answer": "so",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "anpassen"
+    "answer": "anpassen",
+    "g": "verb-form"
    },
    {
     "n": 7,
-    "answer": "allerdings"
+    "answer": "allerdings",
+    "g": "conj"
    },
    {
     "n": 8,
-    "answer": "Rand"
+    "answer": "Rand",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "stelle"
+    "answer": "stelle",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "angeben"
+    "answer": "angeben",
+    "g": "verb-form"
    }
   ]
  },
@@ -622,43 +703,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "seit"
+    "answer": "seit",
+    "g": "conj"
    },
    {
     "n": 2,
-    "answer": "wie"
+    "answer": "wie",
+    "g": "conj"
    },
    {
     "n": 3,
-    "answer": "warum"
+    "answer": "warum",
+    "g": "question-word"
    },
    {
     "n": 4,
-    "answer": "außerdem"
+    "answer": "außerdem",
+    "g": "conj"
    },
    {
     "n": 5,
-    "answer": "an"
+    "answer": "an",
+    "g": "prep"
    },
    {
     "n": 6,
-    "answer": "als"
+    "answer": "als",
+    "g": "wenn-als"
    },
    {
     "n": 7,
-    "answer": "bei"
+    "answer": "bei",
+    "g": "prep"
    },
    {
     "n": 8,
-    "answer": "weil"
+    "answer": "weil",
+    "g": "conj"
    },
    {
     "n": 9,
-    "answer": "was"
+    "answer": "was",
+    "g": "rel-pron"
    },
    {
     "n": 10,
-    "answer": "wer"
+    "answer": "wer",
+    "g": "question-word"
    }
   ]
  },
@@ -694,43 +785,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "Flut"
+    "answer": "Flut",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "recht"
+    "answer": "recht",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "aber"
+    "answer": "aber",
+    "g": "conj"
    },
    {
     "n": 4,
-    "answer": "stellt"
+    "answer": "stellt",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "diesen"
+    "answer": "diesen",
+    "g": "art-case"
    },
    {
     "n": 6,
-    "answer": "meisten"
+    "answer": "meisten",
+    "g": "verb-form"
    },
    {
     "n": 7,
-    "answer": "korrekt"
+    "answer": "korrekt",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "unlogische"
+    "answer": "unlogische",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "unterscheiden"
+    "answer": "unterscheiden",
+    "g": "verb-form"
    },
    {
     "n": 10,
-    "answer": "somit"
+    "answer": "somit",
+    "g": "vocab"
    }
   ]
  },
@@ -767,43 +868,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "als"
+    "answer": "als",
+    "g": "wenn-als"
    },
    {
     "n": 2,
-    "answer": "vergangenen"
+    "answer": "vergangenen",
+    "g": "verb-form"
    },
    {
     "n": 3,
-    "answer": "zwar"
+    "answer": "zwar",
+    "g": "conj-pair"
    },
    {
     "n": 4,
-    "answer": "durch"
+    "answer": "durch",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "dieselbe"
+    "answer": "dieselbe",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "wurden"
+    "answer": "wurden",
+    "g": "aux"
    },
    {
     "n": 7,
-    "answer": "geringeres"
+    "answer": "geringeres",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "weniger"
+    "answer": "weniger",
+    "g": "comparison"
    },
    {
     "n": 9,
-    "answer": "deutlich"
+    "answer": "deutlich",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "Gegenteil"
+    "answer": "Gegenteil",
+    "g": "vocab"
    }
   ]
  },
@@ -839,43 +950,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "anstatt"
+    "answer": "anstatt",
+    "g": "prep"
    },
    {
     "n": 2,
-    "answer": "jede"
+    "answer": "jede",
+    "g": "art-case"
    },
    {
     "n": 3,
-    "answer": "gegen"
+    "answer": "gegen",
+    "g": "prep"
    },
    {
     "n": 4,
-    "answer": "davon"
+    "answer": "davon",
+    "g": "da-compound"
    },
    {
     "n": 5,
-    "answer": "will"
+    "answer": "will",
+    "g": "modal"
    },
    {
     "n": 6,
-    "answer": "bilden/wechseln"
+    "answer": "bilden/wechseln",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "ausgehen"
+    "answer": "ausgehen",
+    "g": "verb-form"
    },
    {
     "n": 8,
-    "answer": "solche"
+    "answer": "solche",
+    "g": "art-case"
    },
    {
     "n": 9,
-    "answer": "bekommen"
+    "answer": "bekommen",
+    "g": "verb-form"
    },
    {
     "n": 10,
-    "answer": "meistens"
+    "answer": "meistens",
+    "g": "vocab"
    }
   ]
  },
@@ -912,43 +1033,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "weil"
+    "answer": "weil",
+    "g": "conj"
    },
    {
     "n": 2,
-    "answer": "immer"
+    "answer": "immer",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "tun"
+    "answer": "tun",
+    "g": "vocab"
    },
    {
     "n": 4,
-    "answer": "wurde"
+    "answer": "wurde",
+    "g": "aux"
    },
    {
     "n": 5,
-    "answer": "von"
+    "answer": "von",
+    "g": "prep"
    },
    {
     "n": 6,
-    "answer": "damit"
+    "answer": "damit",
+    "g": "conj"
    },
    {
     "n": 7,
-    "answer": "spielerische"
+    "answer": "spielerische",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "dass"
+    "answer": "dass",
+    "g": "conj"
    },
    {
     "n": 9,
-    "answer": "gestalten"
+    "answer": "gestalten",
+    "g": "verb-form"
    },
    {
     "n": 10,
-    "answer": "geht"
+    "answer": "geht",
+    "g": "vocab"
    }
   ]
  },
@@ -985,43 +1116,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "deshalb"
+    "answer": "deshalb",
+    "g": "conj"
    },
    {
     "n": 2,
-    "answer": "nicht"
+    "answer": "nicht",
+    "g": "negation"
    },
    {
     "n": 3,
-    "answer": "konzentrieren"
+    "answer": "konzentrieren",
+    "g": "verb-form"
    },
    {
     "n": 4,
-    "answer": "selbst"
+    "answer": "selbst",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "hilfreich"
+    "answer": "hilfreich",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "für"
+    "answer": "für",
+    "g": "prep"
    },
    {
     "n": 7,
-    "answer": "verhalten"
+    "answer": "verhalten",
+    "g": "verb-form"
    },
    {
     "n": 8,
-    "answer": "kritische"
+    "answer": "kritische",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "selbstbewusst"
+    "answer": "selbstbewusst",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "Lösungen"
+    "answer": "Lösungen",
+    "g": "verb-form"
    }
   ]
  },
@@ -1058,43 +1199,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "stimmen"
+    "answer": "stimmen",
+    "g": "verb-form"
    },
    {
     "n": 2,
-    "answer": "meinen"
+    "answer": "meinen",
+    "g": "art-case"
    },
    {
     "n": 3,
-    "answer": "nach"
+    "answer": "nach",
+    "g": "prep"
    },
    {
     "n": 4,
-    "answer": "miteinander"
+    "answer": "miteinander",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "vergeblich"
+    "answer": "vergeblich",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "gut"
+    "answer": "gut",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "mögen"
+    "answer": "mögen",
+    "g": "modal"
    },
    {
     "n": 8,
-    "answer": "stören"
+    "answer": "stören",
+    "g": "verb-form"
    },
    {
     "n": 9,
-    "answer": "lassen"
+    "answer": "lassen",
+    "g": "verb-form"
    },
    {
     "n": 10,
-    "answer": "sich"
+    "answer": "sich",
+    "g": "reflexive"
    }
   ]
  },
@@ -1131,43 +1282,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "doch"
+    "answer": "doch",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "leitet"
+    "answer": "leitet",
+    "g": "verb-form"
    },
    {
     "n": 3,
-    "answer": "ankommt"
+    "answer": "ankommt",
+    "g": "vocab"
    },
    {
     "n": 4,
-    "answer": "nämlich"
+    "answer": "nämlich",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "darf"
+    "answer": "darf",
+    "g": "modal"
    },
    {
     "n": 6,
-    "answer": "als"
+    "answer": "als",
+    "g": "wenn-als"
    },
    {
     "n": 7,
-    "answer": "genau"
+    "answer": "genau",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "erwerben"
+    "answer": "erwerben",
+    "g": "verb-form"
    },
    {
     "n": 9,
-    "answer": "sondern"
+    "answer": "sondern",
+    "g": "conj-pair"
    },
    {
     "n": 10,
-    "answer": "abgeschlossen"
+    "answer": "abgeschlossen",
+    "g": "verb-form"
    }
   ]
  },
@@ -1204,43 +1365,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "durch"
+    "answer": "durch",
+    "g": "prep"
    },
    {
     "n": 2,
-    "answer": "vor"
+    "answer": "vor",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "welche"
+    "answer": "welche",
+    "g": "rel-pron"
    },
    {
     "n": 4,
-    "answer": "unterschieden"
+    "answer": "unterschieden",
+    "g": "verb-form"
    },
    {
     "n": 5,
-    "answer": "ließen"
+    "answer": "ließen",
+    "g": "verb-form"
    },
    {
     "n": 6,
-    "answer": "wie"
+    "answer": "wie",
+    "g": "conj"
    },
    {
     "n": 7,
-    "answer": "von"
+    "answer": "von",
+    "g": "prep"
    },
    {
     "n": 8,
-    "answer": "mit"
+    "answer": "mit",
+    "g": "prep"
    },
    {
     "n": 9,
-    "answer": "was"
+    "answer": "was",
+    "g": "rel-pron"
    },
    {
     "n": 10,
-    "answer": "dann"
+    "answer": "dann",
+    "g": "conj"
    }
   ]
  },
@@ -1282,43 +1453,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "zwar"
+    "answer": "zwar",
+    "g": "conj-pair"
    },
    {
     "n": 2,
-    "answer": "wurden"
+    "answer": "wurden",
+    "g": "aux"
    },
    {
     "n": 3,
-    "answer": "ab"
+    "answer": "ab",
+    "g": "prep"
    },
    {
     "n": 4,
-    "answer": "auf"
+    "answer": "auf",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "sei"
+    "answer": "sei",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "war"
+    "answer": "war",
+    "g": "aux"
    },
    {
     "n": 7,
-    "answer": "um"
+    "answer": "um",
+    "g": "prep"
    },
    {
     "n": 8,
-    "answer": "davon"
+    "answer": "davon",
+    "g": "da-compound"
    },
    {
     "n": 9,
-    "answer": "darauf"
+    "answer": "darauf",
+    "g": "da-compound"
    },
    {
     "n": 10,
-    "answer": "sondern"
+    "answer": "sondern",
+    "g": "conj-pair"
    }
   ]
  },
@@ -1358,43 +1539,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "ob"
+    "answer": "ob",
+    "g": "conj"
    },
    {
     "n": 2,
-    "answer": "Außerdem"
+    "answer": "Außerdem",
+    "g": "conj"
    },
    {
     "n": 3,
-    "answer": "enthalten"
+    "answer": "enthalten",
+    "g": "verb-form"
    },
    {
     "n": 4,
-    "answer": "hinter"
+    "answer": "hinter",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "entlastet"
+    "answer": "entlastet",
+    "g": "verb-form"
    },
    {
     "n": 6,
-    "answer": "aus"
+    "answer": "aus",
+    "g": "prep"
    },
    {
     "n": 7,
-    "answer": "auf"
+    "answer": "auf",
+    "g": "prep"
    },
    {
     "n": 8,
-    "answer": "verwendet"
+    "answer": "verwendet",
+    "g": "verb-form"
    },
    {
     "n": 9,
-    "answer": "wirklich"
+    "answer": "wirklich",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "dass"
+    "answer": "dass",
+    "g": "conj"
    }
   ]
  },
@@ -1431,43 +1622,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "nachweisen"
+    "answer": "nachweisen",
+    "g": "verb-form"
    },
    {
     "n": 2,
-    "answer": "zu"
+    "answer": "zu",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "dazu"
+    "answer": "dazu",
+    "g": "da-compound"
    },
    {
     "n": 4,
-    "answer": "davon"
+    "answer": "davon",
+    "g": "da-compound"
    },
    {
     "n": 5,
-    "answer": "sei"
+    "answer": "sei",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "nur"
+    "answer": "nur",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "konnten"
+    "answer": "konnten",
+    "g": "modal"
    },
    {
     "n": 8,
-    "answer": "liefert"
+    "answer": "liefert",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "geben"
+    "answer": "geben",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "wie"
+    "answer": "wie",
+    "g": "conj"
    }
   ]
  },
@@ -1507,43 +1708,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "mit"
+    "answer": "mit",
+    "g": "prep"
    },
    {
     "n": 2,
-    "answer": "bei"
+    "answer": "bei",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "das"
+    "answer": "das",
+    "g": "rel-pron"
    },
    {
     "n": 4,
-    "answer": "dafür"
+    "answer": "dafür",
+    "g": "da-compound"
    },
    {
     "n": 5,
-    "answer": "sondern"
+    "answer": "sondern",
+    "g": "conj-pair"
    },
    {
     "n": 6,
-    "answer": "obwohl"
+    "answer": "obwohl",
+    "g": "conj"
    },
    {
     "n": 7,
-    "answer": "weil"
+    "answer": "weil",
+    "g": "conj"
    },
    {
     "n": 8,
-    "answer": "dass"
+    "answer": "dass",
+    "g": "conj"
    },
    {
     "n": 9,
-    "answer": "auf"
+    "answer": "auf",
+    "g": "prep"
    },
    {
     "n": 10,
-    "answer": "von"
+    "answer": "von",
+    "g": "prep"
    }
   ]
  },
@@ -1582,43 +1793,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "bequem"
+    "answer": "bequem",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "sind"
+    "answer": "sind",
+    "g": "aux"
    },
    {
     "n": 3,
-    "answer": "dabei"
+    "answer": "dabei",
+    "g": "da-compound"
    },
    {
     "n": 4,
-    "answer": "ist"
+    "answer": "ist",
+    "g": "aux"
    },
    {
     "n": 5,
-    "answer": "sollte"
+    "answer": "sollte",
+    "g": "modal"
    },
    {
     "n": 6,
-    "answer": "dass"
+    "answer": "dass",
+    "g": "conj"
    },
    {
     "n": 7,
-    "answer": "aller"
+    "answer": "aller",
+    "g": "art-case"
    },
    {
     "n": 8,
-    "answer": "einem"
+    "answer": "einem",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "bei"
+    "answer": "bei",
+    "g": "prep"
    },
    {
     "n": 10,
-    "answer": "wie"
+    "answer": "wie",
+    "g": "conj"
    }
   ]
  },
@@ -1656,43 +1877,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "DARÜBER"
+    "answer": "DARÜBER",
+    "g": "da-compound"
    },
    {
     "n": 2,
-    "answer": "NUR"
+    "answer": "NUR",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "ANS"
+    "answer": "ANS",
+    "g": "prep"
    },
    {
     "n": 4,
-    "answer": "WEDER"
+    "answer": "WEDER",
+    "g": "conj-pair"
    },
    {
     "n": 5,
-    "answer": "MÜSSEN"
+    "answer": "MÜSSEN",
+    "g": "modal"
    },
    {
     "n": 6,
-    "answer": "DA"
+    "answer": "DA",
+    "g": "conj"
    },
    {
     "n": 7,
-    "answer": "DAS"
+    "answer": "DAS",
+    "g": "rel-pron"
    },
    {
     "n": 8,
-    "answer": "SOLLEN"
+    "answer": "SOLLEN",
+    "g": "modal"
    },
    {
     "n": 9,
-    "answer": "DÜRFEN"
+    "answer": "DÜRFEN",
+    "g": "modal"
    },
    {
     "n": 10,
-    "answer": "DASS"
+    "answer": "DASS",
+    "g": "conj"
    }
   ]
  },
@@ -1732,43 +1963,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "WAS"
+    "answer": "WAS",
+    "g": "question-word"
    },
    {
     "n": 2,
-    "answer": "JETZT"
+    "answer": "JETZT",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "AN"
+    "answer": "AN",
+    "g": "prep"
    },
    {
     "n": 4,
-    "answer": "AUS"
+    "answer": "AUS",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "DARAUF"
+    "answer": "DARAUF",
+    "g": "da-compound"
    },
    {
     "n": 6,
-    "answer": "SO DASS"
+    "answer": "SO DASS",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "NICHT NUR"
+    "answer": "NICHT NUR",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "DENEN"
+    "answer": "DENEN",
+    "g": "art-case"
    },
    {
     "n": 9,
-    "answer": "DASS"
+    "answer": "DASS",
+    "g": "conj"
    },
    {
     "n": 10,
-    "answer": "KEINE"
+    "answer": "KEINE",
+    "g": "negation"
    }
   ]
  },
@@ -1809,43 +2050,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "SOGAR"
+    "answer": "SOGAR",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "MIT"
+    "answer": "MIT",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "SONDERN"
+    "answer": "SONDERN",
+    "g": "conj-pair"
    },
    {
     "n": 4,
-    "answer": "OHNE"
+    "answer": "OHNE",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "ANSTATT"
+    "answer": "ANSTATT",
+    "g": "prep"
    },
    {
     "n": 6,
-    "answer": "BESONDERS"
+    "answer": "BESONDERS",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "ABER"
+    "answer": "ABER",
+    "g": "conj"
    },
    {
     "n": 8,
-    "answer": "SOLLTE"
+    "answer": "SOLLTE",
+    "g": "modal"
    },
    {
     "n": 9,
-    "answer": "UM"
+    "answer": "UM",
+    "g": "prep"
    },
    {
     "n": 10,
-    "answer": "SCHON"
+    "answer": "SCHON",
+    "g": "vocab"
    }
   ]
  },
@@ -1884,43 +2135,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "GENAU"
+    "answer": "GENAU",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "FÄHIG"
+    "answer": "FÄHIG",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "ENTWICKELTEN"
+    "answer": "ENTWICKELTEN",
+    "g": "verb-form"
    },
    {
     "n": 4,
-    "answer": "BEOBACHTUNG"
+    "answer": "BEOBACHTUNG",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "NOCH"
+    "answer": "NOCH",
+    "g": "conj-pair"
    },
    {
     "n": 6,
-    "answer": "ÜBRIGENS"
+    "answer": "ÜBRIGENS",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "DOCH"
+    "answer": "DOCH",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "FÜR"
+    "answer": "FÜR",
+    "g": "prep"
    },
    {
     "n": 9,
-    "answer": "ALS"
+    "answer": "ALS",
+    "g": "wenn-als"
    },
    {
     "n": 10,
-    "answer": "WER"
+    "answer": "WER",
+    "g": "question-word"
    }
   ]
  },
@@ -1958,43 +2219,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "DENN"
+    "answer": "DENN",
+    "g": "conj"
    },
    {
     "n": 2,
-    "answer": "FÜR"
+    "answer": "FÜR",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "ZWISCHEN"
+    "answer": "ZWISCHEN",
+    "g": "prep"
    },
    {
     "n": 4,
-    "answer": "IRGENDEIN"
+    "answer": "IRGENDEIN",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "DAFÜR"
+    "answer": "DAFÜR",
+    "g": "da-compound"
    },
    {
     "n": 6,
-    "answer": "DAVON"
+    "answer": "DAVON",
+    "g": "da-compound"
    },
    {
     "n": 7,
-    "answer": "WEITER"
+    "answer": "WEITER",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "DAZU"
+    "answer": "DAZU",
+    "g": "da-compound"
    },
    {
     "n": 9,
-    "answer": "DASS"
+    "answer": "DASS",
+    "g": "conj"
    },
    {
     "n": 10,
-    "answer": "DARAN"
+    "answer": "DARAN",
+    "g": "da-compound"
    }
   ]
  },
@@ -2034,43 +2305,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "WEIL"
+    "answer": "WEIL",
+    "g": "conj"
    },
    {
     "n": 2,
-    "answer": "IMMER"
+    "answer": "IMMER",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "TUN"
+    "answer": "TUN",
+    "g": "vocab"
    },
    {
     "n": 4,
-    "answer": "FIGUREN"
+    "answer": "FIGUREN",
+    "g": "verb-form"
    },
    {
     "n": 5,
-    "answer": "WERDEN"
+    "answer": "WERDEN",
+    "g": "aux"
    },
    {
     "n": 6,
-    "answer": "DAMIT"
+    "answer": "DAMIT",
+    "g": "conj"
    },
    {
     "n": 7,
-    "answer": "SPIELERISCHE"
+    "answer": "SPIELERISCHE",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "DASS"
+    "answer": "DASS",
+    "g": "conj"
    },
    {
     "n": 9,
-    "answer": "GESTALTEN"
+    "answer": "GESTALTEN",
+    "g": "verb-form"
    },
    {
     "n": 10,
-    "answer": "GEHT"
+    "answer": "GEHT",
+    "g": "vocab"
    }
   ]
  },
@@ -2109,43 +2390,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "ZU"
+    "answer": "ZU",
+    "g": "prep"
    },
    {
     "n": 2,
-    "answer": "WIE"
+    "answer": "WIE",
+    "g": "conj"
    },
    {
     "n": 3,
-    "answer": "SICHER"
+    "answer": "SICHER",
+    "g": "vocab"
    },
    {
     "n": 4,
-    "answer": "DAMALS"
+    "answer": "DAMALS",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "SONDERN"
+    "answer": "SONDERN",
+    "g": "conj-pair"
    },
    {
     "n": 6,
-    "answer": "VON"
+    "answer": "VON",
+    "g": "prep"
    },
    {
     "n": 7,
-    "answer": "KONNTEN"
+    "answer": "KONNTEN",
+    "g": "modal"
    },
    {
     "n": 8,
-    "answer": "BIS"
+    "answer": "BIS",
+    "g": "conj"
    },
    {
     "n": 9,
-    "answer": "AUS"
+    "answer": "AUS",
+    "g": "prep"
    },
    {
     "n": 10,
-    "answer": "IMMER"
+    "answer": "IMMER",
+    "g": "vocab"
    }
   ]
  },
@@ -2185,43 +2476,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "DAVON"
+    "answer": "DAVON",
+    "g": "da-compound"
    },
    {
     "n": 2,
-    "answer": "WER"
+    "answer": "WER",
+    "g": "question-word"
    },
    {
     "n": 3,
-    "answer": "DASS"
+    "answer": "DASS",
+    "g": "conj"
    },
    {
     "n": 4,
-    "answer": "OFT"
+    "answer": "OFT",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "FAHREN"
+    "answer": "FAHREN",
+    "g": "verb-form"
    },
    {
     "n": 6,
-    "answer": "DENN"
+    "answer": "DENN",
+    "g": "conj"
    },
    {
     "n": 7,
-    "answer": "DAZU"
+    "answer": "DAZU",
+    "g": "da-compound"
    },
    {
     "n": 8,
-    "answer": "UM"
+    "answer": "UM",
+    "g": "prep"
    },
    {
     "n": 9,
-    "answer": "GRABEN"
+    "answer": "GRABEN",
+    "g": "verb-form"
    },
    {
     "n": 10,
-    "answer": "KOSTEN"
+    "answer": "KOSTEN",
+    "g": "verb-form"
    }
   ]
  },
@@ -2261,43 +2562,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "REGE"
+    "answer": "REGE",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "AN"
+    "answer": "AN",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "ALLEIN"
+    "answer": "ALLEIN",
+    "g": "vocab"
    },
    {
     "n": 4,
-    "answer": "DARAUF"
+    "answer": "DARAUF",
+    "g": "da-compound"
    },
    {
     "n": 5,
-    "answer": "DÜRFTEN"
+    "answer": "DÜRFTEN",
+    "g": "modal"
    },
    {
     "n": 6,
-    "answer": "AUF"
+    "answer": "AUF",
+    "g": "prep"
    },
    {
     "n": 7,
-    "answer": "STATTDESSEN"
+    "answer": "STATTDESSEN",
+    "g": "verb-form"
    },
    {
     "n": 8,
-    "answer": "KURZ"
+    "answer": "KURZ",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "AUFGRUND"
+    "answer": "AUFGRUND",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "DURCH"
+    "answer": "DURCH",
+    "g": "prep"
    }
   ]
  },
@@ -2341,43 +2652,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "DEUTLICH"
+    "answer": "DEUTLICH",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "ZOG"
+    "answer": "ZOG",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "BEI"
+    "answer": "BEI",
+    "g": "prep"
    },
    {
     "n": 4,
-    "answer": "SONDERN"
+    "answer": "SONDERN",
+    "g": "conj-pair"
    },
    {
     "n": 5,
-    "answer": "HÖHE"
+    "answer": "HÖHE",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "ABGESEHEN"
+    "answer": "ABGESEHEN",
+    "g": "verb-form"
    },
    {
     "n": 7,
-    "answer": "WENDEN"
+    "answer": "WENDEN",
+    "g": "verb-form"
    },
    {
     "n": 8,
-    "answer": "SOGAR"
+    "answer": "SOGAR",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "GENAUSO"
+    "answer": "GENAUSO",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "DABEI"
+    "answer": "DABEI",
+    "g": "da-compound"
    }
   ]
  }

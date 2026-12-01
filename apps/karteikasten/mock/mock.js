@@ -96,6 +96,7 @@ function mkRecord(R,final){
 
 /* scoring */
 const mkGapPar=(text,n)=>(text.find(p=>p.includes('{'+n+'}'))||'');
+function mkReviseChip(g){const t=typeof GR_TAG!=='undefined'&&GR_TAG[g];return t&&t[0]?`<button type="button" class="grchip" data-act="gr" data-t="${t[0]}">Revise: ${esc(t[1])}</button>`:''}
 function mkScore(p){
   const it=p.item,a=p.ans,rows=[];
   if(p.part==='lesen1'){
@@ -110,9 +111,9 @@ function mkScore(p){
     it.situations.forEach((s,i)=>{const r=s.answer||'x',y=a[i]||'';
       rows.push({ok:y===r,q:(i+1)+'. '+s.text,you:ad(y),right:ad(r),ctx:s.text+' '+(r!=='x'?it.ads[LET.indexOf(r)].paras.join(' '):'')})});
   }else if(p.part==='sprach1'){
-    it.blanks.forEach(b=>{const y=a[b.n]||'';rows.push({ok:y===b.answer,q:'Gap '+b.n,you:y?y.replace('---',' … '):'–',right:b.answer.replace('---',' … '),ctx:mkGapPar(it.text,b.n).replace(/\{\d+\}/g,'')})});
+    it.blanks.forEach(b=>{const y=a[b.n]||'';rows.push({ok:y===b.answer,g:b.g,q:'Gap '+b.n,you:y?y.replace('---',' … '):'–',right:b.answer.replace('---',' … '),ctx:mkGapPar(it.text,b.n).replace(/\{\d+\}/g,'')})});
   }else if(p.part==='sprach2'){
-    it.blanks.forEach(b=>{const y=a[b.n]||'';rows.push({ok:y.toLowerCase()===b.answer.toLowerCase(),q:'Gap '+b.n,you:y||'–',right:b.answer,ctx:mkGapPar(it.text,b.n).replace(/\{\d+\}/g,'')})});
+    it.blanks.forEach(b=>{const y=a[b.n]||'';rows.push({ok:y.toLowerCase()===b.answer.toLowerCase(),g:b.g,q:'Gap '+b.n,you:y||'–',right:b.answer,ctx:mkGapPar(it.text,b.n).replace(/\{\d+\}/g,'')})});
   }else if(p.part==='hoeren'){
     p.groups.forEach((x,g)=>x.g.statements.forEach((s,k)=>{const y=a[g+'.'+k],t=v=>v==='1'?'richtig':v==='0'?'falsch':'–';
       rows.push({ok:y===(s.answer?'1':'0'),q:'Recording '+(g+1)+', '+(k+1)+'. '+s.text,you:t(y),right:s.answer?'richtig':'falsch',ctx:s.text})}));
@@ -235,7 +236,7 @@ function mkRender(){
   clearInterval(MK.tick);mkCloseSheet();
   if(MK.view==='run'&&MK.run){root.innerHTML=mkRunHtml();mkAfterRun();MK.tick=setInterval(mkClock,1000);mkClock()}
   else if(MK.view==='result'&&MK.run)root.innerHTML=mkResultHtml();
-  else{root.innerHTML=mkSetupHtml();mkFillTitles()}
+  else{root.innerHTML=mkSetupHtml();mkFillTitles();mkFillGrammar()}
 }
 function mkSetupHtml(){
   const lv=MK.lv,avail=MK.idx?mkParts(lv):[],h=mkHist(),dr=mkDraft();
@@ -269,7 +270,7 @@ function mkHistoryHtml(h){
   let o=`<div class="mkbox"><h3>Your ${lv} results</h3><div class="figs" style="margin:0">${[[fh.length,'full tests taken'],[avg,'average'],[best,'best'],[passN+'/'+fh.length,'passed ('+MK_PASS+'%)']].map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div><p class="phint" style="margin:6px 0 0">These four figures count full tests only. Single parts and retakes still appear in the charts and the list below.</p>`;
   o+=`<div><b>Last ${recent.length} full test${recent.length===1?'':'s'}</b><p class="phint">Each bar is one full test, oldest on the left. Green means at or above the ${MK_PASS}% pass mark (dashed line).</p><div class="mktrend${selIds.length?' hasel':''}">${recent.map(a=>{const d=new Date(a.ts).toLocaleDateString('en-GB'),on=selIds.includes(a.id);return`<button type="button" class="mkbt${on?' sel':''}${a.pct>=MK_PASS?' ok':''}" data-act="bar" data-id="${esc(a.id)}" aria-pressed="${on}" aria-label="Test of ${esc(d)}, ${a.pct}%" title="${esc(d)}: ${a.pct}%"><i style="height:${Math.max(3,a.pct)}%"></i></button>`}).join('')}</div><p class="phint" style="margin:6px 0 0">Tap a bar to see only that test in the part averages below. Tap more bars to compare several.</p></div>`;
   o+=`<div><b>Average by part</b> <span class="phint">${selIds.length?`· ${selIds.length} selected test${selIds.length>1?'s':''} <button type="button" class="link" data-act="barclear" style="min-height:44px">Show all tests</button>`:`· all ${fh.length} full test${fh.length===1?'':'s'}`}</span>${per.length?'':'<p class="phint">The selected test has no scored parts.</p>'}${per.map(p=>`<div class="mkbr"><span>${esc(p.n)}</span><div class="mkbar ${p.pct>=MK_PASS?'ok':'no'}"><i style="width:${p.pct}%"></i></div><b>${p.pct}%</b></div>`).join('')}</div>`;
-  o+=mkCoverageHtml(h)+mkPracticeHtml(h)+`<ul class="mkhist">${h.slice(0,30).map(a=>{const open=MK.open===a.id,when=new Date(a.ts).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}),secs=(a.parts||[]).reduce((s,p)=>s+(p.secs||0),0);
+  o+=mkCoverageHtml(h)+'<div class="mkbox" id="mkGram" hidden></div>'+mkPracticeHtml(h)+`<ul class="mkhist">${h.slice(0,30).map(a=>{const open=MK.open===a.id,when=new Date(a.ts).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}),secs=(a.parts||[]).reduce((s,p)=>s+(p.secs||0),0);
     return`<li><button class="mkhrow" type="button" data-act="open" data-id="${esc(a.id)}" aria-expanded="${open}"><span>${esc(when)} · ${a.mode==='full'?'Full test':a.mode==='retake'?'Retake':esc(MK_NAME[a.mode]||a.mode)}</span><small>${a.score}/${a.max} points · ${mkFmt(secs)}</small><span class="mkflag ${a.pct>=MK_PASS?'ok':'no'}">${a.pct}%</span></button>${open?`<div class="mkdet">${(a.parts||[]).map(p=>`<div class="mkbr"><span>${esc(MK_NAME[p.p]||p.p)}</span><div class="mkbar ${p.max&&p.score/p.max*100>=MK_PASS?'ok':'no'}"><i style="width:${p.max?Math.round(p.score/p.max*100):0}%"></i></div><b>${p.max?p.score+'/'+p.max:'–'}</b></div>`).join('')}<div class="acts"><button class="ghost" type="button" data-act="del" data-id="${esc(a.id)}">Delete</button><button class="ghost" type="button" data-act="retake" data-id="${esc(a.id)}">Retake test</button>${(a.parts||[]).some(p=>p.max&&p.score/p.max*100<MK_PASS)?`<button class="ghost" type="button" data-act="retryfail" data-id="${esc(a.id)}">Retake failed parts</button>`:''}<button class="pri" type="button" data-act="review" data-id="${esc(a.id)}">Review answers</button></div></div>`:''}</li>`}).join('')}</ul></div>`;
   return o;
 }
@@ -322,6 +323,22 @@ function mkPracticeHtml(h){
   const li=(e,pri)=>`<li><div><b>${esc(MK_NAME[e.part]||e.part)}</b> · <span class="mkt" lang="de" data-lv="${MK.lv}" data-p="${e.part}" data-k="${esc(e.key)}">${esc(e.t||'')}</span></div><small>last ${e.last}% · best ${e.best}% · ${e.n}× · ${esc(new Date(e.ts).toLocaleDateString('en-GB',{day:'numeric',month:'short'}))}</small><button class="${pri?'pri':'ghost'}" type="button" data-act="retryone" data-id="${esc(e.id)}" data-p="${e.part}">Retry</button></li>`;
   return`<div class="mkbox"><h3>Parts to retry</h3>${weak.length?`<p class="phint" style="margin:0">Your latest try on each of these was below ${MK_PASS}%. A retry uses the same exercise with fresh answers, so you can see whether it sticks.</p><ul class="mkprac">${weak.map(e=>li(e,true)).join('')}</ul>`:'<p class="phint" style="margin:0">Nothing to retry: your latest try on every part reached the pass mark.</p>'}<details><summary class="link" style="min-height:44px;display:flex;align-items:center">All ${L.length} part${L.length===1?'':'s'} you have done</summary><ul class="mkprac">${L.map(e=>li(e,false)).join('')}</ul></details></div>`;
 }
+async function mkFillGrammar(){
+  const el=document.getElementById('mkGram');if(!el)return;
+  const h=mkHist(),lv=MK.lv,agg={};let total=0;
+  for(const a of h)for(const p of(a.parts||[])){
+    if((p.p!=='sprach1'&&p.p!=='sprach2')||!p.max||!p.item)continue;
+    const data=await mkPart(lv,p.p).catch(()=>null);if(!data)continue;
+    const it=data.find(x=>x.id===p.item);if(!it)continue;
+    it.blanks.forEach(b=>{if(!b.g||b.g==='vocab')return;const y=(p.a||{})[b.n]||'';
+      const ok=it.type==='cloze_mc'?y===b.answer:y.toLowerCase()===b.answer.toLowerCase();
+      const e=agg[b.g]||(agg[b.g]={n:0,ok:0});e.n++;if(ok)e.ok++;total++});
+  }
+  const rows=Object.entries(agg).filter(([t,e])=>e.n>=3&&typeof GR_TAG!=='undefined'&&GR_TAG[t]&&GR_TAG[t][0]).map(([t,e])=>({t,n:e.n,ok:e.ok,pct:Math.round(e.ok/e.n*100)})).sort((x,y)=>x.pct-y.pct||y.n-x.n).slice(0,6);
+  if(!rows.length){el.hidden=true;return}
+  el.innerHTML=`<h3>Grammar to revise</h3><p class="phint" style="margin:0">From the ${total} Sprachbausteine gaps you have answered, tagged by grammar topic. Lowest accuracy first, topics with at least 3 gaps.</p>`+rows.map(r=>`<div class="mkgt"><div class="mkch"><span>${esc(GR_TAG[r.t][1])}</span><b>${r.ok} of ${r.n} right<small> · ${r.pct}%</small></b></div><div class="mkbar ${r.pct>=MK_PASS?'ok':'no'}"><i style="width:${r.pct}%"></i></div><button type="button" class="ghost" data-act="gr" data-t="${GR_TAG[r.t][0]}">Revise this topic</button></div>`).join('');
+  el.hidden=false;
+}
 async function mkFillTitles(){
   const els=[...document.querySelectorAll('#mkRoot .mkt[data-p]')].filter(e=>!e.textContent);if(!els.length)return;
   for(const k of new Set(els.map(e=>e.dataset.lv+'/'+e.dataset.p))){const[lv,p]=k.split('/');await mkPart(lv,p).catch(()=>null)}
@@ -363,7 +380,7 @@ function mkResultHtml(){
   R.parts.forEach(p=>{
     if(p.part==='schreiben'){o+=mkWriteHtml(p);return}
     const s=mkScore(p);
-    o+=`<details class="mkrv"${s.rows.some(r=>!r.ok)?' open':''}><summary><span>${esc(MK_NAME[p.part])}</span><span>${s.score}/${s.max} · ${mkFmt(p.secs||0)}</span></summary><ol>${s.rows.map(r=>`<li class="mkrw ${r.ok?'ok':'no'}"><span class="m" aria-label="${r.ok?'correct':'wrong'}">${r.ok?'✓':'✗'}</span><div><span lang="de">${esc(r.q)}</span>${r.ok?`<small>${esc(r.you)}</small>`:`<small>You: ${esc(r.you)}</small><small>Correct: ${esc(r.right)}</small>`}</div></li>`).join('')}</ol>${failed(p)&&hasRec?`<div class="acts" style="padding:0 14px 12px"><button class="ghost" type="button" data-act="retryone" data-id="${esc(R.id)}" data-p="${p.part}">Retry this part</button></div>`:''}</details>`;
+    o+=`<details class="mkrv"${s.rows.some(r=>!r.ok)?' open':''}><summary><span>${esc(MK_NAME[p.part])}</span><span>${s.score}/${s.max} · ${mkFmt(p.secs||0)}</span></summary><ol>${s.rows.map(r=>`<li class="mkrw ${r.ok?'ok':'no'}"><span class="m" aria-label="${r.ok?'correct':'wrong'}">${r.ok?'✓':'✗'}</span><div><span lang="de">${esc(r.q)}</span>${r.ok?`<small>${esc(r.you)}</small>`:`<small>You: ${esc(r.you)}</small><small>Correct: ${esc(r.right)}</small>${mkReviseChip(r.g)}`}</div></li>`).join('')}</ol>${failed(p)&&hasRec?`<div class="acts" style="padding:0 14px 12px"><button class="ghost" type="button" data-act="retryone" data-id="${esc(R.id)}" data-p="${p.part}">Retry this part</button></div>`:''}</details>`;
   });
   const wl=mkWordsFor(R);
   o+=`<div class="mkbox"><h3>Words to review</h3>${wl.length?`<p class="phint" style="margin:0">Words from your Karteikasten lists that appear in what you missed and are not mastered yet. Adding a word makes it due in Learn.</p><ul class="mkwl">${wl.map(i=>{const v=V[i],c=S.c[i],t0=today(),st=!c?'new':c[0]<=t0?'due now':'learning',ad=MK.added.has(i)||st==='due now';
@@ -474,6 +491,7 @@ $('v-mock').addEventListener('click',async e=>{
   else if(a==='finish')mkFinish();
   else if(a==='quit'){mkLeave();mkSaveDraft();MK.view='setup';MK.run=null;MK.note='Your answers were kept. Resume the test below.';MK.err=false;mkRender();window.scrollTo({top:0})}
   else if(a==='back'||a==='again'){MK.view='setup';MK.run=null;MK.note='';mkRender();if(a==='again')mkStart();window.scrollTo({top:0})}
+  else if(a==='gr'){grOpen(b.dataset.t)}
   else if(a==='bar'){const id=b.dataset.id;MK.sel.has(id)?MK.sel.delete(id):MK.sel.add(id);mkRender()}
   else if(a==='barclear'){MK.sel.clear();mkRender()}
   else if(a==='open'){MK.open=MK.open===b.dataset.id?null:b.dataset.id;mkRender()}

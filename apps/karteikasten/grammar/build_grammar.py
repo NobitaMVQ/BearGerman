@@ -1,0 +1,89 @@
+# -*- coding: utf-8 -*-
+"""build_grammar.py -- turn the A1-B2 grammar page plus the B1 extension layers into one fragment for the app.
+Output: grammar_fragment.html (all classes and ids prefixed with g-, sections collapsed, filter bar on top)."""
+import re, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bs4 import BeautifulSoup
+from grammar_b1 import B1_LAYERS
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+src = open(os.path.join(HERE, 'german-grammar-a1-b2.html'), encoding='utf8').read()
+soup = BeautifulSoup(src, 'html.parser')
+layers = soup.select('main#main div.layer')
+assert len(layers) == 8, len(layers)
+for l in BeautifulSoup(B1_LAYERS, 'html.parser').find_all('div', class_='layer', recursive=False):
+    layers.append(l)
+
+root = BeautifulSoup('<div id="grRoot"></div>', 'html.parser').div
+VARS = {'--text2': '--mute', '--acc': '--pick', '--bg3': '--soft', '--border': '--edge', '--art': '--g-art', '--adj': '--g-adj',
+        '--noun': '--g-noun', '--verb': '--g-verb', '--prep': '--g-prep', '--conj': '--g-conj', '--text': '--ink'}
+secs = 0
+for l in layers:
+    for s in l.select('div.sec'):
+        secs += 1
+        badge = s.select_one('span.badge')
+        lv = [c for c in badge.get('class', []) if c in ('a1', 'a2', 'b1', 'b2')][0] if badge else 'a1'
+        s['data-lv'] = lv
+        if not s.get('id'):
+            s['id'] = 'sec' + str(secs)
+        s['data-topic'] = s['id']
+        sh = s.select_one('div.sh')
+        if sh.has_attr('onclick'):
+            del sh['onclick']
+        sh['data-gr'] = 'tog'
+        sh['role'] = 'button'
+        sh['tabindex'] = '0'
+        sh['aria-expanded'] = 'false'
+        chev = s.select_one('span.chev')
+        chev['class'] = ['chev']
+        body = s.select_one('div.sb2')
+        body['class'] = ['sb2', 'hide']
+    root.append(l)
+
+# legend + filter bar
+head = BeautifulSoup('''
+<div class="bar"><input type="search" id="grQ" placeholder="Search grammar (relative, Dativ, wenn, passive…)" aria-label="Search grammar">
+<div class="lvs" role="group" aria-label="Level"><button type="button" data-gr="lv" data-v="all" class="on">All</button><button type="button" data-gr="lv" data-v="a1">A1</button><button type="button" data-gr="lv" data-v="a2">A2</button><button type="button" data-gr="lv" data-v="b1">B1</button><button type="button" data-gr="lv" data-v="b2">B2</button></div>
+<div class="acts"><button type="button" data-gr="all" data-v="1">Expand all</button><button type="button" data-gr="all" data-v="0">Collapse all</button></div>
+<p class="gcount" id="grCount" aria-live="polite"></p></div>
+<div class="legend"><b>Colours:</b> <span class="art">Article</span> <span class="adj">Adjective</span> <span class="noun">Noun</span> <span class="verb">Verb</span> <span class="prep">Preposition</span> <span class="conj">Conjunction</span></div>
+<div class="layers-nav" id="grNav"></div>
+''', 'html.parser')
+root.insert(0, head)
+nav = root.find(id='grNav')
+for l in layers:
+    t = l.select_one('div.ltitle')
+    num = t.select_one('span.lnum').get_text(strip=True)
+    title = t.get_text(' ', strip=True)[len(num):].strip()
+    b = soup.new_tag('button', type='button')
+    b['data-gr'] = 'layer'
+    b['data-t'] = l['id']
+    b.string = f'{num} · {title.split("—")[0].strip()}'
+    nav.append(b)
+
+# tables with up to three columns stack into labelled cards on phones; wider ones scroll sideways
+for t in root.find_all('table'):
+    rows = t.find_all('tr')
+    heads = [th.get_text(' ', strip=True) for th in rows[0].find_all('th')] if rows and rows[0].find('th') else []
+    if heads and len(heads) <= 3:
+        t['class'] = t.get('class', []) + ['stack']
+        for r in rows[1:]:
+            for i, td in enumerate(r.find_all('td')):
+                if i < len(heads) and heads[i]:
+                    td['data-l'] = heads[i]
+
+# prefix every class and id
+for tag in root.find_all(True):
+    if tag.has_attr('class'):
+        tag['class'] = ['g-' + c for c in tag['class']]
+    if tag.has_attr('id') and tag['id'] not in ('grRoot', 'grQ', 'grCount', 'grNav'):
+        tag['id'] = 'g-' + tag['id']
+    if tag.has_attr('style'):
+        st = tag['style']
+        for a, b in VARS.items():
+            st = st.replace(f'var({a})', f'var({b})')
+        tag['style'] = st
+out = str(root)
+out = out.replace('&amp;amp;', '&amp;')
+open(os.path.join(HERE, 'grammar_fragment.html'), 'w', encoding='utf8').write(out)
+print('layers', len(layers), 'sections', secs, 'bytes', len(out.encode('utf8')))

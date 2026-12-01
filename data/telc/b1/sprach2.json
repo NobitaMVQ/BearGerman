@@ -34,43 +34,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "mir"
+    "answer": "mir",
+    "g": "pers-pron"
    },
    {
     "n": 2,
-    "answer": "für"
+    "answer": "für",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "keine"
+    "answer": "keine",
+    "g": "negation"
    },
    {
     "n": 4,
-    "answer": "mit"
+    "answer": "mit",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "gute"
+    "answer": "gute",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "am"
+    "answer": "am",
+    "g": "prep"
    },
    {
     "n": 7,
-    "answer": "dass"
+    "answer": "dass",
+    "g": "conj"
    },
    {
     "n": 8,
-    "answer": "bis"
+    "answer": "bis",
+    "g": "conj"
    },
    {
     "n": 9,
-    "answer": "pro"
+    "answer": "pro",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "möchte"
+    "answer": "möchte",
+    "g": "konj2"
    }
   ]
  },
@@ -111,43 +121,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "WOCHENENDE"
+    "answer": "WOCHENENDE",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "FÜR"
+    "answer": "FÜR",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "MÖCHTE"
+    "answer": "MÖCHTE",
+    "g": "konj2"
    },
    {
     "n": 4,
-    "answer": "TAGE"
+    "answer": "TAGE",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "MÜSSEN"
+    "answer": "MÜSSEN",
+    "g": "modal"
    },
    {
     "n": 6,
-    "answer": "OB"
+    "answer": "OB",
+    "g": "conj"
    },
    {
     "n": 7,
-    "answer": "NICHTS"
+    "answer": "NICHTS",
+    "g": "negation"
    },
    {
     "n": 8,
-    "answer": "AUßERDEM"
+    "answer": "AUßERDEM",
+    "g": "conj"
    },
    {
     "n": 9,
-    "answer": "WENN"
+    "answer": "WENN",
+    "g": "wenn-als"
    },
    {
     "n": 10,
-    "answer": "VORAUS"
+    "answer": "VORAUS",
+    "g": "vocab"
    }
   ]
  },
@@ -194,43 +214,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "DASS"
+    "answer": "DASS",
+    "g": "conj"
    },
    {
     "n": 2,
-    "answer": "IHRE"
+    "answer": "IHRE",
+    "g": "art-case"
    },
    {
     "n": 3,
-    "answer": "WERDEN"
+    "answer": "WERDEN",
+    "g": "aux"
    },
    {
     "n": 4,
-    "answer": "FRAGEN"
+    "answer": "FRAGEN",
+    "g": "verb-form"
    },
    {
     "n": 5,
-    "answer": "INFORMIERT"
+    "answer": "INFORMIERT",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "HILFT"
+    "answer": "HILFT",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "FÜR"
+    "answer": "FÜR",
+    "g": "prep"
    },
    {
     "n": 8,
-    "answer": "DORT"
+    "answer": "DORT",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "RICHTIGE"
+    "answer": "RICHTIGE",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "IHNEN"
+    "answer": "IHNEN",
+    "g": "pers-pron"
    }
   ]
  },
@@ -272,43 +302,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "SCHNELLE"
+    "answer": "SCHNELLE",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "AUCH"
+    "answer": "AUCH",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "EINIGE"
+    "answer": "EINIGE",
+    "g": "art-case"
    },
    {
     "n": 4,
-    "answer": "SCHON"
+    "answer": "SCHON",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "KÖNNTEN"
+    "answer": "KÖNNTEN",
+    "g": "konj2"
    },
    {
     "n": 6,
-    "answer": "BEIDEN"
+    "answer": "BEIDEN",
+    "g": "verb-form"
    },
    {
     "n": 7,
-    "answer": "WANN"
+    "answer": "WANN",
+    "g": "wenn-als"
    },
    {
     "n": 8,
-    "answer": "MÖCHTE"
+    "answer": "MÖCHTE",
+    "g": "konj2"
    },
    {
     "n": 9,
-    "answer": "OB"
+    "answer": "OB",
+    "g": "conj"
    },
    {
     "n": 10,
-    "answer": "WERDE"
+    "answer": "WERDE",
+    "g": "vocab"
    }
   ]
  },
@@ -348,43 +388,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "KANN"
+    "answer": "KANN",
+    "g": "modal"
    },
    {
     "n": 2,
-    "answer": "DESHALB"
+    "answer": "DESHALB",
+    "g": "conj"
    },
    {
     "n": 3,
-    "answer": "IN"
+    "answer": "IN",
+    "g": "prep"
    },
    {
     "n": 4,
-    "answer": "ABER"
+    "answer": "ABER",
+    "g": "conj"
    },
    {
     "n": 5,
-    "answer": "MIR"
+    "answer": "MIR",
+    "g": "pers-pron"
    },
    {
     "n": 6,
-    "answer": "DIESE"
+    "answer": "DIESE",
+    "g": "art-case"
    },
    {
     "n": 7,
-    "answer": "OB"
+    "answer": "OB",
+    "g": "conj"
    },
    {
     "n": 8,
-    "answer": "WANN"
+    "answer": "WANN",
+    "g": "wenn-als"
    },
    {
     "n": 9,
-    "answer": "KÖNNTEN"
+    "answer": "KÖNNTEN",
+    "g": "konj2"
    },
    {
     "n": 10,
-    "answer": "UNTER"
+    "answer": "UNTER",
+    "g": "prep"
    }
   ]
  },
@@ -425,43 +475,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "IN"
+    "answer": "IN",
+    "g": "prep"
    },
    {
     "n": 2,
-    "answer": "WEIL"
+    "answer": "WEIL",
+    "g": "conj"
    },
    {
     "n": 3,
-    "answer": "MANCHMAL"
+    "answer": "MANCHMAL",
+    "g": "vocab"
    },
    {
     "n": 4,
-    "answer": "SCHON"
+    "answer": "SCHON",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "ABER"
+    "answer": "ABER",
+    "g": "conj"
    },
    {
     "n": 6,
-    "answer": "DER"
+    "answer": "DER",
+    "g": "rel-pron"
    },
    {
     "n": 7,
-    "answer": "DAMIT"
+    "answer": "DAMIT",
+    "g": "conj"
    },
    {
     "n": 8,
-    "answer": "WENN"
+    "answer": "WENN",
+    "g": "wenn-als"
    },
    {
     "n": 9,
-    "answer": "WIE"
+    "answer": "WIE",
+    "g": "conj"
    },
    {
     "n": 10,
-    "answer": "PAAR"
+    "answer": "PAAR",
+    "g": "vocab"
    }
   ]
  },
@@ -501,43 +561,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "SCHON"
+    "answer": "SCHON",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "HÄTTE"
+    "answer": "HÄTTE",
+    "g": "konj2"
    },
    {
     "n": 3,
-    "answer": "ZWAR"
+    "answer": "ZWAR",
+    "g": "conj-pair"
    },
    {
     "n": 4,
-    "answer": "OHNE"
+    "answer": "OHNE",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "JEDEN"
+    "answer": "JEDEN",
+    "g": "art-case"
    },
    {
     "n": 6,
-    "answer": "NICHTS"
+    "answer": "NICHTS",
+    "g": "negation"
    },
    {
     "n": 7,
-    "answer": "TÄGLICH"
+    "answer": "TÄGLICH",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "WIE VIEL"
+    "answer": "WIE VIEL",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "IHNEN"
+    "answer": "IHNEN",
+    "g": "pers-pron"
    },
    {
     "n": 10,
-    "answer": "GEEIGNET"
+    "answer": "GEEIGNET",
+    "g": "verb-form"
    }
   ]
  },
@@ -578,43 +648,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "INTERESSIERT"
+    "answer": "INTERESSIERT",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "ÖFTER"
+    "answer": "ÖFTER",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "NUR"
+    "answer": "NUR",
+    "g": "vocab"
    },
    {
     "n": 4,
-    "answer": "VOR"
+    "answer": "VOR",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "ARBEITEN"
+    "answer": "ARBEITEN",
+    "g": "verb-form"
    },
    {
     "n": 6,
-    "answer": "UNBEKANNT"
+    "answer": "UNBEKANNT",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "MÖGLICH"
+    "answer": "MÖGLICH",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "ERZÄHLT"
+    "answer": "ERZÄHLT",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "WÜRDE"
+    "answer": "WÜRDE",
+    "g": "konj2"
    },
    {
     "n": 10,
-    "answer": "FALLS"
+    "answer": "FALLS",
+    "g": "conj"
    }
   ]
  },
@@ -655,43 +735,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "DARIN"
+    "answer": "DARIN",
+    "g": "da-compound"
    },
    {
     "n": 2,
-    "answer": "NÄMLICH"
+    "answer": "NÄMLICH",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "DANACH"
+    "answer": "DANACH",
+    "g": "conj"
    },
    {
     "n": 4,
-    "answer": "WENN"
+    "answer": "WENN",
+    "g": "wenn-als"
    },
    {
     "n": 5,
-    "answer": "HÄTTE"
+    "answer": "HÄTTE",
+    "g": "konj2"
    },
    {
     "n": 6,
-    "answer": "UNTER"
+    "answer": "UNTER",
+    "g": "prep"
    },
    {
     "n": 7,
-    "answer": "MÖCHTE"
+    "answer": "MÖCHTE",
+    "g": "konj2"
    },
    {
     "n": 8,
-    "answer": "WELCHE"
+    "answer": "WELCHE",
+    "g": "rel-pron"
    },
    {
     "n": 9,
-    "answer": "DABEI"
+    "answer": "DABEI",
+    "g": "da-compound"
    },
    {
     "n": 10,
-    "answer": "ANGEBOT"
+    "answer": "ANGEBOT",
+    "g": "vocab"
    }
   ]
  },
@@ -733,43 +823,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "EINMAL"
+    "answer": "EINMAL",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "NUR"
+    "answer": "NUR",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "KÖNNEN"
+    "answer": "KÖNNEN",
+    "g": "modal"
    },
    {
     "n": 4,
-    "answer": "WENN"
+    "answer": "WENN",
+    "g": "wenn-als"
    },
    {
     "n": 5,
-    "answer": "STATT"
+    "answer": "STATT",
+    "g": "prep"
    },
    {
     "n": 6,
-    "answer": "GANZ"
+    "answer": "GANZ",
+    "g": "vocab"
    },
    {
     "n": 7,
-    "answer": "BEI"
+    "answer": "BEI",
+    "g": "prep"
    },
    {
     "n": 8,
-    "answer": "GARANTIEREN"
+    "answer": "GARANTIEREN",
+    "g": "verb-form"
    },
    {
     "n": 9,
-    "answer": "BEREITS"
+    "answer": "BEREITS",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "MACHEN"
+    "answer": "MACHEN",
+    "g": "verb-form"
    }
   ]
  },
@@ -812,43 +912,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "ENTDECKT"
+    "answer": "ENTDECKT",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "WEIL"
+    "answer": "WEIL",
+    "g": "conj"
    },
    {
     "n": 3,
-    "answer": "WENN"
+    "answer": "WENN",
+    "g": "wenn-als"
    },
    {
     "n": 4,
-    "answer": "OFT"
+    "answer": "OFT",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "KENNEN"
+    "answer": "KENNEN",
+    "g": "verb-form"
    },
    {
     "n": 6,
-    "answer": "ABER"
+    "answer": "ABER",
+    "g": "conj"
    },
    {
     "n": 7,
-    "answer": "UNS"
+    "answer": "UNS",
+    "g": "pers-pron"
    },
    {
     "n": 8,
-    "answer": "WÜRDEN"
+    "answer": "WÜRDEN",
+    "g": "konj2"
    },
    {
     "n": 9,
-    "answer": "PAAR"
+    "answer": "PAAR",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "EINMAL"
+    "answer": "EINMAL",
+    "g": "vocab"
    }
   ]
  },
@@ -885,43 +995,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "AUFTRAG"
+    "answer": "AUFTRAG",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "STATTFINDEN"
+    "answer": "STATTFINDEN",
+    "g": "verb-form"
    },
    {
     "n": 3,
-    "answer": "INFORMATIONEN"
+    "answer": "INFORMATIONEN",
+    "g": "verb-form"
    },
    {
     "n": 4,
-    "answer": "NENNEN"
+    "answer": "NENNEN",
+    "g": "verb-form"
    },
    {
     "n": 5,
-    "answer": "GEEIGNET"
+    "answer": "GEEIGNET",
+    "g": "verb-form"
    },
    {
     "n": 6,
-    "answer": "WEGEN"
+    "answer": "WEGEN",
+    "g": "prep"
    },
    {
     "n": 7,
-    "answer": "NUN"
+    "answer": "NUN",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "AM"
+    "answer": "AM",
+    "g": "prep"
    },
    {
     "n": 9,
-    "answer": "TERMIN"
+    "answer": "TERMIN",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "WÄREN"
+    "answer": "WÄREN",
+    "g": "konj2"
    }
   ],
   "damaged": true,
@@ -965,43 +1085,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "SONDERN"
+    "answer": "SONDERN",
+    "g": "conj-pair"
    },
    {
     "n": 2,
-    "answer": "SAGT"
+    "answer": "SAGT",
+    "g": "vocab"
    },
    {
     "n": 3,
-    "answer": "BEIM"
+    "answer": "BEIM",
+    "g": "prep"
    },
    {
     "n": 4,
-    "answer": "WELCHEN"
+    "answer": "WELCHEN",
+    "g": "question-word"
    },
    {
     "n": 5,
-    "answer": "SOLLTE"
+    "answer": "SOLLTE",
+    "g": "modal"
    },
    {
     "n": 6,
-    "answer": "WEGEN"
+    "answer": "WEGEN",
+    "g": "prep"
    },
    {
     "n": 7,
-    "answer": "VON"
+    "answer": "VON",
+    "g": "prep"
    },
    {
     "n": 8,
-    "answer": "AUF"
+    "answer": "AUF",
+    "g": "prep"
    },
    {
     "n": 9,
-    "answer": "WÜRDE"
+    "answer": "WÜRDE",
+    "g": "konj2"
    },
    {
     "n": 10,
-    "answer": "WEIL"
+    "answer": "WEIL",
+    "g": "conj"
    }
   ]
  },
@@ -1042,43 +1172,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "DARÜBER"
+    "answer": "DARÜBER",
+    "g": "da-compound"
    },
    {
     "n": 2,
-    "answer": "SEIT"
+    "answer": "SEIT",
+    "g": "conj"
    },
    {
     "n": 3,
-    "answer": "SPRECHEN"
+    "answer": "SPRECHEN",
+    "g": "verb-form"
    },
    {
     "n": 4,
-    "answer": "WENIG"
+    "answer": "WENIG",
+    "g": "art-case"
    },
    {
     "n": 5,
-    "answer": "SEHR"
+    "answer": "SEHR",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "MÖCHTE"
+    "answer": "MÖCHTE",
+    "g": "konj2"
    },
    {
     "n": 7,
-    "answer": "HÄTTE"
+    "answer": "HÄTTE",
+    "g": "konj2"
    },
    {
     "n": 8,
-    "answer": "WIE VIELE"
+    "answer": "WIE VIELE",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "DAFÜR"
+    "answer": "DAFÜR",
+    "g": "da-compound"
    },
    {
     "n": 10,
-    "answer": "AUF"
+    "answer": "AUF",
+    "g": "prep"
    }
   ]
  },
@@ -1117,43 +1257,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "MICH"
+    "answer": "MICH",
+    "g": "pers-pron"
    },
    {
     "n": 2,
-    "answer": "BEKANNTE"
+    "answer": "BEKANNTE",
+    "g": "verb-form"
    },
    {
     "n": 3,
-    "answer": "DAFÜR"
+    "answer": "DAFÜR",
+    "g": "da-compound"
    },
    {
     "n": 4,
-    "answer": "AN"
+    "answer": "AN",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "WELCHE"
+    "answer": "WELCHE",
+    "g": "question-word"
    },
    {
     "n": 6,
-    "answer": "DASS"
+    "answer": "DASS",
+    "g": "conj"
    },
    {
     "n": 7,
-    "answer": "SEHR"
+    "answer": "SEHR",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "KANN"
+    "answer": "KANN",
+    "g": "modal"
    },
    {
     "n": 9,
-    "answer": "MIT"
+    "answer": "MIT",
+    "g": "prep"
    },
    {
     "n": 10,
-    "answer": "BEREITS"
+    "answer": "BEREITS",
+    "g": "vocab"
    }
   ]
  },
@@ -1193,43 +1343,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "IN"
+    "answer": "IN",
+    "g": "prep"
    },
    {
     "n": 2,
-    "answer": "WEIL"
+    "answer": "WEIL",
+    "g": "conj"
    },
    {
     "n": 3,
-    "answer": "MANCHMAL"
+    "answer": "MANCHMAL",
+    "g": "vocab"
    },
    {
     "n": 4,
-    "answer": "SCHON"
+    "answer": "SCHON",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "ABER"
+    "answer": "ABER",
+    "g": "conj"
    },
    {
     "n": 6,
-    "answer": "DER"
+    "answer": "DER",
+    "g": "rel-pron"
    },
    {
     "n": 7,
-    "answer": "DAMIT"
+    "answer": "DAMIT",
+    "g": "conj"
    },
    {
     "n": 8,
-    "answer": "WENN"
+    "answer": "WENN",
+    "g": "wenn-als"
    },
    {
     "n": 9,
-    "answer": "WIE"
+    "answer": "WIE",
+    "g": "conj"
    },
    {
     "n": 10,
-    "answer": "PAAR"
+    "answer": "PAAR",
+    "g": "vocab"
    }
   ]
  },
@@ -1270,43 +1430,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "MUSS"
+    "answer": "MUSS",
+    "g": "modal"
    },
    {
     "n": 2,
-    "answer": "NACH"
+    "answer": "NACH",
+    "g": "prep"
    },
    {
     "n": 3,
-    "answer": "DIE"
+    "answer": "DIE",
+    "g": "rel-pron"
    },
    {
     "n": 4,
-    "answer": "WÄRE"
+    "answer": "WÄRE",
+    "g": "konj2"
    },
    {
     "n": 5,
-    "answer": "GEEIGNET"
+    "answer": "GEEIGNET",
+    "g": "verb-form"
    },
    {
     "n": 6,
-    "answer": "WO"
+    "answer": "WO",
+    "g": "question-word"
    },
    {
     "n": 7,
-    "answer": "GERNE"
+    "answer": "GERNE",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "DER"
+    "answer": "DER",
+    "g": "art-case"
    },
    {
     "n": 9,
-    "answer": "WENN"
+    "answer": "WENN",
+    "g": "wenn-als"
    },
    {
     "n": 10,
-    "answer": "SCHON"
+    "answer": "SCHON",
+    "g": "vocab"
    }
   ]
  },
@@ -1347,43 +1517,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "ANZEIGE"
+    "answer": "ANZEIGE",
+    "g": "vocab"
    },
    {
     "n": 2,
-    "answer": "ALS"
+    "answer": "ALS",
+    "g": "wenn-als"
    },
    {
     "n": 3,
-    "answer": "DASS"
+    "answer": "DASS",
+    "g": "conj"
    },
    {
     "n": 4,
-    "answer": "FÜR"
+    "answer": "FÜR",
+    "g": "prep"
    },
    {
     "n": 5,
-    "answer": "SCHON"
+    "answer": "SCHON",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "ÜBER"
+    "answer": "ÜBER",
+    "g": "prep"
    },
    {
     "n": 7,
-    "answer": "FÄCHER"
+    "answer": "FÄCHER",
+    "g": "vocab"
    },
    {
     "n": 8,
-    "answer": "MIT"
+    "answer": "MIT",
+    "g": "prep"
    },
    {
     "n": 9,
-    "answer": "PROGRAMM"
+    "answer": "PROGRAMM",
+    "g": "vocab"
    },
    {
     "n": 10,
-    "answer": "BESCHEID"
+    "answer": "BESCHEID",
+    "g": "vocab"
    }
   ]
  },
@@ -1423,43 +1603,53 @@
   "blanks": [
    {
     "n": 1,
-    "answer": "MUSSTE"
+    "answer": "MUSSTE",
+    "g": "modal"
    },
    {
     "n": 2,
-    "answer": "SEIT"
+    "answer": "SEIT",
+    "g": "conj"
    },
    {
     "n": 3,
-    "answer": "KEINE"
+    "answer": "KEINE",
+    "g": "negation"
    },
    {
     "n": 4,
-    "answer": "PAAR"
+    "answer": "PAAR",
+    "g": "vocab"
    },
    {
     "n": 5,
-    "answer": "GLEICHZEITIG"
+    "answer": "GLEICHZEITIG",
+    "g": "vocab"
    },
    {
     "n": 6,
-    "answer": "SONDERN"
+    "answer": "SONDERN",
+    "g": "conj-pair"
    },
    {
     "n": 7,
-    "answer": "WÜRDEN"
+    "answer": "WÜRDEN",
+    "g": "konj2"
    },
    {
     "n": 8,
-    "answer": "ZUSÄTZLICHE"
+    "answer": "ZUSÄTZLICHE",
+    "g": "vocab"
    },
    {
     "n": 9,
-    "answer": "UNTERLAGEN"
+    "answer": "UNTERLAGEN",
+    "g": "verb-form"
    },
    {
     "n": 10,
-    "answer": "NÄCHSTE"
+    "answer": "NÄCHSTE",
+    "g": "verb-form"
    }
   ]
  },
@@ -1488,7 +1678,8 @@
      "deine",
      "deinen"
     ],
-    "answer": "deinen"
+    "answer": "deinen",
+    "g": "art-case"
    },
    {
     "n": 2,
@@ -1497,7 +1688,8 @@
      "obwohl",
      "weil"
     ],
-    "answer": "weil"
+    "answer": "weil",
+    "g": "conj"
    },
    {
     "n": 3,
@@ -1506,7 +1698,8 @@
      "schon",
      "weiterhin"
     ],
-    "answer": "noch"
+    "answer": "noch",
+    "g": "vocab"
    },
    {
     "n": 4,
@@ -1515,7 +1708,8 @@
      "Vor",
      "Zu"
     ],
-    "answer": "Für"
+    "answer": "Für",
+    "g": "prep"
    },
    {
     "n": 5,
@@ -1524,7 +1718,8 @@
      "neuen",
      "neuer"
     ],
-    "answer": "neuen"
+    "answer": "neuen",
+    "g": "adj-ending"
    },
    {
     "n": 6,
@@ -1533,7 +1728,8 @@
      "ja",
      "mal"
     ],
-    "answer": "ja"
+    "answer": "ja",
+    "g": "vocab"
    },
    {
     "n": 7,
@@ -1542,7 +1738,8 @@
      "Darauf",
      "Darüber"
     ],
-    "answer": "Darauf"
+    "answer": "Darauf",
+    "g": "da-compound"
    },
    {
     "n": 8,
@@ -1551,7 +1748,8 @@
      "wäre",
      "würde"
     ],
-    "answer": "wäre"
+    "answer": "wäre",
+    "g": "konj2"
    },
    {
     "n": 9,
@@ -1560,7 +1758,8 @@
      "trotz",
      "wegen"
     ],
-    "answer": "trotz"
+    "answer": "trotz",
+    "g": "vocab"
    },
    {
     "n": 10,
@@ -1569,7 +1768,8 @@
      "könnten",
      "konnten"
     ],
-    "answer": "können"
+    "answer": "können",
+    "g": "modal"
    }
   ]
  }

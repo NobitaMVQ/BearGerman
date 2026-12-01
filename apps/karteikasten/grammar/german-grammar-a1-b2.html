@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>German Grammar A1–B2</title>
+<style>
+:root {
+  --bg:#0f172a;--bg2:#1e293b;--bg3:#334155;--text:#e2e8f0;--text2:#94a3b8;
+  --border:#334155;--acc:#3b82f6;
+  --art:#60a5fa;--adj:#fb923c;--noun:#4ade80;--verb:#c084fc;--prep:#f87171;--conj:#fbbf24;
+}
+[data-theme="light"]{
+  --bg:#f8fafc;--bg2:#fff;--bg3:#f1f5f9;--text:#0f172a;--text2:#475569;--border:#e2e8f0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);display:flex;min-height:100vh;line-height:1.5}
+#sidebar{width:240px;min-width:240px;background:var(--bg2);border-right:1px solid var(--border);height:100vh;position:sticky;top:0;overflow-y:auto;padding-bottom:2rem}
+.sb-head{padding:.75rem 1rem 1rem;border-bottom:1px solid var(--border)}
+.sb-head h2{font-size:.95rem;font-weight:800}
+.sb-head p{font-size:.7rem;color:var(--text2);margin-top:.2rem}
+.sb-cat{padding:.6rem 1rem .2rem;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--text2);margin-top:.25rem}
+.sb-a{display:block;padding:.28rem 1rem;font-size:.8rem;color:var(--text2);text-decoration:none;border-left:2px solid transparent;transition:all .12s}
+.sb-a:hover,.sb-a.act{color:var(--text);background:var(--bg3);border-left-color:var(--acc)}
+.sb-a.sub{padding-left:1.75rem;font-size:.75rem}
+#main{flex:1;padding:2rem 2.5rem;max-width:900px;overflow-x:hidden}
+#topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--border)}
+#topbar h1{font-size:1.4rem;font-weight:800}
+.tbtn{background:var(--bg3);border:1px solid var(--border);color:var(--text);padding:.35rem .8rem;border-radius:6px;cursor:pointer;font-size:.8rem}
+.legend{display:flex;gap:.75rem;flex-wrap:wrap;padding:.6rem 1rem;background:var(--bg2);border:1px solid var(--border);border-radius:8px;margin-bottom:2rem;font-size:.78rem;align-items:center}
+.li{display:flex;align-items:center;gap:.35rem}
+.ld{width:9px;height:9px;border-radius:50%}
+.layer{margin-bottom:3rem}
+.ltitle{font-size:1.25rem;font-weight:800;display:flex;align-items:center;gap:.6rem;margin-bottom:.25rem}
+.lnum{background:var(--acc);color:#fff;width:1.8rem;height:1.8rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:700;flex-shrink:0}
+.lsub{color:var(--text2);font-size:.85rem;margin-bottom:1.25rem;padding-left:2.4rem}
+.sec{background:var(--bg2);border:1px solid var(--border);border-radius:10px;margin-bottom:1.25rem;overflow:hidden}
+.sh{display:flex;align-items:center;justify-content:space-between;padding:.75rem 1.1rem;cursor:pointer;user-select:none;border-bottom:1px solid var(--border)}
+.sh:hover{background:var(--bg3)}
+.sh-title{font-size:.9rem;font-weight:700;display:flex;align-items:center;gap:.5rem}
+.sb2{padding:1.1rem}
+.sb2.hide{display:none}
+.chev{transition:transform .2s;color:var(--text2);font-size:.9rem}
+.chev.open{transform:rotate(180deg)}
+.badge{display:inline-block;padding:.1rem .35rem;border-radius:3px;font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.a1{background:#16a34a22;color:#4ade80;border:1px solid #16a34a44}
+.a2{background:#2563eb22;color:#60a5fa;border:1px solid #2563eb44}
+.b1{background:#7c3aed22;color:#c084fc;border:1px solid #7c3aed44}
+.b2{background:#dc262622;color:#f87171;border:1px solid #dc262644}
+table{width:100%;border-collapse:collapse;font-size:.83rem;margin:.75rem 0}
+th{background:var(--bg3);padding:.45rem .7rem;text-align:left;font-weight:700;color:var(--text2);font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+td{padding:.45rem .7rem;border-top:1px solid var(--border)}
+tr:hover td{background:var(--bg3)}
+td.hl{font-weight:700;color:var(--art)}
+td.hl2{font-weight:700;color:var(--adj)}
+.ex{background:var(--bg3);border-left:3px solid var(--acc);border-radius:0 6px 6px 0;padding:.55rem 1rem;margin-bottom:.45rem}
+.de{font-weight:600;font-size:.9rem}
+.en{font-size:.75rem;color:var(--text2);margin-top:.15rem}
+.art{color:var(--art);font-weight:700}
+.adj{color:var(--adj);font-weight:700}
+.noun{color:var(--noun);font-weight:700}
+.verb{color:var(--verb);font-weight:700}
+.prep{color:var(--prep);font-weight:700}
+.conj{color:var(--conj);font-weight:700}
+.rule{background:#1e3a5f33;border:1px solid #3b82f644;border-radius:8px;padding:.75rem 1rem;margin:.6rem 0;font-size:.83rem}
+.rule-l{font-size:.65rem;font-weight:700;text-transform:uppercase;color:var(--art);letter-spacing:.07em;margin-bottom:.3rem}
+.tip{background:#fbbf2411;border:1px solid #fbbf2444;border-radius:8px;padding:.75rem 1rem;margin:.6rem 0;font-size:.83rem}
+.tip-l{font-size:.65rem;font-weight:700;text-transform:uppercase;color:#fbbf24;letter-spacing:.07em;margin-bottom:.3rem}
+h3{font-size:.88rem;font-weight:700;margin:.9rem 0 .4rem;color:var(--text)}
+p{font-size:.83rem;color:var(--text2);line-height:1.6;margin-bottom:.4rem}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:.6rem 0}
+.cbox{background:var(--bg3);border-radius:8px;padding:.85rem}
+.cbox-t{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text2);margin-bottom:.4rem}
+ul.gl{list-style:none;padding:0}
+ul.gl li{padding:.2rem 0;font-size:.83rem;color:var(--text2);display:flex;gap:.4rem}
+ul.gl li::before{content:"→";color:var(--acc);flex-shrink:0}
+.hr{height:1px;background:var(--border);margin:1rem 0}
+.cc{background:var(--bg3);border-radius:8px;padding:.85rem;margin-bottom:.6rem}
+.cc-n{font-size:.95rem;font-weight:700;margin-bottom:.15rem}
+.cc-q{font-size:.72rem;color:var(--text2);margin-bottom:.4rem}
+td.case-nom{color:#4ade80;font-weight:700}
+td.case-akk{color:#60a5fa;font-weight:700}
+td.case-dat{color:#fb923c;font-weight:700}
+td.case-gen{color:#c084fc;font-weight:700}
+#sidebar-overlay{display:none;position:fixed;inset:0;background:#0008;z-index:99}
+#sidebar-overlay.show{display:block}
+#sidebar.mobile-open{display:flex!important;flex-direction:column;position:fixed;top:0;left:0;height:100vh;z-index:100;box-shadow:4px 0 24px #0006}
+@media(max-width:768px){#sidebar{display:none}#main{padding:1rem}.cols2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div id="sidebar-overlay" onclick="closeSidebar()"></div>
+<nav id="sidebar">
+  <div class="sb-head"><h2>🇩🇪 German Grammar</h2><p>A1–B2 Complete Reference</p></div>
+  <div class="sb-cat">Layer 1 — Cases</div>
+  <a class="sb-a" href="#cases">The Case System</a>
+  <a class="sb-a sub" href="#nominativ">Nominativ</a>
+  <a class="sb-a sub" href="#akkusativ">Akkusativ</a>
+  <a class="sb-a sub" href="#dativ">Dativ</a>
+  <a class="sb-a sub" href="#genitiv">Genitiv</a>
+  <div class="sb-cat">Layer 2 — Articles</div>
+  <a class="sb-a" href="#articles">Articles &amp; Determiners</a>
+  <a class="sb-a sub" href="#def-art">Definite (der/die/das)</a>
+  <a class="sb-a sub" href="#indef-art">Indefinite (ein/eine)</a>
+  <a class="sb-a sub" href="#kein">Kein / Keine</a>
+  <a class="sb-a sub" href="#poss-art">Possessives</a>
+  <div class="sb-cat">Layer 3 — Adjectives</div>
+  <a class="sb-a" href="#adj-endings">Adjective Endings</a>
+  <a class="sb-a sub" href="#adj-weak">Weak (after der/die/das)</a>
+  <a class="sb-a sub" href="#adj-mixed">Mixed (after ein/kein)</a>
+  <a class="sb-a sub" href="#adj-strong">Strong (no article)</a>
+  <div class="sb-cat">Layer 4 — Pronouns</div>
+  <a class="sb-a" href="#pronouns">Pronouns</a>
+  <a class="sb-a sub" href="#personal">Personal Pronouns</a>
+  <a class="sb-a sub" href="#reflexive">Reflexive</a>
+  <a class="sb-a sub" href="#rel-pron">Relative Pronouns</a>
+  <div class="sb-cat">Layer 5 — Verbs</div>
+  <a class="sb-a" href="#verbs">Verbs &amp; Tenses</a>
+  <a class="sb-a sub" href="#present">Present Tense</a>
+  <a class="sb-a sub" href="#separable">Separable Verbs</a>
+  <a class="sb-a sub" href="#modal">Modal Verbs</a>
+  <a class="sb-a sub" href="#perfekt">Perfekt</a>
+  <a class="sb-a sub" href="#praeteritum">Präteritum</a>
+  <a class="sb-a sub" href="#futur">Futur I</a>
+  <a class="sb-a sub" href="#passiv">Passiv</a>
+  <a class="sb-a sub" href="#konjunktiv">Konjunktiv II</a>
+  <div class="sb-cat">Layer 6 — Structure</div>
+  <a class="sb-a" href="#sentence">Sentence Structure</a>
+  <a class="sb-a sub" href="#word-order">Word Order (V2)</a>
+  <a class="sb-a sub" href="#questions">Questions</a>
+  <a class="sb-a sub" href="#negation">Negation</a>
+  <a class="sb-a sub" href="#conjunctions">Conjunctions</a>
+  <a class="sb-a sub" href="#rel-clauses">Relative Clauses</a>
+  <a class="sb-a sub" href="#infinitive">Infinitive Constructions</a>
+  <div class="sb-cat">Layer 7 — Prepositions</div>
+  <a class="sb-a" href="#prepositions">Prepositions by Case</a>
+  <a class="sb-a sub" href="#prep-akk">Akkusativ</a>
+  <a class="sb-a sub" href="#prep-dat">Dativ</a>
+  <a class="sb-a sub" href="#prep-wechsel">Wechselpräpositionen</a>
+  <a class="sb-a sub" href="#prep-gen">Genitiv</a>
+  <div class="sb-cat">Layer 8 — Comparison</div>
+  <a class="sb-a" href="#comparison">Comparison</a>
+  <a class="sb-a sub" href="#komparativ">Komparativ</a>
+  <a class="sb-a sub" href="#superlativ">Superlativ</a>
+</nav>
+
+<main id="main">
+<div id="topbar">
+  <div style="display:flex;align-items:center;gap:.6rem">
+    <button class="tbtn" onclick="toggleSidebar()" id="sbbtn" title="Toggle navigation">☰ Contents</button>
+    <h1>German Grammar A1–B2</h1>
+  </div>
+  <button class="tbtn" onclick="toggleTheme()" id="thbtn">☀ Light Mode</button>
+</div>
+
+<div class="legend">
+  <span style="font-size:.75rem;font-weight:700;color:var(--text2)">Colors:</span>
+  <span class="li"><span class="ld" style="background:var(--art)"></span><span class="art">Article</span></span>
+  <span class="li"><span class="ld" style="background:var(--adj)"></span><span class="adj">Adjective</span></span>
+  <span class="li"><span class="ld" style="background:var(--noun)"></span><span class="noun">Noun</span></span>
+  <span class="li"><span class="ld" style="background:var(--verb)"></span><span class="verb">Verb</span></span>
+  <span class="li"><span class="ld" style="background:var(--prep)"></span><span class="prep">Preposition</span></span>
+  <span class="li"><span class="ld" style="background:var(--conj)"></span><span class="conj">Conjunction</span></span>
+</div>
+
+<!-- ====== LAYER 1: CASES ====== -->
+<div class="layer" id="cases">
+  <div class="ltitle"><span class="lnum">1</span> The Case System — Fälle</div>
+  <p class="lsub">The spine of German grammar. Every article, adjective, and pronoun changes form depending on the noun's role in the sentence.</p>
+
+  <div class="sec">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">What Are Cases? <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>German has four cases. The case of a noun tells you <strong>what role it plays</strong> in the sentence — subject, object, receiver, or possessor. This changes the form of the article (and adjective) in front of it.</p>
+      <div class="rule"><div class="rule-l">The Key Questions</div>
+        <strong>Nominativ</strong> — Wer? Was? (who/what is doing it?)<br>
+        <strong>Akkusativ</strong> — Wen? Was? (who/what is being acted on?)<br>
+        <strong>Dativ</strong> — Wem? (to/for whom?)<br>
+        <strong>Genitiv</strong> — Wessen? (whose?)
+      </div>
+      <p>The same noun phrase in all 4 cases (masculine noun: <em>Mann</em>):</p>
+      <table>
+        <tr><th>Case</th><th>German</th><th>Role</th></tr>
+        <tr><td><span class="case-nom">Nominativ</span></td><td><span class="art">Der</span> <span class="noun">Mann</span> <span class="verb">schläft</span>.</td><td>The man is sleeping. (subject)</td></tr>
+        <tr><td><span class="case-akk">Akkusativ</span></td><td>Ich <span class="verb">sehe</span> <span class="art">den</span> <span class="noun">Mann</span>.</td><td>I see the man. (direct object)</td></tr>
+        <tr><td><span class="case-dat">Dativ</span></td><td>Ich <span class="verb">gebe</span> <span class="art">dem</span> <span class="noun">Mann</span> das Buch.</td><td>I give the man the book. (indirect object)</td></tr>
+        <tr><td><span class="case-gen">Genitiv</span></td><td>Das ist das Buch <span class="art">des</span> <span class="noun">Mannes</span>.</td><td>That is the man's book. (possession)</td></tr>
+      </table>
+      <div class="tip"><div class="tip-l">Tip</div>Notice how only the article changes (der → den → dem → des), not the noun itself — except Genitiv adds -s/-es to masculine/neuter nouns.</div>
+    </div>
+  </div>
+
+  <div class="sec" id="nominativ">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Nominativ <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Used for the <strong>subject</strong> — the person or thing performing the action. Ask: <em>Wer? Was?</em></p>
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">Definite</div>der / die / das / die</div>
+        <div class="cbox"><div class="cbox-t">Indefinite</div>ein / eine / ein / —</div>
+      </div>
+      <div class="ex"><div class="de"><span class="art">Der</span> <span class="noun">Hund</span> <span class="verb">bellt</span>.</div><div class="en">The dog is barking.</div></div>
+      <div class="ex"><div class="de"><span class="art">Eine</span> <span class="noun">Frau</span> <span class="verb">wartet</span>.</div><div class="en">A woman is waiting.</div></div>
+      <div class="ex"><div class="de"><span class="art">Das</span> <span class="noun">Kind</span> <span class="verb">spielt</span>.</div><div class="en">The child is playing.</div></div>
+      <div class="ex"><div class="de"><span class="art">Die</span> <span class="noun">Bücher</span> <span class="verb">sind</span> neu.</div><div class="en">The books are new.</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="akkusativ">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Akkusativ <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Used for the <strong>direct object</strong> — what the action is done to. Ask: <em>Wen? Was?</em></p>
+      <div class="rule"><div class="rule-l">Key change</div>Only <strong>masculine</strong> changes in Akkusativ: <strong>der → den</strong>, <strong>ein → einen</strong>. Feminine, neuter, plural stay the same as Nominativ.</div>
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">Definite</div>den / die / das / die</div>
+        <div class="cbox"><div class="cbox-t">Indefinite</div>einen / eine / ein / —</div>
+      </div>
+      <div class="ex"><div class="de">Ich <span class="verb">kaufe</span> <span class="art">den</span> <span class="noun">Mantel</span>. <span style="color:var(--text2);font-size:.8rem">(masc → den)</span></div><div class="en">I'm buying the coat.</div></div>
+      <div class="ex"><div class="de">Sie <span class="verb">trinkt</span> <span class="art">einen</span> <span class="noun">Kaffee</span>.</div><div class="en">She's drinking a coffee.</div></div>
+      <div class="ex"><div class="de">Er <span class="verb">liest</span> <span class="art">die</span> <span class="noun">Zeitung</span>. <span style="color:var(--text2);font-size:.8rem">(fem → same)</span></div><div class="en">He reads the newspaper.</div></div>
+      <div class="ex"><div class="de">Wir <span class="verb">essen</span> <span class="art">das</span> <span class="noun">Brot</span>. <span style="color:var(--text2);font-size:.8rem">(neut → same)</span></div><div class="en">We eat the bread.</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="dativ">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Dativ <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Used for the <strong>indirect object</strong> — the recipient or beneficiary of an action. Ask: <em>Wem?</em> Also required after certain prepositions (see Layer 7).</p>
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">Definite</div>dem / der / dem / den</div>
+        <div class="cbox"><div class="cbox-t">Indefinite</div>einem / einer / einem / —</div>
+      </div>
+      <div class="tip"><div class="tip-l">Plural Dativ</div>Plural nouns in Dativ add <strong>-n</strong> if they don't already end in -n: <em>die Kinder → den Kindern</em>, <em>die Männer → den Männern</em>.</div>
+      <div class="ex"><div class="de">Ich <span class="verb">gebe</span> <span class="art">dem</span> <span class="noun">Kind</span> ein Buch.</div><div class="en">I give the child a book.</div></div>
+      <div class="ex"><div class="de">Er <span class="verb">hilft</span> <span class="art">seiner</span> <span class="noun">Mutter</span>.</div><div class="en">He helps his mother.</div></div>
+      <div class="ex"><div class="de">Sie <span class="verb">schreibt</span> <span class="art">einem</span> <span class="noun">Freund</span>.</div><div class="en">She writes to a friend.</div></div>
+      <div class="ex"><div class="de">Ich <span class="verb">danke</span> <span class="art">den</span> <span class="noun">Kindern</span>.</div><div class="en">I thank the children. (Plural Dativ +n)</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="genitiv">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Genitiv <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Used for <strong>possession or relationship</strong>. Ask: <em>Wessen?</em> In spoken German, <em>von + Dativ</em> is often used instead.</p>
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">Definite</div>des / der / des / der</div>
+        <div class="cbox"><div class="cbox-t">Indefinite</div>eines / einer / eines / —</div>
+      </div>
+      <div class="rule"><div class="rule-l">Noun ending</div>Masculine and neuter nouns add <strong>-(e)s</strong> in Genitiv: <em>des Mannes, des Kindes, des Autos</em>.</div>
+      <div class="ex"><div class="de">Das ist <span class="art">das</span> Auto <span class="art">des</span> <span class="noun">Lehrers</span>.</div><div class="en">That's the teacher's car.</div></div>
+      <div class="ex"><div class="de">Die Farbe <span class="art">des</span> <span class="noun">Himmels</span> ist blau.</div><div class="en">The color of the sky is blue.</div></div>
+      <div class="ex"><div class="de"><span class="prep">Wegen</span> <span class="art">des</span> <span class="noun">Regens</span> bleibe ich zuhause.</div><div class="en">Because of the rain I stay home. (preposition wegen + Genitiv)</div></div>
+      <div class="ex"><div class="de">Das Buch <span class="art">einer</span> <span class="noun">Freundin</span> <span style="color:var(--text2);font-size:.8rem">(indefinite fem)</span></div><div class="en">A friend's book.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== LAYER 2: ARTICLES ====== -->
+<div class="layer" id="articles">
+  <div class="ltitle"><span class="lnum">2</span> Articles &amp; Determiners</div>
+  <p class="lsub">The master table — all article types across all four cases. These forms are the foundation for adjective endings in Layer 3.</p>
+
+  <div class="sec" id="def-art">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Definite Articles — der / die / das <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <table>
+        <tr><th>Case</th><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>Plural</th></tr>
+        <tr><td><span class="case-nom">Nominativ</span></td><td class="hl">der</td><td class="hl">die</td><td class="hl">das</td><td class="hl">die</td></tr>
+        <tr><td><span class="case-akk">Akkusativ</span></td><td class="hl">den</td><td class="hl">die</td><td class="hl">das</td><td class="hl">die</td></tr>
+        <tr><td><span class="case-dat">Dativ</span></td><td class="hl">dem</td><td class="hl">der</td><td class="hl">dem</td><td class="hl">den</td></tr>
+        <tr><td><span class="case-gen">Genitiv</span></td><td class="hl">des</td><td class="hl">der</td><td class="hl">des</td><td class="hl">der</td></tr>
+      </table>
+      <div class="tip"><div class="tip-l">Memory trick</div>The endings follow a pattern. Notice <strong>-em, -er, -em, -en</strong> in Dativ and <strong>-es, -er, -es, -er</strong> in Genitiv. The same endings reappear in adjective declension.</div>
+    </div>
+  </div>
+
+  <div class="sec" id="indef-art">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Indefinite Articles — ein / eine <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>No plural form for indefinite articles (use no article, or <em>einige, manche</em> etc.).</p>
+      <table>
+        <tr><th>Case</th><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>Plural</th></tr>
+        <tr><td><span class="case-nom">Nominativ</span></td><td class="hl">ein</td><td class="hl">eine</td><td class="hl">ein</td><td>—</td></tr>
+        <tr><td><span class="case-akk">Akkusativ</span></td><td class="hl">einen</td><td class="hl">eine</td><td class="hl">ein</td><td>—</td></tr>
+        <tr><td><span class="case-dat">Dativ</span></td><td class="hl">einem</td><td class="hl">einer</td><td class="hl">einem</td><td>—</td></tr>
+        <tr><td><span class="case-gen">Genitiv</span></td><td class="hl">eines</td><td class="hl">einer</td><td class="hl">eines</td><td>—</td></tr>
+      </table>
+      <div class="rule"><div class="rule-l">The ambiguous slots</div><strong>Nom Masc</strong> (ein) and <strong>Nom/Akk Neut</strong> (ein) look the same — no gender marker. This is why adjectives must carry the marker in those slots (→ Layer 3 Mixed).</div>
+      <div class="ex"><div class="de">Ich habe <span class="art">einen</span> <span class="noun">Bruder</span> und <span class="art">eine</span> <span class="noun">Schwester</span>.</div><div class="en">I have a brother and a sister.</div></div>
+      <div class="ex"><div class="de">Ich brauche <span class="art">ein</span> <span class="noun">Messer</span> und <span class="art">einen</span> <span class="noun">Löffel</span>.</div><div class="en">I need a knife (neut, Akk) and a spoon (masc, Akk).</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="kein">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Negation Article — kein / keine <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p><em>Kein/keine</em> negates nouns (use <em>nicht</em> for everything else). It follows the same pattern as <em>ein</em>, but <strong>has plural forms</strong>.</p>
+      <table>
+        <tr><th>Case</th><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>Plural</th></tr>
+        <tr><td><span class="case-nom">Nominativ</span></td><td>kein</td><td>keine</td><td>kein</td><td>keine</td></tr>
+        <tr><td><span class="case-akk">Akkusativ</span></td><td>keinen</td><td>keine</td><td>kein</td><td>keine</td></tr>
+        <tr><td><span class="case-dat">Dativ</span></td><td>keinem</td><td>keiner</td><td>keinem</td><td>keinen</td></tr>
+        <tr><td><span class="case-gen">Genitiv</span></td><td>keines</td><td>keiner</td><td>keines</td><td>keiner</td></tr>
+      </table>
+      <div class="ex"><div class="de">Ich habe <span class="art">keine</span> <span class="noun">Zeit</span>.</div><div class="en">I have no time. (fem Akk)</div></div>
+      <div class="ex"><div class="de">Das ist <span class="art">kein</span> <span class="noun">Problem</span>.</div><div class="en">That's not a problem. (neut Nom)</div></div>
+      <div class="ex"><div class="de">Er hat <span class="art">keinen</span> <span class="noun">Hunger</span>.</div><div class="en">He's not hungry. (masc Akk)</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="poss-art">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Possessive Articles — mein, dein, sein… <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Possessives agree with the <strong>gender of the thing possessed</strong>, not the owner. They all follow the <em>kein</em> pattern exactly.</p>
+      <table>
+        <tr><th>Pronoun</th><th>Possessive</th><th>Meaning</th></tr>
+        <tr><td>ich</td><td class="hl">mein-</td><td>my</td></tr>
+        <tr><td>du</td><td class="hl">dein-</td><td>your (informal sg)</td></tr>
+        <tr><td>er / es</td><td class="hl">sein-</td><td>his / its</td></tr>
+        <tr><td>sie</td><td class="hl">ihr-</td><td>her</td></tr>
+        <tr><td>wir</td><td class="hl">unser-</td><td>our</td></tr>
+        <tr><td>ihr</td><td class="hl">euer-*</td><td>your (informal pl)</td></tr>
+        <tr><td>sie / Sie</td><td class="hl">ihr- / Ihr-</td><td>their / Your (formal)</td></tr>
+      </table>
+      <div class="tip"><div class="tip-l">euer</div><em>euer</em> drops the middle -e- when an ending is added: <em>eu<strong>r</strong>e, eu<strong>r</strong>em, eu<strong>r</strong>en</em>.</div>
+      <div class="ex"><div class="de">Wo ist <span class="art">meine</span> <span class="noun">Tasche</span>?</div><div class="en">Where is my bag? (fem Nom)</div></div>
+      <div class="ex"><div class="de">Ich liebe <span class="art">meinen</span> <span class="noun">Hund</span>.</div><div class="en">I love my dog. (masc Akk → meinen)</div></div>
+      <div class="ex"><div class="de">Er fährt <span class="prep">mit</span> <span class="art">seinem</span> <span class="noun">Auto</span>.</div><div class="en">He drives with his car. (mit + Dativ, neut → seinem)</div></div>
+      <div class="ex"><div class="de">Das ist <span class="art">das</span> Zimmer <span class="art">unserer</span> <span class="noun">Tochter</span>.</div><div class="en">That's our daughter's room. (fem Gen → unserer)</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== LAYER 3: ADJECTIVE ENDINGS ====== -->
+<div class="layer" id="adj-endings">
+  <div class="ltitle"><span class="lnum">3</span> Adjective Endings — Adjektivdeklination</div>
+  <p class="lsub">One unified logic: the adjective ending compensates for what the article doesn't show. If the article clearly marks gender/case, the adjective uses a weak ending. If not, the adjective carries the marker itself.</p>
+
+  <div class="sec">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">The Master Logic <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="rule"><div class="rule-l">The Rule</div>
+        Every noun phrase needs exactly <strong>one strong ending</strong> (the endings of the definite article: -r, -e, -s, -m, -n).<br><br>
+        → If the <strong>article carries it</strong> (der, die, das, den, dem…): adjective gets a <strong>weak</strong> ending (-e or -en).<br>
+        → If the <strong>article is missing or ambiguous</strong> (ein, mein without clear ending): the <strong>adjective carries it</strong>.
+      </div>
+      <table>
+        <tr><th>Situation</th><th>Declension type</th><th>Adjective endings</th></tr>
+        <tr><td>After <em>der/die/das/den/dem/des</em></td><td>Weak</td><td>-<strong>e</strong> or -<strong>en</strong> only</td></tr>
+        <tr><td>After <em>ein/eine/kein/mein</em> etc.</td><td>Mixed</td><td>-<strong>er/e/es</strong> where ein is ambiguous, -<strong>en</strong> elsewhere</td></tr>
+        <tr><td>No article</td><td>Strong</td><td>Adjective itself carries the full ending</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sec" id="adj-weak">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Weak Declension — after definite articles <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>After <em>der, die, das, den, dem, des</em> — the article does all the work. Adjective only needs <span class="adj">-e</span> or <span class="adj">-en</span>.</p>
+      <table>
+        <tr><th>Case</th><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>Plural</th></tr>
+        <tr><td><span class="case-nom">Nominativ</span></td><td><span class="art">der</span> alt<span class="adj2" style="color:var(--adj);font-weight:700">e</span></td><td><span class="art">die</span> alt<span class="adj" >e</span></td><td><span class="art">das</span> alt<span class="adj">e</span></td><td><span class="art">die</span> alt<span class="adj">en</span></td></tr>
+        <tr><td><span class="case-akk">Akkusativ</span></td><td><span class="art">den</span> alt<span class="adj">en</span></td><td><span class="art">die</span> alt<span class="adj">e</span></td><td><span class="art">das</span> alt<span class="adj">e</span></td><td><span class="art">die</span> alt<span class="adj">en</span></td></tr>
+        <tr><td><span class="case-dat">Dativ</span></td><td><span class="art">dem</span> alt<span class="adj">en</span></td><td><span class="art">der</span> alt<span class="adj">en</span></td><td><span class="art">dem</span> alt<span class="adj">en</span></td><td><span class="art">den</span> alt<span class="adj">en</span></td></tr>
+        <tr><td><span class="case-gen">Genitiv</span></td><td><span class="art">des</span> alt<span class="adj">en</span></td><td><span class="art">der</span> alt<span class="adj">en</span></td><td><span class="art">des</span> alt<span class="adj">en</span></td><td><span class="art">der</span> alt<span class="adj">en</span></td></tr>
+      </table>
+      <div class="tip"><div class="tip-l">Shortcut</div>Only 5 cells are -e (Nom masc/fem/neut + Akk fem/neut). Everything else is <strong>-en</strong>.</div>
+      <div class="ex"><div class="de"><span class="art">Der</span> <span class="adj">klein</span><span class="adj">e</span> <span class="noun">Hund</span> <span class="verb">schläft</span>.</div><div class="en">The small dog is sleeping. (Nom Masc → -e)</div></div>
+      <div class="ex"><div class="de">Ich <span class="verb">sehe</span> <span class="art">den</span> <span class="adj">klein</span><span class="adj">en</span> <span class="noun">Hund</span>.</div><div class="en">I see the small dog. (Akk Masc → -en)</div></div>
+      <div class="ex"><div class="de">Er <span class="verb">spricht</span> <span class="prep">mit</span> <span class="art">der</span> <span class="adj">nett</span><span class="adj">en</span> <span class="noun">Lehrerin</span>.</div><div class="en">He speaks with the nice teacher. (Dat Fem → -en)</div></div>
+      <div class="ex"><div class="de">Das Büro <span class="art">des</span> <span class="adj">nett</span><span class="adj">en</span> <span class="noun">Chefs</span> ist groß.</div><div class="en">The nice boss's office is big. (Gen Masc → -en)</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="adj-mixed">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Mixed Declension — after ein / kein / mein… <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>After <em>ein, eine, kein, mein, dein</em> etc. — three slots where the article doesn't show gender: <strong>Nom Masc, Nom Neut, Akk Neut</strong>. The adjective steps in with a strong ending in those slots only.</p>
+      <table>
+        <tr><th>Case</th><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>Plural (kein-)</th></tr>
+        <tr><td><span class="case-nom">Nominativ</span></td><td><span class="art">ein</span> alt<span class="adj">er</span> ★</td><td><span class="art">eine</span> alt<span class="adj">e</span></td><td><span class="art">ein</span> alt<span class="adj">es</span> ★</td><td><span class="art">keine</span> alt<span class="adj">en</span></td></tr>
+        <tr><td><span class="case-akk">Akkusativ</span></td><td><span class="art">einen</span> alt<span class="adj">en</span></td><td><span class="art">eine</span> alt<span class="adj">e</span></td><td><span class="art">ein</span> alt<span class="adj">es</span> ★</td><td><span class="art">keine</span> alt<span class="adj">en</span></td></tr>
+        <tr><td><span class="case-dat">Dativ</span></td><td><span class="art">einem</span> alt<span class="adj">en</span></td><td><span class="art">einer</span> alt<span class="adj">en</span></td><td><span class="art">einem</span> alt<span class="adj">en</span></td><td><span class="art">keinen</span> alt<span class="adj">en</span></td></tr>
+        <tr><td><span class="case-gen">Genitiv</span></td><td><span class="art">eines</span> alt<span class="adj">en</span></td><td><span class="art">einer</span> alt<span class="adj">en</span></td><td><span class="art">eines</span> alt<span class="adj">en</span></td><td><span class="art">keiner</span> alt<span class="adj">en</span></td></tr>
+      </table>
+      <p style="font-size:.75rem;color:var(--text2)">★ = strong ending carried by adjective (article ambiguous here)</p>
+      <div class="ex"><div class="de"><span class="art">Ein</span> <span class="adj">großer</span> <span class="noun">Mann</span> <span class="verb">steht</span> dort. <span style="color:var(--text2);font-size:.8rem">(Nom Masc → -er)</span></div><div class="en">A tall man is standing there.</div></div>
+      <div class="ex"><div class="de"><span class="art">Ein</span> <span class="adj">kleines</span> <span class="noun">Kind</span> <span class="verb">lacht</span>. <span style="color:var(--text2);font-size:.8rem">(Nom Neut → -es)</span></div><div class="en">A small child is laughing.</div></div>
+      <div class="ex"><div class="de">Ich <span class="verb">habe</span> <span class="art">einen</span> <span class="adj">langen</span> <span class="noun">Tag</span>. <span style="color:var(--text2);font-size:.8rem">(Akk Masc → -en, normal)</span></div><div class="en">I'm having a long day.</div></div>
+      <div class="ex"><div class="de">Das ist <span class="art">meine</span> <span class="adj">beste</span> <span class="noun">Freundin</span>.</div><div class="en">This is my best friend. (Nom Fem → -e, same as weak)</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="adj-strong">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Strong Declension — no article <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>No article at all — adjective carries the full definite-article ending itself. Common with uncountable nouns, plural, and after numbers.</p>
+      <table>
+        <tr><th>Case</th><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>Plural</th></tr>
+        <tr><td><span class="case-nom">Nominativ</span></td><td>alt<span class="adj">er</span> Wein</td><td>alt<span class="adj">e</span> Milch</td><td>alt<span class="adj">es</span> Brot</td><td>alt<span class="adj">e</span> Bücher</td></tr>
+        <tr><td><span class="case-akk">Akkusativ</span></td><td>alt<span class="adj">en</span> Wein</td><td>alt<span class="adj">e</span> Milch</td><td>alt<span class="adj">es</span> Brot</td><td>alt<span class="adj">e</span> Bücher</td></tr>
+        <tr><td><span class="case-dat">Dativ</span></td><td>alt<span class="adj">em</span> Wein</td><td>alt<span class="adj">er</span> Milch</td><td>alt<span class="adj">em</span> Brot</td><td>alt<span class="adj">en</span> Büchern</td></tr>
+        <tr><td><span class="case-gen">Genitiv</span></td><td>alt<span class="adj">en</span> Weines</td><td>alt<span class="adj">er</span> Milch</td><td>alt<span class="adj">en</span> Brotes</td><td>alt<span class="adj">er</span> Bücher</td></tr>
+      </table>
+      <div class="ex"><div class="de">Ich trinke gerne <span class="adj">heißen</span> <span class="noun">Tee</span>.</div><div class="en">I like drinking hot tea. (masc Akk, no article)</div></div>
+      <div class="ex"><div class="de"><span class="adj">Frische</span> <span class="noun">Luft</span> ist gesund.</div><div class="en">Fresh air is healthy. (fem Nom, no article)</div></div>
+      <div class="ex"><div class="de">Mit <span class="adj">gutem</span> <span class="noun">Wein</span> schmeckt alles besser.</div><div class="en">With good wine everything tastes better. (masc Dat, no article)</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== LAYER 4: PRONOUNS ====== -->
+<div class="layer" id="pronouns">
+  <div class="ltitle"><span class="lnum">4</span> Pronouns</div>
+  <p class="lsub">Pronouns also change by case. Personal pronouns follow case rules directly; relative and reflexive pronouns have their own patterns.</p>
+
+  <div class="sec" id="personal">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Personal Pronouns <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <table>
+        <tr><th>Person</th><th><span class="case-nom">Nominativ</span></th><th><span class="case-akk">Akkusativ</span></th><th><span class="case-dat">Dativ</span></th></tr>
+        <tr><td>1sg</td><td>ich</td><td>mich</td><td>mir</td></tr>
+        <tr><td>2sg</td><td>du</td><td>dich</td><td>dir</td></tr>
+        <tr><td>3sg masc</td><td>er</td><td>ihn</td><td>ihm</td></tr>
+        <tr><td>3sg fem</td><td>sie</td><td>sie</td><td>ihr</td></tr>
+        <tr><td>3sg neut</td><td>es</td><td>es</td><td>ihm</td></tr>
+        <tr><td>1pl</td><td>wir</td><td>uns</td><td>uns</td></tr>
+        <tr><td>2pl</td><td>ihr</td><td>euch</td><td>euch</td></tr>
+        <tr><td>3pl / formal</td><td>sie / Sie</td><td>sie / Sie</td><td>ihnen / Ihnen</td></tr>
+      </table>
+      <div class="ex"><div class="de">Kannst du <span class="art">mir</span> helfen?</div><div class="en">Can you help me? (mir = Dativ 1sg)</div></div>
+      <div class="ex"><div class="de">Ich <span class="verb">sehe</span> <span class="art">ihn</span> jeden Tag.</div><div class="en">I see him every day. (ihn = Akk 3sg masc)</div></div>
+      <div class="ex"><div class="de">Sie <span class="verb">gibt</span> <span class="art">uns</span> die Antwort.</div><div class="en">She gives us the answer. (uns = Dativ 1pl)</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="reflexive">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Reflexive Pronouns <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Used with reflexive verbs (<em>sich waschen, sich freuen, sich erinnern…</em>) — the action refers back to the subject.</p>
+      <table>
+        <tr><th>Person</th><th>Akkusativ</th><th>Dativ</th></tr>
+        <tr><td>ich</td><td>mich</td><td>mir</td></tr>
+        <tr><td>du</td><td>dich</td><td>dir</td></tr>
+        <tr><td>er/sie/es</td><td class="hl">sich</td><td class="hl">sich</td></tr>
+        <tr><td>wir</td><td>uns</td><td>uns</td></tr>
+        <tr><td>ihr</td><td>euch</td><td>euch</td></tr>
+        <tr><td>sie/Sie</td><td class="hl">sich</td><td class="hl">sich</td></tr>
+      </table>
+      <div class="tip"><div class="tip-l">Akk vs. Dat reflexive</div>Use <strong>Dativ</strong> reflexive when there's also a direct object: <em>Ich wasche <u>mich</u></em> (Akk, no other object) vs. <em>Ich wasche <u>mir</u> die Haare</em> (Dat, because "die Haare" is the Akk object).</div>
+      <div class="ex"><div class="de">Er <span class="verb">wäscht</span> <span class="art">sich</span>.</div><div class="en">He washes himself. (Akk reflexive)</div></div>
+      <div class="ex"><div class="de">Ich <span class="verb">freue</span> <span class="art">mich</span> auf den Urlaub.</div><div class="en">I'm looking forward to the holiday.</div></div>
+      <div class="ex"><div class="de">Sie <span class="verb">zieht</span> <span class="art">sich</span> die Jacke an.</div><div class="en">She puts on her jacket. (sich = Dat, die Jacke = Akk)</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="rel-pron">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Relative Pronouns — der, die, das <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Relative pronouns introduce relative clauses. They look almost identical to the definite articles, with two exceptions in Dativ plural and all Genitiv forms.</p>
+      <table>
+        <tr><th>Case</th><th>Masculine</th><th>Feminine</th><th>Neuter</th><th>Plural</th></tr>
+        <tr><td><span class="case-nom">Nominativ</span></td><td>der</td><td>die</td><td>das</td><td>die</td></tr>
+        <tr><td><span class="case-akk">Akkusativ</span></td><td>den</td><td>die</td><td>das</td><td>die</td></tr>
+        <tr><td><span class="case-dat">Dativ</span></td><td>dem</td><td>der</td><td>dem</td><td class="hl">denen</td></tr>
+        <tr><td><span class="case-gen">Genitiv</span></td><td class="hl">dessen</td><td class="hl">deren</td><td class="hl">dessen</td><td class="hl">deren</td></tr>
+      </table>
+      <div class="rule"><div class="rule-l">Case of the relative pronoun</div>The gender agrees with the <strong>antecedent noun</strong>. The case is determined by the <strong>role in the relative clause</strong>.</div>
+      <div class="ex"><div class="de">Das ist <span class="art">der</span> <span class="noun">Mann</span>, <span class="art">der</span> hier wohnt.</div><div class="en">That's the man who lives here. (Nom — subject of relative clause)</div></div>
+      <div class="ex"><div class="de">Das ist <span class="art">der</span> <span class="noun">Mann</span>, <span class="art">den</span> ich kenne.</div><div class="en">That's the man (whom) I know. (Akk — object of relative clause)</div></div>
+      <div class="ex"><div class="de">Das ist <span class="art">die</span> <span class="noun">Frau</span>, <span class="art">deren</span> Auto rot ist.</div><div class="en">That's the woman whose car is red. (Gen fem)</div></div>
+      <div class="ex"><div class="de">Die <span class="noun">Kinder</span>, <span class="art">denen</span> ich helfe, sind nett.</div><div class="en">The children whom I help are nice. (Dat plural → denen)</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== LAYER 5: VERBS ====== -->
+<div class="layer" id="verbs">
+  <div class="ltitle"><span class="lnum">5</span> Verbs &amp; Tenses</div>
+  <p class="lsub">From basic present tense to passive and Konjunktiv II — each tense builds on the previous one.</p>
+
+  <div class="sec" id="present">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Present Tense — Präsens <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="cols2">
+        <div class="cbox">
+          <div class="cbox-t">Regular (machen)</div>
+          <table><tr><th>Person</th><th>Form</th></tr>
+          <tr><td>ich</td><td>mach<span class="verb">e</span></td></tr>
+          <tr><td>du</td><td>mach<span class="verb">st</span></td></tr>
+          <tr><td>er/sie/es</td><td>mach<span class="verb">t</span></td></tr>
+          <tr><td>wir</td><td>mach<span class="verb">en</span></td></tr>
+          <tr><td>ihr</td><td>mach<span class="verb">t</span></td></tr>
+          <tr><td>sie/Sie</td><td>mach<span class="verb">en</span></td></tr></table>
+        </div>
+        <div class="cbox">
+          <div class="cbox-t">Irregular — vowel change</div>
+          <table><tr><th>Verb</th><th>du</th><th>er/sie/es</th></tr>
+          <tr><td>fahren</td><td>f<span class="verb">ä</span>hrst</td><td>f<span class="verb">ä</span>hrt</td></tr>
+          <tr><td>lesen</td><td>l<span class="verb">ie</span>st</td><td>l<span class="verb">ie</span>st</td></tr>
+          <tr><td>geben</td><td>g<span class="verb">i</span>bst</td><td>g<span class="verb">i</span>bt</td></tr>
+          <tr><td>sehen</td><td>s<span class="verb">ie</span>hst</td><td>s<span class="verb">ie</span>ht</td></tr>
+          <tr><td>laufen</td><td>l<span class="verb">äu</span>fst</td><td>l<span class="verb">äu</span>ft</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="cols2">
+        <div class="cbox">
+          <div class="cbox-t">sein (to be)</div>
+          <table><tr><th>Person</th><th>Form</th></tr>
+          <tr><td>ich</td><td><span class="verb">bin</span></td></tr>
+          <tr><td>du</td><td><span class="verb">bist</span></td></tr>
+          <tr><td>er/sie/es</td><td><span class="verb">ist</span></td></tr>
+          <tr><td>wir</td><td><span class="verb">sind</span></td></tr>
+          <tr><td>ihr</td><td><span class="verb">seid</span></td></tr>
+          <tr><td>sie/Sie</td><td><span class="verb">sind</span></td></tr></table>
+        </div>
+        <div class="cbox">
+          <div class="cbox-t">haben (to have)</div>
+          <table><tr><th>Person</th><th>Form</th></tr>
+          <tr><td>ich</td><td><span class="verb">habe</span></td></tr>
+          <tr><td>du</td><td>h<span class="verb">ast</span></td></tr>
+          <tr><td>er/sie/es</td><td>h<span class="verb">at</span></td></tr>
+          <tr><td>wir</td><td><span class="verb">haben</span></td></tr>
+          <tr><td>ihr</td><td>h<span class="verb">abt</span></td></tr>
+          <tr><td>sie/Sie</td><td><span class="verb">haben</span></td></tr></table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="separable">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Separable Verbs — Trennbare Verben <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Separable verbs have a detachable prefix. In a main clause, the prefix goes to the <strong>very end</strong>. In a subordinate clause, they stay together.</p>
+      <div class="rule"><div class="rule-l">Common separable prefixes</div>
+        <em>ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, weg-, zu-, zurück-</em>
+      </div>
+      <div class="ex"><div class="de">Ich <span class="verb">rufe</span> dich morgen <span class="verb">an</span>. <span style="color:var(--text2);font-size:.8rem">(anrufen)</span></div><div class="en">I'll call you tomorrow.</div></div>
+      <div class="ex"><div class="de">Der Zug <span class="verb">fährt</span> um 8 Uhr <span class="verb">ab</span>.</div><div class="en">The train departs at 8 o'clock. (abfahren)</div></div>
+      <div class="ex"><div class="de">Ich weiß, dass er mich <span class="verb">anruft</span>. <span style="color:var(--text2);font-size:.8rem">(subord. clause: stays together)</span></div><div class="en">I know that he's calling me.</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="modal">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Modal Verbs — Modalverben <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Modal verbs modify the meaning of a main verb. The main verb goes to the <strong>end of the clause</strong> in infinitive form. Modals have irregular ich/er forms.</p>
+      <table>
+        <tr><th>Verb</th><th>Meaning</th><th>ich</th><th>du</th><th>er/sie/es</th><th>wir/sie</th></tr>
+        <tr><td><strong>können</strong></td><td>can, be able to</td><td>kann</td><td>kannst</td><td>kann</td><td>können</td></tr>
+        <tr><td><strong>müssen</strong></td><td>must, have to</td><td>muss</td><td>musst</td><td>muss</td><td>müssen</td></tr>
+        <tr><td><strong>dürfen</strong></td><td>may, be allowed to</td><td>darf</td><td>darfst</td><td>darf</td><td>dürfen</td></tr>
+        <tr><td><strong>wollen</strong></td><td>want to</td><td>will</td><td>willst</td><td>will</td><td>wollen</td></tr>
+        <tr><td><strong>sollen</strong></td><td>should, supposed to</td><td>soll</td><td>sollst</td><td>soll</td><td>sollen</td></tr>
+        <tr><td><strong>mögen</strong></td><td>like</td><td>mag</td><td>magst</td><td>mag</td><td>mögen</td></tr>
+        <tr><td><strong>möchten</strong></td><td>would like to</td><td>möchte</td><td>möchtest</td><td>möchte</td><td>möchten</td></tr>
+      </table>
+      <div class="ex"><div class="de">Ich <span class="verb">kann</span> gut <span class="verb">schwimmen</span>.</div><div class="en">I can swim well.</div></div>
+      <div class="ex"><div class="de">Du <span class="verb">musst</span> heute <span class="verb">arbeiten</span>.</div><div class="en">You have to work today.</div></div>
+      <div class="ex"><div class="de">Hier <span class="verb">darf</span> man nicht <span class="verb">rauchen</span>.</div><div class="en">Smoking is not allowed here.</div></div>
+      <div class="ex"><div class="de">Ich <span class="verb">möchte</span> einen Kaffee <span class="verb">bestellen</span>.</div><div class="en">I would like to order a coffee.</div></div>
+      <div class="tip"><div class="tip-l">nicht müssen vs. nicht dürfen</div><em>nicht müssen</em> = don't have to (no obligation). <em>nicht dürfen</em> = must not (prohibition). These are opposite in English!</div>
+    </div>
+  </div>
+
+  <div class="sec" id="perfekt">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Perfekt — Present Perfect <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>The main past tense in spoken German. Formed with <strong>haben/sein + Partizip II</strong>. The auxiliary goes in position 2; the Partizip II goes to the end.</p>
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">With haben (most verbs)</div>
+          transitive verbs, verbs without movement<br><br>
+          <em>machen → gemacht, kaufen → gekauft, essen → gegessen</em>
+        </div>
+        <div class="cbox"><div class="cbox-t">With sein (movement / state change)</div>
+          gehen, fahren, kommen, fliegen, laufen, fallen, steigen, werden, sein, bleiben, passieren
+        </div>
+      </div>
+      <h3>Partizip II formation</h3>
+      <table>
+        <tr><th>Type</th><th>Pattern</th><th>Examples</th></tr>
+        <tr><td>Regular</td><td>ge- + stem + -t</td><td>machen → ge<span class="verb">mach</span>t, kaufen → ge<span class="verb">kauf</span>t</td></tr>
+        <tr><td>Irregular</td><td>ge- + stem + -en (often vowel change)</td><td>schreiben → ge<span class="verb">schrieb</span>en, gehen → ge<span class="verb">gang</span>en</td></tr>
+        <tr><td>Separable regular</td><td>prefix + ge + stem + -t</td><td>anrufen → an<span class="verb">ge</span>ruf<span class="verb">en</span>, aufmachen → auf<span class="verb">ge</span>mach<span class="verb">t</span></td></tr>
+        <tr><td>Inseparable (be-,er-,ver-…)</td><td>no ge- prefix</td><td>besuchen → <span class="verb">besucht</span>, verstehen → <span class="verb">verstanden</span></td></tr>
+        <tr><td>-ieren verbs</td><td>no ge-, stem + -t</td><td>studieren → <span class="verb">studiert</span>, fotografieren → <span class="verb">fotografiert</span></td></tr>
+      </table>
+      <div class="ex"><div class="de">Ich <span class="verb">habe</span> gestern einen Film <span class="verb">gesehen</span>.</div><div class="en">I watched a film yesterday.</div></div>
+      <div class="ex"><div class="de">Sie <span class="verb">ist</span> nach Berlin <span class="verb">gefahren</span>.</div><div class="en">She drove to Berlin. (fahren → sein)</div></div>
+      <div class="ex"><div class="de">Wir <span class="verb">haben</span> das Museum <span class="verb">besucht</span>.</div><div class="en">We visited the museum. (besuchen → kein ge-)</div></div>
+      <div class="ex"><div class="de">Er <span class="verb">hat</span> sein Studium <span class="verb">abgeschlossen</span>.</div><div class="en">He completed his studies. (abschließen → separable)</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="praeteritum">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Präteritum — Simple Past <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Used in written German and for <em>haben, sein</em>, and modal verbs even in speech.</p>
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">sein</div>
+          ich <span class="verb">war</span>, du warst, er war, wir waren, ihr wart, sie waren
+        </div>
+        <div class="cbox"><div class="cbox-t">haben</div>
+          ich <span class="verb">hatte</span>, du hattest, er hatte, wir hatten, ihr hattet, sie hatten
+        </div>
+      </div>
+      <h3>Regular verbs: stem + -te endings</h3>
+      <table>
+        <tr><th>Person</th><th>machen</th><th>arbeiten</th></tr>
+        <tr><td>ich</td><td>mach<span class="verb">te</span></td><td>arbei<span class="verb">tete</span></td></tr>
+        <tr><td>du</td><td>mach<span class="verb">test</span></td><td>arbei<span class="verb">tetest</span></td></tr>
+        <tr><td>er/sie/es</td><td>mach<span class="verb">te</span></td><td>arbei<span class="verb">tete</span></td></tr>
+        <tr><td>wir/sie/Sie</td><td>mach<span class="verb">ten</span></td><td>arbei<span class="verb">teten</span></td></tr>
+      </table>
+      <h3>Modal verbs in Präteritum (no umlaut)</h3>
+      <table>
+        <tr><th>Infinitiv</th><th>ich-form</th></tr>
+        <tr><td>können</td><td>konnte</td></tr>
+        <tr><td>müssen</td><td>musste</td></tr>
+        <tr><td>dürfen</td><td>durfte</td></tr>
+        <tr><td>wollen</td><td>wollte</td></tr>
+        <tr><td>sollen</td><td>sollte</td></tr>
+        <tr><td>mögen</td><td>mochte</td></tr>
+      </table>
+      <div class="ex"><div class="de">Als Kind <span class="verb">war</span> ich sehr schüchtern.</div><div class="en">As a child I was very shy.</div></div>
+      <div class="ex"><div class="de">Sie <span class="verb">konnte</span> nicht schlafen.</div><div class="en">She couldn't sleep.</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="futur">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Futur I <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p><strong>werden + Infinitiv</strong>. Often replaced in speech by present tense + time adverb. Futur I can also express <strong>assumption/supposition</strong>.</p>
+      <table>
+        <tr><th>Person</th><th>werden</th></tr>
+        <tr><td>ich</td><td>werde</td></tr>
+        <tr><td>du</td><td>wirst</td></tr>
+        <tr><td>er/sie/es</td><td>wird</td></tr>
+        <tr><td>wir/sie/Sie</td><td>werden</td></tr>
+        <tr><td>ihr</td><td>werdet</td></tr>
+      </table>
+      <div class="ex"><div class="de">Ich <span class="verb">werde</span> morgen früh <span class="verb">aufstehen</span>.</div><div class="en">I will get up early tomorrow.</div></div>
+      <div class="ex"><div class="de">Er <span class="verb">wird</span> wohl noch schlafen. <span style="color:var(--text2);font-size:.8rem">(assumption)</span></div><div class="en">He's probably still sleeping.</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="passiv">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Passiv — Passive Voice <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p><strong>werden + Partizip II</strong>. Focus shifts from who does the action to what happens. The agent (by whom) uses <em>von + Dativ</em>.</p>
+      <table>
+        <tr><th>Tense</th><th>Structure</th><th>Example</th></tr>
+        <tr><td>Präsens</td><td>wird + P.II</td><td>Das Haus <span class="verb">wird</span> <span class="verb">gebaut</span>.</td></tr>
+        <tr><td>Präteritum</td><td>wurde + P.II</td><td>Das Haus <span class="verb">wurde</span> <span class="verb">gebaut</span>.</td></tr>
+        <tr><td>Perfekt</td><td>ist + P.II + worden</td><td>Das Haus <span class="verb">ist</span> <span class="verb">gebaut worden</span>.</td></tr>
+        <tr><td>Futur I</td><td>wird + P.II + werden</td><td>Das Haus <span class="verb">wird</span> <span class="verb">gebaut werden</span>.</td></tr>
+      </table>
+      <div class="ex"><div class="de">Das Auto <span class="verb">wird</span> <span class="prep">von</span> <span class="noun">Maria</span> <span class="verb">repariert</span>.</div><div class="en">The car is being repaired by Maria.</div></div>
+      <div class="ex"><div class="de">Der Brief <span class="verb">wurde</span> gestern <span class="verb">geschrieben</span>.</div><div class="en">The letter was written yesterday.</div></div>
+      <div class="tip"><div class="tip-l">Note: worden vs. geworden</div>Passive Perfekt uses <em>worden</em> (without ge-). <em>geworden</em> is only for <em>werden</em> as a full verb (to become).</div>
+    </div>
+  </div>
+
+  <div class="sec" id="konjunktiv">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Konjunktiv II — Subjunctive / Conditional <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>Used for hypothetical situations, polite requests, and wishes. Formed with <strong>würde + Infinitiv</strong> or with irregular forms of strong verbs.</p>
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">würde + Infinitiv (most verbs)</div>
+          ich würde, du würdest, er würde,<br>wir würden, ihr würdet, sie würden
+        </div>
+        <div class="cbox"><div class="cbox-t">Irregular forms (preferred in speech)</div>
+          <table><tr><th>Verb</th><th>Konj. II</th></tr>
+          <tr><td>sein</td><td><span class="verb">wäre</span></td></tr>
+          <tr><td>haben</td><td><span class="verb">hätte</span></td></tr>
+          <tr><td>können</td><td><span class="verb">könnte</span></td></tr>
+          <tr><td>müssen</td><td><span class="verb">müsste</span></td></tr>
+          <tr><td>dürfen</td><td><span class="verb">dürfte</span></td></tr>
+          <tr><td>werden</td><td><span class="verb">würde</span></td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="ex"><div class="de">Ich <span class="verb">würde</span> gerne mitkommen.</div><div class="en">I would like to come along.</div></div>
+      <div class="ex"><div class="de"><span class="verb">Könntest</span> du mir bitte helfen?</div><div class="en">Could you please help me? (polite request)</div></div>
+      <div class="ex"><div class="de">Wenn ich reich <span class="verb">wäre</span>, <span class="verb">würde</span> ich reisen.</div><div class="en">If I were rich, I would travel. (conditional with wenn)</div></div>
+      <div class="ex"><div class="de">Ich <span class="verb">hätte</span> gerne einen Kaffee.</div><div class="en">I would like a coffee. (hätte for polite ordering)</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== LAYER 6: SENTENCE STRUCTURE ====== -->
+<div class="layer" id="sentence">
+  <div class="ltitle"><span class="lnum">6</span> Sentence Structure</div>
+  <p class="lsub">German word order is flexible but rule-governed. The verb's position is the key to everything.</p>
+
+  <div class="sec" id="word-order">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">V2 Rule — Verb in Second Position <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="rule"><div class="rule-l">The V2 Rule</div>In a main clause, the <strong>conjugated verb always occupies position 2</strong>. The first position can be the subject, a time expression, a place, an object — anything. But the verb stays second.</div>
+      <table>
+        <tr><th>Position 1</th><th>Position 2 (verb)</th><th>Subject (if not P1)</th><th>Rest</th></tr>
+        <tr><td>Ich</td><td><span class="verb">gehe</span></td><td>—</td><td>morgen ins Kino.</td></tr>
+        <tr><td>Morgen</td><td><span class="verb">gehe</span></td><td>ich</td><td>ins Kino.</td></tr>
+        <tr><td>Ins Kino</td><td><span class="verb">gehe</span></td><td>ich</td><td>morgen.</td></tr>
+      </table>
+      <div class="tip"><div class="tip-l">Verb-final in subordinate clauses</div>In subordinate clauses (after weil, dass, wenn, obwohl…), the conjugated verb moves to the <strong>very end</strong>.</div>
+      <div class="ex"><div class="de">Heute <span class="verb">kaufe</span> ich ein neues Buch.</div><div class="en">Today I'm buying a new book.</div></div>
+      <div class="ex"><div class="de">Dann <span class="verb">haben</span> wir das Problem <span class="verb">gelöst</span>.</div><div class="en">Then we solved the problem. (Perfekt: V2 + Partizip at end)</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="questions">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Questions — Fragesätze <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">Yes/No Questions (verb first)</div>
+          <em>Verb + Subject + …?</em><br><br>
+          <div class="ex" style="margin-top:.5rem"><div class="de"><span class="verb">Kommst</span> du morgen?</div><div class="en">Are you coming tomorrow?</div></div>
+          <div class="ex"><div class="de"><span class="verb">Hast</span> du gegessen?</div><div class="en">Have you eaten?</div></div>
+        </div>
+        <div class="cbox"><div class="cbox-t">W-Questions (question word first)</div>
+          <em>W-word + Verb + Subject + …?</em><br><br>
+          <div class="ex" style="margin-top:.5rem"><div class="de"><span class="conj">Wo</span> <span class="verb">wohnst</span> du?</div><div class="en">Where do you live?</div></div>
+          <div class="ex"><div class="de"><span class="conj">Wann</span> <span class="verb">fährt</span> der Zug ab?</div><div class="en">When does the train leave?</div></div>
+        </div>
+      </div>
+      <h3>W-question words</h3>
+      <table>
+        <tr><th>Word</th><th>Meaning</th><th>Case</th></tr>
+        <tr><td>wer</td><td>who</td><td>Nom</td></tr>
+        <tr><td>wen</td><td>whom</td><td>Akk</td></tr>
+        <tr><td>wem</td><td>to whom</td><td>Dat</td></tr>
+        <tr><td>wessen</td><td>whose</td><td>Gen</td></tr>
+        <tr><td>was</td><td>what</td><td>—</td></tr>
+        <tr><td>wo / wohin / woher</td><td>where (static / to / from)</td><td>—</td></tr>
+        <tr><td>wann</td><td>when</td><td>—</td></tr>
+        <tr><td>wie</td><td>how</td><td>—</td></tr>
+        <tr><td>warum / wieso / weshalb</td><td>why</td><td>—</td></tr>
+        <tr><td>welch-</td><td>which</td><td>declines like dieser</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="sec" id="negation">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Negation — nicht vs. kein <span class="badge a1">A1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">nicht — negates everything else</div>
+          Verbs, adjectives, adverbs, prepositional phrases, entire clauses.<br>
+          Position: usually before the element being negated, or at the end.
+        </div>
+        <div class="cbox"><div class="cbox-t">kein — negates nouns</div>
+          Replaces the article before a noun.<br>
+          Whenever you would say <em>ein/eine</em> in the positive, use <em>kein/keine</em> in the negative.
+        </div>
+      </div>
+      <div class="ex"><div class="de">Ich komme <span class="verb">nicht</span>.</div><div class="en">I'm not coming. (negates the verb)</div></div>
+      <div class="ex"><div class="de">Das Essen ist <span class="verb">nicht</span> gut.</div><div class="en">The food is not good. (negates adjective)</div></div>
+      <div class="ex"><div class="de">Ich habe <span class="art">kein</span> Auto.</div><div class="en">I don't have a car. (kein negates noun with article)</div></div>
+      <div class="ex"><div class="de">Sie trinkt <span class="art">keinen</span> Alkohol.</div><div class="en">She doesn't drink (any) alcohol.</div></div>
+      <div class="tip"><div class="tip-l">nicht before or after?</div><em>nicht</em> goes <strong>before</strong> adjectives, adverbs, prepositional phrases, and the infinitive at the end. It goes <strong>after</strong> pronouns, definite objects, and time expressions.</div>
+    </div>
+  </div>
+
+  <div class="sec" id="conjunctions">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Conjunctions — Konjunktionen <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">Coordinating (no word order change)</div>
+          <table>
+            <tr><th>Conj.</th><th>Meaning</th></tr>
+            <tr><td>und</td><td>and</td></tr>
+            <tr><td>aber</td><td>but</td></tr>
+            <tr><td>oder</td><td>or</td></tr>
+            <tr><td>denn</td><td>because (causal)</td></tr>
+            <tr><td>sondern</td><td>but rather (after negative)</td></tr>
+          </table>
+        </div>
+        <div class="cbox"><div class="cbox-t">Subordinating (verb goes to END)</div>
+          <table>
+            <tr><th>Conj.</th><th>Meaning</th></tr>
+            <tr><td>weil</td><td>because</td></tr>
+            <tr><td>dass</td><td>that</td></tr>
+            <tr><td>wenn</td><td>when / if</td></tr>
+            <tr><td>als</td><td>when (single past event)</td></tr>
+            <tr><td>obwohl</td><td>although</td></tr>
+            <tr><td>damit</td><td>so that</td></tr>
+            <tr><td>ob</td><td>whether / if</td></tr>
+            <tr><td>bevor</td><td>before</td></tr>
+            <tr><td>nachdem</td><td>after</td></tr>
+            <tr><td>während</td><td>while</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="rule"><div class="rule-l">Subordinate clause word order</div>
+        Subordinating conjunctions send the conjugated verb to the end. If the subordinate clause comes first, the main clause begins with the verb (inversion).
+      </div>
+      <div class="ex"><div class="de">Ich bleibe zu Hause, <span class="conj">weil</span> ich krank <span class="verb">bin</span>.</div><div class="en">I'm staying home because I'm sick.</div></div>
+      <div class="ex"><div class="de"><span class="conj">Weil</span> ich krank <span class="verb">bin</span>, <span class="verb">bleibe</span> ich zu Hause.</div><div class="en">Because I'm sick, I'm staying home. (clause first → inversion)</div></div>
+      <div class="ex"><div class="de">Ich weiß, <span class="conj">dass</span> er morgen <span class="verb">kommt</span>.</div><div class="en">I know that he's coming tomorrow.</div></div>
+      <div class="ex"><div class="de">Sie lernt Deutsch, <span class="conj">obwohl</span> es schwer <span class="verb">ist</span>.</div><div class="en">She's learning German although it's hard.</div></div>
+      <div class="tip"><div class="tip-l">denn vs. weil</div>Both mean "because" but <em>denn</em> is coordinating (no word order change), <em>weil</em> is subordinating (verb to end). <em>Denn</em> is more common in speech for full explanations.</div>
+    </div>
+  </div>
+
+  <div class="sec" id="rel-clauses">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Relative Clauses — Relativsätze <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>A relative clause adds information about a noun. It follows the noun immediately and uses a relative pronoun (see Layer 4). The verb goes to the end.</p>
+      <div class="rule"><div class="rule-l">How to build a relative clause</div>
+        1. Find the antecedent noun and its gender.<br>
+        2. Pick the relative pronoun: same gender as noun, case = role in relative clause.<br>
+        3. Put the verb at the end of the relative clause.
+      </div>
+      <div class="ex"><div class="de">Ich kenne <span class="art">die</span> <span class="noun">Frau</span>, <span class="art">die</span> dort <span class="verb">wohnt</span>.</div><div class="en">I know the woman who lives there. (die = Nom fem, subject of relative clause)</div></div>
+      <div class="ex"><div class="de">Das ist <span class="art">das</span> <span class="noun">Buch</span>, <span class="art">das</span> ich dir <span class="verb">empfohlen habe</span>.</div><div class="en">That's the book (that) I recommended to you. (das = Akk neut)</div></div>
+      <div class="ex"><div class="de">Der <span class="noun">Mann</span>, <span class="art">dem</span> ich <span class="verb">geholfen habe</span>, ist mein Nachbar.</div><div class="en">The man whom I helped is my neighbor. (dem = Dat masc)</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="infinitive">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Infinitive Constructions — zu + Infinitiv <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p><em>zu + Infinitiv</em> is used instead of a dass-clause when the subject is the same. The infinitive goes to the end; <em>zu</em> goes between the prefix and the verb stem for separable verbs.</p>
+      <table>
+        <tr><th>Construction</th><th>Meaning</th><th>Example</th></tr>
+        <tr><td>zu + Inf</td><td>to do sth</td><td>Ich versuche, früh <span class="verb">aufzustehen</span>.</td></tr>
+        <tr><td>um … zu + Inf</td><td>in order to</td><td>Er lernt, <span class="prep">um</span> besser <span class="verb">zu werden</span>.</td></tr>
+        <tr><td>ohne … zu + Inf</td><td>without doing</td><td>Sie geht, <span class="prep">ohne</span> <span class="verb">zu fragen</span>.</td></tr>
+        <tr><td>statt … zu + Inf</td><td>instead of doing</td><td>Er schläft, <span class="prep">statt</span> <span class="verb">zu lernen</span>.</td></tr>
+        <tr><td>brauchen … zu + Inf</td><td>don't need to</td><td>Du brauchst nicht <span class="verb">zu kommen</span>.</td></tr>
+      </table>
+      <div class="ex"><div class="de">Es ist wichtig, genug <span class="verb">zu schlafen</span>.</div><div class="en">It's important to sleep enough.</div></div>
+      <div class="ex"><div class="de">Er fährt in die Stadt, <span class="prep">um</span> Lebensmittel <span class="verb">einzukaufen</span>.</div><div class="en">He drives to town in order to buy groceries. (separable: ein+zu+kaufen)</div></div>
+      <div class="ex"><div class="de">Sie hat vergessen, die Tür <span class="verb">abzuschließen</span>.</div><div class="en">She forgot to lock the door.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== LAYER 7: PREPOSITIONS ====== -->
+<div class="layer" id="prepositions">
+  <div class="ltitle"><span class="lnum">7</span> Prepositions by Case</div>
+  <p class="lsub">Every German preposition governs a specific case. Learn them by case group, not individually.</p>
+
+  <div class="sec" id="prep-akk">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Akkusativ Prepositions <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="rule"><div class="rule-l">Always Akkusativ</div>durch, für, gegen, ohne, um, bis, entlang* <br><small>*entlang usually follows the noun</small></div>
+      <div class="ex"><div class="de">Ich kaufe ein Geschenk <span class="prep">für</span> <span class="art">meinen</span> <span class="noun">Vater</span>.</div><div class="en">I'm buying a gift for my father.</div></div>
+      <div class="ex"><div class="de">Wir fahren <span class="prep">durch</span> <span class="art">den</span> <span class="noun">Tunnel</span>.</div><div class="en">We drive through the tunnel.</div></div>
+      <div class="ex"><div class="de">Er ist <span class="prep">gegen</span> <span class="art">den</span> <span class="noun">Plan</span>.</div><div class="en">He is against the plan.</div></div>
+      <div class="ex"><div class="de">Ohne <span class="art">einen</span> <span class="noun">Regenschirm</span> gehe ich nicht raus.</div><div class="en">I won't go out without an umbrella.</div></div>
+      <div class="ex"><div class="de">Sie wartet <span class="prep">bis</span> nächsten <span class="noun">Montag</span>.</div><div class="en">She's waiting until next Monday.</div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="prep-dat">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Dativ Prepositions <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="rule"><div class="rule-l">Always Dativ</div>aus, bei, mit, nach, seit, von, zu, gegenüber, ab</div>
+      <table>
+        <tr><th>Prep</th><th>Meaning</th><th>Example</th></tr>
+        <tr><td><span class="prep">aus</span></td><td>from, out of</td><td>Er kommt <span class="prep">aus</span> <span class="art">der</span> <span class="noun">Schweiz</span>.</td></tr>
+        <tr><td><span class="prep">bei</span></td><td>at, near, at sb's place</td><td>Ich wohne <span class="prep">bei</span> <span class="art">meinen</span> <span class="noun">Eltern</span>.</td></tr>
+        <tr><td><span class="prep">mit</span></td><td>with, by (transport)</td><td>Ich fahre <span class="prep">mit</span> <span class="art">dem</span> <span class="noun">Bus</span>.</td></tr>
+        <tr><td><span class="prep">nach</span></td><td>to (cities/countries), after</td><td>Wir fliegen <span class="prep">nach</span> <span class="noun">Berlin</span>.</td></tr>
+        <tr><td><span class="prep">seit</span></td><td>since, for (ongoing)</td><td>Ich lerne <span class="prep">seit</span> <span class="art">einem</span> <span class="noun">Jahr</span> Deutsch.</td></tr>
+        <tr><td><span class="prep">von</span></td><td>from, of, by</td><td>Das ist <span class="prep">von</span> <span class="art">meinem</span> <span class="noun">Chef</span>.</td></tr>
+        <tr><td><span class="prep">zu</span></td><td>to (people/places)</td><td>Ich gehe <span class="prep">zu</span> <span class="art">meiner</span> <span class="noun">Freundin</span>.</td></tr>
+        <tr><td><span class="prep">gegenüber</span></td><td>opposite</td><td>Das Café ist <span class="prep">gegenüber</span> <span class="art">dem</span> <span class="noun">Bahnhof</span>.</td></tr>
+      </table>
+      <div class="tip"><div class="tip-l">Contractions</div>
+        <em>bei + dem = <strong>beim</strong></em>, <em>von + dem = <strong>vom</strong></em>, <em>zu + dem = <strong>zum</strong></em>, <em>zu + der = <strong>zur</strong></em>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="prep-wechsel">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Wechselpräpositionen — Two-way Prepositions <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <p>These 9 prepositions take <strong>Akkusativ for direction/movement</strong> and <strong>Dativ for location/static position</strong>.</p>
+      <div class="rule"><div class="rule-l">The 9 Wechselpräpositionen</div>an, auf, hinter, in, neben, über, unter, vor, zwischen</div>
+      <div class="cols2">
+        <div class="cbox"><div class="cbox-t">Akkusativ = Wohin? (direction)</div>
+          <div class="ex"><div class="de">Ich <span class="verb">lege</span> das Buch <span class="prep">auf</span> <span class="art">den</span> <span class="noun">Tisch</span>.</div><div class="en">I put the book onto the table.</div></div>
+          <div class="ex"><div class="de">Er <span class="verb">geht</span> <span class="prep">in</span> <span class="art">das</span> → <span class="art">ins</span> <span class="noun">Büro</span>.</div><div class="en">He goes into the office.</div></div>
+        </div>
+        <div class="cbox"><div class="cbox-t">Dativ = Wo? (location)</div>
+          <div class="ex"><div class="de">Das Buch <span class="verb">liegt</span> <span class="prep">auf</span> <span class="art">dem</span> <span class="noun">Tisch</span>.</div><div class="en">The book is lying on the table.</div></div>
+          <div class="ex"><div class="de">Er <span class="verb">ist</span> <span class="prep">im</span> (= <span class="prep">in</span> + <span class="art">dem</span>) <span class="noun">Büro</span>.</div><div class="en">He is in the office.</div></div>
+        </div>
+      </div>
+      <table>
+        <tr><th>Key verb pairs</th><th>Akk (direction)</th><th>Dat (location)</th></tr>
+        <tr><td>lying/placing</td><td>legen (to lay)</td><td>liegen (to lie)</td></tr>
+        <tr><td>sitting/placing</td><td>setzen (to set)</td><td>sitzen (to sit)</td></tr>
+        <tr><td>standing/placing</td><td>stellen (to stand sth)</td><td>stehen (to stand)</td></tr>
+        <tr><td>hanging</td><td>hängen (to hang sth)</td><td>hängen (to hang)</td></tr>
+      </table>
+      <div class="tip"><div class="tip-l">Contractions</div>
+        <em>an + dem = <strong>am</strong></em>, <em>an + das = <strong>ans</strong></em>, <em>in + dem = <strong>im</strong></em>, <em>in + das = <strong>ins</strong></em>, <em>auf + das = <strong>aufs</strong></em>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec" id="prep-gen">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Genitiv Prepositions <span class="badge b1">B1</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="rule"><div class="rule-l">Common Genitiv prepositions</div>wegen, trotz, während, statt / anstatt, innerhalb, außerhalb, aufgrund, angesichts, mithilfe</div>
+      <div class="ex"><div class="de"><span class="prep">Wegen</span> <span class="art">des</span> <span class="noun">Wetters</span> bleiben wir zuhause.</div><div class="en">Because of the weather, we're staying home.</div></div>
+      <div class="ex"><div class="de"><span class="prep">Trotz</span> <span class="art">des</span> <span class="noun">Regens</span> gehen wir spazieren.</div><div class="en">Despite the rain, we're going for a walk.</div></div>
+      <div class="ex"><div class="de"><span class="prep">Während</span> <span class="art">des</span> <span class="noun">Urlaubs</span> lese ich viel.</div><div class="en">During the holiday I read a lot.</div></div>
+      <div class="ex"><div class="de"><span class="prep">Statt</span> <span class="art">eines</span> <span class="noun">Autos</span> kauft er ein Fahrrad.</div><div class="en">Instead of a car, he's buying a bicycle.</div></div>
+      <div class="tip"><div class="tip-l">Spoken German</div>In informal speech, <em>wegen</em> and <em>trotz</em> are often used with Dativ: <em>wegen dem Regen</em>. Formally, Genitiv is correct.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ====== LAYER 8: COMPARISON ====== -->
+<div class="layer" id="comparison">
+  <div class="ltitle"><span class="lnum">8</span> Comparison — Steigerung</div>
+  <p class="lsub">Three degrees: Positiv (basic), Komparativ (more), Superlativ (most).</p>
+
+  <div class="sec" id="komparativ">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Komparativ <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="rule"><div class="rule-l">Formation</div>adjective + <strong>-er</strong> (+ umlaut for short adjectives)</div>
+      <p>When used attributively (before a noun), still add the case ending after the -er: <em>ein größer<strong>es</strong> Haus</em>.</p>
+      <div class="ex"><div class="de">Er ist <span class="adj">größer</span> als sie.</div><div class="en">He is taller than her. (<em>als</em> = than)</div></div>
+      <div class="ex"><div class="de">Dieses Buch ist <span class="adj">interessanter</span>.</div><div class="en">This book is more interesting.</div></div>
+      <div class="ex"><div class="de">Ich brauche eine <span class="adj">größere</span> Wohnung.</div><div class="en">I need a bigger apartment. (attributive: größere agrees with Wohnung)</div></div>
+      <div class="tip"><div class="tip-l">genauso … wie</div>For equality use <em>genauso/so … wie</em>: <em>Er ist genauso groß wie ich.</em> (He is just as tall as I am.)</div>
+    </div>
+  </div>
+
+  <div class="sec" id="superlativ">
+    <div class="sh" onclick="tog(this)">
+      <div class="sh-title">Superlativ <span class="badge a2">A2</span></div>
+      <span class="chev open">▾</span>
+    </div>
+    <div class="sb2">
+      <div class="rule"><div class="rule-l">Formation</div>
+        Predicative: <strong>am + adjective + -sten</strong> → <em>am schnellsten</em><br>
+        Attributive: add case ending to -st-: <em>der schnellste Mann</em>
+      </div>
+      <h3>Common irregular forms</h3>
+      <table>
+        <tr><th>Positiv</th><th>Komparativ</th><th>Superlativ</th></tr>
+        <tr><td>gut</td><td>besser</td><td>am besten / best-</td></tr>
+        <tr><td>viel</td><td>mehr</td><td>am meisten / meist-</td></tr>
+        <tr><td>groß</td><td>größer</td><td>am größten / größt-</td></tr>
+        <tr><td>hoch</td><td>höher</td><td>am höchsten / höchst-</td></tr>
+        <tr><td>nah</td><td>näher</td><td>am nächsten / nächst-</td></tr>
+        <tr><td>gern</td><td>lieber</td><td>am liebsten</td></tr>
+        <tr><td>wenig</td><td>weniger</td><td>am wenigsten / wenigst-</td></tr>
+        <tr><td>alt</td><td>älter</td><td>am ältesten / ältest-</td></tr>
+        <tr><td>jung</td><td>jünger</td><td>am jüngsten / jüngst-</td></tr>
+        <tr><td>kurz</td><td>kürzer</td><td>am kürzesten / kürzest-</td></tr>
+      </table>
+      <div class="ex"><div class="de">Das ist <span class="art">das</span> <span class="adj">beste</span> Restaurant in der Stadt.</div><div class="en">This is the best restaurant in the city. (attributive, neut Nom)</div></div>
+      <div class="ex"><div class="de">Ich lese <span class="adj">am liebsten</span> Krimis.</div><div class="en">I like reading crime novels most. (predicative)</div></div>
+      <div class="ex"><div class="de">Der <span class="noun">Mount Everest</span> ist <span class="art">der</span> <span class="adj">höchste</span> <span class="noun">Berg</span> der Welt.</div><div class="en">Mount Everest is the highest mountain in the world.</div></div>
+    </div>
+  </div>
+</div>
+
+<div style="height:3rem"></div>
+</main>
+
+<script>
+function toggleSidebar(){
+  const sb=document.getElementById('sidebar');
+  const ov=document.getElementById('sidebar-overlay');
+  const isOpen=sb.classList.contains('mobile-open');
+  if(isOpen){sb.classList.remove('mobile-open');ov.classList.remove('show');}
+  else{sb.classList.add('mobile-open');ov.classList.add('show');}
+}
+function closeSidebar(){
+  document.getElementById('sidebar').classList.remove('mobile-open');
+  document.getElementById('sidebar-overlay').classList.remove('show');
+}
+// Close sidebar when a nav link is clicked on mobile
+document.addEventListener('DOMContentLoaded',()=>{
+  document.querySelectorAll('.sb-a').forEach(a=>a.addEventListener('click',()=>{
+    if(window.innerWidth<=768)closeSidebar();
+  }));
+});
+function tog(el){
+  const chev=el.querySelector('.chev');
+  const body=el.nextElementSibling;
+  const isOpen=!body.classList.contains('hide');
+  if(isOpen){body.classList.add('hide');chev.classList.remove('open');}
+  else{body.classList.remove('hide');chev.classList.add('open');}
+}
+
+function toggleTheme(){
+  const html=document.documentElement;
+  const isDark=html.getAttribute('data-theme')==='dark';
+  html.setAttribute('data-theme',isDark?'light':'dark');
+  document.getElementById('thbtn').textContent=isDark?'🌙 Dark Mode':'☀ Light Mode';
+}
+
+// Active nav link on scroll
+const sections=document.querySelectorAll('[id]');
+const links=document.querySelectorAll('.sb-a');
+window.addEventListener('scroll',()=>{
+  let cur='';
+  sections.forEach(s=>{if(s.getBoundingClientRect().top<120)cur=s.id;});
+  links.forEach(l=>{
+    l.classList.remove('act');
+    if(l.getAttribute('href')==='#'+cur)l.classList.add('act');
+  });
+},{passive:true});
+</script>
+</body>
+</html>
