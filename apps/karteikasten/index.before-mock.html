@@ -605,7 +605,7 @@ const ansLang=()=>S.s.dir==='de'?(S.s.lang==='de'?'de-DE':'en-US'):'de-DE';
 /* ---------- card ---------- */
 function gender(v){const m=/^(der|die|das) /.exec(v.g);return m&&!/^der\/die/.test(v.g)?m[1]:''}
 const gramHtml=g=>esc(g).replace(/\b(der|die|das)\b/g,'<b class="$1">$1</b>');
-const exHtml=v=>v.x.map((e,k)=>`<li><span class="de" lang="de">${esc(e[0])}</span><span class="tr">${esc(e[1])}</span><button class="ico" type="button" data-say="${k}" aria-label="Hear this sentence">${SVG_SPK}</button></li>`).join('');
+const exHtml=v=>v.x.map((e,k)=>`<li><span class="de" lang="de">${esc(e[0])}</span><span class="tr">${esc(e[1])}</span>${typeof grOrder==='function'?grOrder(e[0]):''}<button class="ico" type="button" data-say="${k}" aria-label="Hear this sentence">${SVG_SPK}</button></li>`).join('');
 function stageOf(i){const c=S.c[i];return!c?'new':c[1]>=21?'mastered':'learning'}
 const VIET=/[ăâđêôơưàáạảãầấẩẫậằắẳẵặèẹẻẽềếểễệìíỉĩịòóọỏõồốổỗộờớởỡợùúụủũừứửữựỳýỵỷỹ]/i;
 let checkTok=0,pIdx=0,pPassed=false,kind='def',sentOk=false,fix='',fixes=[],nouns=[];

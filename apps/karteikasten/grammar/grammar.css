@@ -107,3 +107,15 @@
 #v-grammar .g-gart button{text-align:center;font-weight:700;font-size:18px}
 #v-grammar .g-gart button[data-a=der]{border-color:var(--der)}#v-grammar .g-gart button[data-a=die]{border-color:var(--die)}#v-grammar .g-gart button[data-a=das]{border-color:var(--das)}
 #v-grammar .g-dmiss .g-mean{margin:0 0 0 6px}
+
+/* word-order tip under example sentences */
+.ex .wo{grid-column:1/-1;display:grid;gap:6px;margin-top:6px;padding-top:8px;border-top:1px dashed var(--line,rgba(128,128,128,.35))}
+.wo-row{display:flex;flex-wrap:wrap;gap:4px}
+.wo-c{display:inline-flex;flex-direction:column;padding:2px 7px 3px;border-radius:7px;background:rgba(128,128,128,.14);border-bottom:3px solid rgba(128,128,128,.5);line-height:1.25}
+.wo-c i{font:600 10px/1.2 system-ui,sans-serif;font-style:normal;letter-spacing:.04em;text-transform:uppercase;opacity:.7}
+.wo-c b{font:600 14px/1.3 "Source Serif 4",Georgia,serif}
+.wo-subj{border-bottom-color:#2f7de1}.wo-verb{border-bottom-color:#d6453d;background:rgba(214,69,61,.14)}.wo-v2{border-bottom-color:#d6453d}
+.wo-time{border-bottom-color:#e0a100;background:rgba(224,161,0,.16)}.wo-reason{border-bottom-color:#9b59b6;background:rgba(155,89,182,.14)}
+.wo-manner{border-bottom-color:#17a2b8;background:rgba(23,162,184,.14)}.wo-place{border-bottom-color:#2e9e5b;background:rgba(46,158,91,.15)}
+.wo-pron{border-bottom-color:#e07bb0}.wo-pobj{border-bottom-color:#8a6d3b}
+.wo-tip{font:13px/1.45 system-ui,sans-serif;color:var(--mute,#777)}

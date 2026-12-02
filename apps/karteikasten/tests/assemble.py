@@ -5,7 +5,7 @@ css = open(f'{S}/mk/mock.css', encoding='utf8').read()
 js = open(f'{S}/mk/mock.js', encoding='utf8').read()
 G = '/home/user/Student-Parttime/apps/karteikasten/grammar'
 gcss = open(f'{G}/grammar.css', encoding='utf8').read()
-gjs = open(f'{G}/drills.js', encoding='utf8').read() + open(f'{G}/grammar.js', encoding='utf8').read()
+gjs = open(f'{G}/drills.js', encoding='utf8').read() + open(f'{G}/grammar.js', encoding='utf8').read() + open(f'{G}/wordorder.js', encoding='utf8').read()
 gfrag = open(f'{G}/grammar_fragment.html', encoding='utf8').read()
 
 
