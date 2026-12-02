@@ -73,6 +73,38 @@ async function mkBuild(lv,part,seen){
   }
   return{part,item:mkPickOne(data,x=>x.id,seen),ans:{},secs:0};
 }
+
+/* library of one part: every exercise with your average, so you can pick the weak ones to redo */
+const MK_LIBP=['lesen1','lesen2','lesen3','sprach1','sprach2'];
+function mkLibStats(part){
+  const m={};MK.hist.filter(a=>a.lv===MK.lv&&a.done).forEach(a=>(a.parts||[]).forEach(p=>{
+    if(p.p!==part||!p.max||!p.item)return;const pc=Math.round(p.score/p.max*100),e=m[p.item]||(m[p.item]={n:0,sum:0,best:0,last:0,ts:0});
+    e.n++;e.sum+=pc;e.best=Math.max(e.best,pc);if(a.ts>=e.ts){e.ts=a.ts;e.last=pc}}));
+  return m;
+}
+async function mkFillLib(){
+  const el=$('mkLib');if(!el)return;const part=MK.mode,lv=MK.lv;
+  const data=await mkPart(lv,part).catch(()=>null);if(!data||!$('mkLib')||MK.mode!==part||MK.lv!==lv)return;
+  await mkIdx();const dupes=new Set(MK.idx.dupes||[]),fam=MK.idx.families||{},st=mkLibStats(part),num=id=>(id.match(/(\d+)$/)||[0,id])[1];
+  let rows=data.filter(x=>!x.damaged&&!dupes.has(x.id)).map(x=>{const e=st[x.id],twin=fam[x.id]?Object.keys(fam).find(k=>fam[k]===fam[x.id]&&k!==x.id):'';
+    return{id:x.id,n:+num(x.id),t:mkCleanT(x.heading||x.title||''),c:e?e.n:0,avg:e?Math.round(e.sum/e.n):null,last:e?e.last:null,best:e?e.best:null,twin}});
+  const sort=MK.libSort||'weak';
+  const key={weak:r=>r.avg===null?999:r.avg,fresh:r=>r.avg===null?-1:r.avg,num:r=>r.n}[sort];
+  rows.sort((a,b)=>key(a)-key(b)||a.n-b.n);
+  const tried=rows.filter(r=>r.c).length,low=rows.filter(r=>r.avg!==null&&r.avg<MK_PASS).length;
+  el.innerHTML=`<h3>${esc(MK_NAME[part])} library</h3><p class="phint" style="margin:0">${rows.length} exercises · ${tried} tried · ${low} with an average below ${MK_PASS}%. The average is over every try of that exercise, retakes included.</p>`
+    +`<div class="seg" role="group" aria-label="Sort">${[['weak','Weakest first'],['fresh','Not tried first'],['num','By number']].map(o=>`<button type="button" data-act="libsort" data-v="${o[0]}" aria-pressed="${sort===o[0]}">${o[1]}</button>`).join('')}</div>`
+    +`<ul class="mklib">${rows.map(r=>`<li><div class="mkli"><b>Set ${r.n}</b>${r.t?` · <span lang="de">${esc(r.t)}</span>`:''}<small>${r.c?`${r.c}× · last ${r.last}% · best ${r.best}%`:'not tried yet'}${r.twin?` · same text as set ${num(r.twin)}`:''}</small></div><span class="mkavg ${r.avg===null?'':r.avg>=MK_PASS?'ok':'no'}">${r.avg===null?'–':r.avg+'%'}</span><button type="button" class="${r.avg!==null&&r.avg<MK_PASS?'pri':'ghost'}" data-act="libgo" data-p="${part}" data-i="${esc(r.id)}">${r.c?'Redo':'Start'}</button></li>`).join('')}</ul>`;
+}
+async function mkStartItem(part,id){
+  if(MK.busy)return;MK.busy=true;MK.note='';MK.err=false;mkRender();
+  try{
+    await mkIdx();const it=(await mkPart(MK.lv,part)).find(x=>x.id===id);if(!it)throw 0;
+    MK.run={id:mkId(),lv:MK.lv,mode:part,ts:Date.now(),i:0,parts:[{part,item:it,ans:{},secs:0}],partT:Date.now(),timer:MK.timer};
+    MK.view='run';MK.confirm=false;MK.added=new Set();mkSaveDraft();
+  }catch(e){MK.note='This exercise could not be loaded. Check your connection and try again.';MK.err=true}
+  MK.busy=false;mkRender();window.scrollTo({top:0});
+}
 async function mkStart(){
   if(MK.busy)return;MK.busy=true;MK.note='';MK.err=false;mkRender();
   try{
@@ -278,7 +310,7 @@ function mkRender(){
   clearInterval(MK.tick);mkCloseSheet();mkCloseBook();
   if(MK.view==='run'&&MK.run){root.innerHTML=mkRunHtml();mkAfterRun();MK.tick=setInterval(mkClock,1000);mkClock()}
   else if(MK.view==='result'&&MK.run)root.innerHTML=mkResultHtml();
-  else{root.innerHTML=mkSetupHtml();mkFillTitles();mkFillGrammar()}
+  else{root.innerHTML=mkSetupHtml();mkFillTitles();mkFillGrammar();mkFillLib()}
 }
 function mkSetupHtml(){
   const lv=MK.lv,avail=MK.idx?mkParts(lv):[],h=mkHist(),dr=mkDraft();
@@ -297,6 +329,7 @@ function mkSetupHtml(){
   notes.push('Each test picks sets you have not done yet, then repeats the ones you did least. Pass mark: '+MK_PASS+'%.');
   o+=notes.map(n=>`<p class="mknote">${esc(n)}</p>`).join('');
   o+=`<button class="pri mkbig" type="button" data-act="start"${MK.busy||!MK.ready||!list.length?' disabled':''}>${MK.busy?'Preparing your test…':'Start test'}</button></div>`;
+  if(MK_LIBP.includes(MK.mode))o+=`<div class="mkbox" id="mkLib"><h3>${esc(MK_NAME[MK.mode])} library</h3><p class="phint" style="margin:0">Loading…</p></div>`;
   o+=mkHistoryHtml(h);
   if(MK.idx&&MK.idx.sprechen&&lv==='b2')o+=`<div class="mkbox"><h3>Speaking practice (B2)</h3><p class="phint" style="margin:0">Practice material for the oral exam. Speaking cannot be scored here.</p><div class="mkrow2">${MK.idx.sprechen.map(s=>`<a href="${esc(s.file)}" target="_blank" rel="noopener">${esc(s.title)} (PDF)</a>`).join('')}</div></div>`;
   o+=`<p class="phint">The exam texts come from a public practice site and were cleaned automatically. They may still contain errors, and your score is a practice indicator, not an official telc result.</p>`;
@@ -529,6 +562,8 @@ $('v-mock').addEventListener('click',async e=>{
   else if(a==='mode'){MK.mode=b.dataset.v;mkRender()}
   else if(a==='timer'){MK.timer=b.dataset.v==='1';mkRender()}
   else if(a==='start')mkStart();
+  else if(a==='libsort'){MK.libSort=b.dataset.v;mkFillLib()}
+  else if(a==='libgo')mkStartItem(b.dataset.p,b.dataset.i);
   else if(a==='resume')mkResume();
   else if(a==='discard'){mkClearDraft();mkRender()}
   else if(a==='step')mkGo(+b.dataset.i);
