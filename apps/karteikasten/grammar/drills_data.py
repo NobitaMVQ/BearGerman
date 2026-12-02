@@ -281,6 +281,18 @@ D['gender'] = ('Recognising der / die / das', [
     ('___ Kind schläft noch.', ['der', 'die', 'das'], 2, 'Young people and animals are neuter: das Kind.'),
 ])
 
+D['tekamolo'] = ('TeKaMoLo word order', [
+    ('Which order is the default?', ['Ich fahre morgen mit dem Bus in die Stadt.', 'Ich fahre in die Stadt mit dem Bus morgen.', 'Ich fahre mit dem Bus morgen in die Stadt.'], 0, 'Time (morgen), manner (mit dem Bus), place (in die Stadt).'),
+    ('Which order is the default?', ['Er arbeitet im Büro den ganzen Tag.', 'Er arbeitet den ganzen Tag im Büro.', 'Er arbeitet im Büro den ganzen Tag.'], 1, 'Time before place.'),
+    ('Wir bleiben ___ zu Hause.', ['wegen des Regens heute', 'heute wegen des Regens', 'zu Hause heute wegen'], 1, 'Time (heute) comes before the reason (wegen des Regens).'),
+    ('Sie fährt ___.', ['gern mit dem Rad zur Schule', 'zur Schule gern mit dem Rad', 'mit dem Rad gern zur Schule'], 0, 'Manner (gern, mit dem Rad) before place (zur Schule).'),
+    ('Ich habe ___ gesehen.', ['ihn gestern im Park', 'gestern ihn im Park', 'im Park gestern ihn'], 0, 'The pronoun comes first, then time, then place.'),
+    ('Heute ___ ich im Büro.', ['arbeite', 'ich arbeite', 'im Büro arbeite'], 0, 'Position 1 is Heute, so the verb must be 2nd and the subject follows it.'),
+    ('Er hat ___ geschenkt.', ['heute seiner Mutter Blumen', 'Blumen seiner Mutter heute', 'seiner Mutter Blumen heute'], 0, 'Time first, then Dativ (the person) before Akkusativ (the thing).'),
+    ('Ich gebe ___ das Buch.', ['es ihm', 'ihm es', 'es das ihm'], 0, 'Pronoun is replacing das Buch: es ihm. Two pronouns: Akkusativ before Dativ.'),
+    ('Welche Reihenfolge stimmt?', ['Ich gehe heute nicht ins Kino.', 'Ich gehe nicht heute ins Kino.', 'Ich nicht gehe heute ins Kino.'], 0, 'Time, then nicht, then place. The verb stays 2nd.'),
+])
+
 # tag used on Sprachbausteine gaps -> drill id
 TAG_DRILL = {
     'art-case': 'def-art', 'adj-ending': 'adj-mixed', 'pers-pron': 'personal', 'reflexive': 'reflexive-verbs', 'rel-pron': 'rel-ext',

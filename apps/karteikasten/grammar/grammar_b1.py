@@ -175,7 +175,27 @@ L10 = layer(10, 'Connectors &amp; Clause Types',
             ['Separable verb', 'finite verb 2nd, prefix last', f'Ich {V("rufe")} dich morgen {V("an")}.'],
         ]),
         rule('Subordinate clause first', 'If the subordinate clause stands first, the main clause begins with its verb: <em>Weil ich müde bin, <b>bleibe</b> ich zu Hause.</em>'),
-        see(('word-order', 'V2 rule'), ('conjunctions', 'Conjunctions'), ('connectors', 'More connectors'))))
+        see(('word-order', 'V2 rule'), ('conjunctions', 'Conjunctions'), ('connectors', 'More connectors'))),
+    sec('tekamolo', 'TeKaMoLo — the order inside the sentence', 'A2',
+        p('After the verb (and the subject) comes the <strong>middle field</strong>. When it holds several details, they follow one fixed pattern, remembered as <strong>TeKaMoLo</strong>: <strong>Te</strong>mporal, <strong>Ka</strong>usal, <strong>Mo</strong>dal, <strong>Lo</strong>kal.'),
+        tbl(['', 'Asks', 'Examples'], [
+            ['Te · Time', 'Wann? Wie lange? Wie oft?', 'heute · am Montag · den ganzen Tag · jeden Morgen · um 8 Uhr'],
+            ['Ka · Reason', 'Warum?', 'wegen des Wetters · deshalb · aus Angst'],
+            ['Mo · Manner', 'Wie? Womit?', 'gern · schnell · allein · mit dem Bus · per E-Mail'],
+            ['Lo · Place', 'Wo? Wohin? Woher?', 'im Büro · nach Hause · in die Stadt · zu Hause'],
+        ]),
+        tbl(['Subject + verb', 'Te', 'Ka', 'Mo', 'Lo'], [
+            [f'Ich {V("sitze")}', 'den ganzen Tag', '', '', 'im Büro.'],
+            [f'Wir {V("fahren")}', 'morgen', 'wegen des Wetters', 'langsam', 'nach Hause.'],
+            [f'Sie {V("ist")}', 'gestern', '', 'mit dem Zug', f'nach Köln {V("gefahren")}.'],
+        ]),
+        ex(f'Ich {V("sitze")} <b>den ganzen Tag</b> <b>im Büro</b>.', 'I sit in the office all day. (time, then place)'),
+        ex(f'Er {V("fährt")} <b>jeden Morgen</b> <b>mit dem Bus</b> <b>zur Arbeit</b>.', 'He goes to work by bus every morning. (time, manner, place)'),
+        rule('Where do the objects go?', '<strong>Pronouns</strong> come first, right after the verb: <em>Ich gebe <b>ihm</b> heute das Buch.</em> <strong>Noun objects</strong> usually sit after the time and before the place: <em>Ich schenke <b>heute</b> meinem Bruder ein Buch.</em> With two noun objects: Dativ before Akkusativ. With two pronouns: Akkusativ before Dativ (<em>Ich gebe <b>es ihm</b></em>).'),
+        rule('nicht', '<em>nicht</em> goes before the part it negates. To negate the whole sentence it stands late, before the place or the second verb: <em>Ich gehe heute <b>nicht</b> ins Kino. · Ich habe ihn <b>nicht</b> gesehen.</em>'),
+        tip('Moving things to the front', 'Any element can go to position 1 for emphasis, but then the verb stays 2nd and the subject follows it. The order of the rest does not change: <em>Den ganzen Tag sitze ich im Büro.</em> Time and place are the most common openers.'),
+        tip('Only a default', 'TeKaMoLo is the neutral order. What you want to stress moves later in the sentence, so native speakers do bend it. For exams, use TeKaMoLo and you will be right.'),
+        see(('word-order', 'V2 rule'), ('verb-position', 'Verb position overview'), ('time-expr', 'Time expressions'), ('negation', 'Negation'))))
 
 L11 = layer(11, 'Verbs — More Forms &amp; Uses',
     'Imperative, reflexive verbs, the passive with modals, Plusquamperfekt, Konjunktiv II in the past, lassen and werden.',

@@ -23,13 +23,15 @@ PLACE = [  # (new topic, layer, insert after this topic; None = end of the layer
     ('participles', 'adj-endings', None), ('nominalisation', 'adj-endings', None), ('dative-verbs', 'cases', 'dativ'),
     ('verb-prep', 'prepositions', None), ('da-wo', 'prepositions', None), ('time-expr', 'prepositions', None),
     ('verb-position', 'sentence', 'word-order'), ('indirect-q', 'sentence', 'questions'), ('conj-pairs', 'sentence', 'conjunctions'),
-    ('connectors', 'sentence', 'conj-pairs'), ('wenn-als-ob', 'sentence', 'connectors'), ('rel-ext', 'sentence', 'rel-clauses'),
+    ('connectors', 'sentence', 'conj-pairs'), ('wenn-als-ob', 'sentence', 'connectors'), ('rel-ext', 'sentence', 'rel-clauses'), ('tekamolo', 'sentence', 'FIRST'),
 ]
-assert len(PLACE) == len(NEW) == 21 and {p[0] for p in PLACE} == set(NEW), (len(PLACE), len(NEW))
+assert len(PLACE) == len(NEW) == 22 and {p[0] for p in PLACE} == set(NEW), (len(PLACE), len(NEW))
 for tid, lid, after in PLACE:
     sec = NEW[tid]
     if after is None:
         LAYER[lid].append(sec)
+    elif after == 'FIRST':
+        LAYER[lid].select_one('div.sec').insert_before(sec)
     else:
         anchor = next(x for x in LAYER[lid].select('div.sec') if x.get('id') == after)
         anchor.insert_after(sec)
@@ -87,7 +89,7 @@ BACK = {
     'dativ': [('dative-verbs', 'Verbs with Dativ')],
     'def-art': [('gender', 'Recognising der / die / das'), ('n-decl', 'N-Deklination'), ('nouns-plural', 'Plural forms')],
     'modal': [('lassen-werden', 'lassen and werden')],
-    'word-order': [('verb-position', 'Verb position overview')],
+    'word-order': [('tekamolo', 'TeKaMoLo'), ('verb-position', 'Verb position overview')],
 }
 for l in layers:
     for sec in l.select('div.sec'):
