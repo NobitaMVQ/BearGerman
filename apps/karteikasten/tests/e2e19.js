@@ -32,7 +32,7 @@ const mk=(i,mode,parts)=>{const ps=parts.map(([p,item,score])=>({p,secs:60,score
  ok(d.mode==='lesen1'&&d.parts.length===1&&d.parts[0].item==='b1-lesen1-02','Redo starts exactly that exercise (b1-lesen1-02) as a single part');
  await pg.click('[data-act=quit]');await pg.waitForSelector('[data-act=discard]');await pg.click('[data-act=discard]');
  await pg.click('[data-act=mode][data-v=sprach2]');await pg.waitForSelector('#mkLib .mklib li');
- ok((await pg.$$('#mkLib .mklib li')).length===18,'Sprachbausteine 2 library: 18 usable exercises (duplicate left out)');
+ ok((await pg.$$('#mkLib .mklib li')).length===17,'Sprachbausteine 2 library: 17 usable exercises (two withdrawn, one duplicate left out)');
  ok(await pg.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no horizontal overflow');
  console.log(log.join('\n'));console.log('pageerrors:',errs.length?errs.join(';'):'none');await b.close();
 })().catch(e=>{console.log(log.join('\n'));console.log('CRASH',e.message);process.exit(1)});

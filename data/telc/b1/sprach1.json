@@ -2244,5 +2244,125 @@
     "g": "art-case"
    }
   ]
+ },
+ {
+  "id": "b1-sprach1-20",
+  "level": "b1",
+  "part": "sprach1",
+  "type": "cloze_mc",
+  "title": "JAKOB2",
+  "source": "quiz/284.html",
+  "text": [
+   "Liebe Lara,",
+   "bitte verzeih mir, dass ich erst jetzt auf {1} Brief antworte. Ich hatte in den letzten Wochen praktisch keine freie Minute und kam einfach nicht dazu, dir zu schreiben. Jetzt aber tue ich es, {2} du wirklich tolle Neuigkeiten mitzuteilen hast.",
+   "Schon immer hast du von großen Abenteuern und Reisen in die Ferne geträumt. Ich weiß {3} gut, wie wir uns als Gymnasiasten fremde Länder ausgemalt haben. Nun verschlägt es dich und deine Familie also nach Dubai - und du sagst unserem Land für einige Zeit Adieu. Ich weiß, dass mit dieser Versetzung für dich ein Traum in Erfüllung geht. {4} deinen Neubeginn wünschen Peter und ich dir alles Gute. Wir freuen uns auch sehr, dass ihr alle gesund und munter seid und hoffen, dass das so bleibt.",
+   "Bei uns geht mehr oder weniger alles seinen gewohnten Gang. Robert gefällt es gut auf seiner {5} Stelle. Er muss sich einfach noch einarbeiten. Lorenz ist jetzt 15. Du weißt {6}, was das heißt. Er hält sich für den Größten und macht uns viele Schwierigkeiten.",
+   "Aber irgendwann geht auch das vorüber. Sandra ist jetzt auch schon in der dritten Klasse und bringt gute Noten nach Hause. {7} sind wir natürlich stolz.",
+   "Es {8} schön, wenn wir uns vor deiner Abreise noch einmal treffen würden. Vielleicht findet ihr {9} der Umzugsvorbereitungen noch Zeit. Wie wäre es mit einem gemeinsamen Sonntagsbrunch in unserem Garten? Bitte melde dich doch, damit wir etwas abmachen {10}.",
+   "Liebe Grüße",
+   "deine Vanessa"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "options": [
+     "dein",
+     "deine",
+     "deinen"
+    ],
+    "answer": "deinen",
+    "g": "art-case"
+   },
+   {
+    "n": 2,
+    "options": [
+     "denn",
+     "obwohl",
+     "weil"
+    ],
+    "answer": "weil",
+    "g": "conj"
+   },
+   {
+    "n": 3,
+    "options": [
+     "noch",
+     "schon",
+     "weiterhin"
+    ],
+    "answer": "noch",
+    "g": "vocab"
+   },
+   {
+    "n": 4,
+    "options": [
+     "Für",
+     "Vor",
+     "Zu"
+    ],
+    "answer": "Für",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "options": [
+     "neue",
+     "neuen",
+     "neuer"
+    ],
+    "answer": "neuen",
+    "g": "adj-ending"
+   },
+   {
+    "n": 6,
+    "options": [
+     "bloß",
+     "ja",
+     "mal"
+    ],
+    "answer": "ja",
+    "g": "vocab"
+   },
+   {
+    "n": 7,
+    "options": [
+     "Damit",
+     "Darauf",
+     "Darüber"
+    ],
+    "answer": "Darauf",
+    "g": "da-compound"
+   },
+   {
+    "n": 8,
+    "options": [
+     "ist",
+     "wäre",
+     "würde"
+    ],
+    "answer": "wäre",
+    "g": "konj2"
+   },
+   {
+    "n": 9,
+    "options": [
+     "aufgrund",
+     "trotz",
+     "wegen"
+    ],
+    "answer": "trotz",
+    "g": "vocab"
+   },
+   {
+    "n": 10,
+    "options": [
+     "können",
+     "könnten",
+     "konnten"
+    ],
+    "answer": "können",
+    "g": "modal"
+   }
+  ]
  }
 ]
