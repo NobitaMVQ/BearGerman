@@ -1,19 +1,19 @@
 """Creates data/telc/b1/schreiben.json: seven B1 e-mail writing tasks supplied by the learner (PETRA ... ANNIKA)."""
 import json, os
 OUT = '/home/user/Student-Parttime/data/telc/b1/schreiben.json'
-MIN = 160  # the learner's PETRA task says "Mindestens 160 Wörter"; the other tasks gave no word count, the same minimum is used
+WORDS = 100  # telc sets no word count for B1 (checked in the official Uebungstest 1); about 100 words is a guideline
 
 
 def task(n, name, mail, points, sender=None):
     sender = (sender or name).title()
     return {'id': f'b1-schreiben-{n:02d}', 'level': 'b1', 'part': 'schreiben', 'type': 'schreiben', 'title': name,
-            'source': 'added by the learner', 'kind': 'Schreiben: E-Mail', 'minutes': 30, 'min_words': MIN,
+            'source': 'added by the learner', 'kind': 'Schreiben: E-Mail', 'minutes': 30, 'words': WORDS,
             'ad_title': f'E-Mail von {sender}',
             'ad': mail,
             'situation': [f'Ihre Freundin / Ihr Freund {sender} hat Ihnen geschrieben. Antworten Sie auf die E-Mail.'],
-            'instruction': 'Schreiben Sie etwas zu folgenden Punkten:',
+            'instruction': 'Schreiben Sie etwas zu allen vier Punkten:',
             'points': points,
-            'reminder': f'Schreiben Sie mindestens {MIN} Wörter. Vergessen Sie nicht Anrede und Grußformel.'}
+            'reminder': 'Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.'}
 
 
 T = []

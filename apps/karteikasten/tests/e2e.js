@@ -20,7 +20,7 @@ const log=[],errs=[];
  const steps=await pg.$$eval('.mkstep',s=>s.map(x=>x.textContent));ok(steps.length===6,'B1 run has 6 parts (incl. Schreiben): '+steps.join(', '));
  let n=0;
  for(let i=0;i<6;i++){
-   if(i===5){await pg.waitForSelector('#mkW');ok((await pg.textContent('#mkWc')).endsWith('/ 160 words'),'B1 Schreiben shows the 160-word minimum: '+await pg.textContent('#mkWc'));await pg.fill('#mkW','Liebe Petra, ich freue mich sehr über deine Nachricht und komme gern. '.repeat(3));break}
+   if(i===5){await pg.waitForSelector('#mkW');ok(/no word count, about 100/.test(await pg.textContent('#mkWc')),'B1 Schreiben shows no fixed minimum: '+await pg.textContent('#mkWc'));await pg.fill('#mkW','Liebe Petra, ich freue mich sehr über deine Nachricht und komme gern. '.repeat(3));break}
    const sel=await pg.$$('#mkForm select[data-key]');
    for(const s of sel){const o=await s.$$eval('option',o=>o.map(x=>x.value).filter(Boolean));if(o.length){await s.selectOption(o[(n++)%o.length]);}}
    const picks=await pg.$$('#mkForm .mkpick');

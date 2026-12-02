@@ -8,7 +8,6 @@
   "source": "added by the learner",
   "kind": "Schreiben: E-Mail",
   "minutes": 30,
-  "min_words": 160,
   "ad_title": "E-Mail von Petra",
   "ad": [
    "Liebe(r) ……..",
@@ -19,14 +18,15 @@
   "situation": [
    "Ihre Freundin / Ihr Freund Petra hat Ihnen geschrieben. Antworten Sie auf die E-Mail."
   ],
-  "instruction": "Schreiben Sie etwas zu folgenden Punkten:",
+  "instruction": "Schreiben Sie etwas zu allen vier Punkten:",
   "points": [
    "Warum Sie gern nach Deutschland kommen möchten",
    "Wie Sie anreisen wollen",
    "Was Sie gemeinsam machen könnten",
    "Wen Sie mitbringen möchten"
   ],
-  "reminder": "Schreiben Sie mindestens 160 Wörter. Vergessen Sie nicht Anrede und Grußformel."
+  "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
+  "words": 100
  },
  {
   "id": "b1-schreiben-02",
@@ -37,7 +37,6 @@
   "source": "added by the learner",
   "kind": "Schreiben: E-Mail",
   "minutes": 30,
-  "min_words": 160,
   "ad_title": "E-Mail von Eva",
   "ad": [
    "Liebe(r) ……..",
@@ -50,14 +49,15 @@
   "situation": [
    "Ihre Freundin / Ihr Freund Eva hat Ihnen geschrieben. Antworten Sie auf die E-Mail."
   ],
-  "instruction": "Schreiben Sie etwas zu folgenden Punkten:",
+  "instruction": "Schreiben Sie etwas zu allen vier Punkten:",
   "points": [
    "Fortschritte beim Deutschlernen",
    "Auf Evas neue Stelle reagieren",
    "Was es Neues bei Ihnen gibt",
    "Ihr Traumberuf"
   ],
-  "reminder": "Schreiben Sie mindestens 160 Wörter. Vergessen Sie nicht Anrede und Grußformel."
+  "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
+  "words": 100
  },
  {
   "id": "b1-schreiben-03",
@@ -68,7 +68,6 @@
   "source": "added by the learner",
   "kind": "Schreiben: E-Mail",
   "minutes": 30,
-  "min_words": 160,
   "ad_title": "E-Mail von Sophie",
   "ad": [
    "Liebe(r) ……..",
@@ -81,14 +80,15 @@
   "situation": [
    "Ihre Freundin / Ihr Freund Sophie hat Ihnen geschrieben. Antworten Sie auf die E-Mail."
   ],
-  "instruction": "Schreiben Sie etwas zu folgenden Punkten:",
+  "instruction": "Schreiben Sie etwas zu allen vier Punkten:",
   "points": [
    "Was es Neues bei Ihnen gibt",
    "Was Sie selbst gerne in Ihrer Freizeit machen",
    "Tipps für Sophie",
    "Reaktion auf den Vorschlag"
   ],
-  "reminder": "Schreiben Sie mindestens 160 Wörter. Vergessen Sie nicht Anrede und Grußformel."
+  "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
+  "words": 100
  },
  {
   "id": "b1-schreiben-04",
@@ -99,7 +99,6 @@
   "source": "added by the learner",
   "kind": "Schreiben: E-Mail",
   "minutes": 30,
-  "min_words": 160,
   "ad_title": "E-Mail von Nadja",
   "ad": [
    "Liebe(r) ……..",
@@ -112,14 +111,15 @@
   "situation": [
    "Ihre Freundin / Ihr Freund Nadja hat Ihnen geschrieben. Antworten Sie auf die E-Mail."
   ],
-  "instruction": "Schreiben Sie etwas zu folgenden Punkten:",
+  "instruction": "Schreiben Sie etwas zu allen vier Punkten:",
   "points": [
    "Reaktion auf den Vorschlag",
    "Fragen zum Garten",
    "Weg zum Garten",
    "Was es bei Ihnen Neues gibt"
   ],
-  "reminder": "Schreiben Sie mindestens 160 Wörter. Vergessen Sie nicht Anrede und Grußformel."
+  "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
+  "words": 100
  },
  {
   "id": "b1-schreiben-05",
@@ -130,7 +130,6 @@
   "source": "added by the learner",
   "kind": "Schreiben: E-Mail",
   "minutes": 30,
-  "min_words": 160,
   "ad_title": "E-Mail von Nicole",
   "ad": [
    "Liebe(r) ……..",
@@ -143,14 +142,15 @@
   "situation": [
    "Ihre Freundin / Ihr Freund Nicole hat Ihnen geschrieben. Antworten Sie auf die E-Mail."
   ],
-  "instruction": "Schreiben Sie etwas zu folgenden Punkten:",
+  "instruction": "Schreiben Sie etwas zu allen vier Punkten:",
   "points": [
    "Eigene Erfahrungen mit Geschwistern, Freunden …",
    "Tipps für Nicole",
    "Was Sie über den Bruder denken",
    "Was Sie selbst gern gemeinsam mit anderen machen"
   ],
-  "reminder": "Schreiben Sie mindestens 160 Wörter. Vergessen Sie nicht Anrede und Grußformel."
+  "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
+  "words": 100
  },
  {
   "id": "b1-schreiben-06",
@@ -161,7 +161,6 @@
   "source": "added by the learner",
   "kind": "Schreiben: E-Mail",
   "minutes": 30,
-  "min_words": 160,
   "ad_title": "E-Mail von Andreas",
   "ad": [
    "Liebe(r) ……..",
@@ -173,14 +172,15 @@
   "situation": [
    "Ihre Freundin / Ihr Freund Andreas hat Ihnen geschrieben. Antworten Sie auf die E-Mail."
   ],
-  "instruction": "Schreiben Sie etwas zu folgenden Punkten:",
+  "instruction": "Schreiben Sie etwas zu allen vier Punkten:",
   "points": [
    "Vorschlag, wie Andreas seinem Arbeitskollegen helfen kann",
    "Wie Sie am liebsten arbeiten (alleine oder mit Kollegen)",
    "Was Sie nach dem Urlaub gemacht haben",
    "Was es bei Ihnen Neues gibt"
   ],
-  "reminder": "Schreiben Sie mindestens 160 Wörter. Vergessen Sie nicht Anrede und Grußformel."
+  "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
+  "words": 100
  },
  {
   "id": "b1-schreiben-07",
@@ -191,7 +191,6 @@
   "source": "added by the learner",
   "kind": "Schreiben: E-Mail",
   "minutes": 30,
-  "min_words": 160,
   "ad_title": "E-Mail von Annika",
   "ad": [
    "Liebe(r) ……..",
@@ -204,13 +203,14 @@
   "situation": [
    "Ihre Freundin / Ihr Freund Annika hat Ihnen geschrieben. Antworten Sie auf die E-Mail."
   ],
-  "instruction": "Schreiben Sie etwas zu folgenden Punkten:",
+  "instruction": "Schreiben Sie etwas zu allen vier Punkten:",
   "points": [
    "Was Sie am Wochenende unternommen haben",
    "Wohin Sie gerne reisen würden",
    "Was Sie im Urlaub gerne machen",
    "Wie man beim Reisen Geld sparen kann"
   ],
-  "reminder": "Schreiben Sie mindestens 160 Wörter. Vergessen Sie nicht Anrede und Grußformel."
+  "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
+  "words": 100
  }
 ]
