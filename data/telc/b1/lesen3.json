@@ -2683,7 +2683,7 @@
   "level": "b1",
   "part": "lesen3",
   "type": "ad_match",
-  "title": "Konzerte und Restaurants",
+  "title": "SONJA3",
   "source": "added by the learner",
   "ads": [
    {
@@ -2816,7 +2816,7 @@
   "key_notes": [
    "The answer key was worked out by Claude from the ads, it is not from the source. Situation 2 (a book about Norway) has no matching ad: G is a restaurant with Norwegian salmon and I is a vegetarian cookbook, so the answer is X. Situation 7 (a restaurant with outdoor seating) has no ad that mentions it, so the answer is X.",
    "Situation 3 (live music) is the least certain: the Korea Pavillon (C) only says it plays songs of popular bands for a musical atmosphere. It is the only restaurant ad with music, so it is keyed as C. Ads D, E, F and J are not used.",
-   "The learner gave no title for this set. Typos in the pasted text were fixed: situation 1 was missing a full stop, and situation 2 ended without a verb (\"schenken\" added)."
+   "Typos in the pasted text were fixed: situation 1 was missing a full stop, and situation 2 ended without a verb (\"schenken\" added)."
   ]
  },
  {

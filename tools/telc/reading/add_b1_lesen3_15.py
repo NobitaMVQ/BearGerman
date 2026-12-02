@@ -29,7 +29,7 @@ sit = [
     ('Sie sind in der Schweiz und suchen ein Souvenir für Ihre Freunde.', 'k'),
     ('Sie sind am Flughafen und möchten etwas essen.', 'g'),
 ]
-item = {'id': 'b1-lesen3-15', 'level': 'b1', 'part': 'lesen3', 'type': 'ad_match', 'title': 'Konzerte und Restaurants', 'source': 'added by the learner',
+item = {'id': 'b1-lesen3-15', 'level': 'b1', 'part': 'lesen3', 'type': 'ad_match', 'title': 'SONJA3', 'source': 'added by the learner',
         'ads': [{'letter': l, 'paras': p} for l, p in ads],
         'situations': [{'text': t, 'answer': a} for t, a in sit],
         'key_notes': ['The answer key was worked out by Claude from the ads, it is not from the source. Situation 2 (a book about Norway) has no matching ad: G is a restaurant with Norwegian salmon and I is a vegetarian cookbook, so the answer is X. Situation 7 (a restaurant with outdoor seating) has no ad that mentions it, so the answer is X.',
