@@ -51,7 +51,7 @@ sit = [
     ('Sie suchen billige Sitzmöbel für einen Partyraum.', 'j'),
     ('Sie wollen mit Ihrer Familie aufs Land ziehen und suchen eine Wohnung.', None),
 ]
-item = {'id': 'b1-lesen3-09', 'level': 'b1', 'part': 'lesen3', 'type': 'ad_match', 'title': 'Internet, Möbel, Ausbildung', 'source': 'added by the learner',
+item = {'id': 'b1-lesen3-09', 'level': 'b1', 'part': 'lesen3', 'type': 'ad_match', 'title': 'MARA', 'source': 'added by the learner',
         'ads': [{'letter': l, 'paras': p} for l, p in ads],
         'situations': [{'text': t, 'answer': a} for t, a in sit],
         'key_notes': ['The answer key was worked out by Claude from the ads, it is not from the source. Situations 1 and 10 have no matching ad (nobody repairs computers; the Frisian house is a holiday rental, not a home to move into), so the correct choice is X.',
