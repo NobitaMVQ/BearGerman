@@ -2192,6 +2192,13 @@
      "Wir suchen für unseren Hotelbereich in München, Frankfurt und Berlin Mitarbeiter/innen am Empfang.",
      "Wenn Sie bereits Rezeptionserfahrung haben oder gerade ausgelernt haben und mindestens eine Fremdsprache (E) sprechen, senden Sie Ihre Bewerbung an 3 Blatt’s Hotels, Zentralbüro Personal, Postfach 22 11 44, 00591 München."
     ]
+   },
+   {
+    "letter": "l",
+    "paras": [
+     "PRAKTIKANT/IN im Bereich Medien- und Veranstaltungstechnik gesucht.",
+     "Praktikumszeit 6 Monate. Kurze schriftliche Bewerbung an TAPE Media Film Gen., Heidemannstr. 17, 80939 München."
+    ]
    }
   ],
   "situations": [
@@ -2209,7 +2216,7 @@
    },
    {
     "text": "Ihr Freund, der am Institut für Film und Bild studiert, sucht einen geeigneten Praktikumsplatz.",
-    "answer": null
+    "answer": "l"
    },
    {
     "text": "In einer Sendereihe wird im Fernsehen über die neue politische Entwicklung in Deutschland berichtet. Sie wollen sich informieren.",
@@ -2237,8 +2244,8 @@
    }
   ],
   "key_notes": [
-   "The answer key was worked out by Claude from the ads, it is not from the source. Situations 4 (film internship) and 7 (apprenticeship at the Deutsche Bahn) have no matching ad, so the answer is X. Ads D, E and F are not used.",
-   "The pasted text had ads A to K only, there was no ad L, so this set has 11 ads."
+   "The answer key was worked out by Claude from the ads, it is not from the source. Situation 7 (apprenticeship at the Deutsche Bahn) has no matching ad, so the answer is X. Ads D, E and F are not used.",
+   "Situation 4 (a friend who studies film wants an internship) matches ad L (media and event technology internship, 6 months). The learner supplied ad L after the first version of this set."
   ]
  },
  {
@@ -2326,6 +2333,13 @@
      "Wir suchen für unseren Hotelbereich in München, Frankfurt und Berlin Mitarbeiter/innen am Empfang.",
      "Wenn Sie bereits Rezeptionserfahrung haben oder gerade ausgelernt haben und mindestens eine Fremdsprache (E) sprechen, senden Sie Ihre Bewerbung an 3 Blatt’s Hotels, Zentralbüro Personal, Postfach 22 11 44, 00591 München."
     ]
+   },
+   {
+    "letter": "l",
+    "paras": [
+     "PRAKTIKANT/IN im Bereich Medien- und Veranstaltungstechnik gesucht.",
+     "Praktikumszeit 6 Monate. Kurze schriftliche Bewerbung an TAPE Media Film Gen., Heidemannstr. 17, 80939 München."
+    ]
    }
   ],
   "situations": [
@@ -2343,7 +2357,7 @@
    },
    {
     "text": "Ihr Freund, der am Institut für Film und Bild studiert, sucht einen geeigneten Praktikumsplatz.",
-    "answer": null
+    "answer": "l"
    },
    {
     "text": "In einer Sendereihe wird im Fernsehen über die neue politische Entwicklung in Deutschland berichtet. Sie wollen sich informieren.",
@@ -2371,9 +2385,587 @@
    }
   ],
   "key_notes": [
-   "The answer key was worked out by Claude from the ads, it is not from the source. Situations 4 (film internship) and 7 (apprenticeship at the Deutsche Bahn) have no matching ad, so the answer is X.",
+   "The answer key was worked out by Claude from the ads, it is not from the source. Situation 7 (apprenticeship at the Deutsche Bahn) has no matching ad, so the answer is X.",
    "Situation 10 (working in Europe) is the least certain: the only ad about Europe and the economy is the ARTE evening on young people in Germany and France and their economic and education policy (F). No other ad fits better.",
-   "Same ads as the set VERA (b1-lesen3-11), with different situations. The pasted text had ads A to K only, there was no ad L."
+   "Situation 4 (a friend who studies film wants an internship) matches ad L (media and event technology internship). Same ads as the set VERA (b1-lesen3-11), with different situations."
+  ]
+ },
+ {
+  "id": "b1-lesen3-13",
+  "level": "b1",
+  "part": "lesen3",
+  "type": "ad_match",
+  "title": "VIKTOR",
+  "source": "added by the learner",
+  "ads": [
+   {
+    "letter": "a",
+    "paras": [
+     "Volkshochschule: Schreib- und Literaturwerkstatt.",
+     "Einführung in das kreative Schreiben. Lesen und Diskutieren aktueller Texte und Bücher.",
+     "Kurs 52 M 595. Ab 25. Feb., 12 Termine. Helene-Kaisen-Weg 1."
+    ]
+   },
+   {
+    "letter": "b",
+    "paras": [
+     "Antik- u. Sammlermarkt.",
+     "Am kommenden Sonntag im Parkhaus. Antiquitäten, alte Möbel, Kunst und Sammlerstücke. Frei von 10 bis 18 Uhr.",
+     "Isenburg-Zentrum."
+    ]
+   },
+   {
+    "letter": "c",
+    "paras": [
+     "Defekte Wasserleitungen? Wasserschäden? Rostiges Wasser? Probleme mit dem Wasseranschluss?",
+     "Walter GmbH – Ihr Fachmann. Schallstadt-Mengen."
+    ]
+   },
+   {
+    "letter": "d",
+    "paras": [
+     "auspuff sucht Euch!",
+     "Schüler und Studenten gesucht für Redaktion/Praktikum bei einer Zeitung. Themen: Musik, Ausbildung, Veranstaltungen. Frankfurt."
+    ]
+   },
+   {
+    "letter": "e",
+    "paras": [
+     "Thermokomfort – Alles aus einer Hand.",
+     "Zuverlässige Lieferung, fachgerechte Montage, regelmäßige Wartung, 24-Stunden-Service für Ihre Heizung."
+    ]
+   },
+   {
+    "letter": "f",
+    "paras": [
+     "Lagerverkauf Jukebox.",
+     "Schallplatten, CDs, Comics und Romane. Donnerstags 15–18 Uhr. Bischmisheim."
+    ]
+   },
+   {
+    "letter": "g",
+    "paras": [
+     "Wir machen Häuser trocken!",
+     "Nasse Wände, feuchte Keller, Schimmel? Trocknung aller Mauern mit Garantie. Fa. Peter Hinz."
+    ]
+   },
+   {
+    "letter": "h",
+    "paras": [
+     "Volkshochschule: Schneidern für alle.",
+     "Nähen, Schneiden und Entwerfen von Kleidung. Besonders Kinderkleidung. Kurs 52 E 684."
+    ]
+   },
+   {
+    "letter": "i",
+    "paras": [
+     "Pianos und Flügel.",
+     "Bechstein, Yamaha, Seiler, Zimmermann. Auch gebrauchte Klaviere. Mietkauf und Finanzierung. Musikhaus Arthur Knopp."
+    ]
+   },
+   {
+    "letter": "j",
+    "paras": [
+     "Telefonmarketing / Telefonservice.",
+     "Kuck und Schmidt, Hamburg. Wir telefonieren für Ihren Erfolg."
+    ]
+   },
+   {
+    "letter": "k",
+    "paras": [
+     "Volkshochschule: Einführung in das Saz-Spiel.",
+     "Klassisches asiatisches Saiteninstrument. Kurs 52 S 560."
+    ]
+   },
+   {
+    "letter": "l",
+    "paras": [
+     "Miele Waschmaschinen.",
+     "Ausstellung, Beratung, Verkauf. Vertriebszentrum Rhein-Main. Kundendienst in Ihrer Nähe."
+    ]
+   }
+  ],
+  "situations": [
+   {
+    "text": "Sie interessieren sich für eine neue Waschmaschine.",
+    "answer": "l"
+   },
+   {
+    "text": "Ihr Freund sucht einen Praktikumsplatz bei einer Zeitung.",
+    "answer": "d"
+   },
+   {
+    "text": "Sie wollen ein neues Musikinstrument spielen lernen.",
+    "answer": "k"
+   },
+   {
+    "text": "In Ihrer Wohnung gibt es Probleme mit dem Wasser in Bad und Küche und Sie wollen das verändern.",
+    "answer": "c"
+   },
+   {
+    "text": "Ihre Wohnung ist immer zu kalt und Sie wollen das ändern.",
+    "answer": "e"
+   },
+   {
+    "text": "Sie suchen einen Klavierlehrer für Ihre Tochter.",
+    "answer": null
+   },
+   {
+    "text": "Sie möchten lernen, Kleider selber zu machen.",
+    "answer": "h"
+   },
+   {
+    "text": "In Ihrer Wohnung gibt es Probleme mit feuchten Wänden.",
+    "answer": "g"
+   },
+   {
+    "text": "Sie möchten einen schönen, alten Schrank kaufen.",
+    "answer": "b"
+   },
+   {
+    "text": "Sie wollen lernen, wie man kleine Geschichten auf Deutsch schreibt.",
+    "answer": "a"
+   }
+  ],
+  "key_notes": [
+   "The answer key was worked out by Claude from the ads, it is not from the source. Situation 6 (a piano teacher for your daughter) has no matching ad: ad I only sells pianos, so the answer is X. Ads F, I and J are not used."
+  ]
+ },
+ {
+  "id": "b1-lesen3-14",
+  "level": "b1",
+  "part": "lesen3",
+  "type": "ad_match",
+  "title": "TAMARA/JACOB",
+  "source": "added by the learner",
+  "ads": [
+   {
+    "letter": "a",
+    "paras": [
+     "„Und wenn mal Besuch kommt …“",
+     "Doppelbett-Couch, Leder, schwarz, ausklappbar, mit Bettkasten, Fußteil und vier Kissen, neuwertig. 650 Euro. Tel. 06323/981428."
+    ]
+   },
+   {
+    "letter": "b",
+    "paras": [
+     "ConCon Wohntextilien bietet Ihnen alles in großer Auswahl: schöne Bettwäsche, Kissen, edle Bettdecken, feine Tischwäsche, Teppiche, Gardinen und vieles mehr.",
+     "ConCon, Grünwaldstr. 127, 77340 Anderstadt, Tel. 06750-762949. www.concon.de."
+    ]
+   },
+   {
+    "letter": "c",
+    "paras": [
+     "Doppelstöckiges Kinderbett (fast neuwertig) mit Rück- und Frontgitter, aus Metall, braun, Kopf- und Fußteil mit hellem Holzeinsatz, sehr stabil, auch einzeln aufzustellen, inklusive Metallroste.",
+     "Ladenpreis 400 Euro, jetzt zum halben Preis abzugeben. Tel. 06333 - 987 654."
+    ]
+   },
+   {
+    "letter": "d",
+    "paras": [
+     "Tankstelle – 24-Stunden-Service sucht für Waschanlage und Shop Aushilfskräfte, stundenweise, vorwiegend abends.",
+     "Bitte melden bei Fr. Schneider, Tel. 0621 17 98 05 78."
+    ]
+   },
+   {
+    "letter": "e",
+    "paras": [
+     "Sonderpreis für Kurzentschlossene: 1 Woche Vollpension 199 €/Person oder Halbpension 98 €/Person.",
+     "Bayrischer Wald, schönes Haus, Hallenbad, Sauna, Massage, Kosmetik, Wander- und Fahrradwege in direkter Umgebung.",
+     "Bachmann Ferienwohnungen, Kallingstr. 2, 94535 Eging, Tel. 08544-916044. www.ch-bachmann.de."
+    ]
+   },
+   {
+    "letter": "f",
+    "paras": [
+     "Urlaub auf dem Bauernhof.",
+     "Große Apartments, EZ, DZ, 3-4-Bett-Zimmer, ÜF (Frühstücksbuffet) 19 €, HP (3-Gang-Abendmenü) 25 €, 50 % Kinderermäßigung bis einschließlich 11 Jahre, großer Abenteuerspielplatz, Kinderklub, tägliche Aktivitäten!",
+     "Familie Schmidt-Kreling, D-94239 Gotteszell/Zachenberg, Tel. 09929-2323."
+    ]
+   },
+   {
+    "letter": "g",
+    "paras": [
+     "Ferienwohnungen und Häuser an der Nordsee.",
+     "Winter- und Frühjahrsangebote, noch Wohnungen/Häuser frei mit direktem Zugang zum Strand. Wangerland-Hooksiel, Horumersiel-Schillig.",
+     "Holger Dormann, Tel. 08532/676567. www.h-dormann.de."
+    ]
+   },
+   {
+    "letter": "h",
+    "paras": [
+     "… gleich hinter den Ostseedünen. Jugendcamp im Ostseebad Grömitz für Kinder und Jugendliche von 8–15 Jahren.",
+     "Sommerferien ohne Eltern, viel Spaß, neue Freunde. Individuell buchbar 20.06.–30.08. Leistungen: Übernachtung in Doppelwandzelten (Schlafsack mitbringen!), Vollpension (aktive Mithilfe), Sport- und Freizeitprogramm, Teambetreuer. Preis p.P./Tag: 19 €.",
+     "www.ostseejugendcamp.de."
+    ]
+   },
+   {
+    "letter": "i",
+    "paras": [
+     "Kieferhochbett.",
+     "Stabil, massiv, ca. 2 Jahre alt, mit Treppe, Rutsche, Vorhängen, nur für großes Kinderzimmer geeignet. Neuwert 800 €, Verkaufspreis jetzt 300 €. Tel. 06897-7675."
+    ]
+   },
+   {
+    "letter": "j",
+    "paras": [
+     "Mit dem Rad durch die Lüneburger Heide.",
+     "Wir sind ein kleiner Familienbetrieb mitten in der Heide. Wir senden Ihnen gern unseren Hausprospekt mit 20 ausgearbeiteten Vorschlägen (10–40 km pro Tag) zu. Abends Rücktransport möglich.",
+     "Fam. Bevensen, Moosweg 3, 21274 Undeloh, Tel./Fax 04189-564534."
+    ]
+   },
+   {
+    "letter": "k",
+    "paras": [
+     "Restaurant RODENHOF (mit Biergarten), Grülingsstr. 91, 66113 Saarbrücken, sucht Kellner/in (Vollzeitbeschäftigung).",
+     "Tel. 0681/4 45 48."
+    ]
+   },
+   {
+    "letter": "l",
+    "paras": [
+     "Neue und gebrauchte Fahrräder.",
+     "Fachhandel, Werkstatt, Reparaturdienst, Zubehör.",
+     "WESTSPANGE, St. Johanner Straße 60, 66117 Saarbrücken, Tel. 0681 14 93 18."
+    ]
+   }
+  ],
+  "situations": [
+   {
+    "text": "Sie suchen für Ihre beiden Kinder neue Betten und möchten höchstens 200 Euro ausgeben.",
+    "answer": "c"
+   },
+   {
+    "text": "Sie haben Probleme mit dem Rücken und suchen ein Gesundheitsbett.",
+    "answer": null
+   },
+   {
+    "text": "Sie suchen ein schönes Sofa, das man auch als Gästebett benutzen kann.",
+    "answer": "a"
+   },
+   {
+    "text": "Vor Ihrer Urlaubsreise möchten Sie Ihr Fahrrad überprüfen lassen.",
+    "answer": "l"
+   },
+   {
+    "text": "Ihre Freunde möchten eine organisierte Radtour machen und suchen ein geeignetes Angebot.",
+    "answer": "j"
+   },
+   {
+    "text": "Ihre Verwandten haben eine Woche Urlaub und suchen einen Ferienort am Meer.",
+    "answer": "g"
+   },
+   {
+    "text": "Sie suchen für drei Vormittage pro Woche eine Stelle als Küchenhilfe.",
+    "answer": null
+   },
+   {
+    "text": "Sie suchen eine leichte Arbeit für abends, um sich noch etwas Geld dazuzuverdienen.",
+    "answer": "d"
+   },
+   {
+    "text": "Ihre Bekannte möchte als Bedienung in einer Gaststätte arbeiten.",
+    "answer": "k"
+   },
+   {
+    "text": "Ihre Freunde wollen Familienurlaub machen und suchen ein Angebot, das auch ein Kinderprogramm enthält.",
+    "answer": "f"
+   }
+  ],
+  "key_notes": [
+   "The answer key was worked out by Claude from the ads, it is not from the source. Situation 2 (a bed for a bad back) and situation 7 (kitchen help, three mornings a week) have no matching ad, so the answer is X: the only restaurant ad is a full-time waiter job (K) and the evening job is a petrol station (D).",
+   "Situation 1: the bunk bed for two children (C) costs 400 Euro, half price now = 200 Euro. The high bed (I) costs 300 Euro, over the limit. Ads B, E, H and I are not used.",
+   "Typo fixed in situation 5: \"Vor Ihre Urlaubsreise\" -> \"Vor Ihrer Urlaubsreise\"."
+  ]
+ },
+ {
+  "id": "b1-lesen3-15",
+  "level": "b1",
+  "part": "lesen3",
+  "type": "ad_match",
+  "title": "Konzerte und Restaurants",
+  "source": "added by the learner",
+  "ads": [
+   {
+    "letter": "a",
+    "paras": [
+     "Münchner Konzerthaus.",
+     "Haydn-Symphonie „Der Bär“, Beethoven Chor-Symphonie. In diesem Sommer spielt Rudolf Buchbinder berühmte Werke der Welt; bei den Münchner Philharmonikern tritt er mit Beethovens 4. Klavierkonzert auf. Jeden Samstagabend von Juni bis August."
+    ]
+   },
+   {
+    "letter": "b",
+    "paras": [
+     "SCHWEIZER KINDERZEITSCHRIFTEN – „SPICK“, das einzige Kinder- und Jugendmagazin dieser Art im deutschsprachigen Raum.",
+     "Eine gute Zeitschrift für Kinder ist vor allem vielseitig, mit spannenden Themen, die Kinder begeistern. Auf unserer Homepage finden Sie auch Geschenkideen für Ihre Kleinen. Tel. 978-77 6632."
+    ]
+   },
+   {
+    "letter": "c",
+    "paras": [
+     "KOREA PAVILLON.",
+     "Bei uns genießen Sie Spezialitäten aus Süd-Korea wie Kimchi und Kimbap, authentisch aus koreanischer Küche. Hier essen Sie in einer musikalischen Stimmung mit weltbekannten koreanischen Liedern von beliebten Musikbands. Tel. 978-77 6632."
+    ]
+   },
+   {
+    "letter": "d",
+    "paras": [
+     "CH-5000 Aarau, Schweiz. Im Saalbau: Samstag, 30. Januar, 17.00 Uhr.",
+     "Das Casal Quartett spielt Werke von Ludwig van Beethoven, George Crumb und Antonín Dvořák. Vorverkauf: Info-Aarau 062 822 75 22."
+    ]
+   },
+   {
+    "letter": "e",
+    "paras": [
+     "CANTINO. Mo–Fr 12.00–15.00 und 18.00–23.00 Uhr, Samstag ab 18.00 Uhr, Sonntag Tapas-Brunch 12–15 Uhr.",
+     "Essen Sie Tapas, so viel Sie wollen! Modern gestalteter Innenraum, Eingang direkt neben der Museumskasse."
+    ]
+   },
+   {
+    "letter": "f",
+    "paras": [
+     "GALAKONZERT. Zürich, Donnerstag, 17. Juli 19:30 Uhr.",
+     "Symphonisches Blasorchester – Stadtharmonie Zürich-Oerlikon Seebach. Karten zu Fr. 19,-, 29,- und 35,- Billett-Service Migros (City Shopping), Tel. 01 221 1671. Musikhaus Bucher, 8050 Zürich. Abendkasse am Konzerttag ab 18 Uhr."
+    ]
+   },
+   {
+    "letter": "g",
+    "paras": [
+     "Gastland NORWEGEN – Kulinarische Märchen aus Fjordlachs. Vom 26. Mai bis 22. Juni.",
+     "Frisch aus Norwegen und köstlich zubereitet – lassen Sie sich von unseren sommerlichen Lachs-Kreationen überraschen. Flughafenrestaurant TOP AIR, ASIA COFFEE SHOP, „BINARIO UNO“ und Brasserie. Reservation 01-816 60 60."
+    ]
+   },
+   {
+    "letter": "h",
+    "paras": [
+     "Alpenklänge – die andere Schweizer Volksmusik.",
+     "Do. 17. Juli 20 Uhr „Oberwalliser Spirit“, Gast: Sina (Paul Locher – Geige, Elmar Schmid – Klarinette u.a.). Do. 24. Juli 20 Uhr „Roots of Communication“, Gast: Erika Stucky. Hofkonzerte, Zentrum am Obertor 8, Winterthur. Vorverkauf 052 213 88 88."
+    ]
+   },
+   {
+    "letter": "i",
+    "paras": [
+     "Hiltl – Vegetarisch nach Lust und Laune.",
+     "Zum Jubiläum des Hiltl in Zürich, des ersten vegetarischen Restaurants, veröffentlicht Rolf Hiltl über 60 der beliebtesten Rezepte zum Nachkochen. „Hiltl Vegetarisch nach Lust und Laune“, 168 Seiten, 120 farbige Abbildungen, 59 Fr., Werder Verlag, Zürich. Jetzt im Buchhandel erhältlich."
+    ]
+   },
+   {
+    "letter": "j",
+    "paras": [
+     "Andrés Adorján (Flöte), Uwe Komischke (Trompete), Friedmann Winklhofer (Cembalo und Leitung).",
+     "Konzert für Orchester, Trompeten und Flöten. Di. 22.06., 20 Uhr. Bei schlechtem Wetter im Herkulessaal."
+    ]
+   },
+   {
+    "letter": "k",
+    "paras": [
+     "SCHWEIZER HEIMATWERK – Geschenke von hier, von heute, von Hand.",
+     "Hier finden Sie das optimale Geschenk für jede und jeden: traditionelles Kunsthandwerk und Trachten, Panorama-Poster. Jetzt neu: große Auswahl an CDs verschiedenster Schweizer Künstler. Genf, Aarau, St. Gallen, Zürich, Tel. 01 211 57 80. www.heimatwerk.ch."
+    ]
+   },
+   {
+    "letter": "l",
+    "paras": [
+     "Neuburger Küche.",
+     "Genießen Sie unsere Gastronomie mit sagenhafter Auswahl. Am Wochenende griechische Speisen. Hopfenstraße 19, Tel. 01 44 552. Mo–Fr 11:30–14:00 und 17:00–22:00 Uhr, Samstag/Sonntag."
+    ]
+   }
+  ],
+  "situations": [
+   {
+    "text": "Während Ihres Sommerurlaubs in der Schweiz möchten Sie ein Konzert besuchen. Sie interessieren sich für die traditionelle Musik dieses Landes.",
+    "answer": "h"
+   },
+   {
+    "text": "Ein Freund von Ihnen interessiert sich für Norwegen. Sie wollen ihm ein passendes Buch schenken.",
+    "answer": null
+   },
+   {
+    "text": "Sie möchten gerne in einem Restaurant mit Live-Musik essen.",
+    "answer": "c"
+   },
+   {
+    "text": "Sie suchen ein Geschenk für die 12-jährige Tochter Ihrer Schweizer Freunde.",
+    "answer": "b"
+   },
+   {
+    "text": "Sie suchen für Ihre Freunde ein passendes Geschenk. Ihre Freunde kochen gern selbst und probieren oft neue Rezepte.",
+    "answer": "i"
+   },
+   {
+    "text": "Sie möchten am Samstagabend griechisch essen gehen.",
+    "answer": "l"
+   },
+   {
+    "text": "Sie suchen ein Restaurant, in dem Sie draußen sitzen können.",
+    "answer": null
+   },
+   {
+    "text": "Sie sind im Juni in München und möchten ein Konzert mit Gesang besuchen.",
+    "answer": "a"
+   },
+   {
+    "text": "Sie sind in der Schweiz und suchen ein Souvenir für Ihre Freunde.",
+    "answer": "k"
+   },
+   {
+    "text": "Sie sind am Flughafen und möchten etwas essen.",
+    "answer": "g"
+   }
+  ],
+  "key_notes": [
+   "The answer key was worked out by Claude from the ads, it is not from the source. Situation 2 (a book about Norway) has no matching ad: G is a restaurant with Norwegian salmon and I is a vegetarian cookbook, so the answer is X. Situation 7 (a restaurant with outdoor seating) has no ad that mentions it, so the answer is X.",
+   "Situation 3 (live music) is the least certain: the Korea Pavillon (C) only says it plays songs of popular bands for a musical atmosphere. It is the only restaurant ad with music, so it is keyed as C. Ads D, E, F and J are not used.",
+   "The learner gave no title for this set. Typos in the pasted text were fixed: situation 1 was missing a full stop, and situation 2 ended without a verb (\"schenken\" added)."
+  ]
+ },
+ {
+  "id": "b1-lesen3-16",
+  "level": "b1",
+  "part": "lesen3",
+  "type": "ad_match",
+  "title": "ALEX/COBRA",
+  "source": "added by the learner",
+  "ads": [
+   {
+    "letter": "a",
+    "paras": [
+     "Café Simon – 3× in Passau (Ihr Konditor).",
+     "1 = Rindermarkt 10, 2 = Ludwigsplatz 6, 3 = Donau-Passage. Hausgemachte Pralinen, Kuchen, Torten und Eis, kleiner Mittagstisch."
+    ]
+   },
+   {
+    "letter": "b",
+    "paras": [
+     "Tourismusschulen, 4150 Bad Leonfelden, Hagauer Str. 17, Tel. 07213/8595.",
+     "Höhere Lehranstalt (5 Jahre, Matura), FV-Kolleg (4 Semester nach der Matura), Hotelfachschule (3 Jahre), Tourismusfachschule (3 Jahre)."
+    ]
+   },
+   {
+    "letter": "c",
+    "paras": [
+     "Liederbühne Robinson – KLEINKUNST VOM FEINSTEN.",
+     "Urgemütliche Gaststube, idyllischer Biergarten, preiswerte Schmankerl, vegetarische Spezialitäten.",
+     "Seeweg 2, 93486 Runding-Vierau, Tel. 09971-4651, an der B20 Cham–Furth i. W. Geöffnet Mi bis Sa 17:00–1:00 Uhr, Sonn- und Feiertage ab 11:00 Uhr."
+    ]
+   },
+   {
+    "letter": "d",
+    "paras": [
+     "Interkulturelle Arbeit.",
+     "Berufsbegleitende Fortbildung für Fachkräfte in pädagogischen, sozialen und Gesundheitsberufen. Jan./Feb.",
+     "Paritätisches Bildungswerk, Tel. 0421/174720."
+    ]
+   },
+   {
+    "letter": "e",
+    "paras": [
+     "Restaurant-Café CHESA PRESSL.",
+     "Schweizer und bayerische Küche, Fischspezialitäten aus heimischen Gewässern.",
+     "Römerplatz 3 (Hängebrücke), 94032 Passau, Tel. 0851/33331."
+    ]
+   },
+   {
+    "letter": "f",
+    "paras": [
+     "Sie stehen vor beruflichen Entscheidungen? Dann informieren Sie sich im BIZ – Berufsinformationszentrum.",
+     "Öffnungszeiten: Mo, Di, Mi 8–12 u. 14–15.30 Uhr; Do 8–12 u. 14–18 Uhr; Fr 8–12 Uhr. Breitgefächertes Angebot an Medien zu Ausbildung und Studium.",
+     "Arbeitsamt Passau, Innstraße 30, Tel. 0851/508-390."
+    ]
+   },
+   {
+    "letter": "g",
+    "paras": [
+     "Keine Angst vor neuen Technologien – Abendkurs für Einsteiger.",
+     "Dieser Kurs spricht alle an, die sich bisher mit dem Computer noch gar nicht befasst haben. Neben theoretischem Grundwissen wird ein praktischer Einstieg in die Betriebssysteme Windows und Linux vermittelt.",
+     "VHS Favoriten, Tel. 01-785342."
+    ]
+   },
+   {
+    "letter": "h",
+    "paras": [
+     "AQUARIUM.",
+     "Täglich bis 18 Uhr: „Kaffee so viel du willst“ – eine Tasse Kaffee und dann wird ganz nachgeschenkt, nur 3,-. Täglich von 18 bis 21 Uhr: Beck’s, Jever, Bitburger, Radeberger, Budweiser 3,-.",
+     "Café Unterer Sand 2, Passau."
+    ]
+   },
+   {
+    "letter": "i",
+    "paras": [
+     "Rathauskeller.",
+     "Originelles Weinlokal mit österreichischen, italienischen und französischen Qualitätsweinen sowie großer Auswahl an kalten und warmen Buffets. Montag und Dienstag Ruhetag.",
+     "A-4785 Haibach/Freinberg, Tel. 0043/7713/8104."
+    ]
+   },
+   {
+    "letter": "j",
+    "paras": [
+     "Internationales Studium: Fremdsprachen + Betriebswirtschaft.",
+     "Staatlicher Uni-Abschluss B.A. in European Administration. 2 Jahre in Köln + 1 Jahr in England oder Frankreich.",
+     "Infos: Euro Akademie, Elsa-Brandström-Str. 8, 50668 Köln, (0221) 736074."
+    ]
+   },
+   {
+    "letter": "k",
+    "paras": [
+     "USA-Aufenthalt für Schüler.",
+     "Ein Schuljahr an einer High School, sehr gute Betreuung, Prospekte und ausführliches Video kostenlos von: fee-Sprachreisen, Leibnizstr. 3, 70193 Stuttgart, Tel. 0711/658048."
+    ]
+   },
+   {
+    "letter": "l",
+    "paras": [
+     "Bachls Kerzenstub’n – TANZEN + ESSEN, Live-Musik mit Tanz.",
+     "94136 Keiberg, Tel. 08601/9111-8. Geöffnet Di–Sa ab 17.00 Uhr, Übernachtung für Reisende."
+    ]
+   }
+  ],
+  "situations": [
+   {
+    "text": "Sie verbringen gern viele Stunden im Café, wollen aber nicht viel Geld ausgeben.",
+    "answer": "h"
+   },
+   {
+    "text": "Sie haben gerade den Beruf gewechselt und brauchen für die neue Aufgabe Grundkenntnisse für die Arbeit am Computer.",
+    "answer": "g"
+   },
+   {
+    "text": "Sie arbeiten in einem Krankenhaus und haben dort häufig mit Patienten aus aller Welt zu tun. Sie möchten für diese Arbeit noch besser qualifiziert sein.",
+    "answer": "d"
+   },
+   {
+    "text": "Sie möchten gern einen Tanzkurs für Anfänger besuchen. Sie haben nur abends Zeit.",
+    "answer": null
+   },
+   {
+    "text": "Sie möchten beruflich etwas mit Fremdsprachen machen. Deshalb wollen Sie im Ausland studieren, um später vielleicht auch dort zu arbeiten.",
+    "answer": "j"
+   },
+   {
+    "text": "Sie wollen mit einem Bekannten einen gemütlichen Nachmittag in der Stadt verbringen. Sie wissen, dass Ihr Bekannter am liebsten süße Sachen isst.",
+    "answer": "a"
+   },
+   {
+    "text": "Ihr Freund aus den USA ist zu Besuch. Er ist Weinkenner und möchte europäische Weine probieren.",
+    "answer": "i"
+   },
+   {
+    "text": "In Ihrer Freizeit möchten Sie sich mit anderen Ländern, fremden Kulturen und Traditionen beschäftigen.",
+    "answer": null
+   },
+   {
+    "text": "Die Tochter Ihrer Freunde hat gerade Abitur gemacht und ist nicht sicher, was sie später machen will. Sie braucht Informationen und Beratung.",
+    "answer": "f"
+   },
+   {
+    "text": "Sie möchten mit Freunden in einem Lokal mit Unterhaltungsprogramm essen. Ihre Freunde essen aber weder Fleisch noch Fisch.",
+    "answer": "c"
+   }
+  ],
+  "key_notes": [
+   "The answer key was worked out by Claude from the ads, it is not from the source. Situation 4 (a dance course for beginners) has no matching ad: L is a restaurant with dance music, not a course, so the answer is X. Situation 8 (leisure interest in other cultures) has no ad either: D is a professional training course, so the answer is X.",
+   "Situation 10: ad C (Liederbühne Robinson) offers entertainment and vegetarian dishes. L has live music but says nothing about vegetarian food. Ads B, E, K and L are not used.",
+   "Typos in the pasted text were fixed: Compurter, qualitiziert, studierem um, Kulteren, \"am Liebsten\", and missing full stops."
   ]
  }
 ]
