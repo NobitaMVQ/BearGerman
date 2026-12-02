@@ -59,8 +59,12 @@ async function mkRemove(id){
 /* building a test */
 const mkSeen=()=>{const m={};MK.hist.forEach(a=>(a.parts||[]).forEach(p=>(p.g||[p.item]).forEach(k=>{if(k)m[k]=(m[k]||0)+1})));return m};
 function mkPickOne(arr,key,seen){const sc=arr.map(x=>seen[key(x)]||0),mn=Math.min(...sc),c=arr.filter((x,i)=>sc[i]===mn);return c[Math.floor(Math.random()*c.length)]}
+/* sets that reuse the same text count as one: a set you already did makes its twin look 'seen', and true duplicates are never served */
+const mkFam=id=>((MK.idx&&MK.idx.families)||{})[id]||id;
+function mkFamSeen(seen){const t={};Object.keys(seen).forEach(k=>{const f=mkFam(k);t[f]=(t[f]||0)+seen[k]});const o=Object.assign({},seen);Object.keys((MK.idx&&MK.idx.families)||{}).forEach(id=>{o[id]=t[mkFam(id)]||0});return o}
 async function mkBuild(lv,part,seen){
-  const data=(await mkPart(lv,part)).filter(x=>!x.damaged);   // texts with lost words are kept in the data but never used in a test
+  const dupes=new Set((MK.idx&&MK.idx.dupes)||[]);
+  const data=(await mkPart(lv,part)).filter(x=>!x.damaged&&!dupes.has(x.id));   // texts with lost words are kept in the data but never used in a test
   if(part==='hoeren'){
     const gs=[];data.forEach(it=>it.groups.forEach((g,gi)=>{if(g.testable&&g.audio)gs.push({key:it.id+'#'+gi,g})}));
     const pick=[],used=new Set();
@@ -72,7 +76,7 @@ async function mkBuild(lv,part,seen){
 async function mkStart(){
   if(MK.busy)return;MK.busy=true;MK.note='';MK.err=false;mkRender();
   try{
-    await mkIdx();const seen=mkSeen(),lv=MK.lv,list=MK.mode==='full'?mkParts(lv).map(p=>p[0]):[MK.mode],parts=[];
+    await mkIdx();const seen=mkFamSeen(mkSeen()),lv=MK.lv,list=MK.mode==='full'?mkParts(lv).map(p=>p[0]):[MK.mode],parts=[];
     for(const p of list)parts.push(await mkBuild(lv,p,seen));
     MK.run={id:mkId(),lv,mode:MK.mode,ts:Date.now(),i:0,parts,partT:Date.now(),timer:MK.timer};
     MK.view='run';MK.confirm=false;MK.added=new Set();mkSaveDraft();
@@ -331,14 +335,14 @@ function mkCoverageHtml(h){
   const idx=MK.idx&&MK.idx[MK.lv];if(!idx)return'';
   const last=new Map(),dm=new Set(MK.idx.damaged||[]);
   [...h].reverse().forEach(a=>(a.parts||[]).forEach(p=>{if(!p.max||(p.item&&dm.has(p.item)))return;const pc=Math.round(p.score/p.max*100);
-    if(p.g)p.g.forEach(g=>last.set(p.p+'|'+g,pc));else last.set(p.p+'|'+p.item,pc)}));
-  const rows=mkParts(MK.lv).map(([k,n])=>{const tot=idx[k].testable;let ok=0,low=0;
+    if(p.g)p.g.forEach(g=>last.set(p.p+'|'+g,pc));else last.set(p.p+'|'+mkFam(p.item),pc)}));
+  const rows=mkParts(MK.lv).map(([k,n])=>{const tot=idx[k].units||idx[k].testable;let ok=0,low=0;
     last.forEach((pc,key)=>{if(key.startsWith(k+'|')){pc>=MK_PASS?ok++:low++}});
     ok=Math.min(ok,tot);low=Math.min(low,tot-ok);return{k,n,tot,ok,low,tried:ok+low}});
   const T=rows.reduce((s,r)=>s+r.tot,0),X=rows.reduce((s,r)=>s+r.tried,0),G=rows.reduce((s,r)=>s+r.ok,0);
   if(!T)return'';
   const pct=(a,b)=>b?Math.round(a/b*100):0;
-  return`<div class="mkbox"><h3>Library covered</h3><p class="phint" style="margin:0">Exercises you have tried at least once, in any test or retake, out of all ${T} in the ${MK.lv.toUpperCase()} library. Green: your latest try passed. Red: your latest try was below ${MK_PASS}%.</p><div class="figs" style="margin:10px 0 0">${[[X+'/'+T,'exercises tried'],[pct(X,T)+'%','of the library'],[G+'/'+T,'passed last try'],[T-X,'still to try']].map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div><div style="margin-top:10px">${rows.map(r=>`<div class="mkcov"><div class="mkch"><span>${esc(r.n)}</span><b>${r.tried} of ${r.tot}<small> · ${pct(r.tried,r.tot)}%</small></b></div><div class="mkbar mkstack" role="img" aria-label="${esc(r.n)}: ${r.tried} of ${r.tot} tried, ${r.ok} passed"><i class="g" style="width:${pct(r.ok,r.tot)}%"></i><i class="r" style="width:${pct(r.low,r.tot)}%"></i></div></div>`).join('')}</div></div>`;
+  return`<div class="mkbox"><h3>Library covered</h3><p class="phint" style="margin:0">Exercises you have tried at least once, in any test or retake, out of all ${T} in the ${MK.lv.toUpperCase()} library. Sets that share the same text count once. Green: your latest try passed. Red: your latest try was below ${MK_PASS}%.</p><div class="figs" style="margin:10px 0 0">${[[X+'/'+T,'exercises tried'],[pct(X,T)+'%','of the library'],[G+'/'+T,'passed last try'],[T-X,'still to try']].map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div><div style="margin-top:10px">${rows.map(r=>`<div class="mkcov"><div class="mkch"><span>${esc(r.n)}</span><b>${r.tried} of ${r.tot}<small> · ${pct(r.tried,r.tot)}%</small></b></div><div class="mkbar mkstack" role="img" aria-label="${esc(r.n)}: ${r.tried} of ${r.tot} tried, ${r.ok} passed"><i class="g" style="width:${pct(r.ok,r.tot)}%"></i><i class="r" style="width:${pct(r.low,r.tot)}%"></i></div></div>`).join('')}</div></div>`;
 }
 function mkRunHtml(){
   const R=MK.run,p=R.parts[R.i],last=R.i===R.parts.length-1;

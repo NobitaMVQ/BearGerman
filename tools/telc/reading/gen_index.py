@@ -20,6 +20,67 @@ out['sprechen'] = [{'file': 'sprechen/sprechen1.pdf', 'title': 'Sprechen 1'}, {'
                    {'file': 'sprechen/sprechen3_1.pdf', 'title': 'Sprechen 3 (part 1)'}, {'file': 'sprechen/sprechen3_2.pdf', 'title': 'Sprechen 3 (part 2)'}]
 out['damaged'] = sorted(i['id'] for lv in ('b1', 'b2') for part in ('lesen1', 'lesen2', 'lesen3', 'sprach1', 'sprach2')
                         if os.path.exists(f'{D}/{lv}/{part}.json') for i in json.load(open(f'{D}/{lv}/{part}.json', encoding='utf8')) if i.get('damaged'))
+
+# ---- same-text families: sets that reuse the same passage, ads or headlines ----
+import re
+def _norm(t): return re.sub(r'\W+', ' ', t.lower()).strip()
+def _text(part, it):
+    if part == 'lesen1': return ' '.join(' '.join(x['paras']) for x in it['texts'])
+    if part == 'lesen2': return ' '.join(it['passage'])
+    if part == 'lesen3': return ' '.join(' '.join(a['paras']) for a in it['ads'])
+    return ' '.join(it['text'])
+def _sig(part, it):
+    if part == 'lesen1': return json.dumps([it['headlines'], [t['answer'] for t in it['texts']]], sort_keys=True)
+    if part == 'lesen2': return json.dumps([[q['q'], q['answer']] for q in it['questions']], ensure_ascii=False)
+    if part == 'lesen3': return json.dumps([[x['text'], x['answer']] for x in it['situations']], ensure_ascii=False)
+    return json.dumps([[b['n'], b['answer']] for b in it['blanks']], ensure_ascii=False)
+def _sh(t):
+    w = t.split()
+    return {' '.join(w[k:k + 6]) for k in range(max(1, len(w) - 5))}
+fam, dupes = {}, []
+for lv in ('b1', 'b2'):
+    for part in ('lesen1', 'lesen2', 'lesen3', 'sprach1', 'sprach2'):
+        fn = f'{D}/{lv}/{part}.json'
+        if not os.path.exists(fn):
+            continue
+        items = [i for i in json.load(open(fn, encoding='utf8')) if not i.get('damaged')]
+        SH = [_sh(_norm(_text(part, i))) for i in items]
+        par = list(range(len(items)))
+        def find(a):
+            while par[a] != a:
+                par[a] = par[par[a]]
+                a = par[a]
+            return a
+        for a in range(len(items)):
+            for b in range(a + 1, len(items)):
+                if SH[a] and SH[b] and len(SH[a] & SH[b]) / min(len(SH[a]), len(SH[b])) >= 0.7:
+                    par[find(b)] = find(a)
+        groups = {}
+        for k, it in enumerate(items):
+            groups.setdefault(find(k), []).append(it)
+        units = 0
+        for g in groups.values():
+            units += 1
+            if len(g) < 2:
+                continue
+            key = g[0]['id']
+            seen = set()
+            for it in g:
+                fam[it['id']] = key
+                sg = _sig(part, it)
+                if sg in seen:
+                    dupes.append(it['id'])
+                seen.add(sg)
+        out[lv][part]['units'] = units
+dset = set(dupes)
+for lv in ('b1', 'b2'):
+    for part in ('lesen1', 'lesen2', 'lesen3', 'sprach1', 'sprach2'):
+        if part in out[lv]:
+            out[lv][part]['testable'] -= sum(1 for i in dset if i.startswith(f'{lv}-{part}-'))
+out['families'] = fam
+out['dupes'] = sorted(dset)
+print('families', len(set(fam.values())), 'members', len(fam), 'dupes', sorted(dset))
+
 json.dump(out, open(f'{S}/art/exam/index.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 # validate structure of what the page reads
 bad = 0
