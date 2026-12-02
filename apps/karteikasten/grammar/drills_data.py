@@ -290,6 +290,9 @@ D['tekamolo'] = ('Word order after the verb', [
     ('Heute ___ ich im Büro.', ['arbeite', 'ich arbeite', 'im Büro arbeite'], 0, 'Position 1 is Heute, so the verb must be 2nd and the subject follows it.'),
     ('Er hat ___ geschenkt.', ['heute seiner Mutter Blumen', 'Blumen seiner Mutter heute', 'seiner Mutter Blumen heute'], 0, 'Time first, then Dativ (the person) before Akkusativ (the thing).'),
     ('Ich gebe ___ das Buch.', ['es ihm', 'ihm es', 'es das ihm'], 0, 'Pronoun is replacing das Buch: es ihm. Two pronouns: Akkusativ before Dativ.'),
+    ('Ich habe ___ gegeben.', ['ihm das Buch gestern im Café', 'gestern ihm das Buch im Café', 'im Café ihm das Buch gestern'], 0, 'Perfekt: the participle (gegeben) goes last. In between: Wem, Was, Wann, Wo.'),
+    ('Das Auto ___ verkauft.', ['wurde gestern in Berlin', 'gestern wurde in Berlin', 'in Berlin gestern wurde'], 0, 'Passiv: wurde is 2nd, then time, then place, and the participle is last.'),
+    ('Ich muss ___ bleiben.', ['heute lange im Büro', 'im Büro lange heute', 'lange heute im Büro'], 0, 'Modal verb: the infinitive (bleiben) goes last. Wann, Wie, Wo in between.'),
     ('Welche Reihenfolge stimmt?', ['Ich gehe heute nicht ins Kino.', 'Ich gehe nicht heute ins Kino.', 'Ich nicht gehe heute ins Kino.'], 0, 'Time, then nicht, then place. The verb stays 2nd.'),
 ])
 
