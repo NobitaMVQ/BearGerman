@@ -14,12 +14,13 @@ const log=[],errs=[];
  ok(true,'setup renders, Start enabled');
  ok(await pg.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no horizontal overflow (setup, 390px)');
  await pg.screenshot({path:SHOTS+'/1-setup.png'});
- const plan=await pg.$$eval('.mkplan li',l=>l.map(x=>x.textContent));ok(plan.length===6,'B1 plan has 5 parts + total: '+plan.join(' | '));
+ const plan=await pg.$$eval('.mkplan li',l=>l.map(x=>x.textContent));ok(plan.length===7,'B1 plan has 6 parts + total: '+plan.join(' | '));
  // ---- B1 full test
  await pg.click('[data-act=start]');await pg.waitForSelector('#mkForm');
- const steps=await pg.$$eval('.mkstep',s=>s.map(x=>x.textContent));ok(steps.length===5,'B1 run has 5 parts: '+steps.join(', '));
+ const steps=await pg.$$eval('.mkstep',s=>s.map(x=>x.textContent));ok(steps.length===6,'B1 run has 6 parts (incl. Schreiben): '+steps.join(', '));
  let n=0;
- for(let i=0;i<5;i++){
+ for(let i=0;i<6;i++){
+   if(i===5){await pg.waitForSelector('#mkW');ok((await pg.textContent('#mkWc')).endsWith('/ 160 words'),'B1 Schreiben shows the 160-word minimum: '+await pg.textContent('#mkWc'));await pg.fill('#mkW','Liebe Petra, ich freue mich sehr über deine Nachricht und komme gern. '.repeat(3));break}
    const sel=await pg.$$('#mkForm select[data-key]');
    for(const s of sel){const o=await s.$$eval('option',o=>o.map(x=>x.value).filter(Boolean));if(o.length){await s.selectOption(o[(n++)%o.length]);}}
    const picks=await pg.$$('#mkForm .mkpick');
@@ -34,14 +35,14 @@ const log=[],errs=[];
    if(i===0)await pg.screenshot({path:SHOTS+'/2-run-lesen1.png'});
    if(i===3)await pg.screenshot({path:SHOTS+'/3-run-sprach1.png'});
    const gaps=await pg.$$eval('.mkgap.on',g=>g.length);if(i>=3)ok(gaps>0,'part '+(i+1)+': gaps fill in ('+gaps+')');
-   if(i<4)await pg.click('[data-act=next]');
+   if(i<5)await pg.click('[data-act=next]');
  }
  ok(await pg.evaluate(()=>!!localStorage.getItem('telc-mock-v1-draft')),'draft saved while answering');
  await pg.click('[data-act=finish]');await pg.waitForSelector('.mkscore');
  const pct=await pg.textContent('.mkscore b');ok(/^\d+%$/.test(pct),'result shows score '+pct);
  const rows=await pg.$$eval('.mkrw',r=>r.length);ok(rows>=25,'review lists '+rows+' answers');
  ok(await pg.evaluate(()=>!localStorage.getItem('telc-mock-v1-draft')),'draft cleared after finishing');
- const hist=await pg.evaluate(()=>JSON.parse(localStorage.getItem('telc-mock-v1')));ok(hist.length===1&&hist[0].done===1&&hist[0].parts.length===5,'attempt saved locally: '+hist[0].score+'/'+hist[0].max);
+ const hist=await pg.evaluate(()=>JSON.parse(localStorage.getItem('telc-mock-v1')));ok(hist.length===1&&hist[0].done===1&&hist[0].parts.length===6,'attempt saved locally: '+hist[0].score+'/'+hist[0].max);
  const words=await pg.$$eval('.mkwl li',l=>l.length);ok(words>0,'vocabulary link lists '+words+' words');
  await pg.screenshot({path:SHOTS+'/4-result.png'});
  if(words>0){const before=await pg.evaluate(()=>document.querySelector('#kDue').textContent);await pg.click('[data-act=addw]');const after=await pg.evaluate(()=>document.querySelector('#kDue').textContent);ok(+after===+before+1,'Add to review makes a card due: due '+before+' -> '+after)}

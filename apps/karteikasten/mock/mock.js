@@ -75,7 +75,7 @@ async function mkBuild(lv,part,seen){
 }
 
 /* library of one part: every exercise with your average, so you can pick the weak ones to redo */
-const MK_LIBP=['lesen1','lesen2','lesen3','sprach1','sprach2'];
+const MK_LIBP=['lesen1','lesen2','lesen3','sprach1','sprach2','schreiben'];
 function mkLibStats(part){
   const m={};MK.hist.filter(a=>a.lv===MK.lv&&a.done).forEach(a=>(a.parts||[]).forEach(p=>{
     if(p.p!==part||!p.max||!p.item)return;const pc=Math.round(p.score/p.max*100),e=m[p.item]||(m[p.item]={n:0,sum:0,best:0,last:0,ts:0});
@@ -324,7 +324,7 @@ function mkSetupHtml(){
   o+=`<ul class="mkplan">${list.map(p=>`<li><span>${esc(p[1])}</span><span>about ${p[2]} min</span></li>`).join('')}${list.length>1?`<li><b>Total</b><b>about ${tot} min</b></li>`:''}</ul>`;
   o+=`<div class="mkrow2"><b>Timer</b><div class="seg"><button type="button" data-act="timer" data-v="1" aria-pressed="${MK.timer}">Show</button><button type="button" data-act="timer" data-v="0" aria-pressed="${!MK.timer}">Hide</button></div></div>`;
   const notes=[];
-  if(lv==='b1')notes.push('B1 has no Hören or Schreiben practice yet: no recordings were found for B1, and there are no B1 writing tasks.');
+  if(lv==='b1')notes.push('B1 has no Hören practice yet: no recordings were found for B1. Schreiben is marked by Claude, so it is a study aid and not an official score.');
   if(lv==='b2')notes.push('Hören uses only the 40 B2 listening sets that have a recording. Schreiben is marked by Claude, so it is a study aid and not an official score.');
   notes.push('Each test picks sets you have not done yet, then repeats the ones you did least. Pass mark: '+MK_PASS+'%.');
   o+=notes.map(n=>`<p class="mknote">${esc(n)}</p>`).join('');
