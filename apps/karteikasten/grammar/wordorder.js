@@ -78,7 +78,7 @@ function woPrepOf(toks){ // preposition(s) the sentence's verb(s) take
   const cand=[];for(const x of toks){const w=woLc(x).replace(/^ge/,'');for(const s in WO_VPREP){if(w.startsWith(s)&&w.length<=s.length+4){cand.push(WO_VPREP[s]);}}}
   return cand.join('|')||'';
 }
-const WO_LAB={subj:'Subject',verb:'Verb',time:'Time',reason:'Reason',manner:'Manner',place:'Place',obj:'Object / other',pron:'Pronoun',neg:'Negation',v2:'2nd verb',pobj:'Verb + preposition',other:'Phrase',pred:'Predicate',adv:'Adverb',sub:'Clause',wh:'W-word',conj:'Conjunction'};
+const WO_LAB={subj:'Wer? · subject',verb:'Verb',time:'Wann? · time',reason:'Warum? · reason',manner:'Wie? · manner',place:'Wo? · place',obj:'Was? · object / other',pron:'Wem? · pronoun',neg:'Negation',v2:'2nd verb',pobj:'Verb + preposition',other:'Phrase',pred:'Predicate',adv:'Adverb',sub:'Clause',wh:'W-word',conj:'Conjunction'};
 const WO_ORDER={time:1,reason:2,manner:3,place:4};
 
 function woAnalyse(s){
@@ -163,8 +163,8 @@ function woTip(r){
   if(kinds.length){
     const multi=kinds.length>1;
     let bad=null;for(let a=0;a<kinds.length&&!bad;a++)for(let b=a+1;b<kinds.length;b++)if(WO_ORDER[kinds[a]]>WO_ORDER[kinds[b]]){bad=[ad[a].k,ad[b].k];break}
-    out.push('Order of the adverbials: Wann → Warum → Wie → Wo (time → reason → manner → place)'+(multi&&!bad?' – this sentence follows it.':'.'));
-    if(r.mid.some(x=>x.k==='obj'))out.push('Noun objects usually sit between Time and Place.');
+    out.push('Order after the verb: Wer → Wem → Was → Wann → Warum → Wie → Wo'+(multi&&!bad?' – this sentence follows it.':'.'));
+    if(r.mid.some(x=>x.k==='obj'))out.push('Noun objects (Was?) usually come before Wie? and Wo?.');
     if(bad)out.push('Here '+WO_LAB[bad[0]].toLowerCase()+' comes before '+WO_LAB[bad[1]].toLowerCase()+': possible for emphasis, but the default is the order above.');
   }
   const pr=r.mid.findIndex(x=>x.k==='pron'),ob=r.mid.findIndex(x=>x.k==='obj');
