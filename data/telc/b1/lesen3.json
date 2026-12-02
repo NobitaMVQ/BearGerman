@@ -2106,5 +2106,139 @@
    "Situations 3 (video program for learning German) and 8 (children's doctor) have no matching ad, so the answer is X. Ads A, E, J and K are not used.",
    "Typo fixed in situation 1: \"Ihre Freund wollen\" -> \"Ihre Freunde wollen\"."
   ]
+ },
+ {
+  "id": "b1-lesen3-11",
+  "level": "b1",
+  "part": "lesen3",
+  "type": "ad_match",
+  "title": "VERA",
+  "source": "added by the learner",
+  "ads": [
+   {
+    "letter": "a",
+    "paras": [
+     "22.55 Stern TV-Countdown (VOX).",
+     "In zehn Reportagen zeigt Spiegel-TV-Mann Jörg Haffmann, wie sich die ersten Monate der neuen Regierung gestalten. Jetzt werden Weichen für die Zukunft Deutschlands gestellt. (bis 21.45 Uhr)"
+    ]
+   },
+   {
+    "letter": "b",
+    "paras": [
+     "20.15 Tatort aus Münster.",
+     "Nun kommen die Fans von Frank Thiel (alias Axel Prahl) wieder auf ihre Kosten. Ihm zur Seite steht Denise Merter; die Schweizerin spielt die Freundin des rüden Ermittlers – eine Frau mit Stil. Mit dieser Rolle hofft sie, im deutschen Fernsehen bekannt zu werden. (bis 21.45 Uhr)"
+    ]
+   },
+   {
+    "letter": "c",
+    "paras": [
+     "Lieben Sie den Umgang mit Menschen? Sind Sie obendrein dynamisch und ehrgeizig, dann sind Sie bei uns richtig.",
+     "Münchens bekannte PRIMA-Werbung bietet Ihnen neben einem tollen Team hervorragende Verdienst- und Aufstiegsmöglichkeiten. Wir brauchen Leute wie Sie! Rufen Sie uns an!"
+    ]
+   },
+   {
+    "letter": "d",
+    "paras": [
+     "Lukrative Halbtagstätigkeit.",
+     "High-Tech-Unternehmen sucht für Empfang und einfache Büroarbeiten Aushilfe. MS-Office- und Englischkenntnisse erforderlich!",
+     "Interessenten: Loewe New Media GmbH, Tel. 089/45 79 00."
+    ]
+   },
+   {
+    "letter": "e",
+    "paras": [
+     "Wir suchen junge Mitarbeiter für eine freiberufliche Nebentätigkeit (telefonische Absprache und Planung von Interviewer-Einsätzen, 15–25 Std./Woche).",
+     "Spezielle Vorkenntnisse nicht erforderlich, wichtig ist sicheres Auftreten am Telefon. Nähere Informationen unter (089) 92 23-421."
+    ]
+   },
+   {
+    "letter": "f",
+    "paras": [
+     "ARTE Themenabend. 20.45 „Was ist mit unserer Jugend los? UNSERE ZUKUNFT!“",
+     "Wie kommen Jugendliche in Deutschland und Frankreich mit der Wirtschafts- und Bildungspolitik zurecht? bis 23.45."
+    ]
+   },
+   {
+    "letter": "g",
+    "paras": [
+     "22.15 Radio Bremen.",
+     "Bei einem internationalen Kongress präsentierten vergangenes Wochenende in Bremen Architekten ihre Projekte zum Thema „Städtische Freiräume“. Weiterhin: Rückschau und Vorschau auf das Programm der Bremer Schule für Dichtung; und ein Bericht über die Obdachlosenbetreuung."
+    ]
+   },
+   {
+    "letter": "h",
+    "paras": [
+     "Wir suchen ständig Studenten für Schüler-Nachhilfeunterricht: Englisch, Französisch, Mathematik. Außerdem Messehostessen, Babysitter, Tiersitter.",
+     "Std.-Lohn ca. 13,00 EUR. Vermittlungsagentur Gerdsschwager, Tel. 089/74 68 91 93."
+    ]
+   },
+   {
+    "letter": "i",
+    "paras": [
+     "Max Frisch: „Biedermann und die Brandstifter“. Samstag, 19. September, 20.10–21.17 Uhr, HR2.",
+     "„Ein Lehrstück ohne Lehre“ nannte Frisch sein ursprünglich als Hörspiel gedachtes, dann für das Theater bearbeitetes Stück, das 1958 in Zürich uraufgeführt wurde. Man sah darin eine Warnung vor dem Kommunismus wie vor dem Faschismus."
+    ]
+   },
+   {
+    "letter": "j",
+    "paras": [
+     "20.15 LIVE „Drei Länder – ein Thema“, Talk-Show: Kommt die Öko-Diktatur? Zündstoff Benzinpreis.",
+     "Wie begegnet man in Deutschland, der Schweiz und Österreich dem Verkehrskollaps? Wie retten wir die Umwelt? bis 21.30."
+    ]
+   },
+   {
+    "letter": "k",
+    "paras": [
+     "Wir suchen für unseren Hotelbereich in München, Frankfurt und Berlin Mitarbeiter/innen am Empfang.",
+     "Wenn Sie bereits Rezeptionserfahrung haben oder gerade ausgelernt haben und mindestens eine Fremdsprache (E) sprechen, senden Sie Ihre Bewerbung an 3 Blatt’s Hotels, Zentralbüro Personal, Postfach 22 11 44, 00591 München."
+    ]
+   }
+  ],
+  "situations": [
+   {
+    "text": "Sie haben von einer noch unbekannten Schauspielerin gehört und möchten gern einen Film sehen.",
+    "answer": "b"
+   },
+   {
+    "text": "Sie haben bereits in einem Hotel gearbeitet und suchen wieder eine neue interessante Stelle.",
+    "answer": "k"
+   },
+   {
+    "text": "Sie interessieren sich für Umweltschutz und suchen eine passende Sendung.",
+    "answer": "j"
+   },
+   {
+    "text": "Ihr Freund, der am Institut für Film und Bild studiert, sucht einen geeigneten Praktikumsplatz.",
+    "answer": null
+   },
+   {
+    "text": "In einer Sendereihe wird im Fernsehen über die neue politische Entwicklung in Deutschland berichtet. Sie wollen sich informieren.",
+    "answer": "a"
+   },
+   {
+    "text": "Sie interessieren sich für moderne Stadtentwicklung und suchen dazu eine Sendung im Rundfunk.",
+    "answer": "g"
+   },
+   {
+    "text": "Sie wollen bei der Deutschen Bahn eine Ausbildung machen.",
+    "answer": null
+   },
+   {
+    "text": "Sie interessieren sich für politisches Theater und möchten am Wochenende dazu etwas hören oder sehen.",
+    "answer": "i"
+   },
+   {
+    "text": "Sie arbeiten gern mit anderen zusammen und suchen eine Tätigkeit bei einer Werbefirma.",
+    "answer": "c"
+   },
+   {
+    "text": "Sie studieren Fremdsprachen und suchen einen Job, bei dem Sie mit Kindern arbeiten können.",
+    "answer": "h"
+   }
+  ],
+  "key_notes": [
+   "The answer key was worked out by Claude from the ads, it is not from the source. Situations 4 (film internship) and 7 (apprenticeship at the Deutsche Bahn) have no matching ad, so the answer is X. Ads D, E and F are not used.",
+   "The pasted text had ads A to K only, there was no ad L, so this set has 11 ads."
+  ]
  }
 ]
