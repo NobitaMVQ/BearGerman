@@ -603,7 +603,8 @@
   "damaged": true,
   "damaged_reasons": [
    "the ads and the situations come from different exercises: most situations (car repair, TV repair, video course, children's doctor, tennis injury) have no matching ad, so the answer list is wrong"
-  ]
+  ],
+  "moved_to": "b1-lesen3-10"
  },
  {
   "id": "b1-lesen3-04",
@@ -1951,6 +1952,159 @@
   "key_notes": [
    "The answer key was worked out by Claude from the ads, it is not from the source. Situations 1 and 10 have no matching ad (nobody repairs computers; the Frisian house is a holiday rental, not a home to move into), so the correct choice is X.",
    "Typos in the pasted text were corrected: \"ha\" -> \"ihn\", \"Der Tochter\" -> \"Die Tochter\", \"für ihr neues Haus\" -> \"für Ihr neues Haus\"."
+  ]
+ },
+ {
+  "id": "b1-lesen3-10",
+  "level": "b1",
+  "part": "lesen3",
+  "type": "ad_match",
+  "title": "IRIS",
+  "source": "quiz/202.html (ads supplied by the learner)",
+  "ads": [
+   {
+    "letter": "a",
+    "paras": [
+     "Spanisch lernen. Andalusien: Sevilla/Conil, Ecuador: Quito.",
+     "Kombiangebot: Kurs plus Unterkunft, ganzjährig, alle Niveaus, Bildungsurlaub. 2 Wochen ab 280 Euro.",
+     "ACADÉMIA ATLANTIKA (seit 1984), Elbbecken 7, 22299 Hamburg, Tel. 040/477587. www.atlantika.net."
+    ]
+   },
+   {
+    "letter": "b",
+    "paras": [
+     "Can Ribes. Spanischkurse – Urlaub – Seminare.",
+     "Spanischkurse mit Kinderbetreuung. Kurse für Schüler in altem Landhaus in Katalonien.",
+     "Kontakt: Ch. Eckhardt, Dellstr. 13, 47051 Duisburg, Tel. (0203) 287588."
+    ]
+   },
+   {
+    "letter": "c",
+    "paras": [
+     "„Einmal was erleben!“",
+     "Wenn Sie mit Ihrer Klasse Abenteuer, Romantik, Natur pur und Gemeinschaftssport erleben wollen, dann sollten Sie mit uns Kanu fahren. Wir organisieren die komplette Tour, Versicherungsschutz auf dem Wasser, Betreuung durch einen erfahrenen Kanufan.",
+     "Am Sportplatz 70, 49459 Lembruch, Tel. 05447-525."
+    ]
+   },
+   {
+    "letter": "d",
+    "paras": [
+     "Autoreparatur – schnell und günstig.",
+     "Auspuff, Bremsen, AU, Kupplung, TÜV, Unfall. Kaum Wartezeit. Rufen Sie uns an:",
+     "Fa. ASS, Landsberger Str. 328, Telefon 54 64 47 33."
+    ]
+   },
+   {
+    "letter": "e",
+    "paras": [
+     "Schrott-Autos, Unfall-Autos.",
+     "Wir erledigen alles für Sie: Ankauf, Abholen, Abmelden.",
+     "Tel. (089) 8 63 39 75, 9–18 Uhr."
+    ]
+   },
+   {
+    "letter": "f",
+    "paras": [
+     "Radio- und Fernsehtechnik GmbH SCHMIDT & MÜLLER. TV – HiFi – Video.",
+     "Reparaturen, Kabelanschlüsse, Antennenbau, Satellitenanlagen.",
+     "Limesstraße 103, 81243 München, Tel. 089-8 71 20 20."
+    ]
+   },
+   {
+    "letter": "g",
+    "paras": [
+     "Liebevolle Geschenkideen für Klein und Groß im Harlachinger Kinderladen.",
+     "Puppendoktor – wir reparieren Puppen und Stofftiere jeder Art.",
+     "Heigelstr. 1, Ecke Naupliastraße, Tel. 089-644838."
+    ]
+   },
+   {
+    "letter": "h",
+    "paras": [
+     "FACHHANDEL GRÜN.",
+     "Haushaltsgeräte, Einbauküchen, Haushaltswaren, Bestecke, Porzellan und Glaswaren, Geschenke, Geschenkgutscheine und Hochzeitslisten.",
+     "Leiblstraße 9, 82166 Lochham/München, Tel. 089-87 53 23."
+    ]
+   },
+   {
+    "letter": "i",
+    "paras": [
+     "Praxis Dr. W. Penners. Orthopäde, Chirotherapie, Sportmedizin.",
+     "Rothenfelserstraße 4, München-Neuaubing. Geöffnet Montag bis Donnerstag 8–13 Uhr, Termine nach Vereinbarung. Telefon 87 04 01.",
+     "Vertretung in dringenden Notfällen: Dr. Heyn, Tel. 8344025."
+    ]
+   },
+   {
+    "letter": "j",
+    "paras": [
+     "MÜNCHENSTIFT – wohnen und pflegen in der Stadt.",
+     "Pflege zu Hause. Ambulanter Dienst in Laim/Pasing, Alfons-Hoffmann-Haus.",
+     "Agnes-Bernauer-Straße 185, 80687 München, Tel. (089) 5 45 47 230."
+    ]
+   },
+   {
+    "letter": "k",
+    "paras": [
+     "PIZZA AVANTI – Heimservice, gut und frisch.",
+     "Chicken-Aktion: Chicken-Chips-Menü, Chicken-Wings-Menü je mit Salat und Getränk 6,20 €; Firmen-Menü Pizza nach Wahl mit Salat und Getränk 7,20 €.",
+     "Tel. 89 66 90 99. Landsberger Straße 487, Mo–Fr 10–23, Sa/So/Feiertag 11–23 Uhr."
+    ]
+   },
+   {
+    "letter": "l",
+    "paras": [
+     "„Allein kochen?? Nein! Danke!“",
+     "Auch Sa + So warmes Essen. Wir bringen zu Ihnen ins Haus: werktags eine warme Mahlzeit (mit oder ohne Suppe); an Samstagen, Sonntagen, Feiertagen auf Wunsch tiefgefroren. Normalkost, Schonkost, Diät, vegetarisch oder Luxus – à la carte. Weit über 100 Menüs.",
+     "Tel. 89 11 66-17/-18. Caritas-Zentrum Menzing, Pippinger Str. 97"
+    ]
+   }
+  ],
+  "situations": [
+   {
+    "text": "Ihre Freunde wollen einen Sprachkurs in Spanien machen und ihre Kinder mitnehmen.",
+    "answer": "b"
+   },
+   {
+    "text": "Ihr Auto ist kaputt und Sie brauchen jemanden, der es repariert.",
+    "answer": "d"
+   },
+   {
+    "text": "Sie wollen mit einem Videoprogramm Deutsch lernen.",
+    "answer": null
+   },
+   {
+    "text": "Sie wollen Ihrer Kursleiterin eine Kursabschlussreise vorschlagen.",
+    "answer": "c"
+   },
+   {
+    "text": "Ihr Fernseher ist kaputt. Sie wollen ihn reparieren lassen.",
+    "answer": "f"
+   },
+   {
+    "text": "Eine Bekannte hat eine neue Wohnung. Sie möchten ihr etwas für die Küche schenken.",
+    "answer": "h"
+   },
+   {
+    "text": "Sie suchen ein Geschenk für ein 6-jähriges Kind.",
+    "answer": "g"
+   },
+   {
+    "text": "Ihr Kind ist krank. Sie suchen einen Kinderarzt.",
+    "answer": null
+   },
+   {
+    "text": "Ihre Tante ist operiert worden. Jetzt ist sie wieder zu Hause und braucht spezielles Essen.",
+    "answer": "l"
+   },
+   {
+    "text": "Sie haben sich beim Tennis den Fuß verletzt und brauchen einen Arzt.",
+    "answer": "i"
+   }
+  ],
+  "key_notes": [
+   "The ads of the stored version belonged to a different exercise. The learner supplied the real ads; the answer key that came with the situations fits them (B, D, X, C, F, H, G, X, L, I).",
+   "Situations 3 (video program for learning German) and 8 (children's doctor) have no matching ad, so the answer is X. Ads A, E, J and K are not used.",
+   "Typo fixed in situation 1: \"Ihre Freund wollen\" -> \"Ihre Freunde wollen\"."
   ]
  }
 ]
