@@ -114,8 +114,8 @@
 .wo-c{display:inline-flex;flex-direction:column;padding:2px 7px 3px;border-radius:7px;background:rgba(128,128,128,.14);border-bottom:3px solid rgba(128,128,128,.5);line-height:1.25}
 .wo-c i{font:600 10px/1.2 system-ui,sans-serif;font-style:normal;letter-spacing:.04em;text-transform:uppercase;opacity:.7}
 .wo-c b{font:600 14px/1.3 "Source Serif 4",Georgia,serif}
-.wo-subj{border-bottom-color:#2f7de1;background:rgba(47,125,225,.14)}.wo-verb{border-bottom-color:#d6453d;background:rgba(214,69,61,.14)}.wo-v2{border-bottom-color:#d6453d}
-.wo-time{border-bottom-color:#e0a100;background:rgba(224,161,0,.16)}.wo-reason{border-bottom-color:#9b59b6;background:rgba(155,89,182,.14)}
+.wo-subj{border-bottom-color:#2f7de1;background:rgba(47,125,225,.14)}.wo-verb{border-bottom-color:#9a5bd6;background:rgba(154,91,214,.16)}.wo-v2{border-bottom-color:#9a5bd6}
+.wo-time{border-bottom-color:#e0a100;background:rgba(224,161,0,.16)}.wo-reason{border-bottom-color:#e8743b;background:rgba(232,116,59,.15)}
 .wo-manner{border-bottom-color:#17a2b8;background:rgba(23,162,184,.14)}.wo-place{border-bottom-color:#2e9e5b;background:rgba(46,158,91,.15)}
 .wo-pron{border-bottom-color:#e07bb0;background:rgba(224,123,176,.14)}.wo-obj{border-bottom-color:#8a6d3b;background:rgba(138,109,59,.16)}.wo-pobj{border-bottom-color:#8a6d3b}
 .wo-tip{font:13px/1.45 system-ui,sans-serif;color:var(--mute,#777)}
@@ -130,6 +130,6 @@
 #v-grammar th[class*="g-sl-"]{border-bottom:3px solid var(--c);background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--ink)}
 #v-grammar td[class*="g-sl-"]{background:color-mix(in srgb,var(--c) 8%,transparent)}
 #v-grammar .g-pill{display:inline-block;padding:1px 9px;border-radius:999px;font-weight:700;background:color-mix(in srgb,var(--c) 22%,transparent);border:1px solid var(--c)}
-#v-grammar .g-sl-wer{--c:#2f7de1}#v-grammar .g-sl-verb{--c:#d6453d}#v-grammar .g-sl-wem{--c:#e07bb0}#v-grammar .g-sl-was{--c:#8a6d3b}
-#v-grammar .g-sl-wann{--c:#e0a100}#v-grammar .g-sl-warum{--c:#9b59b6}#v-grammar .g-sl-wie{--c:#17a2b8}#v-grammar .g-sl-wo{--c:#2e9e5b}
-#v-grammar td.g-sl-verb2,#v-grammar th.g-sl-verb2{--c:#d6453d}
+#v-grammar .g-sl-wer{--c:#2f7de1}#v-grammar .g-sl-verb{--c:#9a5bd6}#v-grammar .g-sl-wem{--c:#e07bb0}#v-grammar .g-sl-was{--c:#8a6d3b}
+#v-grammar .g-sl-wann{--c:#e0a100}#v-grammar .g-sl-warum{--c:#e8743b}#v-grammar .g-sl-wie{--c:#17a2b8}#v-grammar .g-sl-wo{--c:#2e9e5b}
+#v-grammar td.g-sl-verb2,#v-grammar th.g-sl-verb2{--c:#9a5bd6}
