@@ -10,8 +10,8 @@ const log=[];const ok=(c,m)=>log.push((c?'PASS ':'FAIL ')+m);
  await pg.goto('http://test.local/index.html');await pg.waitForTimeout(1500);
  await pg.evaluate(()=>{document.querySelector('[data-v=words]').click()});await pg.waitForTimeout(500);
  const r=await pg.evaluate(()=>{const o=grOrder('Ich sitze den ganzen Tag im Globus.');return o});
- ok(/wo-time/.test(r)&&/wo-place/.test(r)&&/Wer → Wem → Was → Wann → Warum → Wie → Wo/.test(r),'user sample: Subject, Verb, Time (den ganzen Tag), Place (im Globus) + TeKaMoLo tip');
- ok(/wo-c wo-subj/.test(r)&&/wo-c wo-verb/.test(r),'subject and verb chips');
+ ok(/<th>Wer\?<\/th><th>Verb<\/th><th>Wann\?<\/th><th>Wo\?<\/th>/.test(r)&&/den ganzen Tag/.test(r)&&/im Globus/.test(r)&&/Wer → Wem → Was → Wann → Warum → Wie → Wo/.test(r),'user sample: table Wer? Verb Wann? Wo? + order tip');
+ ok(/class="wo-v"[^>]*>sitze/.test(r),'verb cell is highlighted');
  const subs=await pg.evaluate(()=>[grOrder('Er bleibt zu Hause, weil er krank ist.'),grOrder('Warum kommst du nicht?'),grOrder('Heute habe ich mich nicht rasiert.'),grOrder('Das ist wirklich ärgerlich!')]);
  ok(/END|very end/.test(subs[0]),'subordinate clause tip');ok(/W-question/.test(subs[1]),'W-question tip');ok(/Position 1/.test(subs[2]),'inversion tip');ok(subs[3]==='','exclamation: no tip');
  // appears on real cards: open a word's details

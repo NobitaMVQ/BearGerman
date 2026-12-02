@@ -108,17 +108,16 @@
 #v-grammar .g-gart button[data-a=der]{border-color:var(--der)}#v-grammar .g-gart button[data-a=die]{border-color:var(--die)}#v-grammar .g-gart button[data-a=das]{border-color:var(--das)}
 #v-grammar .g-dmiss .g-mean{margin:0 0 0 6px}
 
-/* word-order tip under example sentences */
-.ex .wo{grid-column:1/-1;display:grid;gap:6px;margin-top:6px;padding-top:8px;border-top:1px dashed var(--line,rgba(128,128,128,.35))}
-.wo-row{display:flex;flex-wrap:wrap;gap:4px}
-.wo-c{display:inline-flex;flex-direction:column;padding:2px 7px 3px;border-radius:7px;background:rgba(128,128,128,.14);border-bottom:3px solid rgba(128,128,128,.5);line-height:1.25}
-.wo-c i{font:600 10px/1.2 system-ui,sans-serif;font-style:normal;letter-spacing:.04em;text-transform:uppercase;opacity:.7}
-.wo-c b{font:600 14px/1.3 "Source Serif 4",Georgia,serif}
-.wo-subj{border-bottom-color:#2f7de1}.wo-verb{border-bottom-color:#d6453d;background:rgba(214,69,61,.14)}.wo-v2{border-bottom-color:#d6453d}
-.wo-time{border-bottom-color:#e0a100;background:rgba(224,161,0,.16)}.wo-reason{border-bottom-color:#9b59b6;background:rgba(155,89,182,.14)}
-.wo-manner{border-bottom-color:#17a2b8;background:rgba(23,162,184,.14)}.wo-place{border-bottom-color:#2e9e5b;background:rgba(46,158,91,.15)}
-.wo-pron{border-bottom-color:#e07bb0}.wo-pobj{border-bottom-color:#8a6d3b}
-.wo-tip{font:13px/1.45 system-ui,sans-serif;color:var(--mute,#777)}
+/* word-order tip under example sentences: same table look as the Grammar tab */
+.ex .wo{grid-column:1/-1;display:grid;gap:6px;margin-top:6px;padding-top:8px;border-top:1px dashed var(--edge)}
+.wot{overflow-x:auto}
+.wot table{border-collapse:collapse;width:max-content;min-width:100%;font-size:13px}
+.wot th{padding:4px 8px;text-align:left;font:700 10px/1.3 "Be Vietnam Pro",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);background:color-mix(in srgb,var(--mute) 12%,transparent);white-space:nowrap}
+.wot td{padding:5px 8px;border-top:1px solid var(--edge);vertical-align:top;font:600 15px/1.35 "Source Serif 4",Georgia,serif}
+.wot td.wo-v{color:#7e3fc0;font-weight:700}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .wot td.wo-v{color:#c8a0f5}}
+:root[data-theme=dark] .wot td.wo-v{color:#c8a0f5}
+.wo-tip{font:13px/1.45 "Be Vietnam Pro",system-ui,sans-serif;color:var(--mute,#777)}
 
 /* very wide slot tables: keep whole words, scroll sideways, first column stays in view */
 @media (max-width:600px){#v-grammar table.g-wide{min-width:620px;font-size:12.5px}#v-grammar table.g-wide:has(th:nth-child(10)){min-width:800px}

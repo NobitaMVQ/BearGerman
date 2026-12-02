@@ -18,7 +18,7 @@ const WO_MANNERW=new Set('gern gerne schnell langsam gut schlecht zusammen allei
 const WO_REASONW=new Set('deshalb deswegen darum daher trotzdem folglich'.split(' '));
 const WO_TNOUN=new Set(('montag dienstag mittwoch donnerstag freitag samstag sonntag morgen abend mittag nachmittag vormittag nacht wochenende sommer winter frühling herbst januar februar märz april mai juni juli august september oktober november dezember '
  +'jahr jahre jahren monat monate monaten woche wochen tag tage tagen stunde stunden minute minuten sekunde sekunden uhr semester feierabend mitternacht weihnachten ostern kindheit zukunft vergangenheit').split(' '));
-const WO_EVENT=new Set('essen arbeit schule unterricht frühstück mittagessen abendessen studium ausbildung kurs pause urlaub mauerfall prüfung abschluss umzug hochzeit geburt ankunft abfahrt vorlesung training sport konzert film spiel'.split(' '));
+const WO_EVENT=new Set('abflug abfahrt beginn ende start schluss mittagspause essen arbeit schule unterricht frühstück mittagessen abendessen studium ausbildung kurs pause urlaub mauerfall prüfung abschluss umzug hochzeit geburt ankunft abfahrt vorlesung training sport konzert film spiel'.split(' '));
 const WO_PARTICLE=new Set('auch nur doch mal ja eben eigentlich bitte denn wohl halt sehr ziemlich besonders wirklich fast ganz so leider vielleicht natürlich bestimmt'.split(' '));
 const WO_SENTADV=new Set('tatsächlich leider hoffentlich vielleicht natürlich bestimmt wahrscheinlich glücklicherweise übrigens eigentlich trotzdem'.split(' '));
 const WO_PRED=new Set('sehr zu ziemlich'.split(' '));
@@ -32,7 +32,7 @@ const WO_VPREP={wart:'auf',freu:'auf|über',denk:'an',erinner:'an',interessier:'
  diskutier:'über',vorbereit:'auf|für',reagier:'auf',verzicht:'auf',leid:'unter',riech:'nach',halt:'von',gewöhn:'an',beginn:'mit',aufhör:'mit',anfang:'mit',fang:'mit',beschäftig:'mit',telefonier:'mit',rechn:'mit',
  arbeit:'mit',treff:'mit',gehör:'zu',gratulier:'zu',angst:'vor',fürcht:'vor',warn:'vor',schütz:'vor',erzähl:'von|über',berichte:'über|von',konzentrier:'auf',bestehen:'aus'};
 
-function woTok(s){return(s.replace(/[„“"”«»]/g,'').match(/[\p{L}\p{N}][\p{L}\p{N}.\-’']*/gu)||[]).map(x=>x.replace(/[.\-’']+$/,''))}
+function woTok(s){return(s.replace(/[„“"”«»]/g,'').match(/[\p{L}\p{N}][\p{L}\p{N}.\-’':]*/gu)||[]).map(x=>x.replace(/[.\-’':]+$/,''))}
 function woLc(w){return w.toLowerCase()}
 function woCap(w){return /^\p{Lu}/u.test(w)}
 /* noun phrase starting at i: [det/adjectives] noun, or a single pronoun. Returns end index (exclusive) or i when none */
@@ -54,6 +54,7 @@ function woChunk(t,i,vp){
   if(w==='zu'&&nx==='hause')return{k:'place',e:i+2};
   if(w==='nach'&&nx==='hause')return{k:'place',e:i+2};
   if(w==='zu'&&nx==='fuß')return{k:'manner',e:i+2};
+  if(/^(\d+|ein|eine|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|zwölf|zwanzig|dreißig|halbe|halbe)$/.test(w)&&nx&&WO_TNOUN.has(nx))return{k:'time',e:i+2};
   if(/^(jeden|jede|jedes|diesen|diese|dieses|letzten|letzte|nächsten|nächste|vorigen|ganzen|ganze|ganzes)$/.test(w)&&nx&&WO_TNOUN.has(nx))return{k:'time',e:i+2};
   if(/^(den|die|das)$/.test(w)&&/^(ganzen|ganze|ganzes)$/.test(nx)&&t[i+2]&&WO_TNOUN.has(woLc(t[i+2])))return{k:'time',e:i+3};
   if(!WO_PREP.has(w))return null;
@@ -78,7 +79,8 @@ function woPrepOf(toks){ // preposition(s) the sentence's verb(s) take
   const cand=[];for(const x of toks){const w=woLc(x).replace(/^ge/,'');for(const s in WO_VPREP){if(w.startsWith(s)&&w.length<=s.length+4){cand.push(WO_VPREP[s]);}}}
   return cand.join('|')||'';
 }
-const WO_LAB={subj:'Wer? · subject',verb:'Verb',time:'Wann? · time',reason:'Warum? · reason',manner:'Wie? · manner',place:'Wo? · place',obj:'Was? · object / other',pron:'Wem? · pronoun',neg:'Negation',v2:'2nd verb',pobj:'Verb + preposition',other:'Phrase',pred:'Predicate',adv:'Adverb',sub:'Clause',wh:'W-word',conj:'Conjunction'};
+const WO_LAB={subj:'Wer?',verb:'Verb',time:'Wann?',reason:'Warum?',manner:'Wie?',place:'Wo?',obj:'Was?',pron:'Wem?',neg:'nicht',v2:'Verb 2',pobj:'Verb + prep.',other:'Phrase',pred:'Predicate',adv:'Adverb',sub:'Clause',wh:'W-word',conj:'Conj.'};
+const WO_NAME={time:'Wann? (time)',reason:'Warum? (reason)',manner:'Wie? (manner)',place:'Wo? (place)'};
 const WO_ORDER={time:1,reason:2,manner:3,place:4};
 
 function woAnalyse(s){
@@ -131,7 +133,7 @@ function woAnalyse(s){
   let end=t.length,bracket=null,predic=null;
   if(end>a){
     const lw=low[end-1];
-    const vform=/^(ge|be|ver|zer|ent|er|emp|miss)\p{L}{2,}(t|en)$/u.test(lw)||/^\p{L}+ge\p{L}+(t|en)$/u.test(lw)||/^\p{L}{3,}en$/u.test(lw)||/^(wohnt|gewesen)$/.test(lw);
+    const vform=/^(ge|be|ver|zer|ent|er|emp|miss)\p{L}{2,}(t|en)$/u.test(lw)||/^\p{L}+ge\p{L}+(t|en)$/u.test(lw)||/^\p{L}{3,}en$/u.test(lw)||/^(wohnt|gewesen|sein)$/.test(lw);
     const pred=!vform&&WO_FIN.has(low[vi]);
     if(WO_FIN.has(low[vi])&&vform&&!woCap(t[end-1])&&end-1>=a&&!WO_TIMEW.has(lw)&&!WO_PLACEW.has(lw)&&!WO_MANNERW.has(lw)&&lw!=='nicht'&&!WO_PARTICLE.has(lw)&&!WO_PREP.has(lw)){bracket=t[end-1];end--}
     else if(pred&&!woCap(t[end-1])&&!WO_PREP.has(lw)&&!WO_TIMEW.has(lw)&&!WO_PLACEW.has(lw)&&lw!=='nicht'&&end-1>=a){predic=t[end-1];end--}
@@ -145,7 +147,7 @@ function woAnalyse(s){
     const w=woLc(t[i]);
     if(WO_OBJPRON.has(w)&&!woCap(t[i])){flush();mid.push({k:'pron',x:t[i]});i++;continue}
     const c=woChunk(t,i,vp);
-    if(c&&c.e<=end){flush();mid.push({k:c.k,x:t.slice(i,c.e).join(' ')});i=c.e;continue}
+    if(c&&c.e<=end){flush();const tx=t.slice(i,c.e).join(' ');const lm=mid[mid.length-1];if(c.k==='time'&&lm&&lm.k==='time')lm.x+=' '+tx;else mid.push({k:c.k,x:tx});i=c.e;continue}
     buf.push(t[i]);i++;
   }
   flush();
@@ -165,7 +167,7 @@ function woTip(r){
     let bad=null;for(let a=0;a<kinds.length&&!bad;a++)for(let b=a+1;b<kinds.length;b++)if(WO_ORDER[kinds[a]]>WO_ORDER[kinds[b]]){bad=[ad[a].k,ad[b].k];break}
     out.push('Order after the verb: Wer → Wem → Was → Wann → Warum → Wie → Wo'+(multi&&!bad?' – this sentence follows it.':'.'));
     if(r.mid.some(x=>x.k==='obj'))out.push('Noun objects (Was?) usually come before Wie? and Wo?.');
-    if(bad)out.push('Here '+WO_LAB[bad[0]].toLowerCase()+' comes before '+WO_LAB[bad[1]].toLowerCase()+': possible for emphasis, but the default is the order above.');
+    if(bad)out.push('Here '+WO_NAME[bad[0]]+' comes before '+WO_NAME[bad[1]]+': possible for emphasis, but the default is the order above.');
   }
   const pr=r.mid.findIndex(x=>x.k==='pron'),ob=r.mid.findIndex(x=>x.k==='obj');
   if(pr>=0)out.push('Pronouns stand early, right after the verb (or subject), before noun objects.'+(ob>=0&&ob<pr?' Here the order differs.':''));
@@ -177,6 +179,8 @@ function woTip(r){
 function grOrder(s){
   let r;try{r=woAnalyse(s)}catch(e){return''}
   if(!r)return'';
-  const chips=r.segs.filter(x=>x.x).map(x=>`<span class="wo-c wo-${x.k}"><i>${WO_LAB[x.k]||x.k}</i><b lang="de">${esc(x.x)}</b></span>`).join('');
-  return`<span class="wo"><span class="wo-row">${chips}</span><span class="wo-tip">${esc(woTip(r))}</span></span>`;
+  const segs=r.segs.filter(x=>x.x);
+  const head=segs.map(x=>`<th>${WO_LAB[x.k]||x.k}</th>`).join('');
+  const row=segs.map(x=>`<td class="${x.k==='verb'||x.k==='v2'?'wo-v':''}" lang="de">${esc(x.x)}</td>`).join('');
+  return`<div class="wo"><div class="wot"><table><tr>${head}</tr><tr>${row}</tr></table></div><span class="wo-tip">${esc(woTip(r))}</span></div>`;
 }
