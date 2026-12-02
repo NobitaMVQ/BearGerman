@@ -27,7 +27,11 @@ async function mkIdx(){if(!MK.idx)MK.idx=await mkJson('exam/index.json');return 
 async function mkPart(lv,p){const k=lv+'/'+p;if(!MK.data[k])MK.data[k]=await mkJson('exam/'+k+'.json');return MK.data[k]}
 const mkAvail=(lv,p)=>{const a=MK.idx&&MK.idx[lv]&&MK.idx[lv][p];return!!(a&&a.testable>0)};
 const mkParts=lv=>MK_PARTS.filter(p=>mkAvail(lv,p[0]));
-const mkHist=()=>MK.hist.filter(a=>a.lv===MK.lv&&a.done);
+const mkHist=()=>{const dm=new Set((MK.idx&&MK.idx.damaged)||[]);
+  return MK.hist.filter(a=>a.lv===MK.lv&&a.done).map(a=>{
+    if(!(a.parts||[]).some(p=>p.item&&dm.has(p.item)))return a;
+    const parts=a.parts.filter(p=>!(p.item&&dm.has(p.item)));let score=0,max=0;parts.forEach(p=>{if(p.max){score+=p.score||0;max+=p.max}});
+    return Object.assign({},a,{parts,score,max,pct:max?Math.round(score/max*100):0})}).filter(a=>a.parts.length)};
 
 /* storage + sync */
 function mkConnect(db,uid){MK.db=db;MK.uid=uid;mkSync()}
@@ -178,12 +182,12 @@ function mkForm(p){
   return'';
 }
 function mkFillGaps(p){
-  const cnt={};if(p.part==='sprach2')Object.values(p.ans).forEach(v=>{if(v){const k=String(v).toLowerCase();cnt[k]=(cnt[k]||0)+1}});
+  const cnt={},bank=p.part==='sprach2'&&!!p.item.bank;if(bank)Object.values(p.ans).forEach(v=>{if(v){const k=String(v).toLowerCase();cnt[k]=(cnt[k]||0)+1}});
   document.querySelectorAll('#mkRoot .mkgap').forEach(s=>{const v=p.ans[s.dataset.n];
     s.classList.toggle('cur',!!MK.gap&&String(MK.gap.n)===s.dataset.n);
     if(!v){s.textContent=s.dataset.n;s.classList.remove('on','dup');return}
     const parts=String(v).split('---');s.textContent=parts[Math.min(+s.dataset.o,parts.length-1)];s.classList.add('on');
-    s.classList.toggle('dup',p.part==='sprach2'&&cnt[String(v).toLowerCase()]>1)});
+    s.classList.toggle('dup',bank&&cnt[String(v).toLowerCase()]>1)});
 }
 function mkDups(p){
   if(!['lesen1','lesen3','sprach2'].includes(p.part))return;
@@ -212,9 +216,9 @@ function mkCloseSheet(){
 function mkOpenGap(n){
   const p=MK.run.parts[MK.run.i],b=p.item.blanks.find(x=>x.n===n);if(!b)return;
   MK.gap={n};const s=mkSheetEl();
-  const opts=p.part==='sprach1'?b.options.map(o=>({v:o,l:o.replace('---',' … ')})):[...p.item.bank].sort((x,y)=>x.localeCompare(y,'de')).map(w=>({v:w,l:w}));
+  const opts=(b.options&&b.options.length)?b.options.map(o=>({v:o,l:o.replace('---',' … ')})):[...(p.item.bank||[])].sort((x,y)=>x.localeCompare(y,'de')).map(w=>({v:w,l:w}));
   const cur=p.ans[n],used={};
-  if(p.part==='sprach2')Object.entries(p.ans).forEach(([k,v])=>{if(v&&+k!==n)used[String(v).toLowerCase()]=k});
+  if(p.part==='sprach2'&&p.item.bank)Object.entries(p.ans).forEach(([k,v])=>{if(v&&+k!==n)used[String(v).toLowerCase()]=k});
   const ns=p.item.blanks.map(x=>x.n),pos=ns.indexOf(n)+1;
   s.innerHTML=`<div class="mkshh"><b>Gap ${n}</b><span>${pos} of ${ns.length}</span><span class="mksp"></span><button type="button" data-g="prev" aria-label="Previous gap">‹</button><button type="button" data-g="next" aria-label="Next gap">›</button><button type="button" data-g="close" aria-label="Close">✕</button></div><div class="mkopts">${opts.map(o=>{const u=used[o.v.toLowerCase()];return`<button type="button" class="mkso${cur===o.v?' sel':''}${u?' used':''}" data-g="opt" data-v="${esc(o.v)}" lang="de">${esc(o.l)}${u?`<small>used in gap ${u}</small>`:''}</button>`}).join('')}${cur?'<button type="button" class="mkso clr" data-g="clr">Clear</button>':''}</div>`;
   s.hidden=false;document.body.style.paddingBottom=s.offsetHeight+'px';
@@ -276,7 +280,7 @@ function mkHistoryHtml(h){
 }
 function mkCoverageHtml(h){
   const idx=MK.idx&&MK.idx[MK.lv];if(!idx)return'';
-  const last=new Map(),dm=new Set(idx.damaged||[]);
+  const last=new Map(),dm=new Set(MK.idx.damaged||[]);
   [...h].reverse().forEach(a=>(a.parts||[]).forEach(p=>{if(!p.max||(p.item&&dm.has(p.item)))return;const pc=Math.round(p.score/p.max*100);
     if(p.g)p.g.forEach(g=>last.set(p.p+'|'+g,pc));else last.set(p.p+'|'+p.item,pc)}));
   const rows=mkParts(MK.lv).map(([k,n])=>{const tot=idx[k].testable;let ok=0,low=0;
@@ -461,7 +465,7 @@ function mkAddWord(i){
 /* events */
 async function mkOpenAttempt(id){
   const rec=MK.hist.find(a=>a.id===id);if(!rec)return;MK.busy=true;mkRender();
-  try{const R=await mkRebuild(rec);if(!R.parts.length)throw 0;R.saved=true;MK.run=R;MK.view='result';MK.note='';MK.added=new Set()}
+  try{const R=await mkRebuild(rec);R.parts=R.parts.filter(p=>!(p.item&&p.item.damaged));if(!R.parts.length)throw 0;R.saved=true;MK.run=R;MK.view='result';MK.note='';MK.added=new Set()}
   catch(e){MK.note='This test could not be reopened because its exam data is no longer available.';MK.err=true}
   MK.busy=false;mkRender();window.scrollTo({top:0});
 }
