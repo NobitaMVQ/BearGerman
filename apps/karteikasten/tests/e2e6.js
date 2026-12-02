@@ -13,8 +13,8 @@ const log=[];const ok=(c,m)=>log.push((c?'PASS ':'FAIL ')+m);
  await pg.click('[data-act=mode][data-v=lesen2]');await pg.click('[data-act=start]');await pg.waitForSelector('#mkForm');
  const d1=await pg.evaluate(()=>JSON.parse(localStorage.getItem('telc-mock-v1-draft')).parts[0].item);
  const it=data('b1','lesen2').find(x=>x.id===d1);
- for(let q=0;q<it.questions.length;q++){const wrong=it.questions[q].options.find(o=>o.key!==it.questions[q].answer).key;
-   await pg.evaluate(([q,v])=>document.querySelector('input[name="q'+q+'"][value="'+v+'"]').click(),[q,wrong])}
+ await pg.click('.mkbook');for(let q=0;q<it.questions.length;q++){const wrong=it.questions[q].options.find(o=>o.key!==it.questions[q].answer).key;
+   await pg.evaluate(([q,v])=>document.querySelector('input[name="b'+q+'"][value="'+v+'"]').click(),[q,wrong])}await pg.click('#mkBook [data-act=bookx] >> nth=0')
  await pg.click('[data-act=finish]');await pg.waitForSelector('.mkscore');
  ok((await pg.textContent('.mkscore b'))==='0%','failed on purpose: 0%');
  ok(!!(await pg.$('[data-act=retryfail]')),'result offers "Retry the failed part(s)"');
@@ -32,8 +32,8 @@ const log=[];const ok=(c,m)=>log.push((c?'PASS ':'FAIL ')+m);
  await pg.click('.mkprac [data-act=retryone]');await pg.waitForSelector('#mkForm');
  const d2=await pg.evaluate(()=>JSON.parse(localStorage.getItem('telc-mock-v1-draft')));
  ok(d2.parts.length===1&&d2.parts[0].item===d1&&d2.mode==='retake'&&d2.retakeOf,'retake uses the same exercise ('+d1+') and records what it retakes');
- ok((await pg.$$eval('#mkForm input:checked',x=>x.length))===0,'answers start empty');
- for(let q=0;q<it.questions.length;q++)await pg.evaluate(([q,v])=>document.querySelector('input[name="q'+q+'"][value="'+v+'"]').click(),[q,it.questions[q].answer]);
+ await pg.click('.mkbook');ok((await pg.$$eval('#mkBook input:checked',x=>x.length))===0,'answers start empty');
+ for(let q=0;q<it.questions.length;q++)await pg.evaluate(([q,v])=>document.querySelector('input[name="b'+q+'"][value="'+v+'"]').click(),[q,it.questions[q].answer]);await pg.click('#mkBook [data-act=bookx] >> nth=0');
  await pg.click('[data-act=finish]');await pg.waitForSelector('.mkscore');
  ok((await pg.textContent('.mkscore b'))==='100%','retake answered correctly: 100%');
  const txt=await pg.textContent('#mkRoot');ok(/Retake: last time on these parts you scored 0\/5/.test(txt)&&/now 5\/5/.test(txt),'result compares with the earlier try');

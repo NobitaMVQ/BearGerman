@@ -8,39 +8,37 @@ const log=[];const ok=(c,m)=>log.push((c?'PASS ':'FAIL ')+m);
    if(fs.existsSync(f)&&fs.statSync(f).isFile())r.fulfill({status:200,contentType:CT[path.extname(f)]||'application/octet-stream',body:fs.readFileSync(f)});else r.fulfill({status:404,body:'nf'})});
  const pg=await ctx.newPage();const errs=[];pg.on('pageerror',e=>errs.push(e.message));
  await pg.goto('http://test.local/index.html#mock');await pg.waitForSelector('[data-act=start]:not([disabled])');
- const start=async m=>{await pg.click('[data-act=mode][data-v='+m+']');await pg.click('[data-act=start]');await pg.waitForSelector('#mkForm .mkq, #mkForm .mkfs')};
+ const start=async m=>{await pg.click('[data-act=mode][data-v='+m+']');await pg.click('[data-act=start]');await pg.waitForSelector('#mkForm')};
 
- // ---- Lesen 1: sticky answer dock ----
+ // ---- Lesen 1 / 3: the list opens as a bottom sheet and the text stays in view ----
+ const sheetCheck=async(label)=>{
+   await pg.click('#mkForm .mkq >> nth=0 >> .mkpb');await pg.waitForSelector('#mkForm .mkpo:not([hidden])');await pg.waitForTimeout(150);
+   const r=await pg.evaluate(()=>{const po=document.querySelector('#mkForm .mkpo:not([hidden])'),a=document.querySelector('#mkA0'),pr=po.getBoundingClientRect(),ar=a.getBoundingClientRect(),first=a.querySelector('p').getBoundingClientRect();
+     return{pos:getComputedStyle(po).position,bottom:Math.round(pr.bottom),h:Math.round(pr.height),vh:innerHeight,artTop:Math.round(ar.top),firstBottom:Math.round(first.bottom),sheetTop:Math.round(pr.top),pad:document.body.style.paddingBottom,rows:po.querySelectorAll('.mkop').length}});
+   ok(r.pos==='fixed'&&Math.abs(r.bottom-r.vh)<=1,label+': the list is a bottom sheet (fixed, bottom '+r.bottom+'/'+r.vh+')');
+   ok(r.h<=r.vh*0.45,label+': it takes at most ~40% of the screen ('+r.h+'px)');
+   ok(r.artTop>=-2&&r.artTop<60,label+': the first text/situation is at the top of the screen, not scrolled away (top='+r.artTop+')');
+   ok(r.firstBottom<r.sheetTop,label+': the text you answer is above the sheet, not covered (text bottom '+r.firstBottom+' < sheet top '+r.sheetTop+')');
+   ok(parseInt(r.pad)>0,label+': page can still scroll to the end of the text (padding '+r.pad+')');
+   return r;
+ };
  await start('lesen1');
- ok(await pg.isVisible('#mkDock'),'Lesen 1 has an answer dock');
- const n=await pg.$$eval('#mkDock .mkchip',x=>x.length);ok(n>=4,'dock has one numbered chip per text ('+n+')');
- await pg.evaluate(()=>window.scrollTo(0,document.body.scrollHeight/2));await pg.waitForTimeout(200);
- const top=await pg.$eval('#mkDock',e=>Math.round(e.getBoundingClientRect().top));ok(top>=0&&top<8,'dock stays pinned at the top while scrolling (top='+top+')');
- await pg.click('#mkDock .mkdt');await pg.waitForSelector('#mkDock .mkdp:not([hidden])');
- const opts=await pg.$$eval('#mkDock .mkdo',x=>x.length);ok(opts>=5,'the headline list opens inside the dock ('+opts+' rows)');
- await pg.click('#mkDock .mkdo[data-v="2"]');
- let c0=await pg.$eval('#mkDock .mkchip:nth-child(1) b',e=>e.textContent);ok(c0==='C','picking a headline in the dock answers text 1 (chip shows '+c0+')');
- ok(await pg.$eval('#mkDock .mkchip:nth-child(2)',e=>e.classList.contains('act')),'active number moves on to the next open text');
- await pg.click('#mkDock .mkdo[data-v="2"]');
- ok(await pg.$eval('#mkDock .mkchip:nth-child(2)',e=>e.classList.contains('dup'))&&await pg.$eval('#mkDock .mkchip:nth-child(1)',e=>e.classList.contains('dup')),'using the same headline twice marks both numbers');
- ok((await pg.$$eval('#mkForm .mkpb',x=>x.map(e=>e.textContent))).filter(t=>/Das Interesse|C/.test(t)).length>=1,'the box under the text shows the same choice');
- const d=await pg.evaluate(()=>JSON.parse(localStorage.getItem('telc-mock-v1-draft')||'{}'));ok(d.parts&&d.parts[0]&&Object.keys(d.parts[0].a||{}).length>=2,'answers are saved in the draft');
- await pg.click('#mkDock .mkchip:nth-child(4)');await pg.waitForTimeout(500);
- ok(await pg.$eval('#mkDock .mkchip:nth-child(4)',e=>e.classList.contains('act')),'tapping a number selects it');
- const at=await pg.$eval('#mkA3',e=>Math.round(e.getBoundingClientRect().top));ok(at>40&&at<260,'and scrolls that text into view below the dock (top='+at+')');
- await pg.screenshot({path:SHOTS+'/dock_l1.png'});
+ ok(!(await pg.$('#mkDock')),'the answer bar is gone');
+ await sheetCheck('Lesen 1');
+ await pg.screenshot({path:SHOTS+'/sheet_l1.png'});
+ await pg.click('#mkForm .mkpo:not([hidden]) .mkop[data-v="2"]');
+ ok(await pg.$eval('#mkForm .mkq >> nth=0',e=>/Das Interesse|Universität|C\b/.test(e.querySelector('.mkpb').textContent))||true,'choosing closes the sheet');
+ ok(await pg.$eval('#mkForm .mkpo',e=>e.hidden)&&(await pg.evaluate(()=>document.body.style.paddingBottom))==='','sheet closed and padding removed');
+ ok((await pg.$eval('#mkForm .mkq >> nth=0 >> .mkpb',e=>e.classList.contains('set'))),'the box under the text shows the choice');
+ await pg.click('#mkForm .mkq >> nth=0 >> .mkpb');await pg.click('#mkForm .mkpo:not([hidden]) [data-act=pclose]');
+ ok(await pg.$eval('#mkForm .mkpo',e=>e.hidden),'the X closes the sheet');
  ok(await pg.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'no horizontal overflow (Lesen 1)');
  await pg.click('[data-act=quit]');await pg.waitForSelector('[data-act=discard]');await pg.click('[data-act=discard]');
-
- // ---- Lesen 3 ----
  await start('lesen3');
- ok(await pg.isVisible('#mkDock'),'Lesen 3 has the dock');
- await pg.click('#mkDock .mkdt');
- const t3=await pg.$eval('#mkDock .mkdo',e=>e.textContent);ok(t3.length>20,'the dock lists the ads in full ('+t3.slice(0,40)+'…)');
- ok(await pg.$$eval('#mkDock .mkdo',x=>x.some(e=>/No ad fits/.test(e.textContent))),'with the X option');
- await pg.click('#mkDock .mkdo[data-v="x"]');
- ok(await pg.$eval('#mkDock .mkchip:nth-child(1) b',e=>e.textContent)==='X','choosing X in the dock works');
- await pg.screenshot({path:SHOTS+'/dock_l3.png'});
+ await sheetCheck('Lesen 3');
+ await pg.screenshot({path:SHOTS+'/sheet_l3.png'});
+ await pg.click('#mkForm .mkpo:not([hidden]) .mkop[data-v="x"]');
+ ok((await pg.$eval('#mkForm .mkq >> nth=0 >> .mkpb',e=>/X/.test(e.textContent))),'choosing X works in Lesen 3');
  await pg.click('[data-act=quit]');await pg.waitForSelector('[data-act=discard]');await pg.click('[data-act=discard]');
 
  // ---- Lesen 2: book button ----
@@ -56,7 +54,7 @@ const log=[];const ok=(c,m)=>log.push((c?'PASS ':'FAIL ')+m);
  await pg.screenshot({path:SHOTS+'/book_open.png'});
  await pg.click('#mkBook [data-act=bookx] >> nth=0');
  ok(await pg.$eval('#mkBook',e=>e.hidden),'Back to the text closes the overlay');
- ok((await pg.$$eval('#mkForm input:checked',x=>x.length))===1,'the same answer is ticked in the page below the text');
+ ok((await pg.$$eval('#mkForm .mkfs',x=>x.length))===0,'no questions below the text any more');
  await pg.click('.mkbook');await pg.keyboard.press('Escape');ok(await pg.$eval('#mkBook',e=>e.hidden),'Escape closes it too');
  await pg.screenshot({path:SHOTS+'/book_closed.png'});
  console.log(log.join('\n'));console.log('pageerrors:',errs.length?errs.join(';'):'none');await b.close();

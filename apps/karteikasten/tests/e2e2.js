@@ -25,7 +25,7 @@ const out=[];
     if(o.p==='schreiben')continue;
     const it=data(lv,o.p).find(x=>x.id===o.item);
     if(o.p==='lesen1')for(let t=0;t<it.texts.length;t++){if(it.texts[t].answer==null)continue;total++;await pg.click('.mkpick[data-key="'+t+'"] .mkpb');await pg.click('.mkpick[data-key="'+t+'"] .mkop[data-v="'+it.texts[t].answer+'"]')}
-    if(o.p==='lesen2')for(let q=0;q<it.questions.length;q++){total++;await pg.evaluate(([q,v])=>document.querySelector('input[name="q'+q+'"][value="'+v+'"]').click(),[q,it.questions[q].answer])}
+    if(o.p==='lesen2'){await pg.click('.mkbook');for(let q=0;q<it.questions.length;q++){total++;await pg.evaluate(([q,v])=>document.querySelector('input[name="b'+q+'"][value="'+v+'"]').click(),[q,it.questions[q].answer])}await pg.click('#mkBook [data-act=bookx] >> nth=0')}
     if(o.p==='lesen3')for(let s=0;s<it.situations.length;s++){total++;await pg.click('.mkpick[data-key="'+s+'"] .mkpb');await pg.click('.mkpick[data-key="'+s+'"] .mkop[data-v="'+(it.situations[s].answer||'x')+'"]')}
     if(o.p==='sprach1')for(const bl of it.blanks){total++;if(bl.answer.includes('---'))doubleGap++;await pg.click('#mkForm .mkgap[data-n="'+bl.n+'"]');await pg.evaluate(v=>[...document.querySelectorAll('#mkSheet .mkso[data-g=opt]')].find(b=>b.dataset.v===v).click(),bl.answer)}
     if(o.p==='sprach2')for(const bl of it.blanks){total++;const w=it.bank.find(x=>x.toLowerCase()===bl.answer.toLowerCase());await pg.click('#mkForm .mkgap[data-n="'+bl.n+'"]');await pg.evaluate(v=>[...document.querySelectorAll('#mkSheet .mkso[data-g=opt]')].find(b=>b.dataset.v===v).click(),w)}

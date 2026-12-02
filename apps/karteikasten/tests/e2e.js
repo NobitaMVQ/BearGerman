@@ -28,8 +28,9 @@ const log=[],errs=[];
    const gapNs=await pg.$$eval('#mkForm .mkgap',g=>[...new Set(g.map(x=>x.dataset.n))]);
    for(const gn of gapNs){await pg.click('#mkForm .mkgap[data-n="'+gn+'"]');await pg.waitForSelector('#mkSheet:not([hidden])');const os=await pg.$$('#mkSheet .mkso[data-g=opt]');await os[(n++)%os.length].click()}
    if(gapNs.length&&i===3){ok(await pg.$$eval('#mkForm .mkfs',f=>f.length)===0,'no option lists below the cloze text');ok(await pg.$$eval('#mkSheet',s=>s[0].hidden),'sheet closes after choosing')}
-   const rad=await pg.$$eval('#mkForm .mkfs',fs=>fs.length);
-   for(let k=0;k<rad;k++){await pg.locator('#mkForm .mkfs').nth(k).locator('input[type=radio]').first().check()}
+   if(await pg.$('.mkbook')){await pg.click('.mkbook');const rad=await pg.$$eval('#mkBook .mkfs',fs=>fs.length);for(let k=0;k<rad;k++){await pg.locator('#mkBook .mkfs').nth(k).locator('input[type=radio]').first().check()}await pg.click('#mkBook [data-act=bookx] >> nth=0')}
+   else{const rad=await pg.$$eval('#mkForm .mkfs',fs=>fs.length);
+   for(let k=0;k<rad;k++){await pg.locator('#mkForm .mkfs').nth(k).locator('input[type=radio]').first().check()}}
    if(i===0)await pg.screenshot({path:SHOTS+'/2-run-lesen1.png'});
    if(i===3)await pg.screenshot({path:SHOTS+'/3-run-sprach1.png'});
    const gaps=await pg.$$eval('.mkgap.on',g=>g.length);if(i>=3)ok(gaps>0,'part '+(i+1)+': gaps fill in ('+gaps+')');
