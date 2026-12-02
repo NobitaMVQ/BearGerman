@@ -14,9 +14,10 @@ const log=[];const ok=(c,m)=>log.push((c?'PASS ':'FAIL ')+m);
  const sheetCheck=async(label)=>{
    await pg.click('#mkForm .mkq >> nth=0 >> .mkpb');await pg.waitForSelector('#mkForm .mkpo:not([hidden])');await pg.waitForTimeout(150);
    const r=await pg.evaluate(()=>{const po=document.querySelector('#mkForm .mkpo:not([hidden])'),a=document.querySelector('#mkA0'),pr=po.getBoundingClientRect(),ar=a.getBoundingClientRect(),first=a.querySelector('p').getBoundingClientRect();
-     return{pos:getComputedStyle(po).position,bottom:Math.round(pr.bottom),h:Math.round(pr.height),vh:innerHeight,artTop:Math.round(ar.top),firstBottom:Math.round(first.bottom),sheetTop:Math.round(pr.top),pad:document.body.style.paddingBottom,rows:po.querySelectorAll('.mkop').length}});
+     return{pos:getComputedStyle(po).position,bottom:Math.round(pr.bottom),h:Math.round(pr.height),vh:innerHeight,artTop:Math.round(ar.top),artBottom:Math.round(ar.bottom),firstBottom:Math.round(first.bottom),sheetTop:Math.round(pr.top),pad:document.body.style.paddingBottom,rows:po.querySelectorAll('.mkop').length}});
    ok(r.pos==='fixed'&&Math.abs(r.bottom-r.vh)<=1,label+': the list is a bottom sheet (fixed, bottom '+r.bottom+'/'+r.vh+')');
-   ok(r.h<=r.vh*0.45,label+': it takes at most ~40% of the screen ('+r.h+'px)');
+   ok(r.sheetTop>=r.artBottom&&r.sheetTop-r.artBottom<=40||r.sheetTop>=r.vh*0.5,label+': the list starts right under the question (sheet top '+r.sheetTop+', question bottom '+r.artBottom+')');
+   ok(r.h>=r.vh*0.4,label+': and has room: '+r.h+'px of '+r.vh);
    ok(r.artTop>=-2&&r.artTop<60,label+': the first text/situation is at the top of the screen, not scrolled away (top='+r.artTop+')');
    ok(r.firstBottom<r.sheetTop,label+': the text you answer is above the sheet, not covered (text bottom '+r.firstBottom+' < sheet top '+r.sheetTop+')');
    ok(parseInt(r.pad)>0,label+': page can still scroll to the end of the text (padding '+r.pad+')');

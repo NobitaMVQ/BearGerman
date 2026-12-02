@@ -147,7 +147,15 @@ function mkPicker(key,opts,cur,ph,ttl){
   const c=opts.find(o=>o.v===String(cur));
   return`<div class="mkpick" data-key="${key}" data-ph="${esc(ph)}"><button type="button" class="mkpb${c?' set':''}" data-act="pick" aria-expanded="false"><span class="mkpl">${c?`<b>${esc(c.l)}</b> ${esc(c.t)}`:esc(ph)}</span><span class="mkcv" aria-hidden="true"></span></button><div class="mkpo" hidden role="listbox"><div class="mkpoh"><b>${esc(ttl||ph)}</b><button type="button" data-act="pclose" aria-label="Close the list">✕</button></div>${opts.map(o=>`<button type="button" role="option" class="mkop" data-act="opt" data-v="${esc(o.v)}" aria-selected="${c&&c.v===o.v}"><b>${esc(o.l)}</b><span>${esc(o.t)}</span><small></small></button>`).join('')}<button type="button" class="mkop clr" data-act="opt" data-v=""><b>–</b><span>Clear my choice</span></button></div></div>`;
 }
-function mkClosePicks(){document.body.style.paddingBottom='';document.querySelectorAll('#mkRoot .mkpo').forEach(x=>{x.hidden=true;const b=x.parentNode.querySelector('.mkpb');if(b)b.setAttribute('aria-expanded','false')})}
+/* the list starts right under the question you are answering and fills the rest of the screen */
+function mkPlaceSheet(pk,pn){
+  const art=pk.closest('.mkq'),vh=innerHeight;pn.style.top='';
+  document.body.style.paddingBottom=Math.round(vh*.6)+'px';
+  if(art)art.scrollIntoView({block:'start'});
+  const r=art?art.getBoundingClientRect():{bottom:vh*.4},top=Math.round(Math.min(Math.max(r.bottom+6,110),vh*.55));
+  pn.style.top=top+'px';document.body.style.paddingBottom=(vh-top)+'px';
+}
+function mkClosePicks(){document.body.style.paddingBottom='';document.querySelectorAll('#mkRoot .mkpo').forEach(x=>{x.hidden=true;x.style.top='';const b=x.parentNode.querySelector('.mkpb');if(b)b.setAttribute('aria-expanded','false')})}
 function mkPickSync(p){
   const picks=[...document.querySelectorAll('#mkRoot .mkpick')];if(!picks.length)return;
   const who={};picks.forEach(pk=>{const v=p.ans[pk.dataset.key];if(v!==undefined&&v!==''&&v!=='x')(who[v]=who[v]||[]).push(+pk.dataset.key+1)});
@@ -515,7 +523,7 @@ $('v-mock').addEventListener('click',async e=>{
   else if(a==='book'){const bb=$('mkBook');if(bb&&!bb.hidden)mkCloseBook();else mkOpenBook()}
   else if(a==='bookx')mkCloseBook();
   else if(a==='pclose')mkClosePicks();
-  else if(a==='pick'){const pk=b.closest('.mkpick'),pn=pk.querySelector('.mkpo'),was=pn.hidden;mkClosePicks();if(was){pn.hidden=false;b.setAttribute('aria-expanded','true');document.body.style.paddingBottom=pn.offsetHeight+'px';const art=pk.closest('.mkq');if(art)art.scrollIntoView({block:'start'})}}
+  else if(a==='pick'){const pk=b.closest('.mkpick'),pn=pk.querySelector('.mkpo'),was=pn.hidden;mkClosePicks();if(was){pn.hidden=false;b.setAttribute('aria-expanded','true');mkPlaceSheet(pk,pn)}}
   else if(a==='opt'){const pk=b.closest('.mkpick'),p=MK.run.parts[MK.run.i],k=pk.dataset.key;if(b.dataset.v==='')delete p.ans[k];else p.ans[k]=b.dataset.v;mkPickSync(p);mkClosePicks();mkSaveDraft();mkStepDone(p);pk.querySelector('.mkpb').focus({preventScroll:true})}
   else if(a==='gap'){const n=+b.dataset.n;if(MK.gap&&MK.gap.n===n)mkCloseSheet();else mkOpenGap(n)}
   else if(a==='mode'){MK.mode=b.dataset.v;mkRender()}
