@@ -155,21 +155,70 @@ function mkPickSync(p){
     btn.classList.toggle('set',!!opt);btn.classList.toggle('dup',!!opt&&cur!=='x'&&who[cur].length>1);
     opts.forEach(o=>{const ov=o.dataset.v,by=(who[ov]||[]).filter(n=>n!==+k+1),sm=o.querySelector('small');
       o.setAttribute('aria-selected',String(ov===cur&&cur!==''));o.classList.toggle('used',by.length>0);if(sm)sm.textContent=by.length?'Already used for '+noun+' '+by.join(', '):''})});
+  mkDockSync(p);
 }
 const mkStepDone=p=>{const st=document.querySelector(`.mkstep[data-i="${MK.run.i}"]`);if(st)st.classList.toggle('done',mkOpenQ(p)===0)};
+
+
+/* answer dock for Lesen 1 and 3: always in view while you scroll the texts */
+function mkOpts(p){
+  const it=p.item;
+  if(p.part==='lesen1')return it.headlines.map((h,k)=>({v:String(k),l:mkL(k),t:h}));
+  return it.ads.map(x=>({v:x.letter,l:x.letter.toUpperCase(),t:x.paras.join('\n')})).concat([{v:'x',l:'X',t:'No ad fits this situation'}]);
+}
+const mkN=p=>p.part==='lesen1'?p.item.texts.length:p.item.situations.length;
+const mkAns=(p,i)=>{const v=p.ans[i];return v===undefined||v===''?'':String(v)};
+function mkActive(p){const n=mkN(p);if(MK.act!=null&&MK.act>=0&&MK.act<n)return MK.act;for(let i=0;i<n;i++)if(!mkAns(p,i))return i;return 0}
+function mkDockHtml(p){
+  const opts=mkOpts(p),n=mkN(p),act=mkActive(p),L1=p.part==='lesen1',noun=L1?'text':'situation',list=L1?'Headlines':'Ads';
+  const who={};for(let i=0;i<n;i++){const v=mkAns(p,i);if(v)(who[v]=who[v]||[]).push(i+1)}
+  const chips=Array.from({length:n},(_,i)=>{const v=mkAns(p,i),o=opts.find(x=>x.v===v);
+    return`<button type="button" class="mkchip${o?' set':''}${o&&v!=='x'&&who[v].length>1?' dup':''}${i===act?' act':''}" data-act="dchip" data-i="${i}" aria-label="${noun} ${i+1}${o?', answer '+o.l:', no answer yet'}"><span>${i+1}</span><b>${o?esc(o.l):'–'}</b></button>`}).join('');
+  const cur=mkAns(p,act),open=!!MK.dockOpen;
+  const list_=opts.map(o=>{const by=(who[o.v]||[]).filter(k=>k!==act+1);
+    return`<button type="button" class="mkdo${cur===o.v?' sel':''}${by.length?' used':''}" data-act="dopt" data-v="${esc(o.v)}"><b>${esc(o.l)}</b><span>${esc(o.t)}</span>${by.length?`<small>Used for ${noun} ${by.join(', ')}</small>`:''}</button>`}).join('')
+    +`<button type="button" class="mkdo clr" data-act="dopt" data-v=""><b>–</b><span>Clear the answer for ${noun} ${act+1}</span></button>`;
+  return`<div class="mkdock" id="mkDock"><div class="mkdr"><div class="mkchips" role="group" aria-label="Your answers">${chips}</div><button type="button" class="mkdt" data-act="dtog" aria-expanded="${open}">${list}<span class="mkcv" aria-hidden="true"></span></button></div>`
+    +`<div class="mkdp"${open?'':' hidden'}><p class="mkdh">Pick for ${noun} <b>${act+1}</b>, or tap another number first.</p><div class="mkdl">${list_}</div></div></div>`;
+}
+function mkDockSync(p){
+  const d=$('mkDock');if(!d||!['lesen1','lesen3'].includes(p.part))return;
+  const keep=d.querySelector('.mkdl'),top=keep?keep.scrollTop:0,t=document.createElement('div');t.innerHTML=mkDockHtml(p);
+  d.replaceWith(t.firstChild);const nl=document.querySelector('#mkDock .mkdl');if(nl)nl.scrollTop=top;
+}
+function mkNextOpen(p,from){const n=mkN(p);for(let k=1;k<=n;k++){const i=(from+k)%n;if(!mkAns(p,i))return i}return from}
+
+
+/* Lesen 2: book button opens the questions over the text, answers can be picked there */
+const mkQs=p=>p.item.questions.map((q,i)=>`<div class="mkfs" role="radiogroup" aria-labelledby="mkbq${i}"><p class="mkstem" id="mkbq${i}"><span class="mkqn">${i+1}</span>${esc(q.q)}</p>${q.options.map(o=>`<label><input type="radio" name="b${i}" data-key="${i}" value="${esc(o.key)}"${p.ans[i]===o.key?' checked':''}><span>${esc(o.text)}</span></label>`).join('')}</div>`).join('');
+const mkBookCount=p=>p.item.questions.filter((q,i)=>p.ans[i]).length;
+function mkBookEl(){let b=$('mkBook');if(!b){b=document.createElement('div');b.id='mkBook';b.className='mkbk';b.hidden=true;b.setAttribute('role','dialog');b.setAttribute('aria-label','Questions');$('v-mock').appendChild(b)}return b}
+function mkOpenBook(){
+  const p=MK.run&&MK.run.parts[MK.run.i];if(!p||p.part!=='lesen2')return;
+  const b=mkBookEl();b.innerHTML=`<div class="mkbkh"><b>Questions</b><span id="mkBkN">${mkBookCount(p)} of ${p.item.questions.length} answered</span><button type="button" class="pri" data-act="bookx">Back to the text</button></div><div class="mkbkb">${mkQs(p)}<button type="button" class="pri mkbig" data-act="bookx">Back to the text</button></div>`;
+  b.hidden=false;document.body.style.overflow='hidden';b.scrollTop=0;
+  const bt=document.querySelector('.mkbook');if(bt)bt.setAttribute('aria-expanded','true');
+}
+function mkCloseBook(){const b=$('mkBook');if(b&&!b.hidden){b.hidden=true;document.body.style.overflow='';const bt=document.querySelector('.mkbook');if(bt){bt.setAttribute('aria-expanded','false');bt.focus({preventScroll:true})}}}
+function mkBookSync(p){
+  if(p.part!=='lesen2')return;
+  p.item.questions.forEach((q,i)=>document.querySelectorAll(`#v-mock input[data-key="${i}"]`).forEach(r=>{r.checked=p.ans[i]===r.value}));
+  const n=mkBookCount(p),el=document.querySelector('.mkbook i'),t=$('mkBkN');
+  if(el)el.textContent=n+'/'+p.item.questions.length;if(t)t.textContent=n+' of '+p.item.questions.length+' answered';
+}
 
 /* forms */
 function mkForm(p){
   const it=p.item,a=p.ans,sel=(k,v)=>String(a[k])===String(v)?' selected':'';
   if(p.part==='lesen1'){
-    const H=it.headlines,opts=H.map((h,k)=>({v:String(k),l:mkL(k),t:h}));
-    return`<p class="phint" style="margin:0">Under each text, tap the box to see all ${H.length} headlines.</p>`+it.texts.map((t,i)=>`<article class="mkq"><b class="mkn">Text ${i+1}</b>${mkParas(t.paras)}${mkPicker(i,opts,a[i],'Choose a headline')}</article>`).join('');
+    const H=it.headlines,opts=mkOpts(p);
+    return mkDockHtml(p)+`<p class="phint" style="margin:0">The bar above stays in view: tap a number, then a headline, or use the box under each text.</p>`+it.texts.map((t,i)=>`<article class="mkq" id="mkA${i}"><b class="mkn">Text ${i+1}</b>${mkParas(t.paras)}${mkPicker(i,opts,a[i],'Choose a headline')}</article>`).join('');
   }
   if(p.part==='lesen2')
     return`<div class="mktxt">${it.heading?`<h3>${esc(it.heading)}</h3>`:''}${mkParas(it.passage)}</div>`+it.questions.map((q,i)=>`<div class="mkfs" role="radiogroup" aria-labelledby="mkq${i}"><p class="mkstem" id="mkq${i}"><span class="mkqn">${i+1}</span>${esc(q.q)}</p>${q.options.map(o=>`<label><input type="radio" name="q${i}" data-key="${i}" value="${esc(o.key)}"${a[i]===o.key?' checked':''}><span>${esc(o.text)}</span></label>`).join('')}</div>`).join('');
   if(p.part==='lesen3'){
-    const opts=it.ads.map(x=>({v:x.letter,l:x.letter.toUpperCase(),t:x.paras.join('\n')})).concat([{v:'x',l:'X',t:'No ad fits this situation'}]);
-    return`<p class="phint" style="margin:0">Under each situation, tap the box to read all ${it.ads.length} ads.</p>`+it.situations.map((s,i)=>`<article class="mkq"><p><b>${i+1}.</b> ${esc(s.text)}</p>${mkPicker(i,opts,a[i],'Choose an ad')}</article>`).join('');
+    const opts=mkOpts(p);
+    return mkDockHtml(p)+`<p class="phint" style="margin:0">The bar above stays in view: tap a number, then open the ads to read and pick, or use the box under each situation.</p>`+it.situations.map((s,i)=>`<article class="mkq" id="mkA${i}"><p><b>${i+1}.</b> ${esc(s.text)}</p>${mkPicker(i,opts,a[i],'Choose an ad')}</article>`).join('');
   }
   if(p.part==='sprach1'||p.part==='sprach2'){
     const occ={},txt2=it.text.map(par=>'<p>'+esc(par).replace(/\{(\d+)\}/g,(m,n)=>{const o=occ[n]=(occ[n]===undefined?-1:occ[n])+1;return`<button type="button" class="mkgap" data-act="gap" data-n="${n}" data-o="${o}" aria-label="Gap ${n}">${n}</button>`})+'</p>').join('');
@@ -237,7 +286,7 @@ function renderMock(){
 }
 function mkRender(){
   const root=$('mkRoot');if(!root)return;
-  clearInterval(MK.tick);mkCloseSheet();
+  clearInterval(MK.tick);mkCloseSheet();mkCloseBook();
   if(MK.view==='run'&&MK.run){root.innerHTML=mkRunHtml();mkAfterRun();MK.tick=setInterval(mkClock,1000);mkClock()}
   else if(MK.view==='result'&&MK.run)root.innerHTML=mkResultHtml();
   else{root.innerHTML=mkSetupHtml();mkFillTitles();mkFillGrammar()}
@@ -293,7 +342,8 @@ function mkCoverageHtml(h){
 }
 function mkRunHtml(){
   const R=MK.run,p=R.parts[R.i],last=R.i===R.parts.length-1;
-  return`<div class="mkh"><h2>${esc(MK_NAME[p.part])}</h2><span class="mkclock" id="mkClock" ${R.timer?'':'hidden'}></span></div>`
+  const bk=p.part==='lesen2'?`<div class="mkbookbar"><button type="button" class="mkbook" data-act="book" aria-label="Show the questions" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 12h5"/></svg><i>${mkBookCount(p)}/${p.item.questions.length}</i></button></div>`:'';
+  return bk+`<div class="mkh${bk?' mkh-book':''}"><h2>${esc(MK_NAME[p.part])}</h2><span class="mkclock" id="mkClock" ${R.timer?'':'hidden'}></span></div>`
     +(R.parts.length>1?`<div class="mksteps">${R.parts.map((q,i)=>`<button type="button" class="mkstep${mkOpenQ(q)===0?' done':''}" data-act="step" data-i="${i}"${i===R.i?' aria-current="step"':''}>${esc(MK_NAME[q.part])}</button>`).join('')}</div>`:'')
     +`<p class="phint" style="margin:2px 0 6px">${esc(R.lv.toUpperCase())} · part ${R.i+1} of ${R.parts.length}. ${esc(MK_HELP[p.part])}</p>`
     +(MK.busy?'<p class="mknote" role="status">Claude is marking your writing…</p>':'')
@@ -302,7 +352,7 @@ function mkRunHtml(){
     +`<div class="mknav">${R.i>0?'<button class="ghost" type="button" data-act="prev">Back</button>':''}${last?`<button class="pri" type="button" data-act="finish"${MK.busy?' disabled':''}>Finish test</button>`:'<button class="pri" type="button" data-act="next">Next part</button>'}</div>`
     +`<div class="mknav"><button class="ghost" type="button" data-act="quit">Leave test (keeps your answers)</button></div>`;
 }
-function mkAfterRun(){const p=MK.run.parts[MK.run.i];mkFillGaps(p);mkDups(p);mkPickSync(p);const w=$('mkW');if(w)w.addEventListener('input',mkWriting)}
+function mkAfterRun(){const p=MK.run.parts[MK.run.i];MK.act=null;MK.dockOpen=false;mkFillGaps(p);mkDups(p);mkPickSync(p);const w=$('mkW');if(w)w.addEventListener('input',mkWriting)}
 function mkWriting(e){const p=MK.run.parts[MK.run.i];p.ans.text=e.target.value;const n=mkWc(e.target.value);$('mkWc').textContent=n+' / '+p.item.min_words+' words';clearTimeout(MK.dt);MK.dt=setTimeout(mkSaveDraft,800)}
 function mkClock(){
   const el=$('mkClock');if(!el||!MK.run||MK.view!=='run'){clearInterval(MK.tick);return}
@@ -481,8 +531,13 @@ $('v-mock').addEventListener('click',async e=>{
   if(!e.target.closest('.mkgap'))mkCloseSheet();
   const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const a=b.dataset.act;
   if(a==='lv'){MK.picked=true;MK.lv=b.dataset.v;MK.mode='full';MK.open=null;mkRender()}
-  else if(a==='pick'){const pn=b.closest('.mkpick').querySelector('.mkpo'),was=pn.hidden;mkClosePicks();if(was){pn.hidden=false;b.setAttribute('aria-expanded','true')}}
-  else if(a==='opt'){const pk=b.closest('.mkpick'),p=MK.run.parts[MK.run.i],k=pk.dataset.key;if(b.dataset.v==='')delete p.ans[k];else p.ans[k]=b.dataset.v;mkPickSync(p);mkClosePicks();mkSaveDraft();mkStepDone(p);pk.querySelector('.mkpb').focus({preventScroll:true})}
+  else if(a==='book'){const bb=$('mkBook');if(bb&&!bb.hidden)mkCloseBook();else mkOpenBook()}
+  else if(a==='bookx')mkCloseBook();
+  else if(a==='dtog'){MK.dockOpen=!MK.dockOpen;mkDockSync(MK.run.parts[MK.run.i])}
+  else if(a==='dchip'){const p=MK.run.parts[MK.run.i];MK.act=+b.dataset.i;mkDockSync(p);const art=$('mkA'+MK.act);if(art)art.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+  else if(a==='dopt'){const p=MK.run.parts[MK.run.i],i=mkActive(p);if(b.dataset.v==='')delete p.ans[i];else p.ans[i]=b.dataset.v;MK.act=b.dataset.v===''?i:mkNextOpen(p,i);mkPickSync(p);mkSaveDraft();mkStepDone(p)}
+  else if(a==='pick'){MK.act=+b.closest('.mkpick').dataset.key;mkDockSync(MK.run.parts[MK.run.i]);const pn=b.closest('.mkpick').querySelector('.mkpo'),was=pn.hidden;mkClosePicks();if(was){pn.hidden=false;b.setAttribute('aria-expanded','true')}}
+  else if(a==='opt'){const pk=b.closest('.mkpick'),p=MK.run.parts[MK.run.i],k=pk.dataset.key;MK.act=+k;if(b.dataset.v==='')delete p.ans[k];else p.ans[k]=b.dataset.v;mkPickSync(p);mkClosePicks();mkSaveDraft();mkStepDone(p);pk.querySelector('.mkpb').focus({preventScroll:true})}
   else if(a==='gap'){const n=+b.dataset.n;if(MK.gap&&MK.gap.n===n)mkCloseSheet();else mkOpenGap(n)}
   else if(a==='mode'){MK.mode=b.dataset.v;mkRender()}
   else if(a==='timer'){MK.timer=b.dataset.v==='1';mkRender()}
@@ -512,8 +567,8 @@ $('v-mock').addEventListener('change',e=>{
   const el=e.target.closest('[data-key]');if(!el||!MK.run||MK.view!=='run')return;
   const p=MK.run.parts[MK.run.i];p.ans[el.dataset.key]=el.value;
   if(el.value===''&&el.tagName==='SELECT')delete p.ans[el.dataset.key];
-  mkFillGaps(p);mkDups(p);mkSaveDraft();
+  mkFillGaps(p);mkDups(p);mkSaveDraft();mkBookSync(p);
   mkStepDone(p);
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape')mkCloseSheet()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){mkCloseSheet();mkCloseBook()}});
 function mkBoot(){MK.hist=mkLoadLocal().sort((a,b)=>b.ts-a.ts);const l=MK.hist.find(a=>a.done);if(l)MK.lv=l.lv}
