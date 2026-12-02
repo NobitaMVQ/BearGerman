@@ -89,7 +89,7 @@ BACK = {
     'dativ': [('dative-verbs', 'Verbs with Dativ')],
     'def-art': [('gender', 'Recognising der / die / das'), ('n-decl', 'N-Deklination'), ('nouns-plural', 'Plural forms')],
     'modal': [('lassen-werden', 'lassen and werden')],
-    'word-order': [('tekamolo', 'TeKaMoLo'), ('verb-position', 'Verb position overview')],
+    'word-order': [('tekamolo', 'Wann – Warum – Wie – Wo'), ('verb-position', 'Verb position overview')],
 }
 for l in layers:
     for sec in l.select('div.sec'):

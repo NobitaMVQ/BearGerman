@@ -281,7 +281,7 @@ D['gender'] = ('Recognising der / die / das', [
     ('___ Kind schläft noch.', ['der', 'die', 'das'], 2, 'Young people and animals are neuter: das Kind.'),
 ])
 
-D['tekamolo'] = ('TeKaMoLo word order', [
+D['tekamolo'] = ('Wann – Warum – Wie – Wo', [
     ('Which order is the default?', ['Ich fahre morgen mit dem Bus in die Stadt.', 'Ich fahre in die Stadt mit dem Bus morgen.', 'Ich fahre mit dem Bus morgen in die Stadt.'], 0, 'Time (morgen), manner (mit dem Bus), place (in die Stadt).'),
     ('Which order is the default?', ['Er arbeitet im Büro den ganzen Tag.', 'Er arbeitet den ganzen Tag im Büro.', 'Er arbeitet im Büro den ganzen Tag.'], 1, 'Time before place.'),
     ('Wir bleiben ___ zu Hause.', ['wegen des Regens heute', 'heute wegen des Regens', 'zu Hause heute wegen'], 1, 'Time (heute) comes before the reason (wegen des Regens).'),

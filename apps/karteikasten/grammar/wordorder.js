@@ -163,7 +163,7 @@ function woTip(r){
   if(kinds.length){
     const multi=kinds.length>1;
     let bad=null;for(let a=0;a<kinds.length&&!bad;a++)for(let b=a+1;b<kinds.length;b++)if(WO_ORDER[kinds[a]]>WO_ORDER[kinds[b]]){bad=[ad[a].k,ad[b].k];break}
-    out.push('Order of the adverbials: Time → Reason → Manner → Place (TeKaMoLo)'+(multi&&!bad?' – this sentence follows it.':'.'));
+    out.push('Order of the adverbials: Wann → Warum → Wie → Wo (time → reason → manner → place)'+(multi&&!bad?' – this sentence follows it.':'.'));
     if(r.mid.some(x=>x.k==='obj'))out.push('Noun objects usually sit between Time and Place.');
     if(bad)out.push('Here '+WO_LAB[bad[0]].toLowerCase()+' comes before '+WO_LAB[bad[1]].toLowerCase()+': possible for emphasis, but the default is the order above.');
   }
