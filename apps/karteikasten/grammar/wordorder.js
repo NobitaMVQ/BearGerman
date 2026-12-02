@@ -79,7 +79,7 @@ function woPrepOf(toks){ // preposition(s) the sentence's verb(s) take
   const cand=[];for(const x of toks){const w=woLc(x).replace(/^ge/,'');for(const s in WO_VPREP){if(w.startsWith(s)&&w.length<=s.length+4){cand.push(WO_VPREP[s]);}}}
   return cand.join('|')||'';
 }
-const WO_LAB={subj:'Wer?',verb:'Verb',time:'Wann?',reason:'Warum?',manner:'Wie?',place:'Wo?',obj:'Was?',pron:'Wem?',neg:'nicht',v2:'Verb 2',pobj:'Verb + prep.',other:'Phrase',pred:'Predicate',adv:'Adverb',sub:'Clause',wh:'W-word',conj:'Conj.'};
+const WO_LAB={subj:'Wer? · subject',verb:'Verb',time:'Wann? · time',reason:'Warum? · reason',manner:'Wie? · manner',place:'Wo? · place',obj:'Was? · object / other',pron:'Wem? · pronoun',neg:'Negation',v2:'2nd verb part',pobj:'Verb + preposition',other:'Phrase',pred:'Predicate',adv:'Adverb',sub:'Clause',wh:'W-word',conj:'Conjunction'};
 const WO_NAME={time:'Wann? (time)',reason:'Warum? (reason)',manner:'Wie? (manner)',place:'Wo? (place)'};
 const WO_ORDER={time:1,reason:2,manner:3,place:4};
 
@@ -179,8 +179,6 @@ function woTip(r){
 function grOrder(s){
   let r;try{r=woAnalyse(s)}catch(e){return''}
   if(!r)return'';
-  const segs=r.segs.filter(x=>x.x);
-  const head=segs.map(x=>`<th>${WO_LAB[x.k]||x.k}</th>`).join('');
-  const row=segs.map(x=>`<td class="${x.k==='verb'||x.k==='v2'?'wo-v':''}" lang="de">${esc(x.x)}</td>`).join('');
-  return`<div class="wo"><div class="wot"><table><tr>${head}</tr><tr>${row}</tr></table></div><span class="wo-tip">${esc(woTip(r))}</span></div>`;
+  const chips=r.segs.filter(x=>x.x).map(x=>`<span class="wo-c wo-${x.k}"><i>${WO_LAB[x.k]||x.k}</i><b lang="de">${esc(x.x)}</b></span>`).join('');
+  return`<span class="wo"><span class="wo-row">${chips}</span><span class="wo-tip">${esc(woTip(r))}</span></span>`;
 }

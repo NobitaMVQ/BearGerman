@@ -16,6 +16,15 @@ def tbl(head, rows, hl=True):
     return f'<table><tr>{h}</tr>{r}</table>'
 
 
+def stbl(keys, head, rows, hl=False):
+    h = ''.join(f'<th class="sl-{k}">{x}</th>' if k else f'<th>{x}</th>' for k, x in zip(keys, head))
+    r = ''.join('<tr>' + ''.join((f'<td class="sl-{k}">{c}</td>' if k else f'<td>{c}</td>') for k, c in zip(keys, row)) + '</tr>' for row in rows)
+    return f'<table><tr>{h}</tr>{r}</table>'
+
+
+def pill(k, t): return f'<span class="pill sl-{k}">{t}</span>'
+
+
 def merge(rows):
     return [[r[0], r[1] + '<br><i>' + r[2] + '</i>'] for r in rows]
 
@@ -179,17 +188,17 @@ L10 = layer(10, 'Connectors &amp; Clause Types',
     sec('tekamolo', 'Wer – Wem – Was – Wann – Warum – Wie – Wo: the order after the verb', 'A2',
         p('A German sentence has a default order. Ask the questions in this order and the sentence builds itself: <strong>Wer? → (verb) → Wem? → Was? → Wann? → Warum? → Wie? → Wo?</strong>'),
         tbl(['', 'Question', 'What goes here', 'Example'], [
-            ['1', 'Wer?', 'subject', 'Ich · Mein Bruder'],
-            ['2', '(verb)', 'always 2nd, never moves', f'{V("gebe")} · {V("schenkt")}'],
-            ['3', 'Wem?', 'Dativ object (pronouns first)', 'ihm · meiner Mutter'],
-            ['4', 'Was? / Wen?', 'Akkusativ object', 'das Buch · den Film'],
-            ['5', 'Wann?', 'time', 'heute · am Montag · den ganzen Tag'],
-            ['6', 'Warum?', 'reason', 'wegen des Wetters · deshalb'],
-            ['7', 'Wie?', 'manner', 'gern · schnell · mit dem Bus'],
-            ['8', 'Wo? / Wohin?', 'place', 'im Büro · nach Hause'],
+            ['1', pill('wer', 'Wer?'), 'subject', 'Ich · Mein Bruder'],
+            ['2', pill('verb', '(verb)'), 'always 2nd, never moves', f'{V("gebe")} · {V("schenkt")}'],
+            ['3', pill('wem', 'Wem?'), 'Dativ object (pronouns first)', 'ihm · meiner Mutter'],
+            ['4', pill('was', 'Was? / Wen?'), 'Akkusativ object', 'das Buch · den Film'],
+            ['5', pill('wann', 'Wann?'), 'time', 'heute · am Montag · den ganzen Tag'],
+            ['6', pill('warum', 'Warum?'), 'reason', 'wegen des Wetters · deshalb'],
+            ['7', pill('wie', 'Wie?'), 'manner', 'gern · schnell · mit dem Bus'],
+            ['8', pill('wo', 'Wo? / Wohin?'), 'place', 'im Büro · nach Hause'],
         ]),
         p('Real sentences use only a few of the eight slots. Read each row from left to right and skip the empty slots. The tense changes the verb, not the order. (On a phone, swipe the table sideways.)'),
-        tbl(['Wer?', 'Verb', 'Wem?', 'Was?', 'Wann?', 'Warum?', 'Wie?', 'Wo?'], [
+        stbl(['wer', 'verb', 'wem', 'was', 'wann', 'warum', 'wie', 'wo'], ['Wer?', 'Verb', 'Wem?', 'Was?', 'Wann?', 'Warum?', 'Wie?', 'Wo?'], [
             ['Ich', V('sitze'), '', '', 'den ganzen Tag', '', '', 'im Büro.'],
             ['Er', V('fährt'), '', '', 'jeden Morgen', '', 'mit dem Bus', 'zur Arbeit.'],
             ['Ich', V('gebe'), 'ihm', 'das Buch', 'morgen.', '', '', ''],
@@ -200,7 +209,7 @@ L10 = layer(10, 'Connectors &amp; Clause Types',
         ], hl=False),
         p('<small>1. I sit in the office all day.<br>2. He goes to work by bus every morning.<br>3. I will give him the book tomorrow.<br>4. Because of the weather we will drive home slowly tomorrow.<br>5. She gives her mother flowers for her birthday.<br>6. The teacher calmly explains the rule to the children in the classroom now.<br>7. She has lived alone in Vienna since 2020.</small>'),
         p('<strong>More verb parts: other tenses and the Passiv.</strong> The second verb part (participle, infinitive, <em>worden</em>) goes to the <strong>very end</strong>. Everything in between keeps the same order. In the Passiv the thing that was the Akkusativ object becomes the subject (Wer?).'),
-        tbl(['', 'Wer?', 'Verb 1', 'Wem?', 'Was?', 'Wann?', 'Warum?', 'Wie?', 'Wo?', 'Verb 2'], [
+        stbl([None, 'wer', 'verb', 'wem', 'was', 'wann', 'warum', 'wie', 'wo', 'verb2'], ['', 'Wer?', 'Verb 1', 'Wem?', 'Was?', 'Wann?', 'Warum?', 'Wie?', 'Wo?', 'Verb 2'], [
             ['<small>Perfekt</small>', 'Ich', V('habe'), 'ihm', 'das Buch', 'gestern', '', '', 'im Café', 'gegeben.'],
             ['<small>Perfekt</small>', 'Wir', V('sind'), '', '', 'gestern', '', 'mit dem Zug', 'nach Köln', 'gefahren.'],
             ['<small>Präteritum</small>', 'Er', V('gab'), 'ihr', 'das Buch', 'gestern', '', '', 'im Café.', ''],
