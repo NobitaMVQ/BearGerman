@@ -19,6 +19,7 @@ const log=[];const ok=(c,m)=>log.push((c?'PASS ':'FAIL ')+m);
  await pg.waitForSelector('.mkscore',{timeout:15000});
  const prompts=await pg.evaluate(()=>window.__prompts);
  ok(prompts.length===1&&/telc Deutsch B1 examiners/.test(prompts[0])&&/4 Leitpunkte/.test(prompts[0]),'the marking prompt uses the telc B1 criteria');
+ ok(/even briefly/.test(prompts[0])&&/fair telc examiner/.test(prompts[0])&&/do not count errors one by one/.test(prompts[0]),'the prompt asks for fair, whole-text grading and counts a briefly covered point');
  ok(!/Minimum length/.test(prompts[0])&&/no fixed word count/.test(prompts[0]),'and does not demand a minimum length');
  const t=await pg.textContent('#mkRoot');
  ok(/7\/15 · 21\/45 telc points/.test(t),'3 points covered (B = 3), communication B (3), form C (1): 7/15 = 21/45 telc points');
