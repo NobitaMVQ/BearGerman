@@ -9,7 +9,7 @@ const MK_HELP={
   sprach1:'Choose the word or phrase that fits each gap.',
   sprach2:'Fill each gap with a word from the list. A word fits at most one gap.',
   hoeren:'Press play, listen, then mark each statement richtig or falsch. You can replay a recording; the real exam plays it once or twice.',
-  schreiben:'Write your letter or email. Cover every point and reach the minimum word count.'};
+  schreiben:'Write your letter or email and cover every point. Any word minimum shows under the box. You can also type nothing and add a photo of your handwritten text.'};
 const MK={db:null,uid:null,hist:[],idx:null,data:{},run:null,view:'setup',lv:'b1',mode:'full',timer:true,busy:false,note:'',err:false,tick:0,open:null,added:new Set(),confirm:false,stems:null,ready:false,picked:false,sel:new Set()};
 const mkId=()=>'m'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const mkParas=a=>(a||[]).map(s=>`<p>${esc(s)}</p>`).join('');
@@ -248,7 +248,7 @@ function mkForm(p){
   if(p.part==='hoeren')
     return p.groups.map((x,g)=>`<section class="mkq"><b class="mkn">Recording ${g+1} of ${p.groups.length}</b><audio controls preload="none" style="width:100%" src="exam/audio/${encodeURIComponent(x.g.audio.replace(/\.m4a$/i,'.mp3'))}"></audio>${x.g.statements.map((s,k)=>`<div class="mkst"><span>${k+1}. ${esc(s.text)}</span><span class="mkrf"><label><input type="radio" name="h${g}_${k}" data-key="${g}.${k}" value="1"${a[g+'.'+k]==='1'?' checked':''}>richtig</label><label><input type="radio" name="h${g}_${k}" data-key="${g}.${k}" value="0"${a[g+'.'+k]==='0'?' checked':''}>falsch</label></span></div>`).join('')}</section>`).join('');
   if(p.part==='schreiben')
-    return`<div class="mktxt"><b>${esc(it.ad_title)}</b>${mkParas(it.ad)}</div><div class="mktxt">${mkParas(it.situation)}${it.instruction?`<p><b>${esc(it.instruction)}</b></p>`:''}${it.points.length?`<ul>${it.points.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<p class="phint">${esc(it.reminder||'')}</p></div><textarea id="mkW" class="mkw" lang="de" spellcheck="false" autocapitalize="sentences" aria-label="Your text" placeholder="Schreiben Sie hier …">${esc(a.text||'')}</textarea><p class="phint" id="mkWc">${mkWcTxt(it,mkWc(a.text||''))}</p>`;
+    return`<div class="mktxt"><b>${esc(it.ad_title)}</b>${mkParas(it.ad)}</div><div class="mktxt">${mkParas(it.situation)}${it.instruction?`<p><b>${esc(it.instruction)}</b></p>`:''}${it.points.length?`<ul>${it.points.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<p class="phint">${esc(it.reminder||'')}</p></div><textarea id="mkW" class="mkw" lang="de" spellcheck="false" autocapitalize="sentences" aria-label="Your text" placeholder="Schreiben Sie hier …">${esc(a.text||'')}</textarea><p class="phint" id="mkWc">${mkWcTxt(it,mkWc(a.text||''))}</p><div class="mkph"><button type="button" class="ghost" data-act="photo">📷 Photo of my handwriting</button><input type="file" id="mkPhIn" accept="image/*" hidden><p class="phint" id="mkPhS" role="status" style="margin:6px 0 0">Written it on paper? Take a photo: Claude reads your handwriting into the box, you check it, then it is marked like any other text.</p></div>`;
   return'';
 }
 function mkFillGaps(p){
@@ -374,7 +374,7 @@ function mkRunHtml(){
     +`<div class="mknav">${R.i>0?'<button class="ghost" type="button" data-act="prev">Back</button>':''}${last?`<button class="pri" type="button" data-act="finish"${MK.busy?' disabled':''}>Finish test</button>`:'<button class="pri" type="button" data-act="next">Next part</button>'}</div>`
     +`<div class="mknav"><button class="ghost" type="button" data-act="quit">Leave test (keeps your answers)</button></div>`;
 }
-function mkAfterRun(){const p=MK.run.parts[MK.run.i];mkFillGaps(p);mkDups(p);mkPickSync(p);const w=$('mkW');if(w)w.addEventListener('input',mkWriting)}
+function mkAfterRun(){const p=MK.run.parts[MK.run.i];mkFillGaps(p);mkDups(p);mkPickSync(p);const w=$('mkW');if(w)w.addEventListener('input',mkWriting);const f=$('mkPhIn');if(f)f.addEventListener('change',mkPhoto)}
 const mkWcTxt=(it,n)=>it.min_words?n+' / '+it.min_words+' words':n+' words · telc sets no word count, about '+(it.words||100)+' is plenty';
 function mkWriting(e){const p=MK.run.parts[MK.run.i];p.ans.text=e.target.value;const n=mkWc(e.target.value);$('mkWc').textContent=mkWcTxt(p.item,n);clearTimeout(MK.dt);MK.dt=setTimeout(mkSaveDraft,800)}
 function mkClock(){
@@ -470,7 +470,7 @@ function mkWriteHtml(p){
   let o=`<details class="mkrv" open><summary><span>Schreiben</span><span>${f?f.task+f.form+f.language+'/15'+(f.telc?' · '+(f.task+f.form+f.language)*3+'/45 telc points':''):'not marked'} · ${w} words</span></summary><div class="mkdet" style="padding:0 14px 12px">`;
   if(!f)o+=`<p class="phint" style="margin:0">${w<30?'Too short to mark (under 30 words).':'Marking by Claude was not available, so this part is not counted.'}</p>`;
   else o+=`<div class="mkfb">${f.telc?`<p class="phint" style="margin:0">telc scores each criterion A, B, C or D (5, 3, 1 or 0 points), adds them up and multiplies by 3. Points covered: ${f.cov} of 4 (A = 4, B = 3, C = 2, D = 0 or 1).</p>`:''}<div class="mkbr"><span>Task</span><div class="mkbar"><i style="width:${f.task/5*100}%"></i></div><b>${f.task}/5</b></div><div class="mkbr"><span>${f.telc?'Communication':'Structure, register'}</span><div class="mkbar"><i style="width:${f.form/5*100}%"></i></div><b>${f.form}/5</b></div><div class="mkbr"><span>${f.telc?'Formal correctness':'Language'}</span><div class="mkbar"><i style="width:${f.language/5*100}%"></i></div><b>${f.language}/5</b></div>`
-    +(f.summary?`<p>${esc(f.summary)}</p>`:'')+(f.strengths.length?`<b>Good</b><ul>${f.strengths.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')+(f.improve.length?`<b>To improve</b><ul>${f.improve.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')
+    +(f.reasoning&&f.reasoning.length?`<b>Why these points</b><ul>${f.reasoning.map(x=>`<li><b>${x[0]==='points'?'Points covered':x[0]==='communication'?'Communication':'Formal correctness'}:</b> ${esc(x[1])}</li>`).join('')}</ul>`:'')+(f.summary?`<p>${esc(f.summary)}</p>`:'')+(f.strengths.length?`<b>Good</b><ul>${f.strengths.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')+(f.improve.length?`<b>To improve</b><ul>${f.improve.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')
     +(f.fixes.length?`<b>Corrections</b><ol class="fxl">${f.fixes.map(x=>`<li><div class="chg" lang="de"><s>${esc(x.wrong)}</s> → <b>${esc(x.right)}</b></div>${x.why?`<p>${esc(x.why)}</p>`:''}</li>`).join('')}</ol>`:'')
     +`<p class="phint" style="margin:0">Marked by Claude as a study aid. It is not an official telc score.</p></div>`;
   o+=`<details><summary class="link" style="min-height:44px;display:flex;align-items:center">Show my text</summary><p lang="de" style="white-space:pre-wrap;margin:0">${esc(p.ans.text||'')}</p></details></div></details>`;
@@ -484,9 +484,33 @@ const B1RUB=`Mark exactly like the telc Deutsch B1 examiners (Schriftlicher Ausd
 I Aufgabenbewältigung: count how many of the 4 Leitpunkte the text deals with adequately ("covered", 0 to 4). If the text has no or hardly any connection to the situation, covered = 0.
 II Kommunikative Gestaltung: grade A, B, C or D. Is the text well organised and suitable for the reader: subject line, salutation, introduction, logical order, linking words, closing, suitable register (informal or semi-formal)?
 III Formale Richtigkeit: grade A, B, C or D for grammar, vocabulary and spelling. A = B1 well fulfilled (upper range of B1), B = B1 fulfilled, C = A2 (one level below B1), D = A1 or lower.
-Use the same level grades for II as well: A = B1 well fulfilled, B = B1 fulfilled, C = A2, D = A1 or lower. Length is not a criterion. Do not mark down for a short text unless points are missing.
+Use the same level grades for II as well: A = B1 well fulfilled, B = B1 fulfilled, C = A2, D = A1 or lower. Length is not a criterion. Do not mark down for a short text unless points are missing. If the text contains [?] a handwriting reader was unsure about that word: never mark it down.
 Reply with JSON only, no markdown:
-{"covered":0,"communication":"B","form":"B","summary":"two sentences in simple English","strengths":["..."],"improve":["..."],"corrections":[{"wrong":"learner's phrase","right":"corrected phrase","why":"short reason in simple English"}]}`;
+{"covered":0,"communication":"B","form":"B","reasoning":{"points":"which Leitpunkte are covered and which are missing or too thin","communication":"why this grade","form":"why this grade, with the main error types"},"summary":"two sentences in simple English","strengths":["..."],"improve":["..."],"corrections":[{"wrong":"learner's phrase","right":"corrected phrase","why":"short reason in simple English"}]}`;
+/* photo of a handwritten text: Claude reads it into the writing box, the learner checks it, marking is unchanged */
+const MK_OCR=`This is a photo of a handwritten German text written by a language learner (level B1), usually an e-mail or letter. Transcribe ONLY the text itself, from the salutation to the closing and the name. Keep the paragraphs (blank line between them).
+Rules: copy EXACTLY what is written. Do NOT correct spelling, grammar, capital letters, word forms or punctuation, even when something is wrong, because the text will be marked. Crossed-out words are deleted: leave them out. Words written above the line with a caret belong at the caret. If a word cannot be read with certainty write your best reading followed by [?]. Notes outside the text (planning notes, headings, lines above the salutation, margins) are not part of the text: put them in "notes".
+Reply with JSON only, no markdown: {"transcript":"the text","notes":"ignored planning notes, or empty","unclear":["words you were not sure about"]}`;
+async function mkPhoto(e){
+  const f=e.target.files&&e.target.files[0];e.target.value='';if(!f)return;
+  const st=$('mkPhS'),p=MK.run&&MK.run.parts[MK.run.i];if(!st||!p||p.part!=='schreiben')return;
+  if(!sample){st.textContent='Photo reading needs Claude access for this page. Allow it, or type your text.';return}
+  let lim=null;try{lim=await sample.limits()}catch(x){}
+  if(!lim||!lim.images){st.textContent='Photo reading is not available here. Type your text instead.';return}
+  const btn=document.querySelector('[data-act=photo]');if(btn)btn.disabled=true;
+  st.textContent='Claude is reading your handwriting …';
+  try{
+    const r=await sample.json(MK_OCR,{images:f,modelTier:'default'});
+    const t=r&&typeof r.transcript==='string'?r.transcript.trim():'';
+    if(!t){st.textContent='Claude could not find any text in the photo. Try a sharper photo in good light.';return}
+    if($('mkW')&&MK.run&&MK.run.parts[MK.run.i]===p){$('mkW').value=t;p.ans.text=t;$('mkWc').textContent=mkWcTxt(p.item,mkWc(t));mkSaveDraft();mkStepDone(p)}
+    const un=Array.isArray(r.unclear)?r.unclear.map(String).filter(Boolean).slice(0,10):[];
+    st.textContent='Claude read '+mkWc(t)+' words from your photo. Compare the box with your page and fix any misreading before you finish'+(un.length?'. Not sure about: '+un.join(', '):'')+(r.notes&&String(r.notes).trim()?'. Left out as notes: '+String(r.notes).trim().slice(0,160):'')+'.';
+  }catch(x){
+    const c=x&&x.code;
+    st.textContent=c==='not_granted'?'Claude access was not allowed for this page, so the photo could not be read.':c==='image_rejected'?'This photo could not be used. Try a JPEG or PNG under 20 MB.':c==='rate_limited'?'Too many requests. Wait a moment and try again.':'The photo could not be read. Try again or type your text.';
+  }finally{if(btn)btn.disabled=false}
+}
 async function mkMarkWriting(R){
   const p=R.parts.find(x=>x.part==='schreiben');if(!p||p.fb||!sample)return;
   const text=(p.ans.text||'').trim(),n=mkWc(text);if(n<30)return;
@@ -505,7 +529,7 @@ At most 3 strengths, 3 improvements and 8 corrections.`;
     const sc=x=>Math.max(0,Math.min(5,Math.round(Number(x))||0)),ls=a=>Array.isArray(a)?a.map(txt).filter(Boolean).slice(0,3):[];
     const G={A:5,B:3,C:1,D:0},gr=x=>G[String(x||'D').trim().charAt(0).toUpperCase()]??0,cov=Math.max(0,Math.min(4,Math.round(Number(r.covered))||0));
     const b1=tb1?{task:cov>=4?5:cov===3?3:cov===2?1:0,form:gr(r.communication),language:gr(r.form),telc:true,cov}:null;
-    p.fb={task:b1?b1.task:sc(r.task),form:b1?b1.form:sc(r.form),language:b1?b1.language:sc(r.language),telc:!!b1,cov:b1?b1.cov:undefined,summary:txt(r.summary).slice(0,400),strengths:ls(r.strengths).map(x=>x.slice(0,200)),improve:ls(r.improve).map(x=>x.slice(0,200)),
+    p.fb={task:b1?b1.task:sc(r.task),form:b1?b1.form:sc(r.form),language:b1?b1.language:sc(r.language),telc:!!b1,cov:b1?b1.cov:undefined,reasoning:b1&&r.reasoning&&typeof r.reasoning==='object'?['points','communication','form'].map(k=>[k,txt(r.reasoning[k]).slice(0,300)]).filter(x=>x[1]):undefined,summary:txt(r.summary).slice(0,400),strengths:ls(r.strengths).map(x=>x.slice(0,200)),improve:ls(r.improve).map(x=>x.slice(0,200)),
       fixes:(Array.isArray(r.corrections)?r.corrections.filter(x=>x&&typeof x==='object'):[]).slice(0,8).map(x=>({wrong:txt(x.wrong).slice(0,160),right:txt(x.right).slice(0,160),why:txt(x.why).slice(0,200)})).filter(x=>x.right)};
   }catch(e){if(e&&e.code==='not_granted')sample=null}
 }
@@ -573,6 +597,7 @@ $('v-mock').addEventListener('click',async e=>{
   else if(a==='gap'){const n=+b.dataset.n;if(MK.gap&&MK.gap.n===n)mkCloseSheet();else mkOpenGap(n)}
   else if(a==='mode'){MK.mode=b.dataset.v;mkRender()}
   else if(a==='timer'){MK.timer=b.dataset.v==='1';mkRender()}
+  else if(a==='photo'){const f=$('mkPhIn');if(f)f.click()}
   else if(a==='start')mkStart();
   else if(a==='libsort'){MK.libSort=b.dataset.v;mkFillLib()}
   else if(a==='libgo')mkStartItem(b.dataset.p,b.dataset.i);
