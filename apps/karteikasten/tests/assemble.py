@@ -3,6 +3,7 @@ S = '/tmp/claude-0/-home-user-Student-Parttime/99973008-a288-528f-b405-4ac2a7c9a
 h = open(f'{S}/art/index.orig.html', encoding='utf8').read()
 css = open(f'{S}/mk/mock.css', encoding='utf8').read()
 js = open(f'{S}/mk/mock.js', encoding='utf8').read()
+js += '\n' + open('/home/user/Student-Parttime/apps/karteikasten/mock/speak.js', encoding='utf8').read()
 G = '/home/user/Student-Parttime/apps/karteikasten/grammar'
 gcss = open(f'{G}/grammar.css', encoding='utf8').read()
 gjs = open(f'{G}/drills.js', encoding='utf8').read() + open(f'{G}/grammar.js', encoding='utf8').read() + open(f'{G}/wordorder.js', encoding='utf8').read()

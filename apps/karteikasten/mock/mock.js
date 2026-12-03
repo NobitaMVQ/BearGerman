@@ -310,7 +310,8 @@ function mkRender(){
   clearInterval(MK.tick);mkCloseSheet();mkCloseBook();
   if(MK.view==='run'&&MK.run){root.innerHTML=mkRunHtml();mkAfterRun();MK.tick=setInterval(mkClock,1000);mkClock()}
   else if(MK.view==='result'&&MK.run)root.innerHTML=mkResultHtml();
-  else{root.innerHTML=mkSetupHtml();mkFillTitles();mkFillGrammar();mkFillLib()}
+  else if(MK.view==='speak'&&SP.set){root.innerHTML=spkHtml();spkAfter()}
+  else{root.innerHTML=mkSetupHtml();mkFillTitles();mkFillGrammar();mkFillLib();spkFill()}
 }
 function mkSetupHtml(){
   const lv=MK.lv,avail=MK.idx?mkParts(lv):[],h=mkHist(),dr=mkDraft();
@@ -329,6 +330,7 @@ function mkSetupHtml(){
   notes.push('Each test picks sets you have not done yet, then repeats the ones you did least. Pass mark: '+MK_PASS+'%.');
   o+=notes.map(n=>`<p class="mknote">${esc(n)}</p>`).join('');
   o+=`<button class="pri mkbig" type="button" data-act="start"${MK.busy||!MK.ready||!list.length?' disabled':''}>${MK.busy?'Preparing your test…':'Start test'}</button></div>`;
+  if(MK.lv==='b1')o+=`<div class="mkbox" id="spkBox"><h3>Speaking practice (B1)</h3><p class="phint" style="margin:0">Loading…</p></div>`;
   if(MK_LIBP.includes(MK.mode))o+=`<div class="mkbox" id="mkLib"><h3>${esc(MK_NAME[MK.mode])} library</h3><p class="phint" style="margin:0">Loading…</p></div>`;
   o+=mkHistoryHtml(h);
   if(MK.idx&&MK.idx.sprechen&&lv==='b2')o+=`<div class="mkbox"><h3>Speaking practice (B2)</h3><p class="phint" style="margin:0">Practice material for the oral exam. Speaking cannot be scored here.</p><div class="mkrow2">${MK.idx.sprechen.map(s=>`<a href="${esc(s.file)}" target="_blank" rel="noopener">${esc(s.title)} (PDF)</a>`).join('')}</div></div>`;
