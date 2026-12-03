@@ -191,3 +191,4 @@ select.dup{border-color:var(--die);box-shadow:inset 0 0 0 1px var(--die)}
 /* photo of handwriting */
 .mkph{margin:10px 0 4px}
 .mkph button{min-height:48px;padding:8px 16px;border-radius:12px;font-weight:700}
+.mkimp{white-space:pre-wrap;margin:0;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--das) 10%,var(--card));font:17px/1.55 "Source Serif 4",Georgia,serif}
