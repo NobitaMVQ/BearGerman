@@ -191,7 +191,8 @@
     "text": "Ihre Freundin ist Erzieherin und zur Zeit arbeitslos. Sie möchte daher als Kindermädchen bei einer Familie arbeiten.",
     "answer": "k"
    }
-  ]
+  ],
+  "label": "Kino, Wohnen in Wien, Jobs"
  },
  {
   "id": "b1-lesen3-02",
@@ -405,7 +406,8 @@
     "text": "Eine Freundin braucht ein paar Ratschläge, wie sie erfolgreich eine neue Arbeit finden kann.",
     "answer": "a"
    }
-  ]
+  ],
+  "label": "Bewerbung, Buchmesse, Sportclub, Jobs"
  },
  {
   "id": "b1-lesen3-03",
@@ -604,7 +606,8 @@
   "damaged_reasons": [
    "the ads and the situations come from different exercises: most situations (car repair, TV repair, video course, children's doctor, tennis injury) have no matching ad, so the answer list is wrong"
   ],
-  "moved_to": "b1-lesen3-10"
+  "moved_to": "b1-lesen3-10",
+  "label": "Kino, Wohnen in Wien (zurückgezogen)"
  },
  {
   "id": "b1-lesen3-04",
@@ -821,7 +824,8 @@
     "text": "Sie möchten als Student nebenbei Geld verdienen. Sie reisen gern.",
     "answer": "b"
    }
-  ]
+  ],
+  "label": "Reisen, Tanzschule, Jobs"
  },
  {
   "id": "b1-lesen3-05",
@@ -1067,7 +1071,8 @@
     "text": "Sie sind sportlich und möchten im Sommer in den Bergen wandern gehen.",
     "answer": "g"
    }
-  ]
+  ],
+  "label": "Schweiz: Musik, Reisen, Sprachkurse"
  },
  {
   "id": "b1-lesen3-06",
@@ -1299,7 +1304,8 @@
     "text": "Sie möchten im August eine Woche in den Bergen wandern und brauchen eine erfahrene Person, die mit Ihnen geht.",
     "answer": "g"
    }
-  ]
+  ],
+  "label": "Schweizer Ferienorte, Theater, Tierpark"
  },
  {
   "id": "b1-lesen3-07",
@@ -1556,7 +1562,8 @@
   ],
   "key_notes": [
    "Situation 10 (a week of mountain hiking with an experienced guide) has no matching ad. The source keyed it to G (children's maths lecture), which does not fit, so the key is now X."
-  ]
+  ],
+  "label": "Thai-Essen, Blumen, Umzug"
  },
  {
   "id": "b1-lesen3-08",
@@ -1802,7 +1809,8 @@
     "text": "Eine Bekannte will ihren Geburtstag in einem Restaurant feiern und dort auch übernachten.",
     "answer": "l"
    }
-  ]
+  ],
+  "label": "Füssen: Museum, Konzert, Essen"
  },
  {
   "id": "b1-lesen3-09",
@@ -1952,7 +1960,8 @@
   "key_notes": [
    "The answer key was worked out by Claude from the ads, it is not from the source. Situations 1 and 10 have no matching ad (nobody repairs computers; the Frisian house is a holiday rental, not a home to move into), so the correct choice is X.",
    "Typos in the pasted text were corrected: \"ha\" -> \"ihn\", \"Der Tochter\" -> \"Die Tochter\", \"für ihr neues Haus\" -> \"für Ihr neues Haus\"."
-  ]
+  ],
+  "label": "Internet, Möbel, Ausbildung"
  },
  {
   "id": "b1-lesen3-10",
@@ -2105,7 +2114,8 @@
    "The ads of the stored version belonged to a different exercise. The learner supplied the real ads; the answer key that came with the situations fits them (B, D, X, C, F, H, G, X, L, I).",
    "Situations 3 (video program for learning German) and 8 (children's doctor) have no matching ad, so the answer is X. Ads A, E, J and K are not used.",
    "Typo fixed in situation 1: \"Ihre Freund wollen\" -> \"Ihre Freunde wollen\"."
-  ]
+  ],
+  "label": "Spanischkurs, Auto, Arzt, Essen"
  },
  {
   "id": "b1-lesen3-11",
@@ -2246,7 +2256,8 @@
   "key_notes": [
    "The answer key was worked out by Claude from the ads, it is not from the source. Situation 7 (apprenticeship at the Deutsche Bahn) has no matching ad, so the answer is X. Ads D, E and F are not used.",
    "Situation 4 (a friend who studies film wants an internship) matches ad L (media and event technology internship, 6 months). The learner supplied ad L after the first version of this set."
-  ]
+  ],
+  "label": "Fernsehen, Radio und Jobs"
  },
  {
   "id": "b1-lesen3-12",
@@ -2388,7 +2399,8 @@
    "The answer key was worked out by Claude from the ads, it is not from the source. Situation 7 (apprenticeship at the Deutsche Bahn) has no matching ad, so the answer is X.",
    "Situation 10 (working in Europe) is the least certain: the only ad about Europe and the economy is the ARTE evening on young people in Germany and France and their economic and education policy (F). No other ad fits better.",
    "Situation 4 (a friend who studies film wants an internship) matches ad L (media and event technology internship). Same ads as the set VERA (b1-lesen3-11), with different situations."
-  ]
+  ],
+  "label": "Fernsehen, Radio und Jobs"
  },
  {
   "id": "b1-lesen3-13",
@@ -2529,7 +2541,8 @@
   ],
   "key_notes": [
    "The answer key was worked out by Claude from the ads, it is not from the source. Situation 6 (a piano teacher for your daughter) has no matching ad: ad I only sells pianos, so the answer is X. Ads F, I and J are not used."
-  ]
+  ],
+  "label": "Kurse, Handwerker, Möbel"
  },
  {
   "id": "b1-lesen3-14",
@@ -2676,7 +2689,8 @@
    "The answer key was worked out by Claude from the ads, it is not from the source. Situation 2 (a bed for a bad back) and situation 7 (kitchen help, three mornings a week) have no matching ad, so the answer is X: the only restaurant ad is a full-time waiter job (K) and the evening job is a petrol station (D).",
    "Situation 1: the bunk bed for two children (C) costs 400 Euro, half price now = 200 Euro. The high bed (I) costs 300 Euro, over the limit. Ads B, E, H and I are not used.",
    "Typo fixed in situation 5: \"Vor Ihre Urlaubsreise\" -> \"Vor Ihrer Urlaubsreise\"."
-  ]
+  ],
+  "label": "Betten, Urlaub, Fahrrad, Jobs"
  },
  {
   "id": "b1-lesen3-15",
@@ -2817,7 +2831,8 @@
    "The answer key was worked out by Claude from the ads, it is not from the source. Situation 2 (a book about Norway) has no matching ad: G is a restaurant with Norwegian salmon and I is a vegetarian cookbook, so the answer is X. Situation 7 (a restaurant with outdoor seating) has no ad that mentions it, so the answer is X.",
    "Situation 3 (live music) is the least certain: the Korea Pavillon (C) only says it plays songs of popular bands for a musical atmosphere. It is the only restaurant ad with music, so it is keyed as C. Ads D, E, F and J are not used.",
    "Typos in the pasted text were fixed: situation 1 was missing a full stop, and situation 2 ended without a verb (\"schenken\" added)."
-  ]
+  ],
+  "label": "Konzerte, Restaurants, Geschenke"
  },
  {
   "id": "b1-lesen3-16",
@@ -2966,6 +2981,7 @@
    "The answer key was worked out by Claude from the ads, it is not from the source. Situation 4 (a dance course for beginners) has no matching ad: L is a restaurant with dance music, not a course, so the answer is X. Situation 8 (leisure interest in other cultures) has no ad either: D is a professional training course, so the answer is X.",
    "Situation 10: ad C (Liederbühne Robinson) offers entertainment and vegetarian dishes. L has live music but says nothing about vegetarian food. Ads B, E, K and L are not used.",
    "Typos in the pasted text were fixed: Compurter, qualitiziert, studierem um, Kulteren, \"am Liebsten\", and missing full stops."
-  ]
+  ],
+  "label": "Café, Kurse, Studium, Lokale"
  }
 ]

@@ -82,7 +82,8 @@
     "answer": "möchte",
     "g": "konj2"
    }
-  ]
+  ],
+  "label": "Antwort auf eine Anzeige (Blanco Ruiz)"
  },
  {
   "id": "b1-sprach2-02",
@@ -169,7 +170,8 @@
     "answer": "VORAUS",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Anzeige in der Zeitung (Herr Maier)"
  },
  {
   "id": "b1-sprach2-03",
@@ -262,7 +264,8 @@
     "answer": "IHNEN",
     "g": "pers-pron"
    }
-  ]
+  ],
+  "label": "Versicherung: neuer Berater"
  },
  {
   "id": "b1-sprach2-04",
@@ -350,7 +353,8 @@
     "answer": "WERDE",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Zusendung von Informationsmaterial"
  },
  {
   "id": "b1-sprach2-05",
@@ -436,7 +440,8 @@
     "answer": "UNTER",
     "g": "prep"
    }
-  ]
+  ],
+  "label": "Beschwerde"
  },
  {
   "id": "b1-sprach2-06",
@@ -523,7 +528,8 @@
     "answer": "PAAR",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Angebot (aus Kroatien)"
  },
  {
   "id": "b1-sprach2-07",
@@ -609,7 +615,8 @@
     "answer": "GEEIGNET",
     "g": "verb-form"
    }
-  ]
+  ],
+  "label": "Rentner antwortet auf eine Anzeige"
  },
  {
   "id": "b1-sprach2-08",
@@ -696,7 +703,8 @@
     "answer": "FALLS",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Filmprojekt (Frau Bauer)"
  },
  {
   "id": "b1-sprach2-09",
@@ -783,7 +791,8 @@
     "answer": "ANGEBOT",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Wanderreise in die Sahara-Länder"
  },
  {
   "id": "b1-sprach2-10",
@@ -871,7 +880,8 @@
     "answer": "MACHEN",
     "g": "verb-form"
    }
-  ]
+  ],
+  "label": "Lotterie: Quantum-System"
  },
  {
   "id": "b1-sprach2-11",
@@ -960,7 +970,8 @@
     "answer": "EINMAL",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Alpenverein: Antwort auf eine Anzeige"
  },
  {
   "id": "b1-sprach2-12",
@@ -1047,7 +1058,8 @@
   "damaged": true,
   "damaged_reasons": [
    "word list was cut to the 10 answers (no distractors) and the key for gaps 6-8 does not fit the sentence (\"Nun haben wir nun Bitte\")"
-  ]
+  ],
+  "label": "Deutsch-französische Konferenz"
  },
  {
   "id": "b1-sprach2-13",
@@ -1133,7 +1145,8 @@
     "answer": "WEIL",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Ernährungsratschläge (Frau Borner)"
  },
  {
   "id": "b1-sprach2-14",
@@ -1220,7 +1233,8 @@
     "answer": "AUF",
     "g": "prep"
    }
-  ]
+  ],
+  "label": "Deutschkurs in St. Andreasburg"
  },
  {
   "id": "b1-sprach2-15",
@@ -1305,7 +1319,8 @@
     "answer": "BEREITS",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Restaurant-Inserat"
  },
  {
   "id": "b1-sprach2-16",
@@ -1391,7 +1406,8 @@
     "answer": "PAAR",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Angebot (aus Kroatien)"
  },
  {
   "id": "b1-sprach2-17",
@@ -1478,7 +1494,8 @@
     "answer": "SCHON",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Anzeige in der Frankfurter Rundschau"
  },
  {
   "id": "b1-sprach2-18",
@@ -1565,7 +1582,8 @@
     "answer": "BESCHEID",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Vogelsberg-Magazin"
  },
  {
   "id": "b1-sprach2-19",
@@ -1651,7 +1669,8 @@
     "answer": "NÄCHSTE",
     "g": "verb-form"
    }
-  ]
+  ],
+  "label": "Stipendium in den USA"
  },
  {
   "id": "b1-sprach2-20",
@@ -1773,6 +1792,7 @@
    }
   ],
   "damaged": true,
-  "moved_to": "b1-sprach1-20"
+  "moved_to": "b1-sprach1-20",
+  "label": "Antwort auf Laras Brief (verschoben)"
  }
 ]

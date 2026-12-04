@@ -113,7 +113,8 @@
     "answer": "man",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Brief an den Vermieter"
  },
  {
   "id": "b1-sprach1-02",
@@ -229,7 +230,8 @@
     "answer": "freundlichen",
     "g": "adj-ending"
    }
-  ]
+  ],
+  "label": "Zeitschrift abbestellt (CHIP)"
  },
  {
   "id": "b1-sprach1-03",
@@ -347,7 +349,8 @@
     "answer": "die",
     "g": "rel-pron"
    }
-  ]
+  ],
+  "label": "Besuch bei Maria in Berlin"
  },
  {
   "id": "b1-sprach1-04",
@@ -464,7 +467,8 @@
     "answer": "unserer",
     "g": "art-case"
    }
-  ]
+  ],
+  "label": "Neue Wohnung eingerichtet"
  },
  {
   "id": "b1-sprach1-05",
@@ -583,7 +587,8 @@
     "answer": "Freundliche",
     "g": "noun-form"
    }
-  ]
+  ],
+  "label": "Werbebrief: Kaffee Partner"
  },
  {
   "id": "b1-sprach1-06",
@@ -702,7 +707,8 @@
     "answer": "Schreibe",
     "g": "noun-form"
    }
-  ]
+  ],
+  "label": "Deutschkurs und eine neue Aufgabe"
  },
  {
   "id": "b1-sprach1-07",
@@ -820,7 +826,8 @@
     "answer": "in",
     "g": "prep"
    }
-  ]
+  ],
+  "label": "Brief an Dominique: eine Neuigkeit"
  },
  {
   "id": "b1-sprach1-08",
@@ -938,7 +945,8 @@
     "answer": "einen",
     "g": "adj-ending"
    }
-  ]
+  ],
+  "label": "Skiurlaub in Obergurgl"
  },
  {
   "id": "b1-sprach1-09",
@@ -1059,7 +1067,8 @@
     "answer": "noch",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Kundenaktion: Gewinnspiel"
  },
  {
   "id": "b1-sprach1-10",
@@ -1177,7 +1186,8 @@
     "answer": "dem",
     "g": "art-case"
    }
-  ]
+  ],
+  "label": "Sprachaufenthalt in der Schweiz"
  },
  {
   "id": "b1-sprach1-11",
@@ -1295,7 +1305,8 @@
     "answer": "Bis",
     "g": "prep"
    }
-  ]
+  ],
+  "label": "Eltern am Mittelmeer in Spanien"
  },
  {
   "id": "b1-sprach1-12",
@@ -1413,7 +1424,8 @@
     "answer": "bald",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Flugtickets nach Indien: Beschwerde"
  },
  {
   "id": "b1-sprach1-13",
@@ -1531,7 +1543,8 @@
     "answer": "mitzunehmen",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Radurlaub auf Fehmarn"
  },
  {
   "id": "b1-sprach1-14",
@@ -1649,7 +1662,8 @@
     "answer": "mir",
     "g": "reflexive"
    }
-  ]
+  ],
+  "label": "Flug nach Indien: Beschwerde"
  },
  {
   "id": "b1-sprach1-15",
@@ -1769,7 +1783,8 @@
     "answer": "hast",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Arbeit im Altersheim"
  },
  {
   "id": "b1-sprach1-16",
@@ -1887,7 +1902,8 @@
     "answer": "welcher",
     "g": "rel-pron"
    }
-  ]
+  ],
+  "label": "Leserbrief an das Globetrotter-Magazin"
  },
  {
   "id": "b1-sprach1-17",
@@ -2007,7 +2023,8 @@
     "answer": "noch",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Städtereise nach Porto mit den Enkeln"
  },
  {
   "id": "b1-sprach1-18",
@@ -2125,7 +2142,8 @@
     "answer": "digitale",
     "g": "adj-ending"
    }
-  ]
+  ],
+  "label": "Lange nichts voneinander gehört"
  },
  {
   "id": "b1-sprach1-19",
@@ -2243,7 +2261,8 @@
     "answer": "alle",
     "g": "art-case"
    }
-  ]
+  ],
+  "label": "Sprachaufenthalt in der Schweiz"
  },
  {
   "id": "b1-sprach1-20",
@@ -2363,6 +2382,7 @@
     "answer": "können",
     "g": "modal"
    }
-  ]
+  ],
+  "label": "Antwort auf Laras Brief"
  }
 ]

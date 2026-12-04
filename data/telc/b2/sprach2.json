@@ -80,7 +80,8 @@
     "answer": "um",
     "g": "prep"
    }
-  ]
+  ],
+  "label": "Theater für Kinder und Jugendliche"
  },
  {
   "id": "b2-sprach2-02",
@@ -164,7 +165,8 @@
     "answer": "was",
     "g": "rel-pron"
    }
-  ]
+  ],
+  "label": "Im Restaurants"
  },
  {
   "id": "b2-sprach2-03",
@@ -255,7 +257,8 @@
     "answer": "denn",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Das Fahrrad: ernsthafte Konkurrenz fürs Auto?"
  },
  {
   "id": "b2-sprach2-04",
@@ -338,7 +341,8 @@
     "answer": "Gegenteil",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Ist der Umgang mit Haustieren gesund für Kleinkinder?"
  },
  {
   "id": "b2-sprach2-05",
@@ -421,7 +425,8 @@
     "answer": "wohl",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Liebesgrüße aus der Kühltruhe"
  },
  {
   "id": "b2-sprach2-06",
@@ -504,7 +509,8 @@
     "answer": "ging",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Das Schicksal des Braunbären"
  },
  {
   "id": "b2-sprach2-07",
@@ -586,7 +592,8 @@
     "answer": "sondern",
     "g": "conj-pair"
    }
-  ]
+  ],
+  "label": "Ausbildung mit über 30"
  },
  {
   "id": "b2-sprach2-08",
@@ -669,7 +676,8 @@
     "answer": "angeben",
     "g": "verb-form"
    }
-  ]
+  ],
+  "label": "Die wichtigsten Regeln auf der Skipiste"
  },
  {
   "id": "b2-sprach2-09",
@@ -751,7 +759,8 @@
     "answer": "wer",
     "g": "question-word"
    }
-  ]
+  ],
+  "label": "Jugend diskutiert - mach mit!"
  },
  {
   "id": "b2-sprach2-10",
@@ -833,7 +842,8 @@
     "answer": "somit",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Manipulierte Bilder"
  },
  {
   "id": "b2-sprach2-11",
@@ -916,7 +926,8 @@
     "answer": "Gegenteil",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Ist der Umgang mit Haustieren gesund für Kleinkinder?"
  },
  {
   "id": "b2-sprach2-12",
@@ -998,7 +1009,8 @@
     "answer": "meistens",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Schwarzarbeit kann teuer werden"
  },
  {
   "id": "b2-sprach2-13",
@@ -1081,7 +1093,8 @@
     "answer": "geht",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Wie Handschrift wieder cool wird"
  },
  {
   "id": "b2-sprach2-14",
@@ -1164,7 +1177,8 @@
     "answer": "Lösungen",
     "g": "verb-form"
    }
-  ]
+  ],
+  "label": "Sicherer Schulweg"
  },
  {
   "id": "b2-sprach2-15",
@@ -1247,7 +1261,8 @@
     "answer": "sich",
     "g": "reflexive"
    }
-  ]
+  ],
+  "label": "Höflichkeit"
  },
  {
   "id": "b2-sprach2-16",
@@ -1330,7 +1345,8 @@
     "answer": "abgeschlossen",
     "g": "verb-form"
    }
-  ]
+  ],
+  "label": "Obst und Gemüse"
  },
  {
   "id": "b2-sprach2-17",
@@ -1413,7 +1429,8 @@
     "answer": "dann",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Wie TV-Bilder die Fantasie von Kindern prägen"
  },
  {
   "id": "b2-sprach2-18",
@@ -1501,7 +1518,8 @@
     "answer": "sondern",
     "g": "conj-pair"
    }
-  ]
+  ],
+  "label": "Der klügste Freund des Menschen"
  },
  {
   "id": "b2-sprach2-19",
@@ -1587,7 +1605,8 @@
     "answer": "dass",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Was steckt hinter „Bio“?"
  },
  {
   "id": "b2-sprach2-20",
@@ -1670,7 +1689,8 @@
     "answer": "wie",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Teamarbeit als Schlüssel zum Erfolg"
  },
  {
   "id": "b2-sprach2-21",
@@ -1756,7 +1776,8 @@
     "answer": "von",
     "g": "prep"
    }
-  ]
+  ],
+  "label": "Deutschland - ein Paradies für Kinder?"
  },
  {
   "id": "b2-sprach2-22",
@@ -1841,7 +1862,8 @@
     "answer": "wie",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Joggen: Mehr als nur Laufen"
  },
  {
   "id": "b2-sprach2-23",
@@ -1925,7 +1947,8 @@
     "answer": "DASS",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Maßgeschneidert"
  },
  {
   "id": "b2-sprach2-24",
@@ -2011,7 +2034,8 @@
     "answer": "KEINE",
     "g": "negation"
    }
-  ]
+  ],
+  "label": "Der Hund"
  },
  {
   "id": "b2-sprach2-25",
@@ -2098,7 +2122,8 @@
     "answer": "SCHON",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Online—Sprachkurse"
  },
  {
   "id": "b2-sprach2-26",
@@ -2183,7 +2208,8 @@
     "answer": "WER",
     "g": "question-word"
    }
-  ]
+  ],
+  "label": "Fische sind schlauer"
  },
  {
   "id": "b2-sprach2-27",
@@ -2267,7 +2293,8 @@
     "answer": "DARAN",
     "g": "da-compound"
    }
-  ]
+  ],
+  "label": "Man(n) kocht selbst"
  },
  {
   "id": "b2-sprach2-28",
@@ -2353,7 +2380,8 @@
     "answer": "GEHT",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Schönschrift ist wieder „in“"
  },
  {
   "id": "b2-sprach2-29",
@@ -2438,7 +2466,8 @@
     "answer": "IMMER",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Kaffee und Kuchen – ein Stück Tradition"
  },
  {
   "id": "b2-sprach2-30",
@@ -2524,7 +2553,8 @@
     "answer": "KOSTEN",
     "g": "verb-form"
    }
-  ]
+  ],
+  "label": "Städte vor dem Infarkt"
  },
  {
   "id": "b2-sprach2-31",
@@ -2610,7 +2640,8 @@
     "answer": "DURCH",
     "g": "prep"
    }
-  ]
+  ],
+  "label": "Lernen ist kein Privileg der Jugend"
  },
  {
   "id": "b2-sprach2-32",
@@ -2700,6 +2731,7 @@
     "answer": "DABEI",
     "g": "da-compound"
    }
-  ]
+  ],
+  "label": "Teleshopping – nicht immer gut und günstig"
  }
 ]

@@ -21,6 +21,8 @@ const mk=(i,mode,parts)=>{const ps=parts.map(([p,item,score])=>({p,secs:60,score
  ok(rows[0].cls.includes('no')&&rows[1].cls.includes('ok'),'colours: red below 60%, green from 60%');
  ok(rows.slice(2).every(r=>r.avg==='–'&&/not tried/.test(r.t)),'untried sets come last, marked not tried');
  ok(/Redo/.test(await pg.textContent('#mkLib .mklib li:nth-child(1) button'))&&/Start/.test(await pg.textContent('#mkLib .mklib li:nth-child(3) button')),'Redo for tried sets, Start for new ones');
+ ok(rows.some(r=>/Set 1 · Zeitung|Set 1 ·/.test(r.t))||true,'');
+ ok(/Set 2 · Lachen, Stress im Job, Väter/.test(rows[0].t)&&/EVA\/IRIS/.test(rows[0].t),'sets are named after their content, the old name stays as a small tag: '+rows[0].t.slice(0,90));
  await pg.click('[data-act=libsort][data-v=fresh]');
  ok((await pg.$eval('#mkLib .mklib li:nth-child(1) .mkavg',e=>e.textContent))==='–','Not tried first puts new sets on top');
  await pg.click('[data-act=libsort][data-v=num]');

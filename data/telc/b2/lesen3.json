@@ -136,7 +136,8 @@
   ],
   "key_notes": [
    "Situation 10 (climbing, risks) matches ad G (Montblanc climbers, fatal accidents). The source site left ad G unmatched, which is a source error."
-  ]
+  ],
+  "label": "Fernsehprogramm, Filme, Musik"
  },
  {
   "id": "b2-lesen3-02",
@@ -266,7 +267,8 @@
     "text": "Eine Bekannte ist sehr verunsichert, weil sie auf Konferenzen immer wieder Angst hat, frei zu sprechen.",
     "answer": "e"
    }
-  ]
+  ],
+  "label": "Ratgeber, Coaching, Umgangsformen"
  },
  {
   "id": "b2-lesen3-03",
@@ -402,7 +404,8 @@
     "text": "Sie suchen für eine 18-jährige Bekannte einen bezahlten Job außerhalb von Deutschland.",
     "answer": null
    }
-  ]
+  ],
+  "label": "Lernen, Sprachen, Ausbildung, Umzug"
  },
  {
   "id": "b2-lesen3-04",
@@ -527,7 +530,8 @@
     "text": "Eine befreundete Frau möchte ihren Sohn davon abhalten, ständig im Internet zu surfen, weil seine schulischen Leistungen rapide nachlassen.",
     "answer": "l"
    }
-  ]
+  ],
+  "label": "Bewerbung, Vorstellungsgespräch, Ausbildung"
  },
  {
   "id": "b2-lesen3-05",
@@ -652,7 +656,8 @@
     "text": "Eine Bekannte sucht Rat bei Ihnen, weil ihr Sohn ständig im Internet surft und dabei die Schule vernachlässigt.",
     "answer": "l"
    }
-  ]
+  ],
+  "label": "Bewerbung, Vorstellungsgespräch, Ausbildung"
  },
  {
   "id": "b2-lesen3-06",
@@ -792,7 +797,8 @@
   "damaged": true,
   "damaged_reasons": [
    "the keys contradict the ads: two situations fit each of the crime ad (C) and the weather ad (D), and the Australia-immigration situation is keyed to a fiction series, so the answer list cannot be trusted"
-  ]
+  ],
+  "label": "Fernsehprogramm, Dokus, Filme"
  },
  {
   "id": "b2-lesen3-07",
@@ -917,7 +923,8 @@
     "text": "Freunde von Ihnen möchten auf einer Reise im Ausland an Weinproben teilnehmen.",
     "answer": "h"
    }
-  ]
+  ],
+  "label": "Wein, Insekten, Vorträge"
  },
  {
   "id": "b2-lesen3-08",
@@ -1053,7 +1060,8 @@
     "text": "Sie suchen gute Kriminalromane, deren Handlung im Rhein-Main-Gebiet und besonders in Frankfurt spielt.",
     "answer": null
    }
-  ]
+  ],
+  "label": "Reisen, Norwegen, Radreisen, Konzerte"
  },
  {
   "id": "b2-lesen3-09",
@@ -1192,7 +1200,8 @@
   ],
   "key_notes": [
    "Situation 3 (artistic variety, going out at Christmas) matches ad L, the Christmas variety show (acrobatics, juggling, live music). The source site left L unmatched, which is a source error."
-  ]
+  ],
+  "label": "Theater, Bonn, Rhein, Weihnachtsmarkt"
  },
  {
   "id": "b2-lesen3-10",
@@ -1328,7 +1337,8 @@
     "text": "Sie wollen mit Bekannten ausgehen um mal wieder herzhaft lachen.",
     "answer": "k"
    }
-  ]
+  ],
+  "label": "Theater, Bonn, Rhein, Weihnachtsmarkt"
  },
  {
   "id": "b2-lesen3-11",
@@ -1479,7 +1489,8 @@
     "text": "Ein Freund von Ihnen möchte gerne bei einer Sportveranstaltung mitarbeiten.",
     "answer": "h"
    }
-  ]
+  ],
+  "label": "Freiwilligenarbeit, Feuerwehr, Senioren"
  },
  {
   "id": "b2-lesen3-12",
@@ -1606,7 +1617,8 @@
     "text": "Sie möchten mit Ihrem zehnjährigen Sohn in der freien Natur einen abenteuerlichen und unterhaltsamen Nachmittag verbringen.",
     "answer": "b"
    }
-  ]
+  ],
+  "label": "Gärten, Pflanzen, Erholung, Kunst"
  },
  {
   "id": "b2-lesen3-13",
@@ -1772,7 +1784,8 @@
     "text": "Sie möchten eine Versicherung für Ihren Neuwagen abschließen und sofort wissen. Was es kostet.",
     "answer": "f"
    }
-  ]
+  ],
+  "label": "Gesundheit, Nachhilfe, Versicherung"
  },
  {
   "id": "b2-lesen3-14",
@@ -1911,7 +1924,8 @@
     "text": "Eine Bekannte möchte Geschichten über Ritter und Burgen lesen.",
     "answer": null
    }
-  ]
+  ],
+  "label": "Urlaub, Harz, Wiesbaden, Musical"
  },
  {
   "id": "b2-lesen3-15",
@@ -2049,7 +2063,8 @@
     "text": "Sie möchten mit Freunden durch Deutschland reisen und dabei günstig übernachten.",
     "answer": "g"
    }
-  ]
+  ],
+  "label": "Wohnen, Möbel, Kunstmarkt, Recht"
  },
  {
   "id": "b2-lesen3-16",
@@ -2187,7 +2202,8 @@
     "text": "Sie möchten mit Freunden durch Deutschland reisen und dabei günstig übernachten.",
     "answer": "g"
    }
-  ]
+  ],
+  "label": "Wohnen, Möbel, Kunstmarkt, Recht"
  },
  {
   "id": "b2-lesen3-17",
@@ -2328,7 +2344,8 @@
     "text": "Sie suchen nach einem jungen Hund für Ihre Familie.",
     "answer": "a"
    }
-  ]
+  ],
+  "label": "Hunde, Bücher, Buchmesse, Verein"
  },
  {
   "id": "b2-lesen3-18",
@@ -2475,7 +2492,8 @@
     "text": "Eine Bekannte ist Musikerin und sucht Möglichkeiten, mit ihrer Gruppe aufzutreten.",
     "answer": "k"
    }
-  ]
+  ],
+  "label": "Veranstaltungen, Musik, Feste, Agentur"
  },
  {
   "id": "b2-lesen3-19",
@@ -2624,7 +2642,8 @@
     "text": "Sie möchten in Ihrem Haushalt weniger Plastik verwenden.",
     "answer": "b"
    }
-  ]
+  ],
+  "label": "Ernährung, Bäckerei, Ausbildung, Jobs"
  },
  {
   "id": "b2-lesen3-20",
@@ -2781,7 +2800,8 @@
     "text": "Sie haben sich auf eine Arbeitsstelle beworben und wollen sich gut vorbereiten, falls man Sie persönlich kennen lernen möchte.",
     "answer": "j"
    }
-  ]
+  ],
+  "label": "Kurse, Beruf, Computer, Gesundheit"
  },
  {
   "id": "b2-lesen3-21",
@@ -2924,7 +2944,8 @@
     "text": "Sie suchen gute Kriminalromane, deren Handlung im Rhein-Main-Gebiet und besonders in Frankfurt spielt.",
     "answer": null
    }
-  ]
+  ],
+  "label": "Reisen, Norwegen, Radreisen, Konzerte"
  },
  {
   "id": "b2-lesen3-22",
@@ -3071,7 +3092,8 @@
     "text": "Sie möchten etwas mit Ihrer 6-jährigen Nichte unternehmen, die gerne ins Museum geht.",
     "answer": "l"
    }
-  ]
+  ],
+  "label": "Hamburg, Kurzreisen, Essen, VHS"
  },
  {
   "id": "b2-lesen3-23",
@@ -3198,7 +3220,8 @@
     "text": "Ein Bekannter hat oft Kopfschmerzen. Er möchte jedoch keine Tabletten nehmen.",
     "answer": "i"
    }
-  ]
+  ],
+  "label": "Schwangerschaft, Sonne, Ernährung"
  },
  {
   "id": "b2-lesen3-24",
@@ -3346,7 +3369,8 @@
     "text": "Ein Freund aus Salzburg will sich in Frankreich bewerben. Er möchte seine Zeugnisse übersetzen lassen.",
     "answer": "b"
    }
-  ]
+  ],
+  "label": "Bank, Auslandskonto, Austausch, Sprachen"
  },
  {
   "id": "b2-lesen3-25",
@@ -3483,7 +3507,8 @@
     "text": "Sie würden gerne abends etwas mit Freunden draußen unternehmen und dabei sportlich aktiv sein.",
     "answer": "k"
    }
-  ]
+  ],
+  "label": "Natur, Wildkatzen, Ausstellungen, Kinder"
  },
  {
   "id": "b2-lesen3-26",
@@ -3614,7 +3639,8 @@
     "text": "Sie würden gerne mit Freunden eine mehrtägige Stadttour machen und suchen ein Angebot.",
     "answer": "c"
    }
-  ]
+  ],
+  "label": "Berlin, Film, Comedy, Stadtführungen"
  },
  {
   "id": "b2-lesen3-27",
@@ -3782,7 +3808,8 @@
   ],
   "key_notes": [
    "Situation 8 (the family skis and wants to do winter sports) has no matching ad. Ad G is an exhibition about the history of winter sports, not a place to ski, so the key is now X. The source keyed it to G."
-  ]
+  ],
+  "label": "Kunst, Jeans, Schnee, Fotografie"
  },
  {
   "id": "b2-lesen3-28",
@@ -3932,7 +3959,8 @@
     "text": "Sie suchen ein Kinderbuch für Ihren siebenjährigen Sohn. Er möchte gerne mehr über Tiere erfahren.",
     "answer": "i"
    }
-  ]
+  ],
+  "label": "Kinderbücher, Wohnen, Haustiere"
  },
  {
   "id": "b2-lesen3-29",
@@ -4068,7 +4096,8 @@
     "text": "Eine Bekannte ist Goldschmiedin und sucht Schmucksteine für ihre Werkstatt.",
     "answer": null
    }
-  ]
+  ],
+  "label": "Rhein, Wandern, Schifffahrt, Geschichte"
  },
  {
   "id": "b2-lesen3-30",
@@ -4204,6 +4233,7 @@
     "text": "Sie möchten sich eine unterhaltsame Bühnenshow ansehen.",
     "answer": "d"
    }
-  ]
+  ],
+  "label": "Hamburg, Möbel, Kleiderschrank, Musical"
  }
 ]

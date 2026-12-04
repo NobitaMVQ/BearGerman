@@ -87,14 +87,14 @@ async function mkFillLib(){
   const data=await mkPart(lv,part).catch(()=>null);if(!data||!$('mkLib')||MK.mode!==part||MK.lv!==lv)return;
   await mkIdx();const dupes=new Set(MK.idx.dupes||[]),fam=MK.idx.families||{},st=mkLibStats(part),num=id=>(id.match(/(\d+)$/)||[0,id])[1];
   let rows=data.filter(x=>!x.damaged&&!dupes.has(x.id)).map(x=>{const e=st[x.id],twin=fam[x.id]?Object.keys(fam).find(k=>fam[k]===fam[x.id]&&k!==x.id):'';
-    return{id:x.id,n:+num(x.id),t:mkCleanT(x.heading||x.title||''),c:e?e.n:0,avg:e?Math.round(e.sum/e.n):null,last:e?e.last:null,best:e?e.best:null,twin}});
+    return{id:x.id,n:+num(x.id),t:mkCleanT(x.label||x.heading||x.title||''),o:mkCleanT(x.title||''),c:e?e.n:0,avg:e?Math.round(e.sum/e.n):null,last:e?e.last:null,best:e?e.best:null,twin}});
   const sort=MK.libSort||'weak';
   const key={weak:r=>r.avg===null?999:r.avg,fresh:r=>r.avg===null?-1:r.avg,num:r=>r.n}[sort];
   rows.sort((a,b)=>key(a)-key(b)||a.n-b.n);
   const tried=rows.filter(r=>r.c).length,low=rows.filter(r=>r.avg!==null&&r.avg<MK_PASS).length;
   el.innerHTML=`<h3>${esc(MK_NAME[part])} library</h3><p class="phint" style="margin:0">${rows.length} exercises · ${tried} tried · ${low} with an average below ${MK_PASS}%. The average is over every try of that exercise, retakes included.</p>`
     +`<div class="seg" role="group" aria-label="Sort">${[['weak','Weakest first'],['fresh','Not tried first'],['num','By number']].map(o=>`<button type="button" data-act="libsort" data-v="${o[0]}" aria-pressed="${sort===o[0]}">${o[1]}</button>`).join('')}</div>`
-    +`<ul class="mklib">${rows.map(r=>`<li><div class="mkli"><b>Set ${r.n}</b>${r.t?` · <span lang="de">${esc(r.t)}</span>`:''}<small>${r.c?`${r.c}× · last ${r.last}% · best ${r.best}%`:'not tried yet'}${r.twin?` · same text as set ${num(r.twin)}`:''}</small></div><span class="mkavg ${r.avg===null?'':r.avg>=MK_PASS?'ok':'no'}">${r.avg===null?'–':r.avg+'%'}</span><button type="button" class="${r.avg!==null&&r.avg<MK_PASS?'pri':'ghost'}" data-act="libgo" data-p="${part}" data-i="${esc(r.id)}">${r.c?'Redo':'Start'}</button></li>`).join('')}</ul>`;
+    +`<ul class="mklib">${rows.map(r=>`<li><div class="mkli"><b>Set ${r.n}</b>${r.t?` · <span lang="de">${esc(r.t)}</span>`:''}<small>${r.c?`${r.c}× · last ${r.last}% · best ${r.best}%`:'not tried yet'}${r.twin?` · same text as set ${num(r.twin)}`:''}${r.o&&r.o!==r.t?` · ${esc(r.o)}`:''}</small></div><span class="mkavg ${r.avg===null?'':r.avg>=MK_PASS?'ok':'no'}">${r.avg===null?'–':r.avg+'%'}</span><button type="button" class="${r.avg!==null&&r.avg<MK_PASS?'pri':'ghost'}" data-act="libgo" data-p="${part}" data-i="${esc(r.id)}">${r.c?'Redo':'Start'}</button></li>`).join('')}</ul>`;
 }
 async function mkStartItem(part,id){
   if(MK.busy)return;MK.busy=true;MK.note='';MK.err=false;mkRender();
@@ -127,7 +127,7 @@ async function mkRebuild(rec){
   return{id:rec.id,lv:rec.lv,mode:rec.mode,retakeOf:rec.retakeOf,ts:rec.ts,i:Math.min(rec.i||0,Math.max(0,parts.length-1)),parts,partT:Date.now(),timer:true};
 }
 function mkRecord(R,final){
-  const parts=R.parts.map(p=>{const o={p:p.part,secs:p.secs||0,a:p.ans,t:mkCleanT(p.part==='hoeren'?p.groups[0].g.title:(p.item.title||p.item.heading))};if(p.part==='hoeren')o.g=p.groups.map(x=>x.key);else o.item=p.item.id;if(p.fb)o.fb=p.fb;
+  const parts=R.parts.map(p=>{const o={p:p.part,secs:p.secs||0,a:p.ans,t:mkCleanT(p.part==='hoeren'?p.groups[0].g.title:(p.item.label||p.item.title||p.item.heading))};if(p.part==='hoeren')o.g=p.groups.map(x=>x.key);else o.item=p.item.id;if(p.fb)o.fb=p.fb;
     if(final){const s=mkScore(p);o.score=s.score;o.max=s.max}return o});
   const rec={kind:'mock',id:R.id,ts:R.ts,lv:R.lv,mode:R.mode,i:R.i,parts};if(R.retakeOf)rec.retakeOf=R.retakeOf;
   if(final){const t=mkTotals(R);rec.score=t.score;rec.max=t.max;rec.pct=t.pct;rec.done=1}
@@ -419,12 +419,12 @@ async function mkFillGrammar(){
   el.hidden=false;
 }
 async function mkFillTitles(){
-  const els=[...document.querySelectorAll('#mkRoot .mkt[data-p]')].filter(e=>!e.textContent);if(!els.length)return;
+  const els=[...document.querySelectorAll('#mkRoot .mkt[data-p]')];if(!els.length)return;
   for(const k of new Set(els.map(e=>e.dataset.lv+'/'+e.dataset.p))){const[lv,p]=k.split('/');await mkPart(lv,p).catch(()=>null)}
   els.forEach(e=>{
     const d=MK.data[e.dataset.lv+'/'+e.dataset.p];if(!d)return;const ref=e.dataset.k.split('|')[1]||'';let t='';
     if(e.dataset.p==='hoeren'){const[id,gi]=ref.split(',')[0].split('#'),it=d.find(x=>x.id===id);t=it&&it.groups[+gi]?mkCleanT(it.groups[+gi].title):''}
-    else{const it=d.find(x=>x.id===ref);t=it?mkCleanT(it.title||it.heading||''):''}
+    else{const it=d.find(x=>x.id===ref);t=it?mkCleanT(it.label||it.heading||it.title||''):''}
     e.textContent=t||ref});
 }
 async function mkRetake(id,only){

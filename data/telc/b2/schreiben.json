@@ -29,7 +29,8 @@
    "Was Ihnen an der Fahrradtour gefallen hat.",
    "Beschreiben Sie genau die Reaktion des Trainers auf Ihre Fragen."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Fahrradtour mit Trainer"
  },
  {
   "id": "b2-schreiben-02",
@@ -69,7 +70,8 @@
    "Schreiben Sie, welche Schäden Ihnen durch dieses Gerät bereits entstanden sind.",
    "Legen Sie dar, was Sie nun vom Hersteller verlangen."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Staubsaugroboter"
  },
  {
   "id": "b2-schreiben-03",
@@ -104,7 +106,8 @@
    "Beschreiben Sie, welche Probleme Sie in dem Apartmenthaus hatten.",
    "Machen Sie Verbesserungsvorschläge."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Wohnen auf Zeit in Oranienburg"
  },
  {
   "id": "b2-schreiben-04",
@@ -137,7 +140,8 @@
    "Erklären Sie, welche Probleme es mit dem Service der Firma gab.",
    "Schreiben Sie, was Sie jetzt von der Autovermietung Neustadt erwarten."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Autovermietung"
  },
  {
   "id": "b2-schreiben-05",
@@ -168,7 +172,8 @@
    "Machen Sie Verbesserungsvorschläge zum Programm.",
    "Erklären Sie, was Sie tun werden, wenn sich nichts ändert."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Freizeitverein Mainz"
  },
  {
   "id": "b2-schreiben-06",
@@ -203,7 +208,8 @@
    "Beschreiben Sie, wie Sie sich die Mitarbeit im Verein vorgestellt haben.",
    "Machen Sie Verbesserungsvorschläge."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Engagement für Jugendliche"
  },
  {
   "id": "b2-schreiben-07",
@@ -231,7 +237,8 @@
    "Warum waren Sie mit diesem Kurs unzufrieden.",
    "Schreiben Sie einen Punkt Ihrer Wahl?"
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Kurs"
  },
  {
   "id": "b2-schreiben-08",
@@ -261,7 +268,8 @@
    "Erläutern Sie, warum Sie unzufrieden sind.",
    "Machen Sie Verbesserungsvorschläge."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Therme mit Hotel"
  },
  {
   "id": "b2-schreiben-09",
@@ -293,7 +301,8 @@
    "Erklären Sie, warum die Fremdkörper gesundheitsgefährdend sind.",
    "Beschreiben Sie, wen Sie außer dem Hersteller noch informiert haben."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: verunreinigter Schmelzkäse"
  },
  {
   "id": "b2-schreiben-10",
@@ -327,7 +336,8 @@
    "Berichten Sie von Ihren Erfahrungen mit ähnlichen Kursen.",
    "Erklären Sie, wie der Kurs verbessert werden kann."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Renovierungskurs"
  },
  {
   "id": "b2-schreiben-11",
@@ -354,7 +364,8 @@
   ],
   "instruction": "",
   "points": [],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Naturmuseum"
  },
  {
   "id": "b2-schreiben-12",
@@ -389,7 +400,8 @@
    "Erläutern Sie, warum Sie gerade in dieses Haus gezogen sind.",
    "(Optional) Machen Sie Vorschläge zur Lösung der Situation."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Appartement"
  },
  {
   "id": "b2-schreiben-13",
@@ -423,7 +435,8 @@
    "Berichten Sie von Ihren Erfahrungen mit ähnlichen Veranstaltungen.",
    "Erklären Sie, was Sie vom Veranstalter erwarten."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Musical hinter den Kulissen"
  },
  {
   "id": "b2-schreiben-14",
@@ -457,7 +470,8 @@
    "Erläutern Sie, warum Sie mit dem Service unzufrieden waren.",
    "Machen Sie Verbesserungsvorschläge."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Obst- und Gemüsekiste"
  },
  {
   "id": "b2-schreiben-15",
@@ -489,7 +503,8 @@
    "Welche Forderungen stellen Sie?",
    "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge، Einleitung und Schluss. Vergessen Sie nicht: Absender, Anschrift, Datum, Betreff, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
   ],
-  "reminder": ""
+  "reminder": "",
+  "label": "Beschwerde: Handy-Apps"
  },
  {
   "id": "b2-schreiben-16",
@@ -524,7 +539,8 @@
    "Beschreiben Sie die Reaktionen der anderen Fahrgäste.",
    "Erläutern Sie, wie Sie die angebotenen Waren fanden."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Kultur-und-Kulinarik-Fahrt"
  },
  {
   "id": "b2-schreiben-17",
@@ -561,7 +577,8 @@
    "Berichten Sie, wie der Urlaub insgesamt war.",
    "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, eine passende Einleitung und einen passenden Schluss. Vergessen Sie nicht Ihren Absender, die Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
   ],
-  "reminder": ""
+  "reminder": "",
+  "label": "Beschwerde: Pauschalreise"
  },
  {
   "id": "b2-schreiben-18",
@@ -593,7 +610,8 @@
    "Vorschläge, wie die Firma kundenfreundlicher werden kann.",
    "* Überlegen Sie eine passende Reihenfolge, Einleitung und Schluss. Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel."
   ],
-  "reminder": ""
+  "reminder": "",
+  "label": "Beschwerde: Bett und Matratze"
  },
  {
   "id": "b2-schreiben-19",
@@ -626,7 +644,8 @@
    "Vorschläge zur Verbesserung des Kinoerlebnisses.",
    "* Vergessen Sie nicht: Absender, Anschrift, Datum, Betreff, Anrede und Schlussformel."
   ],
-  "reminder": ""
+  "reminder": "",
+  "label": "Beschwerde: Kinoabend Sonnental"
  },
  {
   "id": "b2-schreiben-20",
@@ -658,7 +677,8 @@
    "Erläutern Sie, welche Probleme es mit dem Service der Firma gab.",
    "Schreiben Sie, was Sie jetzt von der Firma erwarten."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Fotobuch"
  },
  {
   "id": "b2-schreiben-21",
@@ -695,7 +715,8 @@
    "Erläutern Sie, wie die Firma auf Ihre Beschwerden reagiert hat.",
    "Schreiben Sie, was Sie jetzt von der Firma erwarten."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Kosmetikprodukt"
  },
  {
   "id": "b2-schreiben-22",
@@ -731,7 +752,8 @@
    "Erläutern Sie, wie die Firma erfolglos versucht hat, Ihren PC zu reparieren.",
    "Schreiben Sie, was Sie jetzt von der Firma erwarten."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: neuer PC"
  },
  {
   "id": "b2-schreiben-23",
@@ -765,7 +787,8 @@
    "Vorschläge für Verbesserungen:",
    "Was konnte TIKKI TAKKA Ihrer Meinung nach besser machen?"
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Schatzsuche zum Geburtstag"
  },
  {
   "id": "b2-schreiben-24",
@@ -798,7 +821,8 @@
    "Erläutern Sie, warum die Feier für Sie besonders wichtig war.",
    "Berichten Sie, wie Ihre Gäste reagiert haben."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Partyservice"
  },
  {
   "id": "b2-schreiben-25",
@@ -835,7 +859,8 @@
    "Schlagen Sie selbst ein Spiel vor und erklären Sie, wie man es spielt.",
    "Berichten Sie von Ihren Erfahrungen mit Aktivitäten in Gruppen."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Spiele-Angebot"
  },
  {
   "id": "b2-schreiben-26",
@@ -870,7 +895,8 @@
    "Beschreiben Sie, was Sie bisher gegen Ihren schlechten Schlaf unternommen haben.",
    "Erklären Sie, welche Vorteile ein Online-Training für Sie hat."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Schlaf-Training"
  },
  {
   "id": "b2-schreiben-27",
@@ -905,7 +931,8 @@
    "Legen Sie dar, welche Probleme es mit der Versicherung gab.",
    "Erläutern Sie, was Sie nun von dem Unternehmen fordern."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Reisegepäckversicherung"
  },
  {
   "id": "b2-schreiben-28",
@@ -942,7 +969,8 @@
    "Ihre Erfahrungen mit dem Kundendienst.",
    "Beschreiben sie ihre Erfahrungen mit längeren Fahrradtouren."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Informationsanfrage: Hightech-Fahrrad"
  },
  {
   "id": "b2-schreiben-29",
@@ -984,7 +1012,8 @@
    "Machen Sie Verbesserungsvorschläge, z. B. für bessere Kalorienberechnung, genauere Bewegungsanalyse, leicht verständliche Anweisung.",
    "Beschreiben Sie, welche Probleme Sie mit der FITWATCH hatten. Wo hat die FITWATCH Ihre Erwartungen nicht erfüllt?"
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Smartwatch"
  },
  {
   "id": "b2-schreiben-30",
@@ -1017,6 +1046,7 @@
    "Legen Sie dar, welche Probleme Sie mit der Plattform oder den anderen Mitgliedern hatten.",
    "Machen Sie den Betreibern Verbesserungsvorschläge."
   ],
-  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter."
+  "reminder": "Vergessen Sie nicht: Absender, Anschrift, Datum, Betreffzeile, Anrede und Schlussformel. Schreiben Sie mindestens 150 Wörter.",
+  "label": "Beschwerde: Nachbarschaftsnetzwerk"
  }
 ]

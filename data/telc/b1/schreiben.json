@@ -26,7 +26,8 @@
    "Wen Sie mitbringen möchten"
   ],
   "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
-  "words": 100
+  "words": 100,
+  "label": "Ferienhaus im Schwarzwald"
  },
  {
   "id": "b1-schreiben-02",
@@ -57,7 +58,8 @@
    "Ihr Traumberuf"
   ],
   "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
-  "words": 100
+  "words": 100,
+  "label": "Evas neue Stelle als Journalistin"
  },
  {
   "id": "b1-schreiben-03",
@@ -88,7 +90,8 @@
    "Reaktion auf den Vorschlag"
   ],
   "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
-  "words": 100
+  "words": 100,
+  "label": "Neu in Würzburg: Leute kennenlernen"
  },
  {
   "id": "b1-schreiben-04",
@@ -119,7 +122,8 @@
    "Was es bei Ihnen Neues gibt"
   ],
   "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
-  "words": 100
+  "words": 100,
+  "label": "Garten am Stadtrand teilen"
  },
  {
   "id": "b1-schreiben-05",
@@ -150,7 +154,8 @@
    "Was Sie selbst gern gemeinsam mit anderen machen"
   ],
   "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
-  "words": 100
+  "words": 100,
+  "label": "Der Bruder und das Fernsehen"
  },
  {
   "id": "b1-schreiben-06",
@@ -180,7 +185,8 @@
    "Was es bei Ihnen Neues gibt"
   ],
   "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
-  "words": 100
+  "words": 100,
+  "label": "Neuer Kollege Roberto"
  },
  {
   "id": "b1-schreiben-07",
@@ -211,6 +217,7 @@
    "Wie man beim Reisen Geld sparen kann"
   ],
   "reminder": "Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, einen passenden Betreff, eine passende Anrede, Einleitung und einen passenden Schluss. telc gibt keine feste Wortzahl vor; etwa 100 Wörter genügen.",
-  "words": 100
+  "words": 100,
+  "label": "Sommerreise planen"
  }
 ]

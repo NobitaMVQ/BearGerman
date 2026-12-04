@@ -116,7 +116,8 @@
     "answer": "haben",
     "g": "konj2"
    }
-  ]
+  ],
+  "label": "Studienreise nach Frankfurt (Schulklasse)"
  },
  {
   "id": "b2-sprach1-02",
@@ -232,7 +233,8 @@
     "answer": "angenehmen",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Urlaub in Kroatien"
  },
  {
   "id": "b2-sprach1-03",
@@ -348,7 +350,8 @@
     "answer": "jedenfalls",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Gemeinsam verreisen: Bahn statt Auto"
  },
  {
   "id": "b2-sprach1-04",
@@ -464,7 +467,8 @@
     "answer": "inzwischen",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Wochenende ohne dich (Grippe)"
  },
  {
   "id": "b2-sprach1-05",
@@ -580,7 +584,8 @@
     "answer": "eigentlich",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Umzug nach Frankfurt, neue Stelle"
  },
  {
   "id": "b2-sprach1-06",
@@ -696,7 +701,8 @@
     "answer": "entschieden",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Laptop mit neuem Betriebssystem"
  },
  {
   "id": "b2-sprach1-07",
@@ -812,7 +818,8 @@
     "answer": "entschieden",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Laptop mit neuem Betriebssystem"
  },
  {
   "id": "b2-sprach1-08",
@@ -928,7 +935,8 @@
     "answer": "als",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Weihnachtsgruß an die Vereinszeitung"
  },
  {
   "id": "b2-sprach1-09",
@@ -1044,7 +1052,8 @@
     "answer": "mehr",
     "g": "comparison"
    }
-  ]
+  ],
+  "label": "Bewerbung als Au-pair"
  },
  {
   "id": "b2-sprach1-10",
@@ -1164,7 +1173,8 @@
     "answer": "auf Ihre Anzeige zu antworten",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Bewerbung im Antiquitätengeschäft"
  },
  {
   "id": "b2-sprach1-11",
@@ -1280,7 +1290,8 @@
     "answer": "Für",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Anmeldung zum Deutschkurs"
  },
  {
   "id": "b2-sprach1-12",
@@ -1399,7 +1410,8 @@
     "answer": "Für",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Anmeldung zum Deutschkurs"
  },
  {
   "id": "b2-sprach1-13",
@@ -1515,7 +1527,8 @@
     "answer": "möglich",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Neue Arbeit, lange nicht geschrieben"
  },
  {
   "id": "b2-sprach1-14",
@@ -1631,7 +1644,8 @@
     "answer": "wäre",
     "g": "konj2"
    }
-  ]
+  ],
+  "label": "Urlaubskarte: Wandern"
  },
  {
   "id": "b2-sprach1-15",
@@ -1747,7 +1761,8 @@
     "answer": "wäre",
     "g": "konj2"
    }
-  ]
+  ],
+  "label": "Urlaubskarte: Wandern"
  },
  {
   "id": "b2-sprach1-16",
@@ -1863,7 +1878,8 @@
     "answer": "einfach",
     "g": "verb-form"
    }
-  ]
+  ],
+  "label": "Studium und Nebenjob"
  },
  {
   "id": "b2-sprach1-17",
@@ -1979,7 +1995,8 @@
     "answer": "sei",
     "g": "konj2"
    }
-  ]
+  ],
+  "label": "Fotos vom Baby, Besuch planen"
  },
  {
   "id": "b2-sprach1-18",
@@ -2099,7 +2116,8 @@
     "answer": "weil",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Urlaub am Meer, keine Zeit"
  },
  {
   "id": "b2-sprach1-19",
@@ -2215,7 +2233,8 @@
     "answer": "können",
     "g": "modal"
    }
-  ]
+  ],
+  "label": "Antwort auf Laras Brief"
  },
  {
   "id": "b2-sprach1-20",
@@ -2335,7 +2354,8 @@
     "answer": "lass",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Besuch aus München in Köln"
  },
  {
   "id": "b2-sprach1-21",
@@ -2453,7 +2473,8 @@
     "answer": "hätten",
     "g": "konj2"
    }
-  ]
+  ],
+  "label": "Einladung zur Hochzeit"
  },
  {
   "id": "b2-sprach1-22",
@@ -2573,7 +2594,8 @@
     "answer": "damit",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Urlaub im Allgäu mit der Gastfamilie"
  },
  {
   "id": "b2-sprach1-23",
@@ -2692,7 +2714,8 @@
     "answer": "eine Diät halten müssen",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Sprachurlaub in Deutschland und Österreich"
  },
  {
   "id": "b2-sprach1-24",
@@ -2811,7 +2834,8 @@
     "answer": "wollen",
     "g": "modal"
    }
-  ]
+  ],
+  "label": "Studium in München"
  },
  {
   "id": "b2-sprach1-25",
@@ -2930,7 +2954,8 @@
     "answer": "gar nicht",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Krankheit, lange nicht geschrieben"
  },
  {
   "id": "b2-sprach1-26",
@@ -3049,7 +3074,8 @@
     "answer": "denen",
     "g": "rel-pron"
    }
-  ]
+  ],
+  "label": "Neuer Chef, zufrieden in Bremen"
  },
  {
   "id": "b2-sprach1-27",
@@ -3169,7 +3195,8 @@
     "answer": "auf",
     "g": "prep"
    }
-  ]
+  ],
+  "label": "Grüße aus Berlin nach Peking"
  },
  {
   "id": "b2-sprach1-28",
@@ -3288,7 +3315,8 @@
     "answer": "könnte",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Grüße aus Lyon"
  },
  {
   "id": "b2-sprach1-29",
@@ -3406,7 +3434,8 @@
     "answer": "wie",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Das erste Mal Ski fahren"
  },
  {
   "id": "b2-sprach1-30",
@@ -3526,7 +3555,8 @@
     "answer": "auf Ihre Anzeige zu antworten",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Bewerbung im Antiquitätengeschäft"
  },
  {
   "id": "b2-sprach1-31",
@@ -3644,7 +3674,8 @@
     "answer": "sich",
     "g": "reflexive"
    }
-  ]
+  ],
+  "label": "Einladung ins neue Zuhause"
  },
  {
   "id": "b2-sprach1-32",
@@ -3764,7 +3795,8 @@
     "answer": "wie",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Abschlussprüfung in Deutsch"
  },
  {
   "id": "b2-sprach1-33",
@@ -3887,7 +3919,8 @@
     "answer": "mir",
     "g": "reflexive"
    }
-  ]
+  ],
+  "label": "Neu in einer fremden Stadt"
  },
  {
   "id": "b2-sprach1-34",
@@ -4009,7 +4042,8 @@
     "answer": "verschaffen",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Dresden-Reise im Juni"
  },
  {
   "id": "b2-sprach1-35",
@@ -4132,7 +4166,8 @@
     "answer": "erreichbar",
     "g": "vocab"
    }
-  ]
+  ],
+  "label": "Antwort auf eine Anfrage"
  },
  {
   "id": "b2-sprach1-36",
@@ -4253,7 +4288,8 @@
     "answer": "zurechtkommst",
     "g": "verb-form"
    }
-  ]
+  ],
+  "label": "Lange nicht geschrieben"
  },
  {
   "id": "b2-sprach1-37",
@@ -4374,7 +4410,8 @@
     "answer": "würdest",
     "g": "konj2"
    }
-  ]
+  ],
+  "label": "Grüße von Helgoland"
  },
  {
   "id": "b2-sprach1-38",
@@ -4494,6 +4531,7 @@
     "answer": "weil",
     "g": "conj"
    }
-  ]
+  ],
+  "label": "Urlaub am Meer, keine Zeit"
  }
 ]

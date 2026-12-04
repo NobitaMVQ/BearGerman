@@ -49,7 +49,8 @@
     ],
     "answer": 9
    }
-  ]
+  ],
+  "label": "Gebrauchtes verkaufen, Rücksendungen, Reparieren"
  },
  {
   "id": "b2-lesen1-02",
@@ -101,7 +102,8 @@
     ],
     "answer": 1
    }
-  ]
+  ],
+  "label": "Krankheiten, Forschung, Übertragung"
  },
  {
   "id": "b2-lesen1-03",
@@ -153,7 +155,8 @@
     ],
     "answer": 9
    }
-  ]
+  ],
+  "label": "Handys, Strahlung, Tarife"
  },
  {
   "id": "b2-lesen1-04",
@@ -205,7 +208,8 @@
     ],
     "answer": 8
    }
-  ]
+  ],
+  "label": "Geruchssinn und Spürnasen"
  },
  {
   "id": "b2-lesen1-05",
@@ -257,7 +261,8 @@
     ],
     "answer": 6
    }
-  ]
+  ],
+  "label": "Freizeitverhalten, Schule, Tanzkurs"
  },
  {
   "id": "b2-lesen1-06",
@@ -309,7 +314,8 @@
     ],
     "answer": 4
    }
-  ]
+  ],
+  "label": "Frische Luft, Mineralwasser, Sprudel"
  },
  {
   "id": "b2-lesen1-07",
@@ -361,7 +367,8 @@
     ],
     "answer": 0
    }
-  ]
+  ],
+  "label": "Lehrermangel und Bildungsforscher"
  },
  {
   "id": "b2-lesen1-08",
@@ -413,7 +420,8 @@
     ],
     "answer": 8
    }
-  ]
+  ],
+  "label": "Schädlinge, Fischsterben, Insekten"
  },
  {
   "id": "b2-lesen1-09",
@@ -466,7 +474,8 @@
     ],
     "answer": 0
    }
-  ]
+  ],
+  "label": "Marktplätze in Wien, Beruf, Internet"
  },
  {
   "id": "b2-lesen1-10",
@@ -518,7 +527,8 @@
     ],
     "answer": 4
    }
-  ]
+  ],
+  "label": "Jugend forscht, Umwelt, Erdbeeren"
  },
  {
   "id": "b2-lesen1-11",
@@ -570,7 +580,8 @@
     ],
     "answer": 3
    }
-  ]
+  ],
+  "label": "Sport für jedes Alter, Fitness"
  },
  {
   "id": "b2-lesen1-12",
@@ -622,7 +633,8 @@
     ],
     "answer": 9
    }
-  ]
+  ],
+  "label": "Asien, Nordsee, Reiseziele, Tiere"
  },
  {
   "id": "b2-lesen1-13",
@@ -674,7 +686,8 @@
     ],
     "answer": 4
    }
-  ]
+  ],
+  "label": "Rauchen, Höhenluft, Alpen"
  },
  {
   "id": "b2-lesen1-14",
@@ -726,7 +739,8 @@
     ],
     "answer": 4
    }
-  ]
+  ],
+  "label": "Studenten gegen Rauchen, Höhenluft"
  },
  {
   "id": "b2-lesen1-15",
@@ -778,7 +792,8 @@
     ],
     "answer": 8
    }
-  ]
+  ],
+  "label": "Gesundes Leben, Kosmetik, Ernährung"
  },
  {
   "id": "b2-lesen1-16",
@@ -830,7 +845,8 @@
     ],
     "answer": 2
    }
-  ]
+  ],
+  "label": "Dunkelheit, Kunst, Sterne"
  },
  {
   "id": "b2-lesen1-17",
@@ -882,7 +898,8 @@
     ],
     "answer": 5
    }
-  ]
+  ],
+  "label": "Licht in der Nacht, Landleben, Wald"
  },
  {
   "id": "b2-lesen1-18",
@@ -938,7 +955,8 @@
   "damaged": true,
   "damaged_reasons": [
    "toy-industry text has lost words in the middle"
-  ]
+  ],
+  "label": "Handarbeit, Spielzeug, Eisenbahn"
  },
  {
   "id": "b2-lesen1-19",
@@ -990,7 +1008,8 @@
     ],
     "answer": 9
    }
-  ]
+  ],
+  "label": "Software, Wissenschaft, Berufswahl"
  },
  {
   "id": "b2-lesen1-20",
@@ -1042,7 +1061,8 @@
     ],
     "answer": 1
    }
-  ]
+  ],
+  "label": "Medien und Nachrichten im Unterricht"
  },
  {
   "id": "b2-lesen1-21",
@@ -1094,7 +1114,8 @@
     ],
     "answer": 4
    }
-  ]
+  ],
+  "label": "Spritpreise, Erste Hilfe, Weltreise"
  },
  {
   "id": "b2-lesen1-22",
@@ -1146,7 +1167,8 @@
     ],
     "answer": 5
    }
-  ]
+  ],
+  "label": "Kaffee, Kleinstadt, Kloster, Handwerk"
  },
  {
   "id": "b2-lesen1-23",
@@ -1198,7 +1220,8 @@
     ],
     "answer": 1
    }
-  ]
+  ],
+  "label": "Süßwaren, Wellness, Tradition"
  },
  {
   "id": "b2-lesen1-24",
@@ -1250,7 +1273,8 @@
     ],
     "answer": 8
    }
-  ]
+  ],
+  "label": "Sammelgefäße, Finanzen, Konto"
  },
  {
   "id": "b2-lesen1-25",
@@ -1305,7 +1329,8 @@
   ],
   "key_notes": [
    "Headlines 4 and 6 had the start of the next headline glued to their end (extraction error); the glued words were removed. The keys did not change."
-  ]
+  ],
+  "label": "Tiere, Wettkämpfe, Fitness im Alter"
  },
  {
   "id": "b2-lesen1-26",
@@ -1363,7 +1388,8 @@
     ],
     "answer": 9
    }
-  ]
+  ],
+  "label": "Energiesparen, Licht, Schlaf"
  },
  {
   "id": "b2-lesen1-27",
@@ -1415,7 +1441,8 @@
     ],
     "answer": 0
    }
-  ]
+  ],
+  "label": "Winterschlaf, Licht, Müdigkeit"
  },
  {
   "id": "b2-lesen1-28",
@@ -1467,7 +1494,8 @@
     ],
     "answer": 8
    }
-  ]
+  ],
+  "label": "Familie, Kontaktportale, Liebe"
  },
  {
   "id": "b2-lesen1-29",
@@ -1520,7 +1548,8 @@
     ],
     "answer": 5
    }
-  ]
+  ],
+  "label": "Licht in der Nacht, Landleben, Wald"
  },
  {
   "id": "b2-lesen1-30",
@@ -1572,7 +1601,8 @@
     ],
     "answer": 8
    }
-  ]
+  ],
+  "label": "Frauen an der Uni, Frauenstimmrecht"
  },
  {
   "id": "b2-lesen1-31",
@@ -1624,7 +1654,8 @@
     ],
     "answer": 9
    }
-  ]
+  ],
+  "label": "Wohnen, Farben, Pflanzen, Kräuter"
  },
  {
   "id": "b2-lesen1-32",
@@ -1671,7 +1702,8 @@
     ],
     "answer": 4
    }
-  ]
+  ],
+  "label": "Löwen, Tierschutz, Tourismus"
  },
  {
   "id": "b2-lesen1-33",
@@ -1723,7 +1755,8 @@
     ],
     "answer": 7
    }
-  ]
+  ],
+  "label": "Wüste, Nebel, Trinkwasser"
  },
  {
   "id": "b2-lesen1-34",
@@ -1775,7 +1808,8 @@
     ],
     "answer": 7
    }
-  ]
+  ],
+  "label": "Schulanfang, Leseanfänger, Haltestellen"
  },
  {
   "id": "b2-lesen1-35",
@@ -1827,7 +1861,8 @@
     ],
     "answer": 8
    }
-  ]
+  ],
+  "label": "Bäder, Strand, Nordsee, Jugend arbeitet"
  },
  {
   "id": "b2-lesen1-36",
@@ -1881,7 +1916,8 @@
   ],
   "key_notes": [
    "Headline 8 was an exact duplicate of headline 1 (SCHLECHTE NOTEN FÜRS BABY-TV) and could never be the right answer, so it was removed; later headlines moved up one place and the keys were moved with them."
-  ]
+  ],
+  "label": "Baby-TV, Heilverfahren, Naturkosmetik"
  },
  {
   "id": "b2-lesen1-37",
@@ -1933,7 +1969,8 @@
     ],
     "answer": 4
    }
-  ]
+  ],
+  "label": "Frauen im Beruf, Essen, Ausbildung"
  },
  {
   "id": "b2-lesen1-38",
@@ -1985,7 +2022,8 @@
     ],
     "answer": 8
    }
-  ]
+  ],
+  "label": "Koffein, Pflanzen, Insekten"
  },
  {
   "id": "b2-lesen1-39",
@@ -2037,7 +2075,8 @@
     ],
     "answer": 8
    }
-  ]
+  ],
+  "label": "Geschenkidee, Erfinder, Sturm, Wetter-App"
  },
  {
   "id": "b2-lesen1-40",
@@ -2093,7 +2132,8 @@
   "damaged": true,
   "damaged_reasons": [
    "the headlines belong to a different exercise (cars, travel, sharing): four of the five computer texts have no matching headline, so the keys cannot be right"
-  ]
+  ],
+  "label": "Urlaub tauschen, Platz tauschen, Tipps"
  },
  {
   "id": "b2-lesen1-41",
@@ -2145,7 +2185,8 @@
     ],
     "answer": 5
    }
-  ]
+  ],
+  "label": "Sport, Kochen, Rhön, Nordsee"
  },
  {
   "id": "b2-lesen1-43",
@@ -2197,7 +2238,8 @@
     ],
     "answer": 0
    }
-  ]
+  ],
+  "label": "Biologischer Rhythmus, Evolution, Klima"
  },
  {
   "id": "b2-lesen1-44",
@@ -2249,7 +2291,8 @@
     ],
     "answer": 4
    }
-  ]
+  ],
+  "label": "Gedächtnis, Lernen, Eselsbrücken"
  },
  {
   "id": "b2-lesen1-45",
@@ -2305,6 +2348,7 @@
   "damaged": true,
   "damaged_reasons": [
    "text has lost words and a figure in the first paragraph (assisted-living text)"
-  ]
+  ],
+  "label": "Wohnen im Alter, Jugend, Wohntrends"
  }
 ]
