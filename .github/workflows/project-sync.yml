@@ -1,0 +1,41 @@
+name: Project sync
+# Fills the GitHub Project fields (Priority, Team, Iteration) and the assignee from each issue's labels
+# and milestone, as the "every new issue" checklist in CLAUDE.md asks. See scripts/projectSync.mjs.
+# Needs the PROJECT_TOKEN secret: a classic token with the `project` and `repo` scopes.
+on:
+  issues:
+    types: [opened, reopened, labeled, unlabeled, milestoned, demilestoned, transferred]
+  # Nightly safety net: catches anything an event missed. Also runnable by hand from the Actions tab
+  # ("Run workflow"), which syncs every open issue.
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only report what would change'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+# One run per issue at a time, so a label swap (unlabeled + labeled) cannot race.
+concurrency:
+  group: project-sync-${{ github.event.issue.number || 'all' }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    # Off until the Project exists and PROJECT_TOKEN is set: see docs/project-board.md. Then set the repository
+    # variable PROJECT_SYNC to 'on' (Settings > Secrets and variables > Actions > Variables).
+    if: vars.PROJECT_SYNC == 'on'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/projectSync.mjs
+        env:
+          PROJECT_TOKEN: ${{ secrets.PROJECT_TOKEN }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}

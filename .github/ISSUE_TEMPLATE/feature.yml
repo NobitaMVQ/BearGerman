@@ -1,0 +1,31 @@
+name: Feature or task
+description: New work for the backlog (app, content, grammar, mock test, web platform, tooling)
+title: '<PRE>-<n>: '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Title:** `<PRE>-<n>: <short title>` with the next free number in its prefix: `CNT` content, `APP` app features, `EXM` mock test, `AIX` Claude-powered features, `GRM` grammar, `WEB` web-app platform, `TST` tests, `AUT` automation, `DOC` documentation. Epics: `<PRE>-<n>: EPIC ...`.
+
+        **After creating, set:** the type label, one `priority:` label, one `team:` label and the iteration milestone. The Project fields and the assignee follow automatically once Project sync is on (see docs/project-board.md).
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The learner's problem or the goal, in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What to build
+      description: The steps, with the files or sections of `public/index.html` they touch if you know them.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: How we know it is done

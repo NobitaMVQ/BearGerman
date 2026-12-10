@@ -1,0 +1,4 @@
+# The app is one hand-written file plus data; formatting them would rewrite 400 KB for no gain.
+# scripts/validate-content.mjs checks the data instead.
+public/
+package-lock.json

@@ -1,0 +1,13 @@
+{
+  // Cloudflare Workers config for Bear German: a static web app, no Worker code yet.
+  // `npx wrangler deploy` publishes the files in public/. See docs/web-app.md for the plan to add an API.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "beargerman",
+  "compatibility_date": "2026-10-19",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+  },
+  // Branch builds run `npx wrangler preview`, which needs this block (it can stay empty).
+  "previews": {},
+}
