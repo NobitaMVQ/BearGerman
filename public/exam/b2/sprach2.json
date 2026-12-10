@@ -1,0 +1,2737 @@
+[
+ {
+  "id": "b2-sprach2-01",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Theater für Kinder und Jugendliche",
+  "source": "quiz/1.html",
+  "heading": "Theater für Kinder und Jugendliche",
+  "text": [
+   "Theater fördert nicht nur die Kreativität, {1} auch die Körpererfahrung von Kindern. Der Verein „Jugendhilfe Düsseldorf e. V.“ arbeitet {2} vielen Jahren in der Jugendförderung, und deshalb unterstützt er auch ein neues Theaterprojekt für Kinder. Üben und spielen werden die Teilnehmer im Jugendzentrum. Das Jugendzentrum ist eine Einrichtung des städtischen Jugendamtes und kümmert sich um Kinder, Jugendliche und junge Volljährige, die {3} familiärer und anderer Probleme Hilfe benötigen.",
+   "Bis zu zwanzig Mädchen und Jungen werden {4} dem kommenden Jahr die Welt des Theaters kennenlernen. {5} Ende des Projekts werden die Nachwuchsschauspieler bei einem Theaterfestival auftreten, was sicher ein Höhepunkt für alle Teilnehmer sein wird. Geleitet wird die Gruppe vom Schauspieler Wolfgang Neuhausen. Er arbeitet mit dem Jugendzentrum zusammen und wird von zwei Theaterpädagogen unterstützt. Allen Mitarbeitern ist {6} wichtig, dass die Kinder auf der Bühne Anerkennung für ihre Leistung bekommen. Ohne die finanzielle Unterstützung wäre das Vorhaben unmöglich, {7} bei der Stadt keine Gelder vorhanden waren.",
+   "Dieses Theaterprojekt ist nicht das erste, das gefördert wird. Im vergangenen Jahr erhielt das Theaterprojekt „Schiller - das wilde, freie Leben“ finanzielle Unterstützung. Allerdings ist nicht nur Geld wichtig: Der Verein kümmert sich auch {8}, die Projekte bekannt zu machen. In verschiedenen Theaterhäusern der Stadt werden Plakate aufgehängt, mit denen der Verein für das Jugendtheater wirbt. Man hofft, {9} diese Weise noch mehr Unterstützer zu finden. Auch unsere Leser können die Jugendlichen unterstützen: Aktuell sammelt das Jugendzentrum Spenden, {10} weitere Projekte finanzieren zu können. Außerdem werden für die Theaterproben und die Aufführungen noch ehrenamtliche Helfer gesucht."
+  ],
+  "bank": [
+   "aber",
+   "dazu",
+   "am",
+   "ab",
+   "auf",
+   "da",
+   "es",
+   "seit",
+   "darum",
+   "vor",
+   "trotz",
+   "sondern",
+   "um",
+   "wegen",
+   "ohne"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "sondern",
+    "g": "conj-pair"
+   },
+   {
+    "n": 2,
+    "answer": "seit",
+    "g": "conj"
+   },
+   {
+    "n": 3,
+    "answer": "wegen",
+    "g": "prep"
+   },
+   {
+    "n": 4,
+    "answer": "ab",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "answer": "am",
+    "g": "prep"
+   },
+   {
+    "n": 6,
+    "answer": "es",
+    "g": "pers-pron"
+   },
+   {
+    "n": 7,
+    "answer": "da",
+    "g": "wenn-als"
+   },
+   {
+    "n": 8,
+    "answer": "darum",
+    "g": "conj"
+   },
+   {
+    "n": 9,
+    "answer": "auf",
+    "g": "prep"
+   },
+   {
+    "n": 10,
+    "answer": "um",
+    "g": "prep"
+   }
+  ],
+  "label": "Theater für Kinder und Jugendliche"
+ },
+ {
+  "id": "b2-sprach2-02",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Im Restaurant",
+  "source": "quiz/2.html",
+  "heading": "Im Restaurants",
+  "text": [
+   "Eine unterhaltsame, schöne und gesellige Zeit. Das stellt man sich unter einem guten Essen vor. Störend wirkt da der anschauliche Erlebnisbericht der letzten Operation im Krankenhaus oder das Klingeln des Handys. Sowohl Gastgeber als Gast sollen alles dafür tun, dass das gemeinsame Essen Freude macht. Das Handy stellt man selbstverständlich ab. Das Essen beginnt, wenn der Gastgeber zur Serviette greift oder zum Gruß sein Glas erhebt. Besonders bei Kindern ein unbeliebtes Thema: die richtige Körperhaltung beim Essen.",
+   "Die Arme {1} nicht auf den Tisch und die Hände nicht unter den Tisch. Mal sitzt gerade, ohne unruhig hin und her zu rücken. Die Beine werden nebeneinander gestellt, nicht übereinander gelegt. Die Schuhe {2} in jedem Fall an. Nur keine Angst vor guten Restaurants mit ihrem Luxus! Denn je besser die Küche, umso aufmerksamer ist in der Regel das Personal. Doch schon bei der Anrede der Bedienung steht so {3} vor einem Problem.",
+   "Die Bedienung {4} „Fräulein“ an den Tisch zu rufen, ist in Zeiten der Gleichberechtigung veraltet. „Herr Ober“ oder„Bedienung“ ist {5} noch möglich, aber auch schon etwas ungewöhnlich. Am besten versucht man sich Blickkontakt zu verschaffen, um mit einem kleinen {6} mit der Hand den Kellner an den Tisch zu bitten. Zudem gibt es zwischen Gast und Service eine Zeichensprache. Schließt der Gast die Speisekarte und legt sie auf den Tisch, ist dies für den Kellner das Signal, die Bestellung aufzunehmen. Ist man mit dem Essen {7}, legt man das Besteck parallel nebeneinander auf den rechten Tellerrand.",
+   "Der Kellner wir dann abräumen. Macht man hingegen nur eine Pause, wird es gekreuzt oder offen auf den Teller gelegt. Beim Bezahlen ist {8} gefragt. Übernimmt ein Gastgeber die Kosten, macht er dies dem Kellner {9}. Ein „Bringen Sie mir bitte die Rechnung“ reicht da völlig aus. Möchte man hingegen getrennt bezahlen, {10} durchaus üblich ist, teilt man dies ebenfalls rechtzeitig der Bedienung mit. In Deutschland gibt man, je nach Zufriedenheit mit dem Service und der Höhe der Gesamtsumme zwischen drei und zehn Prozent Trinkgeld. Ist man mit dem Service unzufrieden gewesen, gibt man kein Trinkgeld."
+  ],
+  "bank": [
+   "als",
+   "behält",
+   "bereit",
+   "bleibt",
+   "dagegen",
+   "fertig",
+   "gehören",
+   "jeder",
+   "klar",
+   "mancher",
+   "mit",
+   "Takt",
+   "tipp",
+   "was",
+   "wink"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "gehören",
+    "g": "verb-form"
+   },
+   {
+    "n": 2,
+    "answer": "behält",
+    "g": "vocab"
+   },
+   {
+    "n": 3,
+    "answer": "mancher",
+    "g": "art-case"
+   },
+   {
+    "n": 4,
+    "answer": "mit",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "answer": "dagegen",
+    "g": "da-compound"
+   },
+   {
+    "n": 6,
+    "answer": "wink",
+    "g": "vocab"
+   },
+   {
+    "n": 7,
+    "answer": "fertig",
+    "g": "vocab"
+   },
+   {
+    "n": 8,
+    "answer": "Takt",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "klar",
+    "g": "vocab"
+   },
+   {
+    "n": 10,
+    "answer": "was",
+    "g": "rel-pron"
+   }
+  ],
+  "label": "Im Restaurants"
+ },
+ {
+  "id": "b2-sprach2-03",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Das Fahrrad: ernsthafte Konkurrenz fürs Auto?",
+  "source": "quiz/3.html",
+  "heading": "Das Fahrrad: ernsthafte Konkurrenz fürs Auto?",
+  "text": [
+   "Welches Fortbewegungsmittel, denken Sie, wird in Deutschland am häufigsten benutzt?",
+   "Natürlich das Automobil. Volkswagen, Porsche, Mercedes Benz, BMW, Audi: In {1} einem anderen Land gibt es so viele Automobilfabriken wie in Deutschland, spielt die Automobilindustrie eine so große Rolle. Nahezu jeder Haushalt verfügt über mindestens ein Auto, das Auto spielt im Leben der Deutschen eine große Rolle, sowohl als Fortbewegungsmittel zum Arbeitsplatz oder in den Urlaub als auch als Statussymbol: Zeig mir dein Auto und ich weiß, wer du bist.",
+   "Doch hat das Autofahren auch Schattenseiten. Mangelnde Bewegungsmöglichkeiten, gesundheitliche Probleme und Stress bringen zumindest in den Großstädten immer mehr Autofahrer dazu, sich vom Automobil freizumachen und {2} ein anderes Verkehrsmittel umzusteigen, das in dem Ruf steht, gesünder zu sein als das Auto: das Fahrrad. Nicht nur in der Freizeit, sondern auch auf dem Weg zum Arbeitsplatz wird das Rad benutzt. „Ich habe keine Lust, Morgen für Morgen im Stau zu stehen und Zeit zu verlieren“, sagt Bettina Meier (25): „Da ist es viel entspannender, auf den {3} gut ausgebauten Fahrradwegen an den im Stau wartenden Fahrzeugen {4} und ausgeruht am Arbeitsplatz anzukommen.“",
+   "Dass Fahrradfahren um einiges gesünder ist, als hinter dem Lenkrad zu sitzen, bestätigen auch die Mediziner. Wer Fahrrad fährt {5} zu sitzen, bringt seinen Blutkreislauf in Schwung, stärkt die Abwehrkräfte des Körpers und trainiert seinen Körper. Auch die Bewegung an der frischen Luft tut Menschen gut, die sich sonst die meiste Zeit {6} geschlossener Räume in Büros, Schulen oder Fabriken aufhalten {7}.",
+   "Auch die Geschäftswelt hat die Fahrradfahrer als Kunden entdeckt. Ein breites Angebot {8} Zubehör für Fahrräder von schicken Radfelgen über sportliche Mehrganggetriebe, mit denen Berge kein Problem mehr darstellen, bis zur Designer-Trinkflasche machen aus dem einfachen Fahrrad ein exklusives Fahrzeug. Und natürlich darf bei keinem Fahrradfahrer eine aufwändige Sicherheitsausstattung mehr fehlen: Schutzhelme, Ellenbogen- und Knieschützer, die das Fahrrad im Falle eines Unfalls fast so sicher wie einen Panzer machen {9}. Nur wenn es regnet - und das passiert in Deutschland leider nicht so selten -, {10} sind die Autoschlangen wieder länger. {11} einen praktischen Wetterschutz für Radfahrer haben die Geschäfte noch nicht im Angebot."
+  ],
+  "bank": [
+   "auf",
+   "kaum",
+   "vorbei",
+   "zumeist",
+   "dann",
+   "an",
+   "müssen",
+   "denn",
+   "sollen",
+   "innerhalb",
+   "statt",
+   "beinahe",
+   "vor",
+   "fast",
+   "dürfen",
+   "dafür"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "kaum",
+    "g": "vocab"
+   },
+   {
+    "n": 2,
+    "answer": "auf",
+    "g": "prep"
+   },
+   {
+    "n": 3,
+    "answer": "zumeist",
+    "g": "vocab"
+   },
+   {
+    "n": 4,
+    "answer": "vorbei",
+    "g": "vocab"
+   },
+   {
+    "n": 5,
+    "answer": "statt",
+    "g": "prep"
+   },
+   {
+    "n": 6,
+    "answer": "innerhalb",
+    "g": "prep"
+   },
+   {
+    "n": 7,
+    "answer": "müssen",
+    "g": "modal"
+   },
+   {
+    "n": 8,
+    "answer": "an",
+    "g": "prep"
+   },
+   {
+    "n": 9,
+    "answer": "sollen",
+    "g": "modal"
+   },
+   {
+    "n": 10,
+    "answer": "dann",
+    "g": "conj"
+   },
+   {
+    "n": 11,
+    "answer": "denn",
+    "g": "conj"
+   }
+  ],
+  "label": "Das Fahrrad: ernsthafte Konkurrenz fürs Auto?"
+ },
+ {
+  "id": "b2-sprach2-04",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Haustieren",
+  "source": "quiz/14.html",
+  "heading": "Ist der Umgang mit Haustieren gesund für Kleinkinder?",
+  "text": [
+   "Kleine Kinder, die in der Gesellschaft von Haustieren wie Hund und Katze leben, sind einer Studie aus Finnland zufolge seltener krank {1} Kinder in Haushalten ohne Tiere. Die Studie wurde in der {2} Woche in einem amerikanischen Fachmagazin veröffentlicht. Es wurden {3} keine Erklärungen für diese Tatsache geliefert, aber die Vermutung wurde geäußert, dass der Kontakt zu Hunden das Immunsystem der Kleinkinder stärke.",
+   "Hunde haben nämlich {4} die täglichen Spaziergänge draußen viel Kontakt zu möglichen Krankheitserregern und trainieren vielleicht so das Immunsystem der Kinder. Auch Katzen, die die Möglichkeit haben, nach draußen zu gehen, haben demnach {5} Wirkung auf die Gesundheit der Kinder, wenngleich in geringerem Maße. Für die Studie {6} in Finnland 397 Babys über den Zeitraum von der neunten Lebenswoche bis zu ihrem ersten Geburtstag beobachtet. Dabei hatten die mit Hund oder Katze aufwachsenden Kinder ein um 30 % {7} Risiko für Erkrankungen der Atemwege. Es fiel auf, dass bei diesen Kindern Ohrenentzündungen {8} auftraten.",
+   "Die Studie kommt daher zu dem Schluss, dass die Gesundheit von Kindern in Gesellschaft von Tieren {9} besser sei. Frühere Untersuchungen aus den USA hatten das genaue {10} der jetzigen Ergebnisse ergeben. Ob diese Unterschiede mit den unterschiedlichen Lebens- und Umweltbedingungen der beiden Länder zusammenhängen, ist noch unklar."
+  ],
+  "bank": [
+   "zwar",
+   "wurden",
+   "wie",
+   "weniger",
+   "waren",
+   "vergangenen",
+   "um",
+   "geringeres",
+   "Gegenteil",
+   "gegensatz",
+   "früheren",
+   "durch",
+   "dieselbe",
+   "deutlich",
+   "als"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "als",
+    "g": "wenn-als"
+   },
+   {
+    "n": 2,
+    "answer": "vergangenen",
+    "g": "verb-form"
+   },
+   {
+    "n": 3,
+    "answer": "zwar",
+    "g": "conj-pair"
+   },
+   {
+    "n": 4,
+    "answer": "durch",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "answer": "dieselbe",
+    "g": "vocab"
+   },
+   {
+    "n": 6,
+    "answer": "wurden",
+    "g": "aux"
+   },
+   {
+    "n": 7,
+    "answer": "geringeres",
+    "g": "vocab"
+   },
+   {
+    "n": 8,
+    "answer": "weniger",
+    "g": "comparison"
+   },
+   {
+    "n": 9,
+    "answer": "deutlich",
+    "g": "vocab"
+   },
+   {
+    "n": 10,
+    "answer": "Gegenteil",
+    "g": "vocab"
+   }
+  ],
+  "label": "Ist der Umgang mit Haustieren gesund für Kleinkinder?"
+ },
+ {
+  "id": "b2-sprach2-05",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Liebesgrüße aus der Kühltruhe",
+  "source": "quiz/48.html",
+  "heading": "Liebesgrüße aus der Kühltruhe",
+  "text": [
+   "Wer sich einen Mann angeln will, sollte einen Blick in dessen Tiefkühlfach werfen. Einer Studie zufolge kann man {1} des Inhalts des Tiefkühlfachs den Charakter seines Besitzers erkennen. Die Meinungsforscher unterscheiden fünf Kategorien {2} Single-Männern: den spontanen Typ, den Bequemen, den Kreativen, {3} den Cocktail- und den Gourmet-Typen. Am häufigsten gibt es in Deutschland den spontanen Typ. Er hat neben kompletten Gerichten auch tiefgekühlte Produkte wie Brokkoli Gemüse oder Putenfilet in der Truhe, {4} denen er eine Mahlzeit zusammenstellen kann. Dieser Typ liebt die Abwechslung auf dem Teller und auch sonst im Leben. Da wird es vermutlich auch in der Liebe nicht langweilig.",
+   "Hauptgewinn für jede Frau ist aber der Gourmet-Typ. In seinem Tiefkühlfach liegen Produkte wie Garnelen, Muscheln oder Ente. Dieser Typ liebt es, Frauen zu verwöhnen. Der Nachteil liegt {5} der Hand: Dieser Typ Single-Mann ist selten.",
+   "Was man in der Tiefkühltruhe von bequemen Single-Männern findet, kann man leicht erraten, denn diese Männer haben gar keine Lust zu kochen. Ihnen ist es sogar zu {6}, zwei Tüten zu öffnen statt nur einer. {7} kaufen diese Männer an den häufigsten kompletten Gerichten, die sie nur noch in die Mikrowelle oder den Backofen stellen müssen. Aber ob sie so das Herz einer Frau erobern können? Zumindest Frauen sehen das wohl {8} skeptisch. Doch egal, {9} welcher Kategorie ein Mann gehört - eines haben alle gemeinsam: Sie kaufen immer mehr Tiefkühlkost. Warum das so ist, kann die Studie nicht beantworten - da kann man nur raten: Einige haben vermutlich wenig Zeit zum Kochen, andere {10} eher keine Lust. Dabei wäre das doch der beste Weg, um eine Frau zu erobern."
+  ],
+  "bank": [
+   "anhand",
+   "anstrengend",
+   "auf",
+   "aus",
+   "eher",
+   "fast",
+   "folglich",
+   "in",
+   "kaum",
+   "langweilig",
+   "sowie",
+   "von",
+   "wegen",
+   "wohl",
+   "zu"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "anhand",
+    "g": "vocab"
+   },
+   {
+    "n": 2,
+    "answer": "von",
+    "g": "prep"
+   },
+   {
+    "n": 3,
+    "answer": "sowie",
+    "g": "vocab"
+   },
+   {
+    "n": 4,
+    "answer": "aus",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "answer": "auf",
+    "g": "prep"
+   },
+   {
+    "n": 6,
+    "answer": "anstrengend",
+    "g": "vocab"
+   },
+   {
+    "n": 7,
+    "answer": "folglich",
+    "g": "conj"
+   },
+   {
+    "n": 8,
+    "answer": "eher",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "zu",
+    "g": "prep"
+   },
+   {
+    "n": 10,
+    "answer": "wohl",
+    "g": "vocab"
+   }
+  ],
+  "label": "Liebesgrüße aus der Kühltruhe"
+ },
+ {
+  "id": "b2-sprach2-06",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Braunbären",
+  "source": "quiz/49.html",
+  "heading": "Das Schicksal des Braunbären",
+  "text": [
+   "Klimatische Veränderungen seit der letzten Kaltzeit könnten für den stetigen Rückgang der Braunbären Zahl in Europa verantwortlich sein. Wie eine aktuelle Studie nahelegt, vor allem steigende Wintertemperaturen {1} der vergangen 12000 Jahre die Fortpflanzungsrate der Tiere verringert, was entscheidend zu deren Verschwinden beigetragen hat. Zudem wurden durch die Klimaveränderung größere Fliehen für den Ackerbau nutzbar. {2} wurde der Lebensraum der Tiere verkleinert. Es ist längst unumstritten, {3} das Verschwinden der der Braunbären mit der Landnutzung durch den Menschen zusammenhängt.",
+   "Ein internationales Experten Team untersuchte nun die Rolle des Klimas beim Rückgang der Bären zahl. In den letzten Jahren ist Winter Temperatur in weiten Teilen Europas {4} zwei bis vier Grad angestiegen. In der Folge bekamen die Braunbären weniger {5}, und ihre Zahl schrumpfte.",
+   "Der Grund {6} ist, dass Braunbären bei steigenden Wintertemperaturen in mehr Energie für ihre Winterruhe verbrauchen. Braunbärenweibchen benötigen ihre Energie Reserven auch für die Fortpflanzung, {7} sie bringen im Winter ihre Jungen zur Welt. Wird mehr Energie für die Winterruhe verbraucht, bleibt nicht so viel für die Fortpflanzung übrig, und gibt es weniger Nachwuchs. steigende Wintertemperaturen könnten auch in direkt für das Schicksal des Braunbären wörtlich gewesen sein. Wärmer Winter begünstigten nämlich auch die menschlichen {8} in die Naturlandschaften und damit in den Lebensraum der Braunbären. Am Ende der letzten Eiszeit war der Braunbär {9} überall in Europa heimlich großes Aussterben gab es in Südwesteuropa vor 70 7 bis 0 Jahren. Richtig bergab {10} es mit dem Braunbären aber vor etwa Jahre, als sich verringerte."
+  ],
+  "bank": [
+   "während",
+   "vorkommen",
+   "um",
+   "sowie",
+   "sodass",
+   "noch",
+   "nachkommen",
+   "kam",
+   "ging",
+   "eingriffe",
+   "denn",
+   "dass",
+   "dafür",
+   "dadurch",
+   "begriffe"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "während",
+    "g": "conj"
+   },
+   {
+    "n": 2,
+    "answer": "dadurch",
+    "g": "da-compound"
+   },
+   {
+    "n": 3,
+    "answer": "dass",
+    "g": "conj"
+   },
+   {
+    "n": 4,
+    "answer": "um",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "answer": "nachkommen",
+    "g": "verb-form"
+   },
+   {
+    "n": 6,
+    "answer": "dafür",
+    "g": "da-compound"
+   },
+   {
+    "n": 7,
+    "answer": "denn",
+    "g": "conj"
+   },
+   {
+    "n": 8,
+    "answer": "eingriffe",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "noch",
+    "g": "conj-pair"
+   },
+   {
+    "n": 10,
+    "answer": "ging",
+    "g": "vocab"
+   }
+  ],
+  "label": "Das Schicksal des Braunbären"
+ },
+ {
+  "id": "b2-sprach2-07",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Ausbildung",
+  "source": "quiz/50.html",
+  "heading": "Ausbildung mit über 30",
+  "text": [
+   "Die gelernte Krankenschwester Jaqueline Delgado drückt mit 38 Jahren noch einmal die Schulbank. {1} sie hat sich für einen beruflichen Neustart entschieden. Da ihr früherer Beruf ihr keinen Spaß mehr machte, begann sie eine Berufsausbildung bei der Polizei. Ihr Ziel: Sie {2} in den Streifendienst gehen. Mit 30 noch einmal einen neuen Job zu erlernen — lange Zeit war das kaum möglich. Arbeitgeber suchten nur junge Berufseinsteiger. {3} es heute in vielen Branchen aber an Nachwuchs fehlt, geben sie öfter auch Älteren eine {4}.",
+   "Thomas Neuendorfer, der stellvertretende Sprecher der Polizei Berlin, erklärt, {5} sein Arbeitgeber gerne Altere ausbildet: „Sie haben in ihrem Berufsleben Erfahrungen gesammelt, die der Polizei und auch den Bürgern der Stadt zu Gute kommen“. Sie seien häufig emotional reifer, außerdem bereit, Verantwortung zu {6}, und motiviert, die Ausbildung erfolgreich abzuschließen. Zudem {7} sie die Jüngeren unterstützen und ihnen als Vorbild dienen. Davon profitierten dann auch die Arbeitgeber. Gegen die Einstellung von Älteren spreche nur. dass sie dem Unternehmen kürzer vor {8} stehen. {9} haben ältere Azubis in vielen Bereichen Möglichkeiten: in kaufmännischen oder in gewerblich-technischen im Gesundheitswesen vor allem in der Gastronomie. Wenn das Azubi-Gehalt nicht für den Lebensunterhalt reicht, hilft die Arbeitsagentur. Der Betrag wird dabei nicht nach dem Alter festgelegt, {10} es wird der individuelle, konkrete Bedarf ermittelt. Im August schließt Delgado ihre Ausbildung ab. In dem künftigen Polizei—Job wird Sie ihr medizinisches Wissen, ihre Menschenkenntnis sowie ihre spanischen und englischen Sprachkenntnisse wohl gut gebrauchen können."
+  ],
+  "bank": [
+   "auswahl",
+   "Chance",
+   "da",
+   "dagegen",
+   "denn",
+   "durften",
+   "könnten",
+   "möchte",
+   "sollte",
+   "sondern",
+   "trotzdem",
+   "übernehmen",
+   "Verfügung",
+   "warum",
+   "ziehen"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "denn",
+    "g": "conj"
+   },
+   {
+    "n": 2,
+    "answer": "möchte",
+    "g": "konj2"
+   },
+   {
+    "n": 3,
+    "answer": "da",
+    "g": "conj"
+   },
+   {
+    "n": 4,
+    "answer": "Chance",
+    "g": "vocab"
+   },
+   {
+    "n": 5,
+    "answer": "warum",
+    "g": "question-word"
+   },
+   {
+    "n": 6,
+    "answer": "übernehmen",
+    "g": "verb-form"
+   },
+   {
+    "n": 7,
+    "answer": "könnten",
+    "g": "konj2"
+   },
+   {
+    "n": 8,
+    "answer": "Verfügung",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "trotzdem",
+    "g": "conj"
+   },
+   {
+    "n": 10,
+    "answer": "sondern",
+    "g": "conj-pair"
+   }
+  ],
+  "label": "Ausbildung mit über 30"
+ },
+ {
+  "id": "b2-sprach2-08",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Skipiste",
+  "source": "quiz/51.html",
+  "heading": "Die wichtigsten Regeln auf der Skipiste",
+  "text": [
+   "Wer beim Skifahren fahrlässig einen anderen Sportler verletzt oder gefährdet, muss auch mit rechtlichen Folgen {1}. Das Strafgesetzbuch ist sowohl auf der Straße als auch auf der Piste {2}. Laut Gesetz gibt es Freiheitsstrafen bis zu 3 Monaten oder eine entsprechende Geldstrafe. Bei schwerer Körperverletzung sieht das Gesetz Freiheitsstrafen bis zu 6 Monaten {3}.",
+   "Der deutsche Skiverband hat eine Pistenordnung erarbeitet, die bei gerichtlichen Entscheidungen angewandt wird. Jeder Wintersportler {4} diese Regeln kennen: Jeder Skifahrer muss sich stets {5} verhalten, dass er keinen anderen gefährdet oder schädigt. Er muss die Zeichen und Hinweisschilder an der Piste kennen und beachten. Er muss die eigene Geschwindigkeit und Fahrweise seinem Können und dem Gelände sowie den herrschenden Wetterverhältnissen {6}.",
+   "Ein von hinten kommendem Skifahrer muss seine Fahrspur so wählen, dass er vor ihm fahrende Skifahrer nicht gefährdet. Überholen darf man rechts oder links, {7} immer in einem Abstand, der dem überholten Skifahrer genug Raum für seine Bewegungen lässt. Aufsteigende Skifahrer dürfen nur den {8} einer Abfahrtstrecke benützen. Dasselbe gilt für einen Skifahrer, der zu Fuß absteigt. Bei schlechten Sichtverhältnissen ist die Benutzung des Pistenrands verboten und der Skifahrer muss diesen verlassen. Niemand sollte sich an unübersichtlichen oder engen Stellen aufhalten. Gestürzte Skifahrer müssen eine solche {9} so schnell wie möglich freimachen. Bei Unfällen ist jeder zur Hilfeleistung verpflichtet. Jeder Zeuge oder Verantwortliche muss bei einem Unfall außerdem seine Personalie {10}. Durch Beachtung dieser Regeln ist die Sicherheit auf den Pisten deutlich gestiegen."
+  ],
+  "bank": [
+   "zwar",
+   "vorsehen",
+   "stelle",
+   "sollte",
+   "so",
+   "rechnen",
+   "Rand",
+   "kann",
+   "gültig",
+   "gelten",
+   "einordnen",
+   "darf",
+   "anpassen",
+   "angeben",
+   "allerdings"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "rechnen",
+    "g": "verb-form"
+   },
+   {
+    "n": 2,
+    "answer": "gültig",
+    "g": "vocab"
+   },
+   {
+    "n": 3,
+    "answer": "vorsehen",
+    "g": "verb-form"
+   },
+   {
+    "n": 4,
+    "answer": "sollte",
+    "g": "modal"
+   },
+   {
+    "n": 5,
+    "answer": "so",
+    "g": "vocab"
+   },
+   {
+    "n": 6,
+    "answer": "anpassen",
+    "g": "verb-form"
+   },
+   {
+    "n": 7,
+    "answer": "allerdings",
+    "g": "conj"
+   },
+   {
+    "n": 8,
+    "answer": "Rand",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "stelle",
+    "g": "vocab"
+   },
+   {
+    "n": 10,
+    "answer": "angeben",
+    "g": "verb-form"
+   }
+  ],
+  "label": "Die wichtigsten Regeln auf der Skipiste"
+ },
+ {
+  "id": "b2-sprach2-09",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Jugend diskutiert",
+  "source": "quiz/52.html",
+  "heading": "Jugend diskutiert - mach mit!",
+  "text": [
+   "Den Wettbewerber „Jugend diskutiert“ gibt es bereits {1} Herbst 2002. Für das kommende Jahr werden nun wieder Schülerinnen und Schüler gesucht, die an dem Wettbewerb teilnehmen möchten. {2} immer bereiten sich die Teilnehmer dann im Unterricht auf „Jugend diskutiert“ vor. Du fragst dich, {3} du teilnehmen solltest? Ganz einfach: „Jugend diskutiert“ bringt dich weiter! Sich einmischen, mitreden, überzeugen - bei der Vorbereitung im Unterricht trainierst du viele Fähigkeiten, die dir in der Schule und im Alltag helfen. Im Austausch mit den anderen entwickelst du deine Persönlichkeit weiter und profitierst langfristig. {4} bietet dir „Jugend diskutiert“ die Chance, im Wettstreit mit anderen weiterzukommen. Zuerst werden die besten einer Schule ermittelt, die {5} Regionalwettbewerben teilnehmen. Die Sieger der Regionalwettbewerbe treten im Bundesfinale an. {6} Preise kann man professionelle Trainings gewinnen. {7} „Jugend diskutiert“ kannst du viel lernen. Du hast bessere Chancen im Unterricht und bei Referaten, denn du trainierst, frei zu sprechen und Dinge anschaulich und verständlich zu beschreiben. Du gewinnst mehr Selbstbewusstsein, {8} du lernst, wie man das Wort ergreift und auf sich aufmerksam macht. Du kannst überzeugen, da du eigene Argumente finden und die Argumente anderer genau prüfen kannst. Die Sichtweisen der anderen zeigen dir darüber hinaus, {9} du vielleicht selbst noch nicht gesehen hast. Du überzeugst bei Auftritten, Prüfungen und Bewerbungen, da du sicher auftrittst. {10} das alles im Unterricht gelernt hat, kann gemeinsam mit anderen viel bewegen! Schließlich ist der Wettbewerb „Jugend diskutiert“ auch eine Chance, Jugendliche aus ganz Deutschland kennenzulernen und neue Freundschaften zu knüpfen.",
+   "Weitere Informationen zu Anmeldung und Teilnahme gibt es im Internet."
+  ],
+  "bank": [
+   "als",
+   "an",
+   "außerdem",
+   "bei",
+   "darunter",
+   "die",
+   "nachdem",
+   "obwohl",
+   "seit",
+   "vor",
+   "warum",
+   "was",
+   "weil",
+   "wer",
+   "wie"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "seit",
+    "g": "conj"
+   },
+   {
+    "n": 2,
+    "answer": "wie",
+    "g": "conj"
+   },
+   {
+    "n": 3,
+    "answer": "warum",
+    "g": "question-word"
+   },
+   {
+    "n": 4,
+    "answer": "außerdem",
+    "g": "conj"
+   },
+   {
+    "n": 5,
+    "answer": "an",
+    "g": "prep"
+   },
+   {
+    "n": 6,
+    "answer": "als",
+    "g": "wenn-als"
+   },
+   {
+    "n": 7,
+    "answer": "bei",
+    "g": "prep"
+   },
+   {
+    "n": 8,
+    "answer": "weil",
+    "g": "conj"
+   },
+   {
+    "n": 9,
+    "answer": "was",
+    "g": "rel-pron"
+   },
+   {
+    "n": 10,
+    "answer": "wer",
+    "g": "question-word"
+   }
+  ],
+  "label": "Jugend diskutiert - mach mit!"
+ },
+ {
+  "id": "b2-sprach2-10",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Manipulierte Bilder",
+  "source": "quiz/53.html",
+  "heading": "Manipulierte Bilder",
+  "text": [
+   "Im Internet, in sozialen Netzwerken und der Werbung werden wir mit einer {1} von Fotos konfrontiert. Klar ist: Viele von ihnen sind keine wirklichen Originale, Bildbearbeitungsprogramme machen es sogar für Laien {2}. einfach, Fotos zu verändern Meist sind die Manipulationen harmlos, {3} die Möglichkeiten der Bildbearbeitung lassen Sich natürlich auch für Betrügereien oder Meinungsmache missbrauchen. In diesem Zusammenhang {4} sich die Frage, inwieweit Betrachtern solche Manipulationen auffallen. Können Sie erkennen, dass an einem Bild etwas merkwürdig ist, oder sogar die manipulierte Stelle finden {5} Fragen sind nun Forscher der University of Warwick (UK) nachgegangen. Sie entwickelten dazu ein Online-Testsystem, bei dem die Teilnehmer den manipulierten Bereich auf Fotos erkennen sollten. Die Auswertungen ergaben: Die {6} Teilnehmer waren nur eher zufällig in der Lage, ein manipuliertes Bild zu identifizieren. Oft hatten sie das vage Gefühl, dass mit einem der Bilder etwas nicht stimmt.",
+   "Nur in 454 Prozent der Fälle konnten sie tatsächlich. {7} bestimmen, wo das Bild verändert worden war. Selbst ein falscher Schattenwurf oder andere {8} Abweichungen wurden nicht besser erkannt als nachvollziehbare Manipulationen wie beispielsweise künstliche Farbveränderungen. Bilder haben einen starken Einfluss auf unsere Erinnerungen, so die Forscher. Können Menschen also nicht zwischen echten und gefälschten Details auf Fotos, {9} so können manipulierte Bilder entscheidend beeinflussen, woran wir uns zu erinnern glauben. Die Ergebnisse dokumentierten {10} Wir können recht leicht auf Fake-Fotos und damit auch auf ihre manipulierten Botschaften reinfallen. Aufbauend auf ihren Ergebnissen wollen die Forscher nun konkrete Ratschläge erarbeiten, die dem Betrachter helfen sollen, Fotomanipulationen besser zu erkennen."
+  ],
+  "bank": [
+   "aber",
+   "abgrenzen",
+   "als",
+   "diesen",
+   "Flut",
+   "korrekt",
+   "meisten",
+   "recht",
+   "reisend",
+   "somit",
+   "stellt",
+   "unlogische",
+   "unterscheiden",
+   "verschieden",
+   "zwar"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "Flut",
+    "g": "vocab"
+   },
+   {
+    "n": 2,
+    "answer": "recht",
+    "g": "vocab"
+   },
+   {
+    "n": 3,
+    "answer": "aber",
+    "g": "conj"
+   },
+   {
+    "n": 4,
+    "answer": "stellt",
+    "g": "vocab"
+   },
+   {
+    "n": 5,
+    "answer": "diesen",
+    "g": "art-case"
+   },
+   {
+    "n": 6,
+    "answer": "meisten",
+    "g": "verb-form"
+   },
+   {
+    "n": 7,
+    "answer": "korrekt",
+    "g": "vocab"
+   },
+   {
+    "n": 8,
+    "answer": "unlogische",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "unterscheiden",
+    "g": "verb-form"
+   },
+   {
+    "n": 10,
+    "answer": "somit",
+    "g": "vocab"
+   }
+  ],
+  "label": "Manipulierte Bilder"
+ },
+ {
+  "id": "b2-sprach2-11",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Haustieren",
+  "source": "quiz/54.html",
+  "heading": "Ist der Umgang mit Haustieren gesund für Kleinkinder?",
+  "text": [
+   "Kleine Kinder, die in der Gesellschaft von Haustieren wie Hund und Katze leben, sind einer Studie aus Finnland zufolge seltener krank {1} Kinder in Haushalten ohne Tiere. Die Studie wurde in der {2} Woche in einem amerikanischen Fachmagazin veröffentlicht. Es wurden {3} keine Erklärungen für diese Tatsache geliefert, aber die Vermutung wurde geäußert, dass der Kontakt zu Hunden das Immunsystem der Kleinkinder stärke.",
+   "Hunde haben nämlich {4} die täglichen Spaziergänge draußen viel Kontakt zu möglichen Krankheitserregern und trainieren vielleicht so das Immunsystem der Kinder. Auch Katzen, die die Möglichkeit haben, nach draußen zu gehen, haben danach {5} Wirkung auf die Gesundheit der Kinder, wenngleich in geringerem Maße. Für die Studie {6} in Finnland 397 Babys über den Zeitraum von der neunten bis zu ihrem ersten Geburtstag beobachtet. Dabei hatten die mit Hund oder Katze aufwachsenden Kinder ein um 30 % {7} Risiko für Erkrankungen der Atemwege. Es fiel auf, dass bei diesen Kindern Ohrenentzündungen {8} auftraten.",
+   "Die Studie kommt daher zu dem Schluss, dass die Gesundheit von Kindern in Gesellschaft von Tieren {9} besser sei. Frühere Untersuchungen aus den USA hatten das genaue {10} der jetzigen Ergebnisse ergeben. Ob diese Unterschiede mit den unterschiedlichen Lebens- und Umweltbedingungen der beiden Länder zusammenhingen, ist noch unklar."
+  ],
+  "bank": [
+   "zwar",
+   "wurden",
+   "wie",
+   "weniger",
+   "waren",
+   "vergangenen",
+   "um",
+   "geringeres",
+   "Gegenteil",
+   "gegensatz",
+   "früheren",
+   "durch",
+   "dieselbe",
+   "deutlich",
+   "als"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "als",
+    "g": "wenn-als"
+   },
+   {
+    "n": 2,
+    "answer": "vergangenen",
+    "g": "verb-form"
+   },
+   {
+    "n": 3,
+    "answer": "zwar",
+    "g": "conj-pair"
+   },
+   {
+    "n": 4,
+    "answer": "durch",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "answer": "dieselbe",
+    "g": "vocab"
+   },
+   {
+    "n": 6,
+    "answer": "wurden",
+    "g": "aux"
+   },
+   {
+    "n": 7,
+    "answer": "geringeres",
+    "g": "vocab"
+   },
+   {
+    "n": 8,
+    "answer": "weniger",
+    "g": "comparison"
+   },
+   {
+    "n": 9,
+    "answer": "deutlich",
+    "g": "vocab"
+   },
+   {
+    "n": 10,
+    "answer": "Gegenteil",
+    "g": "vocab"
+   }
+  ],
+  "label": "Ist der Umgang mit Haustieren gesund für Kleinkinder?"
+ },
+ {
+  "id": "b2-sprach2-12",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Schwarzarbeit",
+  "source": "quiz/55.html",
+  "heading": "Schwarzarbeit kann teuer werden",
+  "text": [
+   "Schnäppchen machen, um Rabatte feilschen: Wer billig einkauft, gilt als clever. Vorsicht ist jedoch bei Aufträgen an Schwarzarbeiter geboten. Denn schnell zahlt der Kunde drauf, {1} - wie durch das illegale Arbeitsverhältnis erhofft - Geld zu sparen. Rund ums Haus ist nicht {2} Gelegenheit so günstig, wie sie anfangs scheint: Schwarzarbeit etwa ist nicht nur verboten, sondern es gibt auch ein finanzielles Argument {3} illegale Arbeiter: Oftmals rechnet sich der Dienst gegen Barzahlung gar nicht. „Abgesehen {4}, dass es strafbar ist, Schwarzarbeiter zu beschäftigen, nimmt der Auftraggeber handfeste steuerliche Nachteile in Kauf', warnt Dirk Witte, Steuerberater aus Wildeshausen in Niedersachsen. Wer eine Putzhilfe beschäftigt, kann die Steuerlast auch auf legalem Weg spürbar senken. Auch für die Modernisierung, Renovierung und Sanierung der Wohnung gibt es einen Steuernachlass, allerdings nur für legale Arbeiten. “Das Finanzamt {5} eine ordentliche Rechnung und einen Überweisungsbeleg sehen„.",
+   "Barzahler können daher nichts von der Steuer absetzen. Noch schwerer fällt ins Gewicht, dass ein Kunde seine Haftungsansprüche aufs Spiel setzt, wenn er vordergründig ein paar Euro sparen möchte. Denn mängelfreie Bauten {6} eher die Ausnahme. Und ob ein Kunde die Beseitigung von Mängeln gerichtlich gegen einen Schwarzarbeiter durchsetzen kann, ist von Fall zu Fall zu prüfen. Im Prinzip muss man aber damit rechnen, die Ansprüche zu verlieren. Ebenso dürften Verbraucher leer {7}, wenn beim Bauen etwas zu Bruch geht. Ein ordentlicher Handwerker hat für {8} Fälle eine Haftpflichtversicherung. Richtig teuer werden können auch Unfälle, bei denen sich der illegale Helfer verletzt. Dann zahlen weder Krankenversicherung noch Unfallkasse. Fällt etwa ein Arbeiter vom Gerüst und ist danach dauerhaft querschnittsgelähmt, dann wird der Kunde dafür sein Leben lang zahlen. Die Folgen von Schwarzarbeit lassen sich mit dem Dominoprinzip beschreiben: Fliegt die illegale Beschäftigung auf, dann {9} es gleich mehrere Behörden mit. Post gibt es dann vom Finanzamt, der Staatsanwaltschaft und den Sozialversicherungsträgern. Dann braucht der Auftraggeber {10} einen Anwalt. Und der kostet natürlich auch wieder Geld."
+  ],
+  "bank": [
+   "alles",
+   "anstatt",
+   "ausgehen",
+   "bekommen",
+   "bilden/wechseln",
+   "dagegen",
+   "davon",
+   "gegen",
+   "höchstens",
+   "jede",
+   "meistens",
+   "solche",
+   "um",
+   "will",
+   "wünscht"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "anstatt",
+    "g": "prep"
+   },
+   {
+    "n": 2,
+    "answer": "jede",
+    "g": "art-case"
+   },
+   {
+    "n": 3,
+    "answer": "gegen",
+    "g": "prep"
+   },
+   {
+    "n": 4,
+    "answer": "davon",
+    "g": "da-compound"
+   },
+   {
+    "n": 5,
+    "answer": "will",
+    "g": "modal"
+   },
+   {
+    "n": 6,
+    "answer": "bilden/wechseln",
+    "g": "vocab"
+   },
+   {
+    "n": 7,
+    "answer": "ausgehen",
+    "g": "verb-form"
+   },
+   {
+    "n": 8,
+    "answer": "solche",
+    "g": "art-case"
+   },
+   {
+    "n": 9,
+    "answer": "bekommen",
+    "g": "verb-form"
+   },
+   {
+    "n": 10,
+    "answer": "meistens",
+    "g": "vocab"
+   }
+  ],
+  "label": "Schwarzarbeit kann teuer werden"
+ },
+ {
+  "id": "b2-sprach2-13",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Handschrift",
+  "source": "quiz/56.html",
+  "heading": "wie Handschrift wieder cool wird",
+  "text": [
+   "Mit dem sogenannten SMS-Daumen erbringen Kinder heutzutage Höchstleistungen, Das Handgelenk hingegen schmerzt schnell, {1} Schreiben mit der Hand ungewohnt ist. Kinder haben damit in der Schule {2} mehr Probleme. Dennoch gibt es einen neuen Trend, der mit Handschrift zu {3} hat: Unter dem Hashtag Lettering finden sich auf Instagram über zwölf Millionen Beiträge, Beim Lettering werden Buchstaben auf kunstvolle weise gezeichnet und danach dekoriert.",
+   "Vom klassischen Schönschreiben, wie es früher unterrichtet und von einigen auch gefürchtet {4}, ist das alles weit entfernt, die Verbindung {5} Schrift und Bild lässt sich auch im Alltag anwenden. Erfahrungen {6} hat auch die Wiener Designerin Nina Holler gemacht, die Schrift Workshops für Kinder und Erwachsene anbietet. Auf {7} Weise vermittelt die Künstlerin das Thema Schrift aus unterschiedlichen Zeitepochen bis hin zum handgezeichneten modernen Alphabet. So weil sie dem persönlichen sprachlichen Ausdruck wieder mehr Tiefe verleihen. der Rhythmus Künstlerin ist es ein Anliegen, {8} Kinder die Freude am Schreiben wieder entdecken, die Schülerinnen und Schüler lernen durch Lettering nebenbei auch, coole Einladungen und Logos zu {9}.",
+   "Der Rhythmus mache den individuellen Ausdruck beim Schreiben mit der Hand aus. Es nütze Wenig, an einzeln Elemente Von Buchstaben schreiben, bis ihnen das flüssig von der Hand {10}. So wird die Feinmotorik wieder gestärkt, die vielen Kindern abhandengekommen ist. Gerade Jugendlichen im Alter zwischen 13 und 15 Jahren biete die Auseinandersetzung mit Schrift eine Möglichkeit, die eigene Handschrift zu beurteilen und zu entwickeln. So sollen sie neue Wege finden, um sich auszudrücken."
+  ],
+  "bank": [
+   "damit",
+   "das",
+   "dass",
+   "Figuren",
+   "für",
+   "geht",
+   "gestalten",
+   "immer",
+   "nie",
+   "spielerische",
+   "suchen",
+   "tun",
+   "von",
+   "weil",
+   "wurde"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "weil",
+    "g": "conj"
+   },
+   {
+    "n": 2,
+    "answer": "immer",
+    "g": "vocab"
+   },
+   {
+    "n": 3,
+    "answer": "tun",
+    "g": "vocab"
+   },
+   {
+    "n": 4,
+    "answer": "wurde",
+    "g": "aux"
+   },
+   {
+    "n": 5,
+    "answer": "von",
+    "g": "prep"
+   },
+   {
+    "n": 6,
+    "answer": "damit",
+    "g": "conj"
+   },
+   {
+    "n": 7,
+    "answer": "spielerische",
+    "g": "vocab"
+   },
+   {
+    "n": 8,
+    "answer": "dass",
+    "g": "conj"
+   },
+   {
+    "n": 9,
+    "answer": "gestalten",
+    "g": "verb-form"
+   },
+   {
+    "n": 10,
+    "answer": "geht",
+    "g": "vocab"
+   }
+  ],
+  "label": "Wie Handschrift wieder cool wird"
+ },
+ {
+  "id": "b2-sprach2-14",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Schulweg",
+  "source": "quiz/57.html",
+  "heading": "Sicherer Schulweg",
+  "text": [
+   "Kinder sind oft mit dem Straßenverkehr überfordert, {1} ist es wichtig, dass sich Eltern und Bezugspersonen den besten Schulweg überlegen und mit ihren Kindern üben. {2} immer ist der kürzeste Weg auch der ungefährlichste. Zum Üben sollte man sich Zeit nehmen und sich voll auf das Kind {3}. Eltern sollten im Verkehr immer auch an ihre Vorbildfunktion denken: Verkehrsregeln nicht nur erklären, sondern sich auch {4} daranhalten. Wegen ihrer geringeren Körpergröße haben Kinder ein anderes Sichtfeld als Erwachsene. Dessen müssen sich die Erwachsenen bewusst sein.",
+   "Manchmal ist es {5}, wenn die Großen sich von ihren Kindern erzählen lassen, was diese sehen Um das Kind langsam an den Schulweg zu gewöhnen, sollte es anfangs nur das letzte Stück allein gehen. Diese Strecke kann man dann Schritt {6} Schritt verlangen. Dasselbe gilt für den Nachhauseweg. Auch ist es sinnvoll, zu Schulbeginn nochmals kurz und klar die wichtigsten Regeln für das {7} im Straßenverkehr mit den Kindern zu wiederholen.",
+   "Wenn der Schulweg kein Problem mehr darstellt, kann man noch mögliche {8} Situationen besprechen. Wie zum Beispiel „Was machst du, wenn der Gehweg gesperrt ist?“ oder Was tust du, wenn die Ampel ausgefallen ist? oder Was machst du, wenn auf der anderen Straßenseite jemand nach dir ruft oder jemand bei Rot über die Kreuzung rennt?„. So lernt das Kind, sich {9} im Straßenverkehr zu verhalten und selbstständig {10} zu finden. Und die Erwachsenen können sicher sein, dass ihr Kind zumindest auf die Standardsituationen vorbereitet ist."
+  ],
+  "bank": [
+   "bemühen",
+   "für",
+   "deshalb",
+   "doch",
+   "hilfreich",
+   "konzentrieren",
+   "kritische",
+   "Lösungen",
+   "nicht",
+   "probleme",
+   "schon",
+   "selbst",
+   "statt",
+   "selbstbewusst",
+   "verhalten"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "deshalb",
+    "g": "conj"
+   },
+   {
+    "n": 2,
+    "answer": "nicht",
+    "g": "negation"
+   },
+   {
+    "n": 3,
+    "answer": "konzentrieren",
+    "g": "verb-form"
+   },
+   {
+    "n": 4,
+    "answer": "selbst",
+    "g": "vocab"
+   },
+   {
+    "n": 5,
+    "answer": "hilfreich",
+    "g": "vocab"
+   },
+   {
+    "n": 6,
+    "answer": "für",
+    "g": "prep"
+   },
+   {
+    "n": 7,
+    "answer": "verhalten",
+    "g": "verb-form"
+   },
+   {
+    "n": 8,
+    "answer": "kritische",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "selbstbewusst",
+    "g": "vocab"
+   },
+   {
+    "n": 10,
+    "answer": "Lösungen",
+    "g": "verb-form"
+   }
+  ],
+  "label": "Sicherer Schulweg"
+ },
+ {
+  "id": "b2-sprach2-15",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Höflichkeit",
+  "source": "quiz/58.html",
+  "heading": "Höflichkeit",
+  "text": [
+   "‚Höflichkeit‘ gehört zu den Dingen, die allmählich verschwinden.„Drei von vier Deutschen {1} dieser Behauptung zu: Früher waren die Menschen höflicher, {2} einer Umfrage zufolge 75 Prozent der Befragten. Genauso viele denken, dass junge Leute zu wenig Respekt vor älteren Menschen haben. Ärgert sich da möglicherweise nur die ältere Generation über den Verlust überholter Umgangsformen? Keineswegs: Glaubt man der Studie, besteht der Wunsch {3} gewissen Höflichkeitsformen altersübergreifend.",
+   "Klare Spielregeln für ein höfliches {4} in einer immer weniger von Formalität und offiziellen Hierarchien geprägten Welt sucht man sie oft {5} Da wäre zum Beispiel die Frage nach dem Du oder Sie. {6} die Hälfte der Deutschen gibt zu, regelmäßig verunsichert zu sein, wie sie ihr Gegenüber ansprechen sollen. Während es jüngere Menschen zum Beispiel als normal oder sogar angenehm empfinden {7}, vom Kellner geduzt zu werden, kann es älteren Semestern den Restaurantbesuch vermiesen. Nur ein Viertel der Befragten kann sich damit anfreunden, besonders Ältere {8} sich am ungefragten Duzen. Über andere Umgangsformen herrscht hingegen Konsens bei Jung und Alt: Den Sitzplatz in der Bahn Älteren oder Schwangeren anzubieten, finden 94 Prozent wichtig. 95 Prozent legen Wert auf Pünktlichkeit.",
+   "Für immerhin 78 Prozent erfordert es die Höflichkeit, dass Männer Frauen die Tür aufhalten und ihnen den Vortritt {9}. Unhöflich finden es 91 Prozent, wenn jemand während einer Unterhaltung auf das Handy schaut. Angesichts von so viel Einigkeit über den angemessenen Umgang miteinander stellt sich freilich die Frage, warum so wenig davon im Alltag zu sehen ist. Wenn man weiß, was {10} gehört, kann es doch nicht so schwer sein, sich daran zu halten."
+  ],
+  "bank": [
+   "fein",
+   "gut",
+   "lassen",
+   "man",
+   "meinen",
+   "miteinander",
+   "mögen",
+   "nach",
+   "nacheinander",
+   "nehmen",
+   "sich",
+   "sinnlos",
+   "stimmen",
+   "stören",
+   "vergeblich"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "stimmen",
+    "g": "verb-form"
+   },
+   {
+    "n": 2,
+    "answer": "meinen",
+    "g": "art-case"
+   },
+   {
+    "n": 3,
+    "answer": "nach",
+    "g": "prep"
+   },
+   {
+    "n": 4,
+    "answer": "miteinander",
+    "g": "vocab"
+   },
+   {
+    "n": 5,
+    "answer": "vergeblich",
+    "g": "vocab"
+   },
+   {
+    "n": 6,
+    "answer": "gut",
+    "g": "vocab"
+   },
+   {
+    "n": 7,
+    "answer": "mögen",
+    "g": "modal"
+   },
+   {
+    "n": 8,
+    "answer": "stören",
+    "g": "verb-form"
+   },
+   {
+    "n": 9,
+    "answer": "lassen",
+    "g": "verb-form"
+   },
+   {
+    "n": 10,
+    "answer": "sich",
+    "g": "reflexive"
+   }
+  ],
+  "label": "Höflichkeit"
+ },
+ {
+  "id": "b2-sprach2-16",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Obst und Gemüse",
+  "source": "quiz/99.html",
+  "heading": "Obst und Gemüse",
+  "text": [
+   "Es ist erst 6 Uhr morgens, und draußen herrscht noch Dunkelheit {1} in der riesigen, hell erleuchteten Halle, in der sich Kisten mit Obst und Gemüse meterhoch stapeln, wird schon lange gearbeitet. Vor ein paar Stunden war hier noch viel mehr Betrieb, sagt Jens Rogall. Er {2} einen Berliner Großmarkt, auf dem Einkäufer von Supermärkten, Geschäften oder Restaurants frisches Obst und Gemüse besorgen.",
+   "Die Ware hat oft schon eine lange Reise zurückgelegt, bis sie auf dem Großmarkt {3}. Die meisten Früchte werden {4} auf dem Land-, Luft- oder Seeweg aus wärmeren Ländern nach Deutschland transportiert. Wenn die Ware per Schiff nach Europa gebracht wird, kommt sie in großen Seehäfen wie Rotterdam Oder Hamburg an. Von dort aus geht es mit dem Lastwagen weiter. Auf seinem Weg {5} das empfindliche Obst und Gemüse keinesfalls Schaden nehmen. ‚Nichts ist schlimmer {6} verdorbene Ware‘, sagt Rogall.",
+   "Auf dem Großmarkt schauen sich die Käufer alles {7} an. Für makellose Salatköpfe, Beeren und Kräuter zahlen sie höhere Preise, krumme Gurken oder verwachsene Kartoffeln {8} sie dagegen günstiger. Diese werden später nicht in Geschäften zum Verkauf angeboten, {9} direkt verarbeitet. ‚Es ist egal, wie Gurken aussehen, die ohnehin im Fertigsalat landen‘, erklärt Rogall. Wenn die Preisverhandlungen erfolgreich {10} sind, werden die Paletten voller Obst und Gemüse hinaus zu den Lieferwagen gebracht. Die Fahrer müssen dann zügig zu den Geschäften und Restaurants fahren, um die Ware abzuliefern."
+  ],
+  "bank": [
+   "erwerben",
+   "von",
+   "als",
+   "nämlich",
+   "darf",
+   "zu",
+   "wie",
+   "doch",
+   "sondern",
+   "abgeschlossen",
+   "sicher",
+   "sinnlos",
+   "leitet",
+   "genau",
+   "ankommt"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "doch",
+    "g": "vocab"
+   },
+   {
+    "n": 2,
+    "answer": "leitet",
+    "g": "verb-form"
+   },
+   {
+    "n": 3,
+    "answer": "ankommt",
+    "g": "vocab"
+   },
+   {
+    "n": 4,
+    "answer": "nämlich",
+    "g": "vocab"
+   },
+   {
+    "n": 5,
+    "answer": "darf",
+    "g": "modal"
+   },
+   {
+    "n": 6,
+    "answer": "als",
+    "g": "wenn-als"
+   },
+   {
+    "n": 7,
+    "answer": "genau",
+    "g": "vocab"
+   },
+   {
+    "n": 8,
+    "answer": "erwerben",
+    "g": "verb-form"
+   },
+   {
+    "n": 9,
+    "answer": "sondern",
+    "g": "conj-pair"
+   },
+   {
+    "n": 10,
+    "answer": "abgeschlossen",
+    "g": "verb-form"
+   }
+  ],
+  "label": "Obst und Gemüse"
+ },
+ {
+  "id": "b2-sprach2-17",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "TV-Bilder",
+  "source": "quiz/104.html",
+  "heading": "Wie TV-Bilder die Fantasie von Kindern prägen",
+  "text": [
+   "Werden Kinder und Jugendliche {1} brutale, von Gewalt geprägte Medieninhalte gewaltbereiter? Zumindest prägen Bilder aus Kino und Fernsehen massiv ihre Fantasie. Das zeigt eine Studie von Forschern der Universität Bonn. {2} allem Jungen scheinen für extrem gewalttätige Bilder empfänglich zu sein.",
+   "„Unsere Studie zeigt in der Tat, wie sehr Medienbilder inzwischen die Fantasie von Kindern beeinflussen“, erklärt Professor Volker Ladenthin von der Universität Bonn. „Also auch jene Fantasie, mit der sie ihr späteres Handeln planen.“ Ladenthin hat zusammen mit seinen Forscherkollegen untersucht, {3} Bilder in den Köpfen von Kindern herumgeistern. Die Wissenschaftler ließen nach Angaben knapp 300 Schüler der Klassenstufen 7 und 8 zu einem klassischen Märchenanfang einen Schluss schreiben. Die Fantasien der Jungen und Mädchen {4} sich deutlich: So beendeten Schüler ihre Märchen oft in waren Blutorgien. Die Schülerinnen {5} das Märchen dagegen meist gewaltfrei enden, verwendeten aber stattdessen gerne Anleihen an romantischen Fernsehsendungen. „Unsere Studie kann und will nicht nach den Ursachen von konkreten Gewaltverbrechen jugendlicher Täter fragen“, betont die an der Studie mitwirkende Medienwissenschaftlerin Jessica von Wülfing. Das Experiment zeige jedoch, {6} sehr Bilder aus den Medien die Vorstellungswelt {7} Jugendlichen prägen.",
+   "„Das ist eine gefährliche Entwicklung“, warnt Ladenthin, auf den die Idee zu dem Projekt zurückgeht: „In der Jugend lernt man das Vokabular, {8} dem man die Welt begreift. Wenn darin bestimmte Vokabeln fehlen - Mitgefühl, Liebe, aber auch Mitleid oder Schuld -, führt das zu Defiziten in der Wahrnehmung und in letzter Konsequenz auch im eigenen Verhalten“. Wer nie Musik gehört hat, kann keine Vorstellung davon entwickeln, {9} Musik überhaupt ist. Ähnlich kann man in Horrorfilmen und Schießspielen vieles lernen, aber kein Mitgefühl. Sind die Jungen mit den brutalsten Märchen also allesamt potenzielle Gewalttäter? Sicherlich nicht, relativiert der Bonner Erziehungswissenschaftler. Gefährlich werde es aber {10}, wenn positive Alternativbilder fehlten: Dann bleibe das Vokabular lückenhaft. Aufgabe der Schule sei es daher, Gegenbilder anzubieten. Und ganz klar ist das Fazit: Der Fernseher gehört nicht ins Kinderzimmer."
+  ],
+  "bank": [
+   "aus",
+   "dann",
+   "was",
+   "durch",
+   "jene",
+   "ließen",
+   "machten",
+   "mit",
+   "so",
+   "unterschieden",
+   "veränderten",
+   "von",
+   "vor",
+   "welche",
+   "wie"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "durch",
+    "g": "prep"
+   },
+   {
+    "n": 2,
+    "answer": "vor",
+    "g": "prep"
+   },
+   {
+    "n": 3,
+    "answer": "welche",
+    "g": "rel-pron"
+   },
+   {
+    "n": 4,
+    "answer": "unterschieden",
+    "g": "verb-form"
+   },
+   {
+    "n": 5,
+    "answer": "ließen",
+    "g": "verb-form"
+   },
+   {
+    "n": 6,
+    "answer": "wie",
+    "g": "conj"
+   },
+   {
+    "n": 7,
+    "answer": "von",
+    "g": "prep"
+   },
+   {
+    "n": 8,
+    "answer": "mit",
+    "g": "prep"
+   },
+   {
+    "n": 9,
+    "answer": "was",
+    "g": "rel-pron"
+   },
+   {
+    "n": 10,
+    "answer": "dann",
+    "g": "conj"
+   }
+  ],
+  "label": "Wie TV-Bilder die Fantasie von Kindern prägen"
+ },
+ {
+  "id": "b2-sprach2-18",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Freund des Menschen",
+  "source": "quiz/107.html",
+  "heading": "Der klügste Freund des Menschen",
+  "text": [
+   "Wissenschaftliche Studie bescheinigt Hunden hohe Intelligenz",
+   "{1} gilt der Hund seit jeher als treuer Begleiter des Menschen, besondere Leistungen auf dem Gebiet der Intelligenz wurden ihm jedoch sehr viel seltener zugesprochen. Jetzt beweisen aber Untersuchungen, die etwa zeitgleich an der Eötvös-Loránd-Universität in Budapest, an der Harvard Universität und am Max-Planck-Institut für evolutionäre Anthropologie in Leipzig durchgeführt {2}, dass die beliebten Vierbeiner offenbar mehr verstehen und leisten können, als man bislang glaubte.",
+   "In speziell ausgearbeiteten Lerntests mit Hunden, Schimpansen und Gorillas wurde die Kommunikationsfähigkeit der Tiere getestet. In allen Tests schnitten die Hunde besser ab als die Affen. Hunde lesen kommunikative Informationen besonders an den Augen {3}, aber sie reagieren auch {4} die Stimme und die Körpersprache eines Menschen.",
+   "Ganz besonders der Blickkontakt {5} für Hunde ein wichtiges Instrument, um Informationen über den „Gesprächspartner“ zu erhalten. Diese Fähigkeit habe sich im Verlaufe der Domestizierung der Hunde durch den Menschen immer weiter ausgebildet und sei jetzt in den Genen der Hunde fest verankert, so die Aussage der Forscher.",
+   "Hunden wird jetzt auch bescheinigt, dass sie ein Verständnis für Objekte entwickelt haben. Die Forscher versteckten vor den Augen ihrer Probanden Spielzeuge entweder hinter einer Wand oder in einem Behälter. {6} der Behälter nach dem Öffnen leer, suchten die Hunde auch hinter der Wand nach dem Spielzeug.",
+   "Hundetrainer, die in anerkannten Hundeschulen arbeiten, wissen schon lange Erstaunliches über die Fähigkeiten ihrer Schüler zu berichten. Ein Beispiel für die erstaunlichen Leistungen, die ein Hund zustande zu bringen vermag, ist der Blindenhund. Er kann nach den entsprechenden Trainings blinden Menschen sicher den Weg zeigen, er achtet auf den Straßenverkehr, er leitet sie {7} Hindernisse herum.",
+   "Nach neuesten Erkenntnissen wurden die ersten Hunde vor etwa 15.000 Jahren in Ostasien domestiziert. Nach umfangreichen Erbgutuntersuchungen geht man {8} aus, dass alle heute bekannten Hunderassen von etwas fünf weiblichen Wölfen abstammen. Als Ursprungsland der heutigen Hunderassen nimmt man China an.",
+   "Hundebesitzer von heute können also stolz {9} sein, nicht nur einen anhänglichen, {10} auch einen intelligenten Begleiter bei sich zu haben."
+  ],
+  "bank": [
+   "ab",
+   "aber",
+   "an",
+   "auf",
+   "darauf",
+   "darüber",
+   "davon",
+   "sei",
+   "seien",
+   "sondern",
+   "über",
+   "um",
+   "war",
+   "wurden",
+   "zwar"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "zwar",
+    "g": "conj-pair"
+   },
+   {
+    "n": 2,
+    "answer": "wurden",
+    "g": "aux"
+   },
+   {
+    "n": 3,
+    "answer": "ab",
+    "g": "prep"
+   },
+   {
+    "n": 4,
+    "answer": "auf",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "answer": "sei",
+    "g": "vocab"
+   },
+   {
+    "n": 6,
+    "answer": "war",
+    "g": "aux"
+   },
+   {
+    "n": 7,
+    "answer": "um",
+    "g": "prep"
+   },
+   {
+    "n": 8,
+    "answer": "davon",
+    "g": "da-compound"
+   },
+   {
+    "n": 9,
+    "answer": "darauf",
+    "g": "da-compound"
+   },
+   {
+    "n": 10,
+    "answer": "sondern",
+    "g": "conj-pair"
+   }
+  ],
+  "label": "Der klügste Freund des Menschen"
+ },
+ {
+  "id": "b2-sprach2-19",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "BIO",
+  "source": "quiz/112.html",
+  "heading": "Was steckt hinter „Bio“?",
+  "text": [
+   "Was steckt hinter „Bio“?",
+   "Überall gibt es inzwischen Bio-Lebensmittel - aber häufig fehlen den Käufern Hintergrundinformationen. Viele Verbraucher fragen sich beispielsweise, {1} Bio-Produkte nun auch wirklich die gesünderen sind. Skepsis macht sich breit, spätestens wenn wieder einmal ein Skandal in den Nachrichten ist. {2} sind Bio-Produkte teurer - und den Aufpreis will man nur zahlen, wenn man sicher ist, dass die Bio-Lebensmittel die bessere Wahl sind. Der Informationsdienst der Bundesministeriums für Ernährung, Landwirtschaft und Verbraucherschutz gibt darüber eine eindeutige Auskunft: Bio-Lebensmittel sind gesünder. Sie {3} weniger Nitrat, mehr Nährstoffe und sind besser geeignet, wenn man Allergien hat.",
+   "Doch Bio-Lebensmittel sind nicht nur gut für die Gesundheit. Bei vielen Verbrauchern steht {4} ihrem Einkaufsverhalten ein ökologisches Bewusstsein.",
+   "Bio-Verbraucher machen sich Gedanken über die Herkunft der Lebensmittel, denn auch die umweltfreundliche Landwirtschaft ist besser für Tiere und Pflanzen, kurz: Sie {5} unsere Umwelt. Und viele Bio-Verbraucher wollen als gesunde Menschen in einer gesunden Umwelt leben und auch der nächsten Generation eine gesunde Umwelt hinterlassen. Bio-Lebensmittel kommen {6} ökologischer Landwirtschaft, die im Einklang mit der Natur steht. Die Mindestrichtlinien der Bio-Landwirtschaft beinhalten eine artgerechte Tierhaltung: Alle Tiere müssen ausreichend Platz haben, es gibt keine langen Tiertransporte, keine Gentechnik. Die Produkte werden möglichst in der näheren Umgebung verkauft, beispielsweise {7} Wochenmärkten oder in Bio-Supermärkten. Außerdem dürfen weder Kunstdünger noch chemische Schädlingsbekämpfungsmittel {8} werden.",
+   "Wenn die Bio-Lebensmittel weiterverarbeitet werden - beispielsweise aus Bio-Eiern, Bio-Mehl und Bio-Zucker ein Bio-Kuchen gebacken wird -, dürfen {9} nur Bio-Lebensmittel benutzt werden.",
+   "Für Bio-Produkte gibt es übrigens auch ein Zertifikat, das Bio-Siegel. Diese Richtlinien garantieren, {10} die Produkte wirklich „bio“ sind."
+  ],
+  "bank": [
+   "an",
+   "auf",
+   "aus",
+   "Außerdem",
+   "dass",
+   "enthalten",
+   "entlastet",
+   "für",
+   "hinter",
+   "ob",
+   "sogar",
+   "sondern",
+   "verwendet",
+   "wenn",
+   "wirklich"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "ob",
+    "g": "conj"
+   },
+   {
+    "n": 2,
+    "answer": "Außerdem",
+    "g": "conj"
+   },
+   {
+    "n": 3,
+    "answer": "enthalten",
+    "g": "verb-form"
+   },
+   {
+    "n": 4,
+    "answer": "hinter",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "answer": "entlastet",
+    "g": "verb-form"
+   },
+   {
+    "n": 6,
+    "answer": "aus",
+    "g": "prep"
+   },
+   {
+    "n": 7,
+    "answer": "auf",
+    "g": "prep"
+   },
+   {
+    "n": 8,
+    "answer": "verwendet",
+    "g": "verb-form"
+   },
+   {
+    "n": 9,
+    "answer": "wirklich",
+    "g": "vocab"
+   },
+   {
+    "n": 10,
+    "answer": "dass",
+    "g": "conj"
+   }
+  ],
+  "label": "Was steckt hinter „Bio“?"
+ },
+ {
+  "id": "b2-sprach2-20",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Erfolg",
+  "source": "quiz/113.html",
+  "heading": "Teamarbeit als Schlüssel zum Erfolg",
+  "text": [
+   "Erstaunliche Erkenntnisse über Teamarbeit bei Affen",
+   "Nicht nur Menschen sind in der Lage, bei der Lösung einer Aufgabe mit anderen zusammenzuarbeiten. Ein deutsch-britisches Forscherteam konnte eindrücklich {1}, dass auch Schimpansen {2} echter Teamarbeit fähig sind. Die Wissenschaftler gaben zwei Schimpansen gemeinsam die Aufgabe, Trauben aus einer Kiste zu holen. {3} bekam einer der beiden Affen zwei Werkzeuge. Um die Aufgabe zu meistern, musste er aber eines {4} an seine Artgenossen weitergeben. Zehn von zwölf Schimpansen taten dies auch, und in über 70 Prozent der Versuche {5} es sogar das richtige Werkzeug gewesen, berichten die Forscher.",
+   "Ziel der Untersuchung war es, herauszufinden, wo die Fähigkeit des Menschen zur Zusammenarbeit herkommt und ob diese Eigenschaft {6} beim Menschen vorhanden ist. Dass einige Tierarten zusammenarbeiten, beispielsweise bei der Jagd, war bekannt. Unklar war aber bisher, wie viel Teamarbeit bewusst erfolgt. In dem Versuch musste der eine Affe Trauben mit einer Harke durch eine Öffnung in einer Kiste auf eine Platte schubsen. Der andere Affe musste dann mit einem Stock die Platte anheben, damit die Trauben auf den Boden fielen und die Affen sie fressen {7}. Bei den einzelnen Affen dauerte es unterschiedlich lange, bis ein Werkzeug weitergegeben wurde. Hatte einer es jedoch einmal getan, gab er in 97 Prozent der folgenden Versuche wieder ein Werkzeug weiter. Diese Studie {8} erste Hinweise darauf, dass Schimpansen bei einer gemeinsamen Aufgabe auf die Handlungen ihres Partners Acht {9} können. Den Affen scheint bewusst zu sein, dass ihr Artgenosse wichtig ist, um an die Trauben zu kommen. Daraus schließen die Forscher: Genau {10} den Menschen sei es den Affen möglich, strategisch zusammenzuarbeiten."
+  ],
+  "bank": [
+   "zu",
+   "wie",
+   "sei",
+   "nur",
+   "nachweisen",
+   "mussten",
+   "liefert",
+   "konnten",
+   "haben",
+   "geben",
+   "fördete",
+   "erbringen",
+   "dazu",
+   "davon",
+   "bekanntlich"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "nachweisen",
+    "g": "verb-form"
+   },
+   {
+    "n": 2,
+    "answer": "zu",
+    "g": "prep"
+   },
+   {
+    "n": 3,
+    "answer": "dazu",
+    "g": "da-compound"
+   },
+   {
+    "n": 4,
+    "answer": "davon",
+    "g": "da-compound"
+   },
+   {
+    "n": 5,
+    "answer": "sei",
+    "g": "vocab"
+   },
+   {
+    "n": 6,
+    "answer": "nur",
+    "g": "vocab"
+   },
+   {
+    "n": 7,
+    "answer": "konnten",
+    "g": "modal"
+   },
+   {
+    "n": 8,
+    "answer": "liefert",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "geben",
+    "g": "vocab"
+   },
+   {
+    "n": 10,
+    "answer": "wie",
+    "g": "conj"
+   }
+  ],
+  "label": "Teamarbeit als Schlüssel zum Erfolg"
+ },
+ {
+  "id": "b2-sprach2-21",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Deutschland",
+  "source": "quiz/116.html",
+  "heading": "Deutschland - ein Paradies für Kinder?",
+  "text": [
+   "Deutschland - ein Paradies für Kinder?",
+   "17 Millionen Kinder leben in Deutschland. Verglichen {1} der Bevölkerungszahl von ungefähr 80 Millionen ist das fast ein Viertel der Einwohner. Doch nur für jedes zehnte Kind unter drei Jahren steht ein Betreuungsplatz in einer Kindertagesstätte zur Verfügung. Die Folge: Nur etwas mehr als die Hälfte der Mütter dieser Kinder ist berufstätig - und nur ein Viertel kann ganztägig zur Arbeit gehen.",
+   "Um dem entgegenzuwirken, gibt es in Deutschland die dreijährige Elternzeit, die es einem Elternteil ermöglichen soll, drei Jahre {2} dem Kind zu Hause zu bleiben, {3} hat den Vorteil, dass der zu Hause bleibende Elternteil seinen Arbeitsplatz nicht verliert. Dennoch wird die Elternzeit für viele Eltern in finanzieller Hinsicht zu einem gravierenden Problem. Außerdem gilt die Elternzeit nur für Angestellte. Mütter zum Beispiel, die vor der Geburt ihres Kindes selbständig waren und mit dem Baby zu Hause bleiben wollen, stehen weit schlechter da. Kind und Karriere zu vereinbaren ist daher in Deutschland für die meisten Mütter so gut wie unmöglich. Dies scheinen die Hauptgründe {4} zu sein, warum in Deutschland zurzeit weltweit die wenigsten Kinder geboren werden.",
+   "Doch auch andere Dinge machen Familien mit Kindern in Deutschland das Leben schwer: In Restaurants zum Beispiel sind Kinder selten willkommen. Sie sitzen eben nicht still am Tisch, {5} stören mit ihrem Lachen und lauten Sprechen die anderen (kinderlosen) Gäste. Bei den kinderlosen Erwachsenen werden andere Maßstäbe angelegt. {6} diese selbst häufig lautstark telefonieren, stört das niemanden: Telefonate sind eben wichtiger als Kinder.",
+   "In zahlreichen deutschen Städten wie Mainz strengen Anwohner Prozesse gegen Kindergärten und Spielplätze an, {7} die Kinder die Ruhe der benachbarten (kinderlosen) Hausbewohner stören. Die Folge: Spielplätze werden von Gerichts wegen geschlossen. An Wiesen, auf denen früher Kinder tobten und Ball spielten, stehen nun Schilder: Betreten und spielen verboten. Bei Zuwiderhandlung drohen Geldstrafen.",
+   "Eltern, die mit der deutschen Bahn mit ihren Kindern verreisen möchten, haben schlechte Karten. In den meisten Zügen sind die Gänge so angeordnet, {8} mit einem Kinderwagen kein Durchkommen ist. Und in den Mutter-Kind-Abteilen haben sich schon andere Reisende breitgemacht, die nicht einsehen, warum sie Müttern mit Kind Platz machen sollten. Schließlich hätten sie ja eine Fahrkarte gekauft und damit Anspruch {9} einen Platz. In vielen Berichten in Zeitungen oder im Fernsehen, die sich mit Kindern, ihrer Erziehung oder mit dem Schulsystem befassen, spricht man in Deutschland gerne {10} „Problemen“. Man meint damit die Kinder. Kann eine Gesellschaft, in der ein Kind als ein Problemfall angesehen wird, ein Paradies für Kinder sein?"
+  ],
+  "bank": [
+   "bei",
+   "auf",
+   "dabei",
+   "dafür",
+   "das",
+   "dass",
+   "davon",
+   "dennoch",
+   "doch",
+   "jedoch",
+   "mit",
+   "obwohl",
+   "sondern",
+   "von",
+   "weil"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "mit",
+    "g": "prep"
+   },
+   {
+    "n": 2,
+    "answer": "bei",
+    "g": "prep"
+   },
+   {
+    "n": 3,
+    "answer": "das",
+    "g": "rel-pron"
+   },
+   {
+    "n": 4,
+    "answer": "dafür",
+    "g": "da-compound"
+   },
+   {
+    "n": 5,
+    "answer": "sondern",
+    "g": "conj-pair"
+   },
+   {
+    "n": 6,
+    "answer": "obwohl",
+    "g": "conj"
+   },
+   {
+    "n": 7,
+    "answer": "weil",
+    "g": "conj"
+   },
+   {
+    "n": 8,
+    "answer": "dass",
+    "g": "conj"
+   },
+   {
+    "n": 9,
+    "answer": "auf",
+    "g": "prep"
+   },
+   {
+    "n": 10,
+    "answer": "von",
+    "g": "prep"
+   }
+  ],
+  "label": "Deutschland - ein Paradies für Kinder?"
+ },
+ {
+  "id": "b2-sprach2-22",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Joggen",
+  "source": "quiz/117.html",
+  "heading": "Joggen: Mehr als nur Laufen",
+  "text": [
+   "Joggen: Mehr als nur Laufen",
+   "Auto, Rolltreppe, Fahrstuhl - das moderne Leben ist {1} geworden. Ein Großteil der Bevölkerung verbringt den Tag sitzend. Zum Leidwesen unseres Körpers, denn das geht zu Lasten der Gesundheit. Herz-Kreislauf-Erkrankungen {2} in den westlichen Industrieländern mittlerweile die Todes Ursache Nummer Eins. Dennoch: Rund zehn Millionen Menschen in Deutschland joggen, etwa acht Millionen gehen Inline-Skaten oder Rad fahren, jeder Dritte schwimmt. Wer regelmäßig, richtig und vor allem in Maßen trainiert, fördert Gesundheit, Körper- und Selbstbewusstsein.",
+   "Zahlreiche Sportarten bieten einen einfachen und abwechslungsreichen Einstieg auch für Ungeübte. Vom Klassiker Jogging bis hin zu Walking, Radfahren, Schwimmen, Aerobic, Inline-Skating und Langlauf im Winter. Wichtig ist {3} richtig zu trainieren, den Körper nicht zu überfordern - vor allem nach einer längeren ' Sportpause! Empfehlenswert ist aerobes Herz-Kreislauf-Training. Das bedeutet Ausdauertraining {4} Verbrennung von Sauerstoff. Dreimal in der Woche 30 bis 40 Minuten genügen. Dabei {5} der Puls kontrolliert werden. Der Richtwert ist hier 180 minus Lebensalter. Dann wird auch Fett verbrannt, der Körper nicht überfordert.",
+   "{6} mehr Menschen den Schritt in ein aktiveres Leben wagen sollten, machen zahlreiche Studien deutlich: Rund 40 Prozent {7} Deutschen bringen zu viel auf die Waage, jeder zehnte ist sogar stark fettleibig - Tendenz steigend. Auch vor Kindern und Jugendlichen macht diese Entwicklung nicht halt. Oft fehlt die Zeit für regelmäßiges Essen, Sport und Entspannung. Der Körper quittiert dies meist mit Herz-Kreislauf-Erkrankungen, nicht selten mit {8} Herzinfarkt - auch, und immer häufiger {9} Frauen.",
+   "Ausdauersport hingegen wirkt auf Herz, Gefäße, Muskeln, Körpergewicht, Hormone und Stimmungen. Stress wird wegtrainiert, Krankheiten geheilt und vorgebeugt. Zusammen mit der richtigen Ernährung minimiert sich das Risiko, einen Herzinfarkt oder Schlaganfall zu erleiden, {10} Milch und Milchprodukte, pflanzliche Lebensmittel wie Vollkornprodukte, Obst, Gemüse, Salat, magere Wurst und Käsesorten unterstützen das richtige Training."
+  ],
+  "bank": [
+   "erheblich",
+   "schnell",
+   "immer",
+   "wird",
+   "dass",
+   "einem",
+   "aller",
+   "sollte",
+   "ist",
+   "sind",
+   "bequem",
+   "unter",
+   "bei",
+   "dabei",
+   "wie"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "bequem",
+    "g": "vocab"
+   },
+   {
+    "n": 2,
+    "answer": "sind",
+    "g": "aux"
+   },
+   {
+    "n": 3,
+    "answer": "dabei",
+    "g": "da-compound"
+   },
+   {
+    "n": 4,
+    "answer": "ist",
+    "g": "aux"
+   },
+   {
+    "n": 5,
+    "answer": "sollte",
+    "g": "modal"
+   },
+   {
+    "n": 6,
+    "answer": "dass",
+    "g": "conj"
+   },
+   {
+    "n": 7,
+    "answer": "aller",
+    "g": "art-case"
+   },
+   {
+    "n": 8,
+    "answer": "einem",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "bei",
+    "g": "prep"
+   },
+   {
+    "n": 10,
+    "answer": "wie",
+    "g": "conj"
+   }
+  ],
+  "label": "Joggen: Mehr als nur Laufen"
+ },
+ {
+  "id": "b2-sprach2-23",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Maßgeschneidert",
+  "source": "quiz/120.html",
+  "heading": "Maßgeschneidert",
+  "text": [
+   "Maßgeschneidert nach Bodyscanning",
+   "Haben Sie sich schon einmal {1} geärgert, dass Sie zwar in vielen Geschäften viele schöne Kleidungsstücke sehen konnten, Ihnen aber dann bei der Anprobe keines gepasst hat?",
+   "Dann geht es Ihnen wie zurzeit der Mehrheit der deutschen Bevölkerung: Die Kleidungsstücke, die in den Modehäusern angeboten werden, gibt es fast {2} noch in den falschen Größen. Eine Untersuchung des Textilforschungszentrums Hohenstein brachte nun {3} Licht, dass die Modeproduzenten den Grund dafür, dass viele Konfektionsgrößen offenbar {4} den Kundinnen noch den Kunden passen, in der körperlichen Entwicklung der Bevölkerung in Deutschland suchen {5}. Seit den 1960er Jahren seien die Deutschen im Durchschnitt um bis zu acht Zentimeter sowohl größer als auch dicker geworden. Die Länge der Arme habe zugenommen, besonders aber an den Hüften hätten die Deutschen beträchtlich zugelegt. {6} der Handel natürlich daran interessiert ist, die Kleidungsstücke in den richtigen Größen in ausreichender Zahl zu produzieren, wurde jetzt ein neues Projekt geplant, {7} Aufschluss darüber geben soll, welche Größen die Kunden eigentlich brauchen. Die neue Body-Scan-Technologie soll Männer und Frauen neu vermessen.",
+   "Mehrere Kameras tasten mit Laserlicht die menschlichen Körper ab und erstellen ein dreidimensionales Ebenbild der gescannten Person. Diese dreidimensionalen Bilder {8} es ermöglichen, in Zukunft genauere Informationen über die durchschnittliche Körpergröße zu erhalten. Ähnliche Messungen werden auch in Großbritannien, den Niederlanden, den skandinavischen Ländern, Frankreich und den USA vorgenommen. Mehr als zwei Millionen Euro wollen die Modefirmen dafür investieren, das Ergebnis lohnt sich aber für sie auf jeden Fall. Als Kundinnen und Kunden {9} wir uns außerdem darauf freuen, {10} sich als Nebenprodukt der Körpervermessung in den verschiedenen Ländern die Modefirmen vielleicht endlich dafür entscheiden, weltweit gleiche Nummern für gleiche Größen einzuführen. Dann ist ein Kleidungsstück mit der Nummer 26 überall gleich groß, ob in Nord- oder Südeuropa, in Amerika oder Asien."
+  ],
+  "bank": [
+   "ANS",
+   "ALS",
+   "DA",
+   "DARÜBER",
+   "DARUM",
+   "DAS",
+   "DASS",
+   "DÜRFEN",
+   "INS",
+   "MÜSSEN",
+   "NUR",
+   "SOLLEN",
+   "SONDERN",
+   "SOWIE",
+   "WEDER"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "DARÜBER",
+    "g": "da-compound"
+   },
+   {
+    "n": 2,
+    "answer": "NUR",
+    "g": "vocab"
+   },
+   {
+    "n": 3,
+    "answer": "ANS",
+    "g": "prep"
+   },
+   {
+    "n": 4,
+    "answer": "WEDER",
+    "g": "conj-pair"
+   },
+   {
+    "n": 5,
+    "answer": "MÜSSEN",
+    "g": "modal"
+   },
+   {
+    "n": 6,
+    "answer": "DA",
+    "g": "conj"
+   },
+   {
+    "n": 7,
+    "answer": "DAS",
+    "g": "rel-pron"
+   },
+   {
+    "n": 8,
+    "answer": "SOLLEN",
+    "g": "modal"
+   },
+   {
+    "n": 9,
+    "answer": "DÜRFEN",
+    "g": "modal"
+   },
+   {
+    "n": 10,
+    "answer": "DASS",
+    "g": "conj"
+   }
+  ],
+  "label": "Maßgeschneidert"
+ },
+ {
+  "id": "b2-sprach2-24",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Der Hund",
+  "source": "quiz/121.html",
+  "heading": "Der Hund",
+  "text": [
+   "Der Hund als intelligentes Wesen",
+   "Hunde sind beliebte Begleiter vieler Menschen. Gerade in den Großstädten Deutschlands und Österreichs gibt es eine große Anzahl an Hundebesitzern. die das Tier als Freund, manchmal sogar als Helfer schätzen. Bislang galt die Auffassung, Hunde seien zwar treu, aber {1} ihre Intelligenz betrifft, eher mit geringen Begabungen ausgestattet. Doch {2} haben wissenschaftliche Experimente {3} der Universität Wien und am Max-Planck-Institut in Leipzig die Hundeehre gerettet und bewiesen: Der Hund ist ein außerordentlich intelligentes Lebewesen und kommt in einer Vielzahl von Strategien, die er anwendet, an menschliche Denkmuster durchaus heran.",
+   "Friederike Range von der Universität Wien setzte ihren Hund vor einen Computer. Der Hund sollte {4} verschiedenen Bildern. von denen jeweils zwei auf dem Monitor zu sehen waren. das richtige auswählen und {5} entweder einen Menschen oder eine Landschaft erkennen. Der Monitor war mit einem Touchscreen ausgestattet, {6} der Hund mit der Schnauze auf das jeweils richtige Bild tippen konnte, lag er richtig, bekam er ein Stück Trockenfutter als Belohnung, lag er falsch, wurde der Bildschirm kurz rot und zeigte gleich im Anschluss das nächste Bilderpaar.",
+   "Das Ergebnis war verblüffend. Der Hund hing {7} mit einer ähnlichen Begeisterung und Ausdauer am Bildschirm wir manch Jugendlicher an der Playstation, sondern er war auch bei seinen Entscheidungen äußerst treffsicher. Die Leipziger Forscherin Juliane Kaminski setzte ihren Hund vor zwei Gefäße, von {8} eins Futter enthielt, das andere nicht. Danach schaute sie in die Richtung des Behälters, in dem das Fleischstück lag. Der Hund beobachtete sie dabei und interpretierte die menschliche Mimik richtig.",
+   "Dasselbe Experiment mit dem gleichen Ergebnis mit Hundebabys wiederholt. Daraus schließen die Forscher in Leipzig, {9} bestimmte Muster menschlicher Gestik und Mimik von den Hunden sehr treffsicher interpretiert werden können und diese Fähigkeiten bereits seit langem bei Hunden vorhanden sein müssen. Man kann also mit Recht annehmen, dass die Interpretationsfähigkeit menschlicher Mimik und Gestik bei den Hunden genetisch verankert ist.",
+   "Ähnliche Experimente mit Wölfen, die als die Vorfahren des Haushundes gelten, brachten {10} vergleichbaren Resultate. Ein weiterer Beweis also dafür, dass der Hund diese Fähigkeiten gelernt und verinnerlicht haben muss."
+  ],
+  "bank": [
+   "AN",
+   "AUS",
+   "DARAUF",
+   "DEM",
+   "DENEN",
+   "DAS",
+   "DASS",
+   "JETZT",
+   "KEINE",
+   "NICHT NUR",
+   "SO DASS",
+   "ÜBRIGENS",
+   "WAS",
+   "WELCHE",
+   "ZU"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "WAS",
+    "g": "question-word"
+   },
+   {
+    "n": 2,
+    "answer": "JETZT",
+    "g": "vocab"
+   },
+   {
+    "n": 3,
+    "answer": "AN",
+    "g": "prep"
+   },
+   {
+    "n": 4,
+    "answer": "AUS",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "answer": "DARAUF",
+    "g": "da-compound"
+   },
+   {
+    "n": 6,
+    "answer": "SO DASS",
+    "g": "vocab"
+   },
+   {
+    "n": 7,
+    "answer": "NICHT NUR",
+    "g": "vocab"
+   },
+   {
+    "n": 8,
+    "answer": "DENEN",
+    "g": "art-case"
+   },
+   {
+    "n": 9,
+    "answer": "DASS",
+    "g": "conj"
+   },
+   {
+    "n": 10,
+    "answer": "KEINE",
+    "g": "negation"
+   }
+  ],
+  "label": "Der Hund"
+ },
+ {
+  "id": "b2-sprach2-25",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Online—Sprachkurse",
+  "source": "quiz/122.html",
+  "heading": "Online—Sprachkurse",
+  "text": [
+   "Online—Sprachkurse & Co. — Wie lernt man heute am besten eine Sprache?",
+   "Es gibt inzwischen zahlreiche Online— Sprachkurse und {1} mit Smartphones kann man Sprachen lernen. Eine weitere Lernmöglichkeit ist zum Beispiel eine Tandem-Partnerschaft {2} einem Muttersprachler. Welche Vorteile und Nachteile haben die unterschiedlichen Methoden?",
+   "Es gibt inzwischen zahlreiche Online-Lernportale. die leicht zu überblicken und zu bedienen sind. Der Vorteil: Man kann die Wörter nicht nur lesen, {3} gleichzeitig auch hören. Außerdem kann man Wörter nachsprechen, {4} dass ein ganzer Kurs zuhört.",
+   "Auch Lerntipps bekommt man bei Online-Portalen, beispielsweise diesen: Vokabeln sollte man lieber mehrmals täglich in wiederholen, {5} sie in einer Stunde alle auf einmal zu lernen.",
+   "Wer auch unterwegs lernen möchte. kann es mit einer Smartphone-App versuchen. Einem kleinen Programm, das auf dem Handy läuft. Viele Programme Gibt es kostenlos, andere kosten zwischen einem und mehreren Euro. Die kleinen Helfer sind {6} gut zum Vokabellernen geeignet - mehr aber meist nicht. Das spielerische Vokabeltraining macht zwar Spaß, {7} Satzbau oder andere Grammatikthemen werden allenfalls kurz angesprochen. Ein richtiges Gespräch kann man mit dieser Methode erst recht nicht üben. Dafür {8} man besser in einen Kurs gehen oder einen Tandem—Partner suchen.",
+   "Ein Tandem-Partner ist ein Muttersprachler, der die Grammatik erklärt, die Aussprache verbessert und seinerseits die Muttersprache des anderen lernen möchte.",
+   "Der schnellste Weg, {9} einen passenden Tandem-Partner zu finden, ist die Online-Suche: Muttersprache. Zielsprache und Wohnort eingeben, {10} werden alle Treffer angezeigt- Man trifft sich beispielsweise in einem Restaurant, schickt sich Nachrichten oder E-Mails und erklärt sich gegenseitig die eigene Sprache."
+  ],
+  "bank": [
+   "ABER",
+   "ANSTATT",
+   "BESONDERS",
+   "FÜR",
+   "KAUM",
+   "MIT",
+   "MÜSSTE",
+   "OHNE",
+   "SCHON",
+   "SO",
+   "SOGAR",
+   "SOLLTE",
+   "SONDERN",
+   "UM",
+   "VON"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "SOGAR",
+    "g": "vocab"
+   },
+   {
+    "n": 2,
+    "answer": "MIT",
+    "g": "prep"
+   },
+   {
+    "n": 3,
+    "answer": "SONDERN",
+    "g": "conj-pair"
+   },
+   {
+    "n": 4,
+    "answer": "OHNE",
+    "g": "prep"
+   },
+   {
+    "n": 5,
+    "answer": "ANSTATT",
+    "g": "prep"
+   },
+   {
+    "n": 6,
+    "answer": "BESONDERS",
+    "g": "vocab"
+   },
+   {
+    "n": 7,
+    "answer": "ABER",
+    "g": "conj"
+   },
+   {
+    "n": 8,
+    "answer": "SOLLTE",
+    "g": "modal"
+   },
+   {
+    "n": 9,
+    "answer": "UM",
+    "g": "prep"
+   },
+   {
+    "n": 10,
+    "answer": "SCHON",
+    "g": "vocab"
+   }
+  ],
+  "label": "Online—Sprachkurse"
+ },
+ {
+  "id": "b2-sprach2-26",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Fische",
+  "source": "quiz/125.html",
+  "heading": "Fische sind schlauer",
+  "text": [
+   "Fische sind schlauer, als wir denken",
+   "Fische sind dumm, stumm und haben keine Empfindungen – diese Vorurteile halten sich hartnäckig. Doch {1} das Gegenteil ist der Fall. Sie sind nämlich zu erstaunlichen kognitiven Leistungen {2} und können sowohl Freude als auch Schmerz empfinden. Die meisten Menschen wüssten so gut wie nichts über Fische, beklagt der Verhaltensbiologe Douglas Allan. Wenn man genauer hinsieht, verändere sich aber die Sicht auf sie.",
+   "Denn das Leben im Wasser stellt die etwa 33.000 existierenden Arten vor besondere Herausforderungen. Im Laufe der Zeit {3} sie hochspezialisierte Sinnesfähigkeiten und Kommunikationsformen. So verständigen sie sich über Geräusche, Gerüche oder Berührungen. Einige Arten lernen durch {4} oder benutzen sogar Werkzeuge.",
+   "Bis in die 1930er Jahre wurde Fischen {5} nicht einmal zugetraut, dass sie hören könnten. Erst dem österreichischen Verhaltensforscher Karl von Frisch gelang der Nachweis: Er brachte seinem blinden Wels Xaverl bei, auf ein akustisches Signal zu reagieren. Wenn er pfiff, kam Xaverl aus seinem Versteck, um Futter in Empfang zu nehmen. Der Forscher bewies {6} auch als Erster, dass Fische Farben sehen können.",
+   "{7} wurden die Fähigkeiten der Fische so lange unterschätzt? {8} immer sei das Wissen über Fische begrenzt, erklärt Douglas Allan. Fische hätten daher schlechte Karten. Schließlich müssten sie mit ganz anderen Lebensbedingungen zurechtkommen {9} an Land. Allan rät, {10} mehr über Fische herausfinden wolle, solle einfach mal in einem Aquarium im Zoo ein paar Minuten lang einen einzelnen Fisch beobachten. Dann erkenne man schnell, dass Fische nicht nur ein Bewusstsein, sondern auch einen eigenen Charakter und Bedürfnisse hätten."
+  ],
+  "bank": [
+   "ALS",
+   "BEOBACHTUNG",
+   "BETRACHTUNG",
+   "DENN",
+   "DER",
+   "DEUTLICH",
+   "DOCH",
+   "ENTWARFEN",
+   "ENTWICKELTEN",
+   "FÄHIG",
+   "FÜR",
+   "GENAU",
+   "NOCH",
+   "ÜBRIGENS",
+   "WER"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "GENAU",
+    "g": "vocab"
+   },
+   {
+    "n": 2,
+    "answer": "FÄHIG",
+    "g": "vocab"
+   },
+   {
+    "n": 3,
+    "answer": "ENTWICKELTEN",
+    "g": "verb-form"
+   },
+   {
+    "n": 4,
+    "answer": "BEOBACHTUNG",
+    "g": "vocab"
+   },
+   {
+    "n": 5,
+    "answer": "NOCH",
+    "g": "conj-pair"
+   },
+   {
+    "n": 6,
+    "answer": "ÜBRIGENS",
+    "g": "vocab"
+   },
+   {
+    "n": 7,
+    "answer": "DOCH",
+    "g": "vocab"
+   },
+   {
+    "n": 8,
+    "answer": "FÜR",
+    "g": "prep"
+   },
+   {
+    "n": 9,
+    "answer": "ALS",
+    "g": "wenn-als"
+   },
+   {
+    "n": 10,
+    "answer": "WER",
+    "g": "question-word"
+   }
+  ],
+  "label": "Fische sind schlauer"
+ },
+ {
+  "id": "b2-sprach2-27",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Man(n) kocht selbst",
+  "source": "quiz/127.html",
+  "heading": "Man(n) kocht selbst",
+  "text": [
+   "Immer mehr deutsche Männer nehmen die Töpfe selbst in die Hand",
+   "Selbst ist der Mann. Von der Wahrheit dieser alten deutschen Redewendung haben Frauen Generationen lang geträumt, wenn es um typische Hausarbeiten wie Waschen, Putzen oder Kochen ging. Zumindest bei Letzterem scheint sich jedoch in den letzten Jahren vieles zu ändern. {1} immer mehr Männer in Deutschland greifen jetzt selbst zum Kochtopf. Ein Grund {2} diese Entwicklung mag sein, dass es immer mehr Ein-Personen-Haushalte in Deutschland gibt. Es ist einfach niemand anderes da, der die Kocharbeit übernehmen könnte. Und Hunger zwingt bekanntlich zum Handeln. Andererseits ist das Kochen inzwischen ein allgemein akzeptiertes Hobby geworden, besonders unter Männern. Doch welch ein Unterschied besteht {3} den Ansprüchen einer traditionellen Hausfrau und denen eines Hobbykochs, was die Ausstattung der Küche angeht! Nicht {4} Topf darf es für den selbsternannten Drei-Sterne-Küchenchef sein: Gebürsteter Edelstahl mit versiegelter Antihaftbeschichtung und integrierter digitaler Temperaturanzeige ist der Mindeststandard für einen echten kochenden Mann. Alles andere gilt als stillos.",
+   "Die zweite Voraussetzung {5}, dass die Gerichte auch gelingen, ist das Wissen, wie man welche Speise am besten zubereitet. Zu diesem Zweck bieten die Buchhandlungen Berge von Kochbüchern an - mit Rezepten von Alaska bis Zimbabwe, mit oder ohne Fleisch, für zu Dicken und zu Dünne. Jetzt hängt es nur noch {6} ab, was der Hobbykoch aus den Kochideen der Buchautoren macht. Wird es ein exzellentes Mahl oder wäre unser „Chefkoch“ nicht doch lieber zum Dönerstand um die Ecke gegangen? Überraschungen gehören zum Kochen dazu. Helfen die Bücher nicht {7}, bieten zum Beispiel die Volkshochschulen zahlreiche Kochkurse an, die in der Regel - zumeist von kochwilligen Männern – gut besucht sind. Das Kursangebot umfasst neben deutscher Hausmannskost wie Schnitzel, Krautwickel oder Rinderbraten zumeist auch die mediterrane und die asiatische Küche. Das führt {8}, dass man(n) Hause immer öfter international kocht.",
+   "Das größte Problem der Hobbyköche ist aber, {9} es viel zu aufwändig ist, für sich alleine zu kochen. Daher sind zurzeit Internetseiten wie www.allein-kochen-ist-doof.de beliebt, wo sich Hobbyköche und -köchinnen Kochpartner für das gemeinsame Kochen und Essen suchen können. Das Interessante {10} ist, dass dabei unsere männlichen Chefköche feststellen müssen, dass es andere Menschen gibt, die mit vielleicht weniger Aufwand genauso gut ein Festmahl zubereiten können wie sie: nämlich die Frauen."
+  ],
+  "bank": [
+   "DAFÜR",
+   "DAHER",
+   "DASS",
+   "GEGEN",
+   "DAMIT",
+   "DENN",
+   "DAVON",
+   "DAZU",
+   "WAS",
+   "IRGENDEIN",
+   "FÜR",
+   "WEITER",
+   "ZWISCHEN",
+   "ZU",
+   "DARAN"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "DENN",
+    "g": "conj"
+   },
+   {
+    "n": 2,
+    "answer": "FÜR",
+    "g": "prep"
+   },
+   {
+    "n": 3,
+    "answer": "ZWISCHEN",
+    "g": "prep"
+   },
+   {
+    "n": 4,
+    "answer": "IRGENDEIN",
+    "g": "vocab"
+   },
+   {
+    "n": 5,
+    "answer": "DAFÜR",
+    "g": "da-compound"
+   },
+   {
+    "n": 6,
+    "answer": "DAVON",
+    "g": "da-compound"
+   },
+   {
+    "n": 7,
+    "answer": "WEITER",
+    "g": "vocab"
+   },
+   {
+    "n": 8,
+    "answer": "DAZU",
+    "g": "da-compound"
+   },
+   {
+    "n": 9,
+    "answer": "DASS",
+    "g": "conj"
+   },
+   {
+    "n": 10,
+    "answer": "DARAN",
+    "g": "da-compound"
+   }
+  ],
+  "label": "Man(n) kocht selbst"
+ },
+ {
+  "id": "b2-sprach2-28",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Schönschrift",
+  "source": "quiz/129.html",
+  "heading": "Schönschrift ist wieder „in“",
+  "text": [
+   "Schönschrift ist wieder „in“",
+   "Mit dem sogenannten SMS-Daumen erbringen Kinder heutzutage Höchstleistungen. Das Handgelenk hingegen schmerzt schnell, {1} Schreiben mit der Hand ungewohnt ist. Kinder haben damit in der Schule {2} mehr Probleme.",
+   "Dennoch gibt es einen neuen Trend, der mit Handschrift zu {3} hat: Unter dem Hashtag Lettering finden sich auf Instagram über zwölf Millionen Beiträge.",
+   "Beim Lettering werden Buchstaben auf kunstvolle Weise gezeichnet und dekoriert. Von der klassischen Schönschrift unterscheidet es sich dadurch, dass die einzelnen Buchstaben eher wie {4} als wie Wörter empfunden {5}. Der visuelle Eindruck von Schrift und Bild ist entscheidend. Erfahrungen {6} hat auch die Wiener Designerin Nina Holler gemacht, die Schrift-Workshops für Kinder und Erwachsene anbietet. Auf {7} Weise vermittelt die Künstlerin das Thema Schrift aus unterschiedlichen Zeitepochen bis hin zum handgezeichneten modernen Alphabet. So will sie dem persönlichen sprachlichen Ausdruck wieder mehr Tiefe verleihen. Der Künstlerin ist es ein Anliegen, {8} Kinder die Freude am Schreiben wiederentdecken. Die Schülerinnen und Schüler lernen durch Lettering nebenbei auch, coole Einladungen und Logos zu {9}.",
+   "Der Rhythmus mache den individuellen Ausdruck beim Schreiben mit der Hand aus. Es nütze wenig, an einzelnen Buchstaben zu üben, meint Nina Holler. Zu Beginn lässt sie ihre Schüler daher nur einzelne Elemente von Buchstaben schreiben, bis ihnen das flüssig von der Hand {10}. So wird die Feinmotorik wieder gestärkt, die vielen Kindern abhandengekommen ist.",
+   "Gerade Jugendlichen im Alter zwischen 13 und 15 Jahren biete die Auseinandersetzung mit Schrift eine Möglichkeit, die eigene Handschrift zu beurteilen und zu entwickeln. So sollen sie neue Wege finden, um sich auszudrücken."
+  ],
+  "bank": [
+   "DAMIT",
+   "DAS",
+   "DASS",
+   "FIGUREN",
+   "FÜR",
+   "GEHT",
+   "GESTALTEN",
+   "IMMER",
+   "SPIELERISCHE",
+   "SUCHEN",
+   "UM",
+   "VON",
+   "WEIL",
+   "WERDEN",
+   "TUN"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "WEIL",
+    "g": "conj"
+   },
+   {
+    "n": 2,
+    "answer": "IMMER",
+    "g": "vocab"
+   },
+   {
+    "n": 3,
+    "answer": "TUN",
+    "g": "vocab"
+   },
+   {
+    "n": 4,
+    "answer": "FIGUREN",
+    "g": "verb-form"
+   },
+   {
+    "n": 5,
+    "answer": "WERDEN",
+    "g": "aux"
+   },
+   {
+    "n": 6,
+    "answer": "DAMIT",
+    "g": "conj"
+   },
+   {
+    "n": 7,
+    "answer": "SPIELERISCHE",
+    "g": "vocab"
+   },
+   {
+    "n": 8,
+    "answer": "DASS",
+    "g": "conj"
+   },
+   {
+    "n": 9,
+    "answer": "GESTALTEN",
+    "g": "verb-form"
+   },
+   {
+    "n": 10,
+    "answer": "GEHT",
+    "g": "vocab"
+   }
+  ],
+  "label": "Schönschrift ist wieder „in“"
+ },
+ {
+  "id": "b2-sprach2-29",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Kaffee und Kuchen",
+  "source": "quiz/139.html",
+  "heading": "Kaffee und Kuchen – ein Stück Tradition",
+  "text": [
+   "Kaffee und Kuchen – ein Stück Tradition",
+   "In England zelebriert man um 17 Uhr die Teatime, in Deutschland trifft man sich am Sonntagnachmittag {1} Kaffee und Kuchen. Schon unsere Großeltern haben diese Tradition zu schätzen gewusst. {2} lange es den Brauch in der uns bekannten Form gibt, ist jedoch nicht bekannt. {3} ist nur, dass sich dieses Getränk im 17. Jahrhundert in Europa als Genussmittel verbreitete. {4} entstanden zahlreiche Kaffeehäuser— erst in Italien, dann in anderen Ländern. Das erste Café in Deutschland wurde im Jahr 1673 in Bremen eröffnet.",
+   "Die Kaffeehäuser begannen schnell, zu dem bitteren Kaffee süße Speisen zu servieren. Dort wurde nicht nur gespeist und getrunken, {5} man konnte in Gesellschaft sein, und es fanden sogar kleine Konzerte statt. So wurde 1732 die berühmte Kaffeekantate {6} Johann Sebastian Bach in dem Leipziger Kaffeehaus „Zimmermann“ uraufgeführt.",
+   "Das schwarze Getränk war zu dieser Zeit aber noch ein Luxusgut, das sich nur Adelige und wohlhabende Bürger leisten {7}. Erst mit der Industrialisierung wurde es für den Großteil der Bevölkerung erschwinglich. 1965 wurde Kaffee zum ersten Mal vor Bier zum Lieblings Getränk der Deutschen gekürt — und ist es {8} heute geblieben.",
+   "Gegen Ende des 20. Jahrhunderts kam noch einmal Bewegung in die deutsche Kaffeewelt: Spezialitäten {9} alle Welt wie Café au Lait oder Latte Macchiato wurden beliebter, die Zubereitungsarten vielfältiger. Der klassischen Filterkaffeemaschine setzten seitdem Espressokocher Oder Kaffeevollautomaten {10} häufiger Konkurrenz. Die Auswahl ist also größer geworden, doch die Liebe der zu Kaffee und Kuchen bleibt nach wie vor unverändert."
+  ],
+  "bank": [
+   "UM",
+   "WIE",
+   "VON",
+   "OBWOHL",
+   "SONDERN",
+   "ALS",
+   "SOLLEN",
+   "BIS",
+   "ZU",
+   "IMMER",
+   "AUS",
+   "SICHER",
+   "WEIL",
+   "KONNTEN",
+   "DAMALS"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "ZU",
+    "g": "prep"
+   },
+   {
+    "n": 2,
+    "answer": "WIE",
+    "g": "conj"
+   },
+   {
+    "n": 3,
+    "answer": "SICHER",
+    "g": "vocab"
+   },
+   {
+    "n": 4,
+    "answer": "DAMALS",
+    "g": "vocab"
+   },
+   {
+    "n": 5,
+    "answer": "SONDERN",
+    "g": "conj-pair"
+   },
+   {
+    "n": 6,
+    "answer": "VON",
+    "g": "prep"
+   },
+   {
+    "n": 7,
+    "answer": "KONNTEN",
+    "g": "modal"
+   },
+   {
+    "n": 8,
+    "answer": "BIS",
+    "g": "conj"
+   },
+   {
+    "n": 9,
+    "answer": "AUS",
+    "g": "prep"
+   },
+   {
+    "n": 10,
+    "answer": "IMMER",
+    "g": "vocab"
+   }
+  ],
+  "label": "Kaffee und Kuchen – ein Stück Tradition"
+ },
+ {
+  "id": "b2-sprach2-30",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Städte vor dem Infarkt",
+  "source": "quiz/302.html",
+  "heading": "Städte vor dem Infarkt",
+  "text": [
+   "Schon immer haben Menschen {1} geträumt, jederzeit mobil zu sein. Deswegen ist es nicht verwunderlich, dass das Auto das beliebteste Verkehrsmittel weltweit geworden ist. Es ist nicht nur die uneingeschränkte Mobilität, die das Auto so attraktiv macht, sondern auch die Symbolik, die dem Auto anhängt: {2} Auto fährt, hat in seinem Leben etwas erreicht. Nicht selten soll die Größe eines Autos den gesellschaftlichen Status des Fahrers widerspiegeln.",
+   "Der Wunsch nach einem „Auto für jeden“ ist zwar für viele Menschen Realität geworden, er hat aber auf der anderen Seite auch viele Probleme hervorgebracht. Denn die meisten Großstädte sind zu einer Zeit entstanden, als es noch keine Autos gab. Daraus folgt, {3} für so viele Fahrzeuge der Platz nicht mehr ausreicht. Die Straßen sind {4} nicht breit genug, es gibt zu wenig Parkplätze. Staus und langes Suchen nach einem Platz, wo man sein Gefährt loswerden kann, rauben vielen städtischen Autofahrern inzwischen den letzten Nerv.",
+   "In einigen Großstädten stehen die Fahrzeuge inzwischen länger, als sie {5}. Manche Orte in der Stadt lassen sich zu Fuß schneller erreichen als mit dem Auto. Der Verkehrsinfarkt tritt ein: Nichts geht mehr, {6} die Zahl der Straßenfahrzeuge ist zu groß geworden.",
+   "Hinzu kommen noch die durch den Verkehr erzeugten Umweltprobleme. Die Erwärmung der Luft führt {7}, dass sich das Klima verändert. Ruß und Feinstaub sind die Ursache dafür, dass immer mehr Großstädter an Atemwegserkrankungen leiden. Und schließlich benötigen immer mehr Fahrzeuge immer mehr Energie, die weltweit aber gleichzeitig immer knapper und damit teurer wird.",
+   "{8} dem Verkehrsinfarkt zuvorzukommen und nicht tatenlos zuzusehen, wie der Verkehr zu einem immer größeren Problem wird, haben einige Großstädte damit begonnen, den öffentlichen Personennahverkehr auszubauen. Eigene Spuren für Busse und Straßenbahnen werden eingerichtet, damit die öffentlichen Verkehrsmittel beschleunigt und damit attraktiv werden. In den großen Metropolen {9} sich die Tunnel der U-Bahnen immer weiter durch das Erdreich.",
+   "Diese Maßnahmen sind recht teuer. Doch langsam setzt sich das Bewusstsein dafür durch, dass das ungebremste Anwachsen des Individualverkehrs in eine Sackgasse führt, aus der wieder herauszukommen noch viel Überzeugungsarbeit {10} wird."
+  ],
+  "bank": [
+   "DASS",
+   "DAVON",
+   "DAZU",
+   "DENN",
+   "FAHREN",
+   "GRABEN",
+   "HIERMIT",
+   "KLAUEN",
+   "KOSTEN",
+   "OFT",
+   "REIBEN",
+   "SO",
+   "UM",
+   "WENN",
+   "WER"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "DAVON",
+    "g": "da-compound"
+   },
+   {
+    "n": 2,
+    "answer": "WER",
+    "g": "question-word"
+   },
+   {
+    "n": 3,
+    "answer": "DASS",
+    "g": "conj"
+   },
+   {
+    "n": 4,
+    "answer": "OFT",
+    "g": "vocab"
+   },
+   {
+    "n": 5,
+    "answer": "FAHREN",
+    "g": "verb-form"
+   },
+   {
+    "n": 6,
+    "answer": "DENN",
+    "g": "conj"
+   },
+   {
+    "n": 7,
+    "answer": "DAZU",
+    "g": "da-compound"
+   },
+   {
+    "n": 8,
+    "answer": "UM",
+    "g": "prep"
+   },
+   {
+    "n": 9,
+    "answer": "GRABEN",
+    "g": "verb-form"
+   },
+   {
+    "n": 10,
+    "answer": "KOSTEN",
+    "g": "verb-form"
+   }
+  ],
+  "label": "Städte vor dem Infarkt"
+ },
+ {
+  "id": "b2-sprach2-31",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Lernen ist kein Privileg der Jugend",
+  "source": "quiz/Lernenist.html",
+  "heading": "Lernen ist kein Privileg der Jugend",
+  "text": [
+   "Senioren sind heute höchst {1}, aktiv und nutzen vielfach die Chance, sich in der so genannten dritten Lebensphase Wünsche oder Träume zu erfüllen. Dazu gehören oft Weiterbildung oder in der Jugend verpasste Bildung.",
+   "Die Folge: Das Seniorenstudium, wie es {2} verschiedenen deutschen Universitäten angeboten wird, erfreut sich zunehmender Beliebtheit. {3} in Trier waren im vergangenen Sommersemester über 130 Personen der Altersgruppe 50+ als Gasthörer eingeschrieben und nahmen am regulären Lehrbetrieb teil.",
+   "Besonders gefragt waren allgemeinbildende Veranstaltungen aus den Fächern Geschichte, Kunstgeschichte und Politik. {4} folgten die neueren Sprach- und Literaturwissenschaften sowie Themen aus Philosophie, Psychologie und Pädagogik. Angebote aus den Sozial-, Wirtschafts-, Geo- und Rechtswissenschaften wurden dagegen weniger häufig gewählt. Hier finde ich insbesondere solche Seniorenstudierende wieder, die gezielt an der Vertiefung ihres fachspezifischen Wissens arbeiten.",
+   "Der größte Teil der studierenden Senioren besteht übrigens aus Frauen. Die Gründe dafür {5} sein, dass Frauen in ihren jüngeren Lebensjahren häufig {6} eine berufliche Karriere verzichteten. {7} setzten sie sich für die Familie und insbesondere für ihre Kinder ein. Nun sind die Kinder erwachsen und aus dem Haus, die Frauen verspüren den Wunsch, ihre geistigen Fähigkeiten, deren Einsatz in den „Familienjahren“ häufig zu {8} gekommen war, wieder zu trainieren und zu erweitern.",
+   "Männern hingegen konnten häufiger während ihres Arbeitslebens ihre Karriere verwirklichen, sich weiterbilden, ihr Wissen in gesellschaftlich angesehener Weise an den Mann (weniger an die Frau) bringen. {9} dessen sehen sie keine Veranlassung, ihren Lebensabend an einer Weiterbildungsinstitution oder gar an einer Universität zu verbringen.",
+   "Lernen ist kein Privileg der Jugend! Vielmehr besteht gerade in Bezug auf das Bildungsangebot für ältere Menschen ein riesiger Bedarf. Er wird gespeist {10} die Vitalität und die hohe Bildungsmotivation der heutigen „Alten“. Mit der wachsenden Fitness der Generation 50+ wächst auch das Interesse, neues Wissen zu erwerben, neue Kompetenzen zu entwickeln und bisher eventuell vernachlässigte Ressourcen zu aktivieren. Gleichzeitig tragen Bildungsaktivitäten wesentlich dazu bei, dass immer mehr Menschen ihre kognitive Leistungsfähigkeit und psychische Gesundheit bis ins hohe Alter erhalten können."
+  ],
+  "bank": [
+   "ALLEIN",
+   "AN",
+   "AUF",
+   "AUFGRUND",
+   "DARAUF",
+   "DURCH",
+   "DÜRFTEN",
+   "EINZIGE",
+   "KNAPP",
+   "KURZ",
+   "MÖCHTEN",
+   "REGE",
+   "STATTDESSEN",
+   "WÄHREND",
+   "WEGEN"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "REGE",
+    "g": "vocab"
+   },
+   {
+    "n": 2,
+    "answer": "AN",
+    "g": "prep"
+   },
+   {
+    "n": 3,
+    "answer": "ALLEIN",
+    "g": "vocab"
+   },
+   {
+    "n": 4,
+    "answer": "DARAUF",
+    "g": "da-compound"
+   },
+   {
+    "n": 5,
+    "answer": "DÜRFTEN",
+    "g": "modal"
+   },
+   {
+    "n": 6,
+    "answer": "AUF",
+    "g": "prep"
+   },
+   {
+    "n": 7,
+    "answer": "STATTDESSEN",
+    "g": "verb-form"
+   },
+   {
+    "n": 8,
+    "answer": "KURZ",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "AUFGRUND",
+    "g": "vocab"
+   },
+   {
+    "n": 10,
+    "answer": "DURCH",
+    "g": "prep"
+   }
+  ],
+  "label": "Lernen ist kein Privileg der Jugend"
+ },
+ {
+  "id": "b2-sprach2-32",
+  "level": "b2",
+  "part": "sprach2",
+  "type": "cloze_bank",
+  "title": "Teleshopping",
+  "source": "quiz/teleshoping.html",
+  "heading": "Teleshopping – nicht immer gut und günstig",
+  "text": [
+   "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort aus dem Kasten (a–o) in die Lücken 31–40 passt. Sie können jedes Wort nur einmal verwenden. Nicht alle Wörter passen.",
+   "Teleshopping – nicht immer gut und günstig",
+   "Zu Hause bequem vor dem Fernseher sitzen und einkaufen – das hört sich doch gut an! Gut schon – aber ist es auch günstig?",
+   "Die Stiftung Warentest hat sich im Interesse der Kundinnen und Kunden drei große Anbieter einmal genauer angeschaut:",
+   "Qualität {1} enttäuschend, Preise ziemlich hoch, rechtliche Rahmenbedingungen und Service im Wesentlichen in Ordnung, Werbung grell und nervig – so etwa lautet das Fazit, das die Stiftung Warentest zum Thema Teleshopping nach dem Test von drei großen Anbietern {2}.",
+   "Genau wie die Stiftung Warentest sind auch die Verbraucherzentralen auf der Seite der Kunden. Die Juristin der sächsischen Verbraucherzentrale, Bettina Dittrich, meint zu der Untersuchung von Stiftung Warentest: „Das deckt sich im Wesentlichen mit den Erfahrungen, die wir {3} Beschwerdefällen machen“, und ergänzt, „doch nicht immer und überall läuft es damit problemlos.“",
+   "Gegenwärtig beschäftigen sie mehrere Beschwerden von Verbrauchern, die bei einem ausländischen Teleshoppinganbieter eingekauft hatten. Da wird für fristgerecht zurückgesandte Waren der Kaufpreis nicht erstattet, {4} es erfolgt nur eine Gutschrift – und das nicht einmal in voller {5}. Dabei beruft man sich offenbar auf die geltenden Allgemeinen Geschäftsbedingungen. Zumindest werden diese teilweise der Warenlieferung mitgeschickt.",
+   "Ganz {6} davon gilt natürlich deutsches Recht, wenn sich ausländische Unternehmen über deutsche Fernsehkanäle in deutscher Sprache an deutsche Verbraucher {7}.",
+   "„Teleshoppingkäufe sind im rechtlichen Sinne Fernabsatzverträge, bei denen Verbraucher ein gesetzliches Widerrufs- oder Rückgaberecht von 2 Wochen haben“, sagt die Juristin und ergänzt, „dieses Recht gilt {8} unbefristet, wenn keine ordnungsgemäße Widerrufs- oder Rückgabebelehrung erfolgt ist.“",
+   "Daher rät die Verbraucherzentrale den Verbrauchern, beim Teleshopping {9} konsequent ihre Rechte durchzusetzen wie bei anderen Verbraucherverträgen auch. {10} hilft die Verbraucherzentrale Sachsen mit Tipps und Informationen."
+  ],
+  "bank": [
+   "ABER",
+   "ABGESEHEN",
+   "BEI",
+   "BESCHLOSS",
+   "DABEI",
+   "DEUTLICH",
+   "EHER",
+   "GENAUSO",
+   "HÖHE",
+   "NACH",
+   "RECHNUNG",
+   "SOGAR",
+   "SONDERN",
+   "WENDEN",
+   "ZOG"
+  ],
+  "blanks": [
+   {
+    "n": 1,
+    "answer": "DEUTLICH",
+    "g": "vocab"
+   },
+   {
+    "n": 2,
+    "answer": "ZOG",
+    "g": "vocab"
+   },
+   {
+    "n": 3,
+    "answer": "BEI",
+    "g": "prep"
+   },
+   {
+    "n": 4,
+    "answer": "SONDERN",
+    "g": "conj-pair"
+   },
+   {
+    "n": 5,
+    "answer": "HÖHE",
+    "g": "vocab"
+   },
+   {
+    "n": 6,
+    "answer": "ABGESEHEN",
+    "g": "verb-form"
+   },
+   {
+    "n": 7,
+    "answer": "WENDEN",
+    "g": "verb-form"
+   },
+   {
+    "n": 8,
+    "answer": "SOGAR",
+    "g": "vocab"
+   },
+   {
+    "n": 9,
+    "answer": "GENAUSO",
+    "g": "vocab"
+   },
+   {
+    "n": 10,
+    "answer": "DABEI",
+    "g": "da-compound"
+   }
+  ],
+  "label": "Teleshopping – nicht immer gut und günstig"
+ }
+]

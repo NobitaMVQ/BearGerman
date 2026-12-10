@@ -1,0 +1,2108 @@
+[
+ {
+  "id": "b1-lesen2-01",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "Petra & ALICIA",
+  "source": "quiz/205.html",
+  "heading": "Leipzigerin geht in den USA auf Sendung",
+  "passage": [
+   "Drei Monate Praktikum für junge Sachsen im Land der unbegrenzten Möglichkeiten manchmal fühle ich mich wie ein Missionar, scherzt Ulrike Rudelt. Das Bild vom Deutschen, der Lederhosen trägt, Bier trinkt und Sauerkraut isst, hält sich ihrer Meinung nach in der Öffentlichkeit Amerikas ganz stark und wird vor allem in der Fernsehwerbung ständig wiederholt. Dagegen kämpfe ich, sagt die 25-Jährige selbstbewusst, die derzeit ein dreimonatiges Praktikum am Institute of International Studies in Kalifornien absolviert und so oft es geht über die Heimat erzählt.",
+   "An der Uni in Monterey darf die Leipziger Studentin neben dem Hospitieren auch selbst unterrichten. Das Interesse der Studenten und Dozenten an der deutschen Sprache, an Geschichte und Gegenwart Deutschlands ist große. Richtig in Fahrt kommt Ulrike, wenn es um den Mauerfall geht und darum, wie sich der Osten nach der Wende entwickelt hat. Die Chancen, die ich jetzt habe, hatten meine Eltern nicht, sagt sie. So ging sie nach dem Studium als Au Pair-Mädchen nach England und machte im Rahmen studentischer Austauschprogramme bereits Praktika in den USA und den Niederlanden.",
+   "Einen Vorgeschmack vom. American Way of Life gab es bereits während des einwöchigen Einführungsseminars in New York, schwärmt Cornelia Schiemenz. Die Stadt pulsiert, und wir hatten jede Menge Spaß. Auf dem Programm standen Ausflüge, und dazu hörten sie jede Menge vor träge zum Welthandel, Kampf gegen Arbeitslosigkeit, zur wirtschaftlichen Entwicklung der USA und Kriminalitätsbekämpfung. In Denver, wo die Studentin für Kommunikations-und Medienwissenschaft die Arbeit eines Tv- Senders kennen lernt, steht sie nach einigen Tagen selbst vor der Kamera und darf Beiträge für den Sender produzieren ich bin absolut glücklich, sagt die 23-jährige.",
+   "Antje Kutzer, die dritte Leipzigerin in der Gruppe, hat es nach Los Angeles verschlagen. Nach dem Abitur hat sie Reiseverkehrskauffrau gelernt. In der Reisekette New World Travel erste Erfahrungen. Anfangs erzählt die 23-jährige hatte ich großes Heimweh, es sind doch einige Kilometer weg von Leipzig. Doch dann stelle ich mich der Chefin im besten Englisch vor, worauf sie auf Deutsch antwortete, dass wahnsinnig freut, dass ich ihr über die Schulter sehen will.",
+   "Die drei Frauen zählen zu den 20 jungen Berufsanfängern aus Ostdeutschland, die unter 2100 Bewerben der Pall- Mall - Initiative ausgewählt wurden und ein dreimonatiges Praktikum in den Staaten absolvieren. Bei der Auswahl der Praktikanten legt man auch auf Auslandserfahrung Wert. Schließlich geht es nicht darum, dass die Teilnehmer ein paar schöne Wochen im Land der unbegrenzten Möglichkeiten erleben. Die Unternehmen stellen zumeist hohe Anforderungen."
+  ],
+  "questions": [
+   {
+    "q": "Die Werbung in den Vereinigten Staaten",
+    "options": [
+     {
+      "key": "a",
+      "text": "beschäftigt sich überhaupt nicht mit Deutschland."
+     },
+     {
+      "key": "b",
+      "text": "zeigt immer wieder dasselbe Bild von Deutschland."
+     },
+     {
+      "key": "c",
+      "text": "zeigt viele unterschiedliche Seiten von Deutschland."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Eltern von Laura Rudelt.",
+    "options": [
+     {
+      "key": "a",
+      "text": "arbeiten und lebten lange Jahre in den Niederlanden."
+     },
+     {
+      "key": "b",
+      "text": "hatten nicht die Möglichkeiten wie ihre Tochter."
+     },
+     {
+      "key": "c",
+      "text": "wollen ihre Tochter nun in den USA Besuchen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Während die Praktikantinnen in New York waren.",
+    "options": [
+     {
+      "key": "a",
+      "text": "bekamen sie eine Stadtführung."
+     },
+     {
+      "key": "b",
+      "text": "besuchten sie einen Sprachkurs."
+     },
+     {
+      "key": "c",
+      "text": "wurden sie über wichtige Themen informiert."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Wer als Praktikantin ins Ausland geht",
+    "options": [
+     {
+      "key": "a",
+      "text": "braucht schon einige Berufserfahrungen."
+     },
+     {
+      "key": "b",
+      "text": "soll dabei vor allem das Land kennenlernen."
+     },
+     {
+      "key": "c",
+      "text": "soll schon einmal im Ausland gewesen sein."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Die dritte Leipzigerin, die in die USA gereist ist",
+    "options": [
+     {
+      "key": "a",
+      "text": "kommt eigentlich aus Österreich."
+     },
+     {
+      "key": "b",
+      "text": "wollte dort ihr Abitur machen und dann studieren."
+     },
+     {
+      "key": "c",
+      "text": "wurde von ihrer neuen Chefin freundlich aufgenommen."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-02",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "EVA1",
+  "source": "quiz/207.html",
+  "heading": "Geheimnisse des Schlafes",
+  "passage": [
+   "Schlafstörungen – die meisten Ursachen sind harmlos.",
+   "Lange Zeit hat man geglaubt, dass der Schlaf nur so etwas ist wie der kleine Bruder des Todes ein Zustand der Körper Energie spart und alles langsamer läuft. Erst in den 50 er Jahren des letzten Jahrhunderts fand man heraus dass schlafen etwas sehr Aktives ist und Nacht für Nacht in unterschiedlichen Abschnitten verläuft. Der Schweizer Schlafforscher Alexander Borbely hat diesen Vorgang mit einer Treppe verglichen, über die wir jede Nacht mehrmals gehen.",
+   "Zunächst sind wir wach, dann schlafen wir ein und gehen bis tief hinab in den Keller in einen tiefen Schlaf. Danach geht es wieder hoch in einen leichten Schlaf, der von lebhaften, intensiven Träumen und schnellen Augenbewegungen begleitet wird daher wird diese Phase auch REM-Schlaf (rapid-eye-movements = schnelle Augenbewegung) genannt. Dieser Abschnitt ist im Gegensatz zu den anderen Phasen mit etwa 20 Minuten sehr kurz, soll aber äußerst wichtig für die physische Erholung sein.",
+   "Damit hat die Wissenschaft aber noch lange nicht alle Probleme des Schlafes gelöst. Erwiesen ist nur: Wir brauchen ihn zur körperlichen Erholung, auch wenn wir ihn manchmal als Zeitverschwendung empfinden – immerhin verbringen wir ein Drittel unseres Lebens mitschlafen.",
+   "Warum können wir aber nicht immer sofort einschlafen, wenn müde sind? Tatsächlich klagen viele Menschen in den westlichen Industrienationen über gelegentliche oder dauernde Schlafstörungen. So muss unser Körper, ins besonders das Gehirn die Eindrücke des Tages erst einmal verarbeiten damit wir gesund schlafen. Dies System reagiert so sensibel, dass schon kleine Ursachen – äußere und innere – störend wirken können.",
+   "Äußere Ursachen können sein: Lärm, eine ungewohnte Umgebung, ein zu spätes, zu reichliches Essen, Kälte oder wärme, alles wirkt sich auf unser Wohlbefinden und somit auch auf den Schlaf aus.",
+   "Als innere Ursachen kommen Schmerzen, Angst oder Ärger über ungelöste Konflikte in Frage.",
+   "Erkrankungen beeinflussen den Schlaf, auch Medikamente können eine störende Rolle spielen Alles was uns gedanklich stark beschäftigt, kann unseren Schlaf beeinträchtigen. Wer aber nur gelegentlich nachts aufwacht, oder auch einmal einige Tag schlecht schläft braucht sich keine Sorgen zu machen. Ein paar schlaflose Nächte lassen sich schnell wieder nachholen.",
+   "Eine echte Schlafstörung liegt erst dann vor wenn unsere Leistungsfähigkeit oder unsere Gesundheit auf Dauer stark beeinträchtigt werden. Dann sollte man auf jeden Fall ärztlichen Rat suchen."
+  ],
+  "questions": [
+   {
+    "q": "Der Schweizer Schlafforscher Alexander Borbety",
+    "options": [
+     {
+      "key": "a",
+      "text": "behauptet, dass der gesunde Schlaf gleichmäßig ist."
+     },
+     {
+      "key": "b",
+      "text": "beschäftigt sich seit 50 Jahren mit dem Thema Schlaf."
+     },
+     {
+      "key": "c",
+      "text": "meint, dass es beim Schlaf verschiedene Stufen gibt."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Während der Leichtschlafphase",
+    "options": [
+     {
+      "key": "a",
+      "text": "erholt man sich nicht gut."
+     },
+     {
+      "key": "b",
+      "text": "träumt man besonders viel."
+     },
+     {
+      "key": "c",
+      "text": "wacht man öfter auf."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Wissenschaft ist heute der Meinung, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "alle Probleme des Schlafes gelöst sind."
+     },
+     {
+      "key": "b",
+      "text": "der Schlaf der körperlichen Erholung dient."
+     },
+     {
+      "key": "c",
+      "text": "man durch Schlafen viel Zeit verliert."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Vor allem die Menschen in westlichen Ländern",
+    "options": [
+     {
+      "key": "a",
+      "text": "klagen darüber, dass sie schlecht schlafen können."
+     },
+     {
+      "key": "b",
+      "text": "können ohne Sorgen und Probleme schlafen."
+     },
+     {
+      "key": "c",
+      "text": "werden beim Schlafen gelegentlich gestört."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Zum Arzt sollen die Menschen gehen, die",
+    "options": [
+     {
+      "key": "a",
+      "text": "längere Zeit sehr schlecht schlafen."
+     },
+     {
+      "key": "b",
+      "text": "manchmal nachts aufwachen."
+     },
+     {
+      "key": "c",
+      "text": "zu viel und zu lange schlafen."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-03",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "IRIS",
+  "source": "quiz/208.html",
+  "heading": "Informationsverhaltungen sind wichtige Grundlagen für die Berufswahl",
+  "passage": [
+   "Die Entscheidung, welchen Beruf man erlernen will, ist nicht leicht. Große Firmen bieten spezielle Informationsveranstaltungen für Schülerinnen und Schüler an. Wir haben einen Info-Nachmittag der Bank Credit Suisse in Bern besucht und uns danach bei den Jugendlichen umgehört.",
+   "20 Schülerinnen und Schüler kann Irene Leiser um Punkt 13 Uhr zu diesem Info-Nachmittag begrüßen. Die Jugendlichen kommen aus dem ganzen Kanton Bern und haben sich vorher bei der Bank angemeldet. Viermal im Frühling und zwei weitere Male im August werden diese Info-Veranstaltungen bei der Credit Suisse durchgeführt. Sie richten sich vor allem an Schülerinnen und Schüler aus der 8. Klasse. Irene Leiser hat gute Erfahrungen mit diesen Veranstaltungen gemacht: Die Jugendlichen können danach ihre Erwartungen an den Beruf und die Ausbildung an die Realität anpassen.",
+   "Im ersten Teil des Nachmittags erklärt Frau Leiser die Hauptaufgaben einer Bank und stellt die Firma vor. Danach treten die Lehrlinge in Aktion: Daniel Sommer und Linda Schmidt sind im zweiten Lehrjahr und erzählen aus ihrem Berufsalltag. Dieser Teil gefällt den Schülerinnen und Schülern besonders gut.",
+   "Die Jugendlichen identifizieren sich mit den Lehrlingen und sehen, wo sie selber in zwei Jahren beruflich stehen könnten. Das fasziniert sehr. Zum Schluss folgen Informationen darüber, welche Voraussetzungen man mitbringen muss und wie man sich bewirbt. Um 16:30 Uhr schließt Frau Leiser die Veranstaltung. Sie ist zufrieden mit dem Nachmittag. Die Gruppe war sehr aufmerksam. Interessierten Schülerinnen und Schülern gibt sie folgenden Tipp: „Gehen Sie auch noch zu anderen Firmen. Fragen Sie dort möglichst viele Lehrlinge und Mitarbeiter nach ihren Erfahrungen.“ Wir haben danach eine Schülerin und einen Schüler befragt, wie sie den Nachmittag erlebt haben:",
+   "Tugba Kaptan aus Biel, 8. Klasse.",
+   "„Mich fasziniert das Umfeld einer Bank. Ich hätte mehr Leute bei der Arbeit sehen wollen, zum Beispiel am Schalter. Aber der Tag hat mir weitergeholfen. Ich habe viele Dinge erfahren, die ich bisher nicht gewusst habe. Solche Nachmittage sind ideal, weil da schulfrei ist.“",
+   "Alan Blank aus Mühleberg, 8. Klasse.",
+   "„Die Bank ist eigentlich mein Traumberuf und bietet mir nach der Lehre viele Entscheidungsmöglichkeiten. Ich habe mich umgeschaut und mich über viele Berufe informiert. Jetzt weiß ich, dass ich eine Lehre in diesem Bereich machen will. Ich suche nach der optimalen Lehrstelle. Eine Großbank wäre toll für mich. Dieser Nachmittag hat mir gefallen. Alles war sehr gut organisiert. Ich kann solche Veranstaltungen nur empfehlen. Was mir persönlich gefehlt hat, ist eine Führung durch den Betrieb. Es ist wichtig zu sehen, wie das alles genau vor sich geht.“"
+  ],
+  "questions": [
+   {
+    "q": "Um Berufe kennenzulernen,",
+    "options": [
+     {
+      "key": "a",
+      "text": "arbeiten Berner Schüler in den Ferien bei großen Firmen."
+     },
+     {
+      "key": "b",
+      "text": "nehmen Berner Schüler an Informationsveranstaltungen von großen Firmen teil."
+     },
+     {
+      "key": "c",
+      "text": "sollen Berner Schüler zweimal jährlich ein Praktikum machen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Frau Leiser",
+    "options": [
+     {
+      "key": "a",
+      "text": "erzählt aus ihrem Berufsalltag in der Bank."
+     },
+     {
+      "key": "b",
+      "text": "stellt die wichtigsten Aufgaben der Bank vor."
+     },
+     {
+      "key": "c",
+      "text": "zeigt den Jugendlichen die ganze Firma."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "An dem Informationsnachmittag",
+    "options": [
+     {
+      "key": "a",
+      "text": "bekamen die Jugendlichen eine Liste mit Bewerbungstipps."
+     },
+     {
+      "key": "b",
+      "text": "war die Gruppe interessiert und hat gut zugehört."
+     },
+     {
+      "key": "c",
+      "text": "wurden viele Fragen gestellt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Tugba Kaptan",
+    "options": [
+     {
+      "key": "a",
+      "text": "fand es gut, dass sie am Schalter arbeiten durfte."
+     },
+     {
+      "key": "b",
+      "text": "fand es schade, dass an diesem Nachmittag die Schule ausgefallen ist."
+     },
+     {
+      "key": "c",
+      "text": "hat viele Informationen bekommen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Alan Blank",
+    "options": [
+     {
+      "key": "a",
+      "text": "möchte später gern bei einer Bank arbeiten."
+     },
+     {
+      "key": "b",
+      "text": "möchte viele Dinge besser nicht selbst entscheiden."
+     },
+     {
+      "key": "c",
+      "text": "weiß noch nicht, was er machen will."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-04",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "SOPHIE",
+  "source": "quiz/216.html",
+  "heading": "Die Sendung mit der Maus",
+  "passage": [
+   "Eine Ausstellung über die berühmte Fernsehserie.",
+   "SPEYER. Mit dem Fragebogen in der Hand marschieren die Grundschüler durch das Historische Museum in Speyer. „Wie heißt doch noch mal der, der die Maus gezeichnet hat?“, fragt Anna. Lisa entdeckt den Namen neben dem Zeichenpult. Friedrich Streich kritzelt sie auf ihr Blatt. Allerdings erst, nachdem sie sich bei einem erwachsenen Ausstellungsbesucher vergewissert hat, dass diese Information auch richtig ist.",
+   "„Maus Oleum“ heißt die Ausstellung im Jungen Museum, die sich mit einem Stück Fernsehgeschichte beschäftigt. Sie zeigt über 30 Jahre von der Geschichte der Sendung mit der Maus. In den farbenfrohen Räumen wird gezeigt, was und wer hinter den Lach- und Sachgeschichten steckt. Eine Weltkarte beweist, dass die Maus international bekannt ist. Kaum ein Land, in dem die beliebte Kindersendung nicht zu sehen ist.",
+   "Die orangefarbene Maus erklärt die Welt, indem sie selbstverständlich gewordene Dinge hinterfragt. Mit welchen Mitteln dies geschieht, das zeigt die Ausstellung. „Was steckt in einer Parkuhr? Wie funktioniert eine Luftpumpe? Woraus wird Creme gemacht? Wie kommen die Löcher in den Käse?“ Mit solchen und anderen Fragen verblüfft und fasziniert die Maus auch ihre großen Zuschauer, die sich schlagartig daran erinnern, dass sie einst entschieden neugieriger waren. Wie Detektive, die im Auftrag der Kinder ganz genau hingucken, gehen die Macher an jede Sendung heran. Sie wollen genauso viel wissen und verstehen wie die Kinder selbst. Deshalb wird zum Beispiel die Parkuhr einfach aufgeschraubt oder das Innere einer Fahrradpumpe gezeigt.",
+   "An Vorschlägen, was die Maus erklären könnte fehlt es nicht. Woche für Woche kommen Briefe aus aller Welt. Einige davon sind auch in der Ausstellung zu lesen. „Liebe Maus“, heißt es da. „Wir sind heute an einem Druckzentrum vorbeigefahren. Bitte sage uns doch, wie eine Zeitung gemacht wird.“ Seit 1971 ist die Maus aktiv: Sie reist in die Vergangenheit oder blickt in die Zukunft, sie beantwortet Fragen und lässt Kinder aus verschiedene Ländern selbst erzählen. Auch schwierige Themen wie Politik sind dank der Maus kinderleicht zu verstehen.",
+   "Überall da, man in der Ausstellung etwas anfassen ausprobieren kann, wo kleine und große Geheimnisse gelüftet werden, dort staunen die kleinen Besucher. Bilder werden zum Laufen gebracht, Töne erzeugt und Kamers getestet.",
+   "Die Maus ist inzwischen auch bei Künstlern beliebt. Sie ist auf Bildern, Postkarten und Plakaten auf der ganzen Welt zu sehen. Schöner aber sind die kleinen Kunstwerke aus Kinderhand, die die Fernsehmacher im Laufe der Jahre gesammelt und Papier bunte Bilder und sogar ein Puppen Theater ganz aus Pappe – alles für die Maus.",
+   "Öffnungszeiten.",
+   "Die Ausstellung in Speyer ist noch bis zum 27 Oktober geöffnet. Dienstags bis sonntags von 10 bis 18 mittwochs bis 20 Uhr."
+  ],
+  "questions": [
+   {
+    "q": "Die Maus",
+    "options": [
+     {
+      "key": "a",
+      "text": "führt Kinder durch das Museum."
+     },
+     {
+      "key": "b",
+      "text": "wird in einer Werbefirma gezeichnet."
+     },
+     {
+      "key": "c",
+      "text": "wurde von Friedrich Streich erfunden."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Das Thema der Ausstellung",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist die Geschichte der Sendung mit der Maus."
+     },
+     {
+      "key": "b",
+      "text": "ist 30 Jahre junges Museum."
+     },
+     {
+      "key": "c",
+      "text": "sind Kinder aus aller Welt."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Sendung mit der Maus",
+    "options": [
+     {
+      "key": "a",
+      "text": "erhält Post aus der ganzen Welt."
+     },
+     {
+      "key": "b",
+      "text": "hat es schwer, noch neue Themen zu finden."
+     },
+     {
+      "key": "c",
+      "text": "nimmt nur Vorschläge von Kindern an."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Ausstellung",
+    "options": [
+     {
+      "key": "a",
+      "text": "erlaubt den Kindern, mit den Ausstellungsstücken zu spielen."
+     },
+     {
+      "key": "b",
+      "text": "erlaubt den Kindern nicht, die Ausstellungsstücke anzufassen."
+     },
+     {
+      "key": "c",
+      "text": "ist nur für Kinder geöffnet."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Maus",
+    "options": [
+     {
+      "key": "a",
+      "text": "erhält von den Kindern Geschenke aus verschiedenen Materialien."
+     },
+     {
+      "key": "b",
+      "text": "gibt es nur auf Postkarten und Plakaten zu kaufen."
+     },
+     {
+      "key": "c",
+      "text": "ist aus Wolle und Papier."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-05",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "NADJA & CLAUDIA",
+  "source": "quiz/220.html",
+  "heading": "Verheiratet mit Handy und Computer",
+  "passage": [
+   "Die Woche mit sechzig bis achtzig Arbeitsstunden war für Volkmar Bergmann ganz normal. Der Gründer und Chefingenieur einer Software-Firma hatte von montags bis freitags einen Zwölfstundentag und arbeitete auch an Samstagen und Sonntagen. Das Geschäft ging sehr gut. Die Firma wurde immer größer: 1.100 Mitarbeiterinnen und Mitarbeiter – darauf konnte Volkmar Bergmann wirklich stolz sein.",
+   "Die Arbeit machte ihm Spaß, jedenfalls so lange, bis sein Sohn geboren wurde. „Auf einmal fing ich an, die Dinge in einem anderen Licht zu sehen“, erzählt er. Er wollte aus dem Stress mit Nacht- und Wochenendarbeit herauskommen. Jahrelang gelang ihm das nicht. Erst als er sich entschlossen hatte, sein Leben vollkommen zu ändern, wurde es besser: Heute arbeitet Bergmann nur 20 Stunden die Woche, als Berater für die Firma, die ihm früher einmal gehörte.",
+   "Er hat Zeit für die Kinder und sagt: „Ich bin zufriedener als jemals zuvor in meinem Leben.“ Glück gehabt! Anderen Vielarbeitern ist eine solche Änderung nicht möglich; sie bleiben mit ihrem Schreibtisch verheiratet. „Ein 24-Stunden-Arbeitstag ist der Trend“, sagt Bryan E. Robinson, Professor in den USA. „Millionen von Arbeitnehmern geben ihre ganze Kraft für ihren Job. Wir leben in einer Welt, die vor allem den Menschen alle Chancen bietet, für die die Arbeit das Wichtigste im Leben ist, den so genannten Workaholics. Diese Menschen können Gutes nur noch in ihrer Arbeit tun. Sie haben längst die Fähigkeit verloren, ein Privatleben zu führen und sich um ihre Familie und die Freunde zu kümmern.“",
+   "Die Schwierigkeiten der Menschen, die an der Krankheit Workaholismus leiden, nehmen ständig zu. Immer mehr Menschen laufen Gefahr, von ihrer Arbeit regelrecht aufgefressen zu werden. Das Ende dieser Entwicklung lässt sich leicht absehen: Die Mitarbeiter werden häufiger krank, Arbeitsfreude und Motivation nehmen ab, es kommt zu Fehlern und Pannen. Das Familienleben leidet.",
+   "Moderne Technik und Medien machen es möglich: Durch das Handy ist man überall und jederzeit erreichbar. Mit Laptops und Mini-Computern ist man unabhängig vom Arbeitsplatz und kann von jedem Ort der Welt aus im Internet surfen oder seine elektronische Post erledigen. Die räumliche Grenze zwischen dem Zuhause und dem Büro besteht für viele nicht mehr. Der Arbeitsplatz wird als Zuhause angesehen und das Zuhause wird zum Arbeitsplatz. Eigentlich waren die neuen Medien dazu gedacht, die Arbeit einfacher zu machen. In Wirklichkeit führen sie dazu, dass die Arbeit immer tiefer in den Bereich der Freizeit eindringt. Ein Privatleben, in dem man von der Arbeit einmal ganz abschalten kann, gibt es schon heute für viele nicht mehr.",
+   "Inzwischen gibt es Seminare für Arbeitskranke, in denen die Teilnehmenden lernen sollen, wieder zu leben und nicht nur zu funktionieren. Der Psychologe Ulrich Beer gibt seinen Patienten in einer solchen Situation einen einfachen Rat: Im Kalender müssen genau so viele private wie berufliche Termine stehen. Familie und Beruf sind gleich wichtig."
+  ],
+  "questions": [
+   {
+    "q": "Volkmar Bergmann",
+    "options": [
+     {
+      "key": "a",
+      "text": "wollte bei einer anderen Firma arbeiten."
+     },
+     {
+      "key": "b",
+      "text": "wollte mehr Zeit für sein Privatleben haben."
+     },
+     {
+      "key": "c",
+      "text": "wollte nur noch nachts und an Wochenenden arbeiten."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Es gibt viele Menschen,",
+    "options": [
+     {
+      "key": "a",
+      "text": "die gerne einen anderen Schreibtisch hätten."
+     },
+     {
+      "key": "b",
+      "text": "die heute bereits arbeitskrank sind."
+     },
+     {
+      "key": "c",
+      "text": "die pro Woche nur noch 24 Stunden arbeiten."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Durch die moderne Technik",
+    "options": [
+     {
+      "key": "a",
+      "text": "haben die Menschen mehr Zeit für das Privatleben."
+     },
+     {
+      "key": "b",
+      "text": "kann die Arbeit fast überall erledigt werden."
+     },
+     {
+      "key": "c",
+      "text": "wird es in Zukunft immer weniger Arbeit geben."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Laut Professor Robinson",
+    "options": [
+     {
+      "key": "a",
+      "text": "wollen viele Menschen weniger arbeiten."
+     },
+     {
+      "key": "b",
+      "text": "kann viel Arbeit den Menschen gut tun."
+     },
+     {
+      "key": "c",
+      "text": "leben viele Menschen nur noch für ihren Beruf."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "In Seminaren sollen die Teilnehmer lernen,",
+    "options": [
+     {
+      "key": "a",
+      "text": "kranken Mitarbeitern zu helfen."
+     },
+     {
+      "key": "b",
+      "text": "wie man die Arbeit im Büro besser organisieren kann."
+     },
+     {
+      "key": "c",
+      "text": "ein gesundes Verhältnis zur Arbeit zu finden."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-06",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "NICOLE",
+  "source": "quiz/222.html",
+  "heading": "Computerkurse sind schon für Kinder spannend",
+  "passage": [
+   "Schreiben, Rechnen, Programme installieren.",
+   "Schaden oder nützen Computer unseren Kindern? Das fragen sich viele Eltern. Ein Computerkurs-Veranstalter ist sich ganz sicher: Wenn man den Kindern beibringt, den Computer richtig einzusetzen, ist er sogar eine Lernhilfe. Seit fünf Jahren bietet Franz Krapfenbauer Computerkurse für Kinder zwischen sieben und vierzehn Jahren an und ist von seinen Schülern begeistert: Am liebsten würden die Kinder drei Stunden ohne Pause durcharbeiten, und das, obwohl in seinen Kursen nicht gespielt wird, sondern der Computer als Lernhilfe genutzt wird. Im ersten Kurs lernen die Kinder den Umgang mit dem Betriebssystem und erste Grundzüge der Textverarbeitung. Das Geheimnis von Krapfenbauer: „Ich erkläre die Programme in der Sprache der Kinder und langweile sie nicht mit technischen Details.“ Sein Talent entdeckte er, als sich seine eigenen Kinder für den PC zu interessieren begannen. Seine Tochter brachte immer mehr Mitschüler zum sonntäglichen PC-Training mit, bis eines Tages klar war: Das muss auf professionelle Beine gestellt werden.",
+   "Das Schwierigste war, einen passenden und vor allem kostengünstigen Raum zu finden, denn Geld brachten die Kinderkurse am Anfang sehr wenig ein. Ein Bekannter, der Direktor eines Hotels ist, hatte schließlich die passende Lösung: Die Schulungsräume im Hotel stehen den Kindern nun an den Wochenenden zur Verfügung. Allgemein rät Krapfenbauer, Kinder so früh wie möglich an den Computer zu lassen, allerdings nur unter Aufsicht und mit den richtigen Programmen. „Beim Computer ist es wie beim Fernseher: Wenn man ihn als Kindermädchen einsetzt, ohne sich darum zu kümmern, was die Kinder damit machen, kann das negative Folgen haben.“",
+   "Schon für drei- bis vierjährige Kinder gebe es sehr gute Spielprogramme, die mit Vorschulaufgaben vergleichbar wären. Gerade in der Zeit nach Weihnachten haben Krapfis Kindercomputerkurse Hochsaison. Viele Eltern haben einen Computer unter den Christbaum gestellt und wollen jetzt, dass ihre Kinder frühzeitig damit umgehen lernen. Wobei der Seminarleiter für manche Eltern sogar zu viel Wissen weitergibt: Einige Eltern haben sich schon beschwert, weil ihre Kinder jetzt Hausaufgaben am Computer lösen. Die manchmal befürchtete Überforderung der Kinder hat Krapfenbauer noch nicht erlebt. Ganz im Gegenteil, die Kleinen sind oft gar nicht zu stoppen, wenn sie wieder etwas Neues erlernt haben. Viele Teilnehmer kommen dann auch gern zu den nächsten Kursen. Zeichenprogramm oder Spiele kommen in den Computerkursen höchstens als Belohnung am Rande vor.",
+   "Das größte Hindernis auf dem Weg zum Computerexperten ist für die Kinder in manchen Fällen die negative Einstellung der Eltern.",
+   "„Die Erwachsenen kennen oft nur die komplizierten Datenbankanwendungen und Programme aus dem Büro und können sich gar nicht vorstellen, was man mit dem Computer noch alles machen kann“, bedauert Krapfenbauer. Natürlich wirkt sich diese negative Grundeinstellung auch auf die Kinder aus. Überraschenderweise sind es dann oft die Großeltern, die für Computerkurse das Geld geben, damit ihre Enkelkinder mit dem PC richtig umgehen lernen.",
+   "Information und Anmeldung.",
+   "Tel.: 0664/33 33 14.",
+   "E-Mail: Krapfi@aon.at."
+  ],
+  "questions": [
+   {
+    "q": "In den Computerkursen von Franz Krapfenbauer",
+    "options": [
+     {
+      "key": "a",
+      "text": "lernen die Kinder vor allem neue Computerspiele kennen."
+     },
+     {
+      "key": "b",
+      "text": "lernen Kinder ab 14 Jahren das richtige Arbeiten mit dem Computer."
+     },
+     {
+      "key": "c",
+      "text": "werden die Computerprogramme so einfach wie möglich erklärt."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Am Anfang war es für Franz Krapfenbauer schwierig,",
+    "options": [
+     {
+      "key": "a",
+      "text": "einen geeigneten Raum für die Kurse zu finden."
+     },
+     {
+      "key": "b",
+      "text": "genug Kinder für den Computerkurs zu finden."
+     },
+     {
+      "key": "c",
+      "text": "seine Tochter für den Computer zu begeistern."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Herr Krapfenbauer meint,",
+    "options": [
+     {
+      "key": "a",
+      "text": "dass auch kleine Kinder mit dem Computer arbeiten sollen."
+     },
+     {
+      "key": "b",
+      "text": "dass Kinderunter vier Jahren zu jung für den Computer seien."
+     },
+     {
+      "key": "c",
+      "text": "dass sich Kinder alleine mit dem Computer beschäftigen sollen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Viele Kinder",
+    "options": [
+     {
+      "key": "a",
+      "text": "machen im Kurs ihre Hausaufgaben am Computer."
+     },
+     {
+      "key": "b",
+      "text": "machen nach dem ersten Kurs noch einen weiteren Kurs."
+     },
+     {
+      "key": "c",
+      "text": "probieren im Kurs neue Computerspiele aus."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Franz Krapfenbauer erzählt,",
+    "options": [
+     {
+      "key": "a",
+      "text": "dass die Computerkurse oft von den Großeltern bezahlt werden."
+     },
+     {
+      "key": "b",
+      "text": "dass einige Eltern selbst als Computerexperten arbeiten."
+     },
+     {
+      "key": "c",
+      "text": "dass er auch Computerkurse in Büros plant."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-07",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "ANDREAS",
+  "source": "quiz/224.html",
+  "heading": "LEBEN",
+  "passage": [
+   "Das machen wir mit links.",
+   "Über eine Million Österreicher sind Linkshänder – und langsam setzen sie sich durch in der Rechtshänderwelt. „Schau, der macht das mit der linken Hand!“ Solche und ähnliche Kommentare hörte der gelernte Porzellanformer Gerhard Spur (51) von Besuchern, die die Porzellanmanufaktur im Wiener Augarten besichtigten und dem Künstler beim Herstellen eines Kunstwerkes zusahen – allerdings nur früher, als nur die rechte Hand die so genannte „schöne Hand“ war, die man zum Arbeiten, Schreiben usw. verwenden durfte. Heute ist es offensichtlich normal, dass jemand mit der linken Hand Vasen aus Porzellan bearbeitet. Gerhard Spur wird jedenfalls nicht mehr bestaunt.",
+   "Links arbeiten.",
+   "Gut 15 Prozent der Menschheit sind Linkshänder. Über die Gründe für Linkshändigkeit ist sich die Wissenschaft nicht einig. Fest steht nur. Wenn Kinder gezwungen werden, statt mit der linken Hand mit der rechten Hand zu schreiben, hat dies schwerwiegende Folgen. Dies führt zu Knoten im Kopf so die Linkshänder-Expertin Johanna Barbara Sattier. Spätestens wenn umgeschulte Kinder mit dem Lesen und Schreiben beginnen, macht sich das Chaos im Kopf bemerkbar. In der Schule ist es mittlerweile verboten, Linkshänder auf rechts umzuschulen. Probleme machen allerdings noch Arbeitsplätze, die nicht für Linkshänder geeignet sind, erklärt Erich Pospischill, Leiter des arbeitsmedizinischen Zentrums Mödling: Schon die Computermaus auf der falschen Seite führt zu rascherer Ermüdung, weil das Gehirn durch das ständige Umdenken zusätzlich belastet wird.",
+   "Lösungen im Betrieb.",
+   "Die Maschine, an der Slata Tanasic tagtäglich arbeitet, funktioniert von links unten nach rechts oben. Genau verkehrt für die 41-Jährige, die seit 21 Jahren im Seibert-Elektronikwerk arbeitet. Ich habe gesagt, dass ich mit der Maschine so nicht arbeiten kann. Und das wurde akzeptiert. Slata wurde in einen anderen Arbeitsbereich versetzt und macht jetzt Arbeiten, die auch mit der linken Hand möglich sind: Montieren und Vorbereiten der Bauteile.",
+   "Eltern können helfen.",
+   "Bei Kleinkindern lässt sich nicht sofort erkennen, ob sie links- oder rechtshändig sind, sagt die Expertin Sattler: Viele Kinder ahmen zuerst die Tätigkeiten in unserer rechtshändigen Welt nach. Deshalb rät Sattler den Eltern, ihre Kinder beim Herausfinden ihrer Händigkeit zu helfen: Blumen gießen mit einer kleinen Kanne, einen Ball werfen – bei diesen Handlungen greifen Kinder automatisch mit der starken Hand zu. Und dann sollten Eltern bereits erste Konsequenzen ziehen."
+  ],
+  "questions": [
+   {
+    "q": "Gerhard Spur",
+    "options": [
+     {
+      "key": "a",
+      "text": "arbeitet heute nur noch mit der rechten Hand."
+     },
+     {
+      "key": "b",
+      "text": "arbeitet früher mit Linkshändern zusammen."
+     },
+     {
+      "key": "c",
+      "text": "stellt seine Kunstwerke mit der linken Hand her."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Heute ist wissenschaftlich bewiesen, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "es eine klare Ursache für Linkshändigkeit gibt."
+     },
+     {
+      "key": "b",
+      "text": "Linkshänder besser im Lesen und Schreiben sind."
+     },
+     {
+      "key": "c",
+      "text": "Linkshänder das Schreiben mit der rechten Hand schadet."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Erich Pospischill meint, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "es für Linkshänder sehr oft keine geeigneten Arbeitsplätze gibt."
+     },
+     {
+      "key": "b",
+      "text": "Linkshänder vor allem im Computerbereich eingesetzt werden."
+     },
+     {
+      "key": "c",
+      "text": "Linkshänder wesentlich öfter krank sind."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Frau Slata Tanasic",
+    "options": [
+     {
+      "key": "a",
+      "text": "arbeitet seit 41 Jahren in der gleichen Firma."
+     },
+     {
+      "key": "b",
+      "text": "erledigt alle Arbeiten mit der linken Hand."
+     },
+     {
+      "key": "c",
+      "text": "ist seit 21 Jahren an der gleichen Maschine beschäftigt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Laut der Linkshänder-Expertin Johanna Sattier",
+    "options": [
+     {
+      "key": "a",
+      "text": "haben Linkshänder meistens auch linkshändige Eltern."
+     },
+     {
+      "key": "b",
+      "text": "kann man Linkshändigkeit bei kleinen Kindern nicht gleich entdecken."
+     },
+     {
+      "key": "c",
+      "text": "sind linkshändige Kinder besonders gut im Ballspielen."
+     }
+    ],
+    "answer": "b"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-08",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "ANDREAS2 & CORINA ANNIKA(1&2)",
+  "source": "quiz/225.html",
+  "heading": "Philipp Reis – der wahre Erfinder des Telefons?",
+  "passage": [
+   "Erfinder, Lehrer, Familienvater – auf den Spuren von Philipp Reis besuchte Susanne Müller seinen Geburtsort.",
+   "Weil sein Vater nie aufgeschrieben habe, was er machte, ist mancher gute Gedanke verloren gegangen, klagt später einmal Karl Reis. Auch gibt es wenige offizielle Berichte und Dokumente über Philipp Reis in Friedrichsdorf und in seiner Geburtsstadt Gelnhausen. Das gilt besonders für das private Leben der Familie Reis, die ab 1852 in unmittelbarer Nähe des berühmten Garnier – Instituts in Friedrichsdorf ein Haus gefunden hatte. Berichte des Sohnes Karl Reis erzählen ein wenig mehr über das Leben des Erfinders. Karl Reis, der beim Tod des Vaters erst elf Jahre alt war, berichtet von einem lieben und gerechten Vater, der sich sehr um seine Frau und seine Kinder gesorgt hat. Wenn der Vater aber seine Experimente machte, vergaß er alles um sich herum.",
+   "Philipp Reis lernte bereits als Junge viele technische Maschinen kennen und machte eine Reihe von Experimenten, die er als Lehrer am Garnier – Institut fortsetzte. Er entwickelte eine große Anzahl von technischen Geräten, die im Institut gut verwendet werden konnten. Auf die Schüler machte Philipp Reis einen oft sehr merkwürdigen Eindruck. Verunsichert waren die Schüler besonders dann, wenn Reis Aufsicht hatte, aber selbst im Klassenraum gar nicht anwesend war.",
+   "Trotzdem konnte Reis alles hören und wusste, was passiert war. Philipp Reis hatte eine besondere Kamera gebaut, mit der er von seinem Arbeitszimmer aus, in dem er gleichzeitig Experimente durchführte, in die Klassenraume schauen konnte. Ein Draht, der über den Schulhof in sein Arbeitszimmer führte, diente als Vorläufer des späteren Telefons. Bei den Schülern und Lehrern entstand so der Ruf, dass der Reis auf geheimnisvolle. Weise alles sehen kann.",
+   "1883 schrieb der englische Professor Silvanus Thompson einen Bericht über Reis und nannte ihn den wahren Erfinder des Telefons. Philipp Reis habe das Telefon entwickelt, und nicht Graham Bell oder Thomas Edison. Diese beiden amerikanischen Forscher hätten auch bei ihren Arbeite zur Entwicklung des Telefons auf Philipp Reis Experimente in Deutschland hingewiesen. Seine offizielle Anerkennung als Erfinder des Telefons hat Philipp Reis allerdings nicht mehr erlebt. Im Jahre 1874 ist er in Friedrichsdorf an einer Lungenkrankheit gestorben."
+  ],
+  "questions": [
+   {
+    "q": "Heute weiß man, dass Philipp Reis",
+    "options": [
+     {
+      "key": "a",
+      "text": "bei seinen Versuchen die Familie vergaß."
+     },
+     {
+      "key": "b",
+      "text": "seinen Kindern viel über seine Experimente erzählte."
+     },
+     {
+      "key": "c",
+      "text": "sogar mit seiner Familie Experimente machte."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Professor Thompson",
+    "options": [
+     {
+      "key": "a",
+      "text": "hat bei der Entwicklung des Telefons mitgearbeitet."
+     },
+     {
+      "key": "b",
+      "text": "meinte, dass Reis das Telefon erfunden hat."
+     },
+     {
+      "key": "c",
+      "text": "war ein Studienkollege von Philipp Reis."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Schüler von Philipp Reis",
+    "options": [
+     {
+      "key": "a",
+      "text": "konnten ihren Lehrer in seinem Arbeitszimmer sehen."
+     },
+     {
+      "key": "b",
+      "text": "machen in seinem Arbeitszimmer Experimente."
+     },
+     {
+      "key": "c",
+      "text": "wurden von ihrem Lehrer mit einer Kamera beobachtet."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Über das private Leben von Philipp Reis",
+    "options": [
+     {
+      "key": "a",
+      "text": "gibt es nur wenige Berichte aus seiner Familie."
+     },
+     {
+      "key": "b",
+      "text": "kann man im Garnier-Institut viele Berichte finden."
+     },
+     {
+      "key": "c",
+      "text": "kann man in Gelnhausen viel erfahren."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Philipp Reis",
+    "options": [
+     {
+      "key": "a",
+      "text": "hat viele technische Geräte gebaut."
+     },
+     {
+      "key": "b",
+      "text": "leitete als junger Wissenschaftler das Garnier-Institut."
+     },
+     {
+      "key": "c",
+      "text": "studierte am Garnier-Institut."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-09",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "CAROLINA/VERA",
+  "source": "quiz/229.html",
+  "heading": "Computerprobleme – ein Kinderspiel",
+  "passage": [
+   "Anne und Melanie (beide 6) stehen Erzieherinnen mit Vorschlägen hilfreich zur Seite.",
+   "Von Christiane Altenberger.",
+   "Sie sind die Problemlöser im Kindergarten an der Munckerstraße. Wenn das Malprogramm spinnt, plötzlich ein Spiel auftaucht, das keiner kennt, dann rufen die Erzieherinnen nach Anne und Melanie. Die sind zwar erst sechs Jahre alt, aber mit den Computerspielen kennen sie sich aus. Die Kinder wissen manchmal mehr als wir sagt Eva Schilling. Leiterin des Kindergartens. Gelernt haben die beiden ihr Know-how bei Multimedia - Landschaften für Kinder, einem Projekt, das das Schulamt zusammen mit dem Studio im Netz gestartet hat.",
+   "Im Rahmen dieses Projekts werden in städtischen Kindergärten zwei Wanderstationen mit je drei Multimedia- Computern und einem Farbdrucker installiert. Die Stationen wandern durch 14 Kindergärten, wo sie jeweils für vier Wochen installiert werden. Mit dabei in den Kindergärten: ein ganzer Satz von Spiel – Software. Vierjährige am Computer? In Pädagogen kreisen sind viele Berührungsängste da, weiß Edith llg, Fachberaterin für Kindergärten beim Schulamt, aber wir können uns aus dieser Entwicklung nicht ausklinken. Die Kinder wollen sich mit ihrer Umwelt auseinandersetzen. Angefangen hat diese Auseinandersetzung im Studio im Netz – 193 Kinder waren eingeladen, um erste Erfahrungen am Computer zu sammeln. Die Kinder waren absolut begeistert, haben immer wieder gefragt, wann gehen wir da wieder hin, so Frau llg.",
+   "Bevor jedoch die Computer in die Kindergärten kamen, waren die Eltern aufzuklären. Bei manchen Eltern löste das Stichwort Computer akute Ängste aus nach dem Motto: Mein fröhliches, gesundes Kind setzt sich vor den Computer und steht sechs Stunden später krank, sprachlos und einsam wieder auf.",
+   "Diese Ängste haben sich inzwischen gelegt und die Erfahrung vor Ort zeigt, dass sie weitgehend über flüssig sind. Die Erzieherinnen achten auch darauf, dass die Kinder nie länger als 15 bis 20 Minuten vor den Computern sitzen, und holen vor allem kreative Software auf den Bildschirm.",
+   "Das einsame Dämmern vor dem Computer ist wohl ohnehin eher Sache der Erwachsenen – die Kinder spielen immer zu zweit oder zu dritt an der Maschine. Eva Schilling hat beobachtet, dass die Kinder am Computer sehr friedlich miteinander umgehen, sie helfen sich gegenseitig, es gibt wenig Konflikte. Dabei entwickeln gerade Kinder, die sich sonst nur schwer auf etwas konzentrieren können, plötzlich ungeahnte Konzentrationszeiten. Eva Schilling kann sich deshalb die Computer als Dauereinrichtung im Kindergarten vorstellen."
+  ],
+  "questions": [
+   {
+    "q": "Das Schulamt hat ein Projekt gestartet, bei dem",
+    "options": [
+     {
+      "key": "a",
+      "text": "Computer in Kindergärten aufgestellt werden."
+     },
+     {
+      "key": "b",
+      "text": "Computerspiele für Vierjährige entwickelt werden sollen."
+     },
+     {
+      "key": "c",
+      "text": "Kinder neue Farbdrucker ausprobieren sollen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Kinder",
+    "options": [
+     {
+      "key": "a",
+      "text": "hatten großen Spaß bei dem Projekt."
+     },
+     {
+      "key": "b",
+      "text": "wollten lieber draußen im Freien spielen."
+     },
+     {
+      "key": "c",
+      "text": "wussten nicht, wann sie ins Studio im Netz gehen sollten."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Eltern fürchten, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "der Computer ihren Kindern schadet."
+     },
+     {
+      "key": "b",
+      "text": "ihre Kinder nicht so früh aufstehen können."
+     },
+     {
+      "key": "c",
+      "text": "ihre Kinder vor dem Computer Angst haben."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Erzieherinnen",
+    "options": [
+     {
+      "key": "a",
+      "text": "arbeiten jeden Tag 15 bis 20 Minuten am Computer."
+     },
+     {
+      "key": "b",
+      "text": "spielen immer mit zwei oder drei Kindern am Computer."
+     },
+     {
+      "key": "c",
+      "text": "wählen für die Kinder die Software aus."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Wenn die Kinder am Computer sitzen, dann",
+    "options": [
+     {
+      "key": "a",
+      "text": "gibt es häufig Streit."
+     },
+     {
+      "key": "b",
+      "text": "hilft ein Kind dem anderen."
+     },
+     {
+      "key": "c",
+      "text": "können sich die meisten nicht lange konzentrieren."
+     }
+    ],
+    "answer": "b"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-10",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "JENNIFER & TAMARA JAKOB/PAUL",
+  "source": "quiz/231.html",
+  "heading": "Die neue Sir-Karl-Popper-Schule",
+  "passage": [
+   "Ein Schulversuch für besonders kluge Schüler.",
+   "WIEN. Es ist eine ganz normale Schulstunde – Geschichte – in einer ganz normalen Klasse. Während der Lehrer einen Vortrag über das alte Rom hält, unterhalten sich die Schüler über den Schulball, kritisieren die Kleidung des Lehrers und reichen Zettel unter der Schulbank weiter.",
+   "Ganz normale Kinder.",
+   "„Auch überdurchschnittlich intelligente Kinder sind ganz normale Kinder“, betont Elfriede Wegricht, Psychologin in der Sir-Karl-Popper-Schule, die im vergangenen September ihren Betrieb aufgenommen hat. „Nur weil sie in der Schule gut sind, heißt das nicht, dass sie nicht genauso wie alle anderen Schüler Liebeskummer, Ärger mit den Eltern und andere Pubertätsprobleme haben. Der Unterschied zwischen normalen und hochbegabten Kindern ist, dass sich Letztere in ihrer bisherigen Schulkarriere nicht besonders anstrengen mussten und es nicht gewohnt sind, mit ihrer Zeit gut hauszuhalten.“",
+   "Förderung durch Forderung.",
+   "Um überdurchschnittlich intelligente Kinder nun entsprechend zu fördern, sieht das Konzept der Sir-Karl-Popper-Schule mehr Fremdsprachen, projektorientiertes Arbeiten in kleinen Klassen und vor allem mehr Eigenverantwortung für den Lernenden vor. Dazu kommt die Förderung der individuellen Fähigkeiten: Wer in einem Fach gut ist und sich besonders für ein Thema interessiert, bekommt Sonderaufgaben und tiefer gehende Unterlagen. „Anfangs war der plötzliche Mehraufwand ein Schock für die Schüler, die eine 40-Stunden-Woche zu bewältigen haben. Aber es ist besser, sie erleben den Schock jetzt als zu Beginn des Studiums“, meint Herr Peters, Lehrer und Schülerbetreuer an der Popper-Schule, „denn oft scheitern besonders kluge Menschen später, weil sie mit ihrer Intelligenz nichts anzufangen wissen. Denn zumeist erreichten sie mit wenig Aufwand und Mitarbeit relativ gute Ergebnisse.“",
+   "Wer ist hochbegabt?",
+   "Zielgruppe der Sir-Karl-Popper-Schule sind Kinder, die in mindestens einem Fach hochbegabt sind und überdurchschnittlich gute Ergebnisse haben; das sind 20 bis 30 Prozent der Schüler. Nach einer Aufnahmeprüfung wurden von 64 Bewerbern 28 aufgenommen, die in zwei Klassen geteilt sind und von insgesamt 28 Lehrern betreut werden. „In diesen Klassen können die überdurchschnittlich intelligenten Schüler dann endlich so sein, wie sie sind, ohne bei jeder Wortmeldung von ihren Klassenkameraden beschimpft zu werden“, meint die Schulpsychologin. Ziel des Schulversuchs sei es jedoch laut Peters nicht, besonders kluge Schüler von normalen Kindern zu trennen, sondern Erfahrung im Umgang mit überdurchschnittlich Begabten zu sammeln, um die Begabtenförderung in die Normalschule zu übernehmen."
+  ],
+  "questions": [
+   {
+    "q": "Die Psychologin der Popper-Schule meint, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "besonders intelligente Kinder sich stark von anderen Kindern unterscheiden."
+     },
+     {
+      "key": "b",
+      "text": "besonders intelligente Schüler dieselben Probleme haben wie andere Kinder."
+     },
+     {
+      "key": "c",
+      "text": "besonders intelligente Schüler weniger Probleme im alltäglichen Leben haben."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Für überdurchschnittlich intelligente Schüler ist typisch, dass Sie",
+    "options": [
+     {
+      "key": "a",
+      "text": "auch ohne viel Anstrengung gute Noten haben."
+     },
+     {
+      "key": "b",
+      "text": "nach der Schule immer großen Erfolg im Beruf haben."
+     },
+     {
+      "key": "c",
+      "text": "sich die Zeit zum Lernen besser als andere einteilen können."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Im Unterricht der Popper-Schule sollen die Schüler",
+    "options": [
+     {
+      "key": "a",
+      "text": "immer in einer Fremdsprache miteinander sprechen."
+     },
+     {
+      "key": "b",
+      "text": "in ihren besten Fächern eine spezielle Betreuung bekommen."
+     },
+     {
+      "key": "c",
+      "text": "in kleinen Gruppen schwächeren Schülern helfen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die erste Zeit in der Popper-Schule war für die Schüler schwer, weil",
+    "options": [
+     {
+      "key": "a",
+      "text": "sich ihre Noten plötzlich verschlechterten."
+     },
+     {
+      "key": "b",
+      "text": "sie auf einmal viel mehr Zeit mit Lernen verbringen mussten."
+     },
+     {
+      "key": "c",
+      "text": "sie noch nicht wussten, welche besonderen Talente sie hatten."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "In der Popper-Schule werden nur Schüler aufgenommen,",
+    "options": [
+     {
+      "key": "a",
+      "text": "die in mindestens einem Fach sehr gut sind."
+     },
+     {
+      "key": "b",
+      "text": "die mindestens 20 bis 30 Prozent der Aufnahmeprüfung erreichen."
+     },
+     {
+      "key": "c",
+      "text": "die von den insgesamt 28 Lehrern als intelligent beschrieben werden."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-11",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "THOMAS",
+  "source": "quiz/233.html",
+  "heading": "Du oder Sie – das ist hier die Frage",
+  "passage": [
+   "Sprachliche Regeln am Arbeitsplatz.",
+   "Häufig erscheint Ingvar Kamprad, IKEA-Gründer und -Besitzer, am Morgen unangemeldet am Hintereingang einer seiner Filialen: „Guten Morgen, ich bin der Ingvar.“ Das schwedische Möbelhaus ist das beste Beispiel für die Du-Kultur am Arbeitsplatz, denn alle Beschäftigten sprechen sich mit Du an. Die Gesellschaft für deutsche Sprache in Wiesbaden hat nun in einer Untersuchung festgestellt, dass mehr als 53 Prozent der befragten Personen alle Arbeitskollegen duzen. Wie zu erwarten, sind es vor allem die 16- bis 29-Jährigen (59 Prozent), die sich lieber schnell duzen; bei den über 60-Jährigen sank die Zahl auf 14 Prozent.",
+   "Warum eigentlich sagt man am Arbeitsplatz immer öfter Du? Zum Beispiel pflegen IKEA, Greenpeace und McDonald’s alle das obligatorische Du. Damit wollen sie Vertrauen aufbauen und ein familiäres Umfeld schaffen.",
+   "Gegenüber den Kunden ist man jedoch vorsichtiger geworden. So hat IKEA im Verkaufskatalog statt des Du wieder das Sie eingeführt. Man hofft, mit dem Sie mehr Leute, nicht nur jüngere, anzusprechen. Bis heute üblich ist das Du zum Beispiel in Schweizer Gewerkschaften; viele Mitglieder sind sogar beleidigt, wenn sie mit Sie angesprochen werden. Es gibt aber auch den umgekehrten Fall, und zwar bei der Polizei: Wer in Deutschland einen Polizisten duzt, riskiert eine Strafe. In der Schweiz hingegen findet man eine Anzeige wegen Duzens eines Beamten übertrieben. „Polizisten werden sowieso kaum mit Du angesprochen“, meint Hanspeter Fäh von der Zürcher Stadtpolizei.",
+   "Der Trend zum Du kann jedoch auch als sozialer Druck oder Zwang empfunden werden. Ein Du abzulehnen gilt nämlich als unfreundlich. Das hat Dieter S., Angestellter bei einem Textilgeschäft in Deutschland, erfahren: Ein Gericht entschied, dass er seine Kollegen weiterhin mit Du ansprechen musste.",
+   "So sehr das Du in der Gesellschaft auch an Bedeutung gewinnt, das Sie hat immer noch eine feste soziale Basis und kann diese sogar ausbauen. Benimmkurse, wo man Höflichkeit und die richtigen Umgangsformen lernt, sind heute im Trend; immer mehr Firmen schulen ihre Mitarbeiter in stilvollem Verhalten. Dazu gehören folgende Grundregeln: Die ältere Person bietet der jüngeren das Du an. Oft ist jedoch auch die Stellung entscheidend: Der ältere Mitarbeiter bietet seinem jüngeren Chef nie das Du an."
+  ],
+  "questions": [
+   {
+    "q": "Die Firma Ikea benutzt heute das. Du,",
+    "options": [
+     {
+      "key": "a",
+      "text": "weil das ein Zeichen für eine Familie Atmosphäre ist."
+     },
+     {
+      "key": "b",
+      "text": "weil sie mehr jüngere Kunden gewinnen will."
+     },
+     {
+      "key": "c",
+      "text": "weil so mehr Leute den Verkaufskatalog lesen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "In der Schweiz",
+    "options": [
+     {
+      "key": "a",
+      "text": "gilt das Du in Gewerkschaften als Beleidigung."
+     },
+     {
+      "key": "b",
+      "text": "werden Polizisten nur selten mit Du angesprochen."
+     },
+     {
+      "key": "c",
+      "text": "wird man bestraft, wenn man zu Beamten Du sagt."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Eine Untersuchung hat gezeigt,",
+    "options": [
+     {
+      "key": "a",
+      "text": "dass 14 Prozent der jüngeren Mitarbeiter das Sie vorziehen."
+     },
+     {
+      "key": "b",
+      "text": "dass besonders jüngere Arbeitskollegen schneller das Du wählen."
+     },
+     {
+      "key": "c",
+      "text": "dass sich alle Arbeitskollegen gern mit Du anderen würden."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Durch Kurse können Angestellte",
+    "options": [
+     {
+      "key": "a",
+      "text": "höfliches Verhalten am Arbeitsplatz lernen."
+     },
+     {
+      "key": "b",
+      "text": "ihre Stellung im Arbeitsleben verbessern."
+     },
+     {
+      "key": "c",
+      "text": "neue Trends beim Einrichten des Arbeitsplatzes kennen lernen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Probleme am Arbeitsplatz kann es geben,",
+    "options": [
+     {
+      "key": "a",
+      "text": "wenn man das Sie ablehnt."
+     },
+     {
+      "key": "b",
+      "text": "wenn man wegen eines Fehlers vor Gericht muss."
+     },
+     {
+      "key": "c",
+      "text": "wenn man zu den Mitarbeitern Sie sagen will."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-12",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "JAN",
+  "source": "quiz/236.html",
+  "heading": "Beruf am Flughafen: Kinderbetreuerin",
+  "passage": [
+   "Dem Kind zuliebe in Kloten warten.",
+   "Auf keinem anderen Flughafen sei der Aufenthalt familienfeindlicher als in Kloten, sagen viele Eltern. Weil die Wartezeit im Flug vergeht – dank der 18 Kinderbetreuerinnen.",
+   "Von Gabriella Hofer.",
+   "24000 Kinder aus der ganzen Welt wurden letztes Jahr auf dem Flughafen Zürich-Kloten betreut. Die 18 Mitarbeiterinnen, die sich im Schichtbetrieb ablösen, stehen den Eltern und ihren Kindern täglich von 6.30 bis 22 Uhr mit Rat und Tat zur Seite. Die vielsprachigen Betreuerinnen – viele von ihnen sind ausgebildete Krankenschwestern, Kleinkindererzieherinnen oder Flugbegleiterinnen – verfügen auch über Erste-Hilfe-Kenntnisse. Der Flughafen Zürich-Kloten ist der einzige in Europa, der seinen kleinsten Gästen in beiden Terminals einen eigenen Aufenthaltsraum bietet.",
+   "Aufenthalt und Betreuung sind kostenlos. In beiden Räumen stehen vier Wickeltische mit Papierwindeln, eine Küche zum Aufwärmen der Kindermahlzeiten, sechs Bettchen, ein Laufgitter, Nachttöpfe und Toiletten für Kleinkinder zur Verfügung. Außerdem gibt es zahlreiche Stofftierchen, Schaukelpferdchen, Bauklötze, Puppenstuben, einen großen Stall, Bilderbücher, Spiele und vieles mehr.",
+   "Es ist ein Erlebnis für die Kinder, mit Kindern zu spielen, die eine andere Muttersprache sprechen oder aus einem anderen Kulturkreis kommen, weiß Alice Martin (40). Die ehemalige Kinderschwester, selber Mutter eines sechsjährigen Sohnes, gehört seit 14 Jahren zum Team der Betreuerinnen. Zusammen mit 17 Kolleginnen ist sie abwechselnd in den beiden Kinderspielzimmern den Terminals A und B beschäftigt.",
+   "Bevor Alice Martin 1994 von der Flughafendirektion angestellt wurde, war sie viele Jahre auf einer Geburtenabteilung und später noch in einem Behindertenheim beschäftigt. Die Kontakte zu den jetzt von ihr betreuten Kindern seinen nicht mehr so intensiv wie früher im Spital oder im Heim, dafür biete ihr die heutige Tätigkeit mehr Abwechslung.",
+   "Die kinderliebende Frau reist selber gern und viel. Auch ihre Fremdsprachenkenntnisse kommen ihr hier zugute. Alice Martin spricht neben ihrer Muttersprache Englisch, Französisch und Spanisch. Sehr bereichernd sei, dass sie in ihrer täglichen Arbeit andere Kulturen kennenlerne."
+  ],
+  "questions": [
+   {
+    "q": "Die Kinderbetreuerinnen kümmern sich um",
+    "options": [
+     {
+      "key": "a",
+      "text": "Kinder, die auf dem Flughafen warten müssen."
+     },
+     {
+      "key": "b",
+      "text": "Kinder, die im Flugzeug krank wurden."
+     },
+     {
+      "key": "c",
+      "text": "Kinder, die ohne Eltern fliegen müssen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Flughafen Zürich-Kloten ist besonders familienfreundlich,",
+    "options": [
+     {
+      "key": "a",
+      "text": "seit Alice Martin dort arbeitet."
+     },
+     {
+      "key": "b",
+      "text": "weil die Wartezeit kürzer ist als auf anderen Flughäfen."
+     },
+     {
+      "key": "c",
+      "text": "weil es Räume gibt, in denen Kinder spielen können."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Frau Alice Martin hat eine Ausbildung als",
+    "options": [
+     {
+      "key": "a",
+      "text": "Flugbegleiterin."
+     },
+     {
+      "key": "b",
+      "text": "Kinderschwester."
+     },
+     {
+      "key": "c",
+      "text": "Pilotin."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "In den Aufenthaltsräumen spielen die Kinder",
+    "options": [
+     {
+      "key": "a",
+      "text": "am liebsten mit 18 Betreuerinnen."
+     },
+     {
+      "key": "b",
+      "text": "am liebsten mit Alice Martin."
+     },
+     {
+      "key": "c",
+      "text": "auch mit Kindern anderer Kulturen und Sprachen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Frau Alice Martin findet",
+    "options": [
+     {
+      "key": "a",
+      "text": "die Arbeit auf dem Flughafen interessant und abwechslungsreich."
+     },
+     {
+      "key": "b",
+      "text": "die Arbeit auf dem Flughafen nicht so vielseitig wie die Arbeit im Spital."
+     },
+     {
+      "key": "c",
+      "text": "die Kontakte zu den Kindern auf dem Flughafen sehr intensiv."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-13",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "VIKTOR",
+  "source": "quiz/238.html",
+  "heading": "Neue Berufe",
+  "passage": [
+   "Raumberater für harmonisches Wohnen.",
+   "Räume nach der chinesischen Lehre Feng-Shui zu gestalten, damit sich die Menschen wohlfühlen – das ist der Beruf von Iris Eigenmann.",
+   "„Seit knapp einem Jahr bin ich nun selbstständig und bin voller Energie. So stehe ich jeden Tag mit einem Lächeln auf und gehe abends wieder mit einem Lächeln ins Bett.“ Die diplomierte Raumberaterin Iris Eigenmann ist von ihrem Beruf sichtlich begeistert. Da viele mit dem Wort Fengshui nichts anfangen können, bezeichnet sie sich selbst als Raumberaterin für harmonisches Wohnen und richtet Wohnungen, aber auch Büros und andere Arbeitsplätze so ein, dass sich Menschen in diesen Räumen wohl fühlen können.",
+   "Ursprünglich ist Frau Eigenmann gelernte Hochbauzeichnerin und hat jahrelang Bauprojekte geleitet. Diese Erfahrungen mit Architektur und Wohnbau helfen ihr nun sehr bei ihrer Tätigkeit als Raumberaterin. Ihre Arbeit besteht darin, den optimalen Energiefluss eines Wohn- oder Arbeitsumfeldes zu finden. Sie macht individuelle Vorschläge für die Raumanordnung, die Farbwahl der Wände oder für die Verwendung von Baumaterialien. „Ich habe alle Ideen zuerst bei mir zu Hause ausprobiert und war selbst überrascht von der positiven Wirkung“, erzählt sie begeistert.",
+   "Eine Raumberaterin arbeitet in der Regel folgendermaßen: Zuerst besprechen die Leute mit Frau Eigenmann, warum sie sich in ihrer Wohnung nicht wohl fühlen und wie sie ihren Wohnraum verbessern möchten. Dann bittet die Beraterin ihre Kunden, ihr einen genauen Plan der Wohnung zu schicken, auf dem sie die Möbelaufstellung und die genaue Ausrichtung des Hauses sehen kann. Daraufhin macht Frau Eigenmann einen detaillierten Wohnungsplan mit ausführlichen Erklärungen, wie man die Räume optimal einrichtet, um sich darin zufrieden zu fühlen. Für die Erstellung eines solchen Planes benötigt sie nach eigener Aussage je nach Größe der Wohnung oder des Gebäudes zwischen einem halben und einem ganzen Tag.",
+   "Anschließend geht Iris Eigenmann zu den Leuten nach Hause, um die Situation vor Ort zu analysieren und Verbesserungsmöglichkeiten aufzuzeigen.",
+   "Auch immer mehr Firmen suchen Rat bei einer Raumberaterin, meistens dann, wenn das Unternehmen nicht mehr so erfolgreich arbeitet. Iris Eigenmann versucht dann, das Arbeitsumfeld so zu verändern, dass sich Kunden und Angestellte wohler fühlen. Das führt in den meisten Fällen dazu, dass auch die Geschäfte wieder besser gehen. Der Preis für die Raumberatung wird je nach Aufwand mit dem Kunden gemeinsam bestimmt. Das Geld aber ist für Frau Eigenmann weniger wichtig als die Möglichkeit, den Menschen zu helfen und ihre positiven Erfahrungen weiterzugeben.",
+   "Das persönliche Ziel der Feng-Shui-Raumberaterin für die Zukunft ist es, vermehrt auch im sozialen Bereich zu wirken – zum Beispiel in Krankenhäusern oder Altersheimen. Sie meint, dass mit einfachen Maßnahmen dort die Lebensqualität der Menschen erheblich verbessert werden könnte."
+  ],
+  "questions": [
+   {
+    "q": "Iris Eigenmann",
+    "options": [
+     {
+      "key": "a",
+      "text": "berät Kunden beim Aufstellen von Möbeln in Wohnungen und Büros."
+     },
+     {
+      "key": "b",
+      "text": "hilft Menschen bei der richtigen Berufswahl."
+     },
+     {
+      "key": "c",
+      "text": "zeichnet Pläne für eine große Baufirma."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Als Raumberaterin kümmert sich Iris Eigenmann darum,",
+    "options": [
+     {
+      "key": "a",
+      "text": "dass sich Menschen in Wohn – und Arbeitsräumen wohler fühlen."
+     },
+     {
+      "key": "b",
+      "text": "chinesische Möbelin Europa zu verkaufen."
+     },
+     {
+      "key": "c",
+      "text": "Materialien für neue Bauprojekte zu entwickeln."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Leute, die sich beraten lassen wollen,",
+    "options": [
+     {
+      "key": "a",
+      "text": "besprechen mit Frau Eigenmann zuerst ihre Wünsche."
+     },
+     {
+      "key": "b",
+      "text": "laden Frau Eigenmann zuerst in ihre Wohnung ein."
+     },
+     {
+      "key": "c",
+      "text": "schicken Frau Eigenmann zuerst einen Plan der Wohnung."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Die Firmenkunden von Frau Eigenmann",
+    "options": [
+     {
+      "key": "a",
+      "text": "bezahlen besonders wenig für die Beratung."
+     },
+     {
+      "key": "b",
+      "text": "sind meist erfolgreiche Unternehmen."
+     },
+     {
+      "key": "c",
+      "text": "wollen auch ihre wirtschaftliche Lage verbessern."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Frau Eigenmann möchte in Zukunft",
+    "options": [
+     {
+      "key": "a",
+      "text": "als Krankenschwester arbeiten."
+     },
+     {
+      "key": "b",
+      "text": "mit ihrer Arbeit das Leben alter und kranker Menschen verbessern."
+     },
+     {
+      "key": "c",
+      "text": "viel Geld verdienen."
+     }
+    ],
+    "answer": "b"
+   }
+  ],
+  "key_notes": [
+   "Question 2: the text says her job is to make people feel comfortable in homes and offices (option a). The source keyed option c (building materials), which the text only mentions in passing.",
+   "Question 3: the text says customers first talk through their wishes with her and only then send a floor plan (option a). The source keyed option b."
+  ]
+ },
+ {
+  "id": "b1-lesen2-14",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "SONJA",
+  "source": "quiz/239.html",
+  "heading": "",
+  "passage": [
+   "Die Angst vor Buchstaben abbauen.",
+   "Etwa 300.000 Menschen in der Schweiz haben zwar die Schule besucht, können aber dennoch nicht richtig lesen und schreiben. Einige holen das Versäumte später nach.",
+   "Von Gabriela Baumgartner.",
+   "Das Qualifikationsgespräch mit dem Chef sei sehr positiv gewiesen erzählt Kurt Hunziker seiner Gruppe. Auch beim Sprechen fühle ich mich heute viele sicherer. Der 33-Jährige lächelt und blick noch etwas unsicher in die Runde. Es hat sich wirklich gelohnt.",
+   "Immer wieder Angst.",
+   "Neben ihm sitzt Sonja Kündig. Seit bald zwei Jahren sind die Teilnehmerinnen und Teilnehmer dieses Kurses damit beschäftigt nachzuholen, was sie alle im Laufe ihres Lebens irgendwann einmal aufgegeben hatten: Lesen und Schreiben. Einmal pro Woche besuchen sie den Kurs über, tauschen Erfahrungen aus, motivieren sich gegenseitig.",
+   "Wahrheit lange vertuscht.",
+   "Fast zehn Jahre lang arbeitete Sonja Kündig bei einer Schweizer Grossbank. Ich verstand einfache Texte wie Witze in Zeitschriften. Schreiben aber konnte die heute 45-jährige Mutter zweier Söhne nur gerade mal ihre Adresse. Dafür hatte sie einen außergewöhnlich Sinn für Genauigkeit und ein gutes Gedächtnis für Zahlen. Problematik wurde es erst, als sie ihren Mann kennenlernte. Ich hatte furchtbare Angst, ihm die Wahrheit zu sagen. Würde er mich für dumm halten? Ihr Mitstreiter Michael Feller schwankt noch immer ständig zwischen Hoffnung und Verzweiflung. Weil seine Eltern häufig den Wohnort wechselten, hatte der 36-Jährige große Probleme in der Schule. Als ich vor vier Jahren hierher kam, konnte ich gar nichts. Ich schämte mich, lebte sehr zurückgezogen und hatte kaum Bekannte. In der Zwischenzeit hat er aufgeholt, kann sich jetzt auch mündlich besser verständigen.",
+   "Zum ersten Mal in seinem Leben traut er sich, mitzureden und seine Meinung zu sagen. Zufrieden ist Michael Feller aber noch nicht. Beim Lesen einer Zeitung oder eines Buches hat noch immer Probleme. Manchmal verstehe ich einzelne Wörter nicht, und dann macht. Verzweifelt wirft er in solchen Situationen den Text weg. Manchmal kommt es mir vor, als würde ich einen Teufel in meinen Händen halten.",
+   "Besseres Selbstwertgefühl.",
+   "Lese- und Schreibschwächen drücken auf das Selbstwertgefühl, erklärt Silvia Herdeg, Kursleiterin am Verein Lesen und Schreiben für Erwachsenes. In diesen Kursen wird deshalb nicht nur stur Grammatik gelernt, trainiert wird ein neuer Kommunikationsstil. Die Leute sind erleichtert, dass sie hier mit ihrem Problem nicht alleine sind. Mit jedem Fortschritt öffnen sie sich ein Stück weiter. Nach zwei Jahren sind viele wie verwandelt. Einige Teilnehmende haben überhaupt erst nach dem Kurs gewagt, eine anspruchsvollere Stelle zu suchen. Andere haben ihre Unabhängigkeit zurückgewonnen. Früher habe ich nie mit Kollegen über einen Zeitungsartikel diskutieren können, erklärt Christian Koller. Meine Angst war zu groß, ich könnte etwas falsch verstanden haben und mich dadurch lächerlich machen. Heute rede ich mit."
+  ],
+  "questions": [
+   {
+    "q": "In der Schweiz gibt es etwa 300.000 Menschen, die",
+    "options": [
+     {
+      "key": "a",
+      "text": "als Kinder nicht regelmäßig zur Schule gehen konnten."
+     },
+     {
+      "key": "b",
+      "text": "beim Lesen und Schreiben große Schwierigkeiten haben."
+     },
+     {
+      "key": "c",
+      "text": "erst als Erwachsene Lesen und Schreiben lernen."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Sonja Kündig",
+    "options": [
+     {
+      "key": "a",
+      "text": "besitzt die Fähigkeit, sich Zahlen sehr gut zu merken."
+     },
+     {
+      "key": "b",
+      "text": "hat nach dem Kurs eine Stelle bei einer Bank gefunden."
+     },
+     {
+      "key": "c",
+      "text": "lernte ihren Mann im Kurs kennen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Michael Feller",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist heute mit seinen Lernfortschritten zufrieden."
+     },
+     {
+      "key": "b",
+      "text": "versucht jetzt, trotz Schwierigkeiten längere Taxte zu lesen."
+     },
+     {
+      "key": "c",
+      "text": "wechselte den Wohnort, weil er Probleme in der Schule hatte."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Die Leiterin des Kurses stellt fest, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "der Kurs die Teilnehmenden selbstsicherer macht."
+     },
+     {
+      "key": "b",
+      "text": "die Teilnehmenden keinen Grammatikunterricht brauchen."
+     },
+     {
+      "key": "c",
+      "text": "sie selbst einen neuen Kommunikationsstil lernen muss."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Christian Koller",
+    "options": [
+     {
+      "key": "a",
+      "text": "diskutiert nun auch mit Kollegen über Themen aus der Zeitung."
+     },
+     {
+      "key": "b",
+      "text": "hat noch nie einen Zeitungsartikel gelesen."
+     },
+     {
+      "key": "c",
+      "text": "wurde früher von seinen Kollegen oft ausgelacht."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-15",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "ALEX & CORA",
+  "source": "quiz/241.html",
+  "heading": "Haustiere in Deutschland",
+  "passage": [
+   "Egal ob Hund, Katze oder Maus: Haustiere sind in Deutschland sehr beliebt. Markus Kleinoth aus der Freizeitredaktion hat sich mit diesem Thema beschäftigt.",
+   "In deutschen Haushalten gibt es rund 34 Millionen Haustiere. Besonders Katzen sind sehr beliebt, denn davon leben 14 Millionen in Deutschland. Und das, obwohl Deutschland als Land der Hundefans gilt. Insgesamt gibt es aber etwa 10 Millionen Hunde.",
+   "Für den Hund ist manchen Menschen nichts zu teuer. Eine Hundebesitzerin, die überdurchschnittlich viel Geld für ihren Liebling ausgibt, ist Bettina Schröther: „Morgens vor der Arbeit bringe ich meinen Hund in eine sehr gute Tagesbetreuung, in der es auch eine Hundeschule gibt. Aber wenn ich frei habe, sind wir immer zusammen, auch im Urlaub. Ich war mit ihm sogar schon in einem Wellnesshotel für Hunde.“",
+   "Der Hundeexperte Marius Klotz kennt solche Fälle, sieht das aber kritisch: „Viele Besitzer meinen es gut und tun zu viel für ihre Hunde. Hier sollte man aufpassen. Für einen Hund ist es sehr wichtig, eine gute Erziehung zu bekommen. Wichtig sind klare Regeln, die er verstehen kann. Außerdem braucht er viel Bewegung und unbedingt passendes Futter. Frisches Futter ist nicht unbedingt das beste, da sollte man sich gut informieren, am besten Fachleute fragen.“.",
+   "Viele Menschen sehen ihre Katzen und Hunde als Teil der Familie. So auch Ellie Herfried, Hunde- Besitzerin aus Erfurt: „Unsere Familie feiert jedes Jahr mit unserem kleinen Schatz Geburtstag er bekommt einen Geburtstagshundekuchen, natürlich mit Kerzen, und auch ein Geschenk. Dieses Jahr haben wir außerdem seine Hundefreunde eingeladen.“",
+   "Auch in einigen Seniorenheimen sind mittlerweile Tiere erlaubt. Sandra Bärenweger ist Altenpflegerin in Hamburg: „Bei uns im Haus haben einige Seniorenbeinen Hund oder eine Katze. Dadurch haben sie eine Aufgabe, denn sie müssen sich ja um ihr Tier kümmern, es füttern, oder mit ihm rausgehen wenn er ein Hund ist. So haben sie jeden Tag eine sinnvolle Beschäftigung. Das tut den älteren Menschen gut; viele bleiben dadurch fit.“.",
+   "Der tägliche Spaziergang mit dem Hund oder das Spielen mit der Katze bietet vieles Haustier Besitzern Ruhe und Entspannung eine kleine Erholung vom Alltag. Das bestätigen auch Fachleute: „Haustiere können gerade bei Stress für viele Menschen ein guter Ausgleich sein. Die tägliche Beschäftigung mit seinem Haustier wie beispielsweise das Spazieren mit dem Hund und die Zuneigung, die man von ihm bekommt, spielen dabei eine wichtige Rolle.“ Das Haustier ist dabei auch viel mehr als ein Hobby, da es ein Lebewesen ist, das schnell zum Familienmitglied wird und das Leben bereichert."
+  ],
+  "questions": [
+   {
+    "q": "Bettina Schröther...",
+    "options": [
+     {
+      "key": "a",
+      "text": "lässt ihren Hund in einer Hundeschule erziehen."
+     },
+     {
+      "key": "b",
+      "text": "macht mit ihrem Hund regelmäßig Wellnessurlaube."
+     },
+     {
+      "key": "c",
+      "text": "verbringt die ganze Freizeit mit ihrem Hund."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Nach Meinung von Hundeexperte Marius Klotz sollte man",
+    "options": [
+     {
+      "key": "a",
+      "text": "die Regeln bei der Hundeerziehung beachten."
+     },
+     {
+      "key": "b",
+      "text": "seinen Hund immer gut behandeln."
+     },
+     {
+      "key": "c",
+      "text": "sich zur Ernährung des Tiers beraten lassen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Die Hundebesitzerin Elli Herfeld",
+    "options": [
+     {
+      "key": "a",
+      "text": "backt ihrem Hund zum Geburtstag einen Kuchen."
+     },
+     {
+      "key": "b",
+      "text": "feiert ihren Geburtstag immer mit ihrem Hund."
+     },
+     {
+      "key": "c",
+      "text": "sieht ihren Hund als festes Familienmitglied."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "In Seniorenheimen gibt es oft Tiere, damit",
+    "options": [
+     {
+      "key": "a",
+      "text": "die Senioren etwas tun, was gut für sie ist."
+     },
+     {
+      "key": "b",
+      "text": "die Senioren mehr spazieren gehen."
+     },
+     {
+      "key": "c",
+      "text": "sie auf die älteren Menschen aufpassen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Fachleute meinen, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "ein Haustier ein sinnvolles Hobby ist."
+     },
+     {
+      "key": "b",
+      "text": "man mit seinem Hund täglich spazieren gehen sollte."
+     },
+     {
+      "key": "c",
+      "text": "man sich durch sein Haustier erholen kann."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-16",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "RITA",
+  "source": "quiz/243.html",
+  "heading": "Abenteuer Weltumrundung",
+  "passage": [
+   "Von Antje Blinda.",
+   "Coz-Ausstoß: null. Geplante Strecke: einmal um die Welt. Endlich wird der Traum von Louis Palmer wahr: Der Schweizer startet mit seinem Auto, das mit Sonnenenergie fährt, zur Weltumrundung. Er will damit zeigen, dass Autofahren auch geht, ohne der Umwelt zu schaden.",
+   "Entwickelt für mich ein Fahrzeug für eine Weltreise, die mit Sonnenenergie fährt, forderte Louis Palmer Studenten an Schweizer Universitäten auf. Das war vor drei Jahren. Heute ist das Auto fertig: ein dreirädriges Fahrzeug mit zwei Sitzplätzen. Und die Weltreise? Am 3. Juli starten er und sein 7-köpfiges Team in Luzern: Das Auto soll als erstes Solarfahrzeug die Welt umrunden.",
+   "Die ganze Welt wartet auf revolutionäre Erfindungen für ein umweltbewusstes Auto, sagt der Schweizer, ich will darauf aufmerksam machen, dass die technischen Lösungen schon jetzt vorhanden sind. Mit 14 Jahren hatte Louis den Entschluss gefasst. Gegen die Veränderung des Klimas muss etwas getan werden. Die Lösung hatte er auch schon: Mit kräftigen Strichen zeichnete er ein Rennauto, verziert mit lachenden Sonnen. Der Rest war nur eine Frage der Organisation und der konsequenten Lebensplanung. Ich unterteile mein Leben in drei Phasen, sagt Palmer und lacht über sich selbst: zwischen 20 und 30 die Welt kennen lernen, zwischen 30 und 40 die Welt aufmerksam machen und zwischen 40 und 50 die Welt verändern.",
+   "Phase eins begann mit 23 Jahren: Er zog aus, um 50 Länder auf allen Kontinenten zu bereisen: Anstatt an die Uni zu gehen, habe ich die Welt studiert. Mit dem Fahrrad fuhr er von Kenia nach Kapstadt, mit einem Segelflugzeug überflog er Südamerika und als Fotograf reiste er mehrmals nach Afghanistan.",
+   "Phase zwei startete vor drei Jahren: Palmer konnte Studenten von vier Universitäten gewinnen, die für ihn das Auto bauten. Schwierig war es aber, Firmen und private Sponsoren für die finanzielle Unterstützung zu finden, meint Palmer. Doch auch das hat dann schließlich geklappt.",
+   "Nun ist Palmer bereit für die Tour. Ich habe keine Ahnung, was auf uns zukommt, sagt der erfahrene Globetrotter, der sechs Sprachen spricht. Ich habe schon etwas Angst, z.B. vor dem Straßenverkehr in Millionenstädten oder unvorhersehbaren Zwischenfällen. Das Schlimmste ist aber, wenn jeder Tag wie der andere ist. In den nächsten 16 Monaten wird es dazu nicht kommen."
+  ],
+  "questions": [
+   {
+    "q": "Mit 23 Jahren wollte Louis Palmer",
+    "options": [
+     {
+      "key": "a",
+      "text": "für Studenten Reisen nach Südamerika organisieren."
+     },
+     {
+      "key": "b",
+      "text": "mit dem Fahrrad durch 50 verschiedene Länder fahren."
+     },
+     {
+      "key": "c",
+      "text": "viele verschiedene Länder Kernen lernen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Sein Projekt konnte Palmer realisieren,",
+    "options": [
+     {
+      "key": "a",
+      "text": "weil er einen Preis von einer Universität gewonnen hat."
+     },
+     {
+      "key": "b",
+      "text": "weil er finanzielle Unterstützung von vier Universitäten erhalten hat."
+     },
+     {
+      "key": "c",
+      "text": "weil ihn Firmen und Universitäten unterstützt haben."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Schon als Jugendlicher",
+    "options": [
+     {
+      "key": "a",
+      "text": "baute Louis an einem umweltfreundlichen Auto."
+     },
+     {
+      "key": "b",
+      "text": "wollte Louis etwas für die Umwelt tun."
+     },
+     {
+      "key": "c",
+      "text": "wusste Louis genau, wie er sein Leben einteilen will."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Palmers Auto",
+    "options": [
+     {
+      "key": "a",
+      "text": "fährt mit alternativer Energie."
+     },
+     {
+      "key": "b",
+      "text": "geht auf eine dreijährige Weltreise."
+     },
+     {
+      "key": "c",
+      "text": "hat genug Platz für sieben Personen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Louis Palmer",
+    "options": [
+     {
+      "key": "a",
+      "text": "hat für die Weltreise sechs Sprachen gelernt."
+     },
+     {
+      "key": "b",
+      "text": "möchte mit seinem Auto nicht durch Großstädte fahren."
+     },
+     {
+      "key": "c",
+      "text": "wird sich in nächster Zeit nicht langweilen."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-17",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "MIROSLAV & KARLA",
+  "source": "quiz/245.html",
+  "heading": "Mehr Platz und Schutz für Bienen",
+  "passage": [
+   "Seit einiger Zeit hört man immer wieder, dass Bienen vom Aussterben bedroht sind. Welche Folgen hat dies für die Menschheit und was wird dagegen unternommen?",
+   "Bienen spielen eine sehr wichtige Rolle für unsere Umwelt. Weltweit stirbt seit Jahren ein großer Teil der Bienenbevölkerung. Warum so viele Bienen sterben, lässt sich nicht so einfach sagen. Hier spielen mehrere Faktoren eine Rolle, wie zum Beispiel der Gebrauch von Pestiziden in der Landwirtschaft, fehlende Wiesen und Grünflächen, Luftverschmutzung und Klimawandel.",
+   "In den letzten Jahren sind vor allem in den Städten! Verschiedene Aktionen ins Leben gerufen worden, um den Lebensraum von Bienen zu vergrößern. Schon heute finden Bienen in vielen Städten genug. Nahrung, weil immer mehr Menschen dafür sorgen „Bienen sind spannend“, sagt Sebastian Werner. „Man sieht sie nicht immer, sie sind oft im Verborgenen und haben etwas Geheimnisvolles“ - „Die Biene ist für viele Menschen auch ein Symbol für Wildnis“, sagt Thorsten Gottlieb. „Und es ist schön für uns Menschen, das zu erleben, faszinierend, ihnen zuzuschauen, Bienen zu beobachten, stundenlang“, sagt Manfred Kessel.",
+   "Manche Wissenschaftler sind der Überzeugung, dass die Menschheit ohne die Arbeit der Bienen keine vier Jahre überleben könne. Denn ohne Bienen würde ein Großteil unserer Nahrung wegfallen. Diese drei sind mit dem Thema vertraut, da sie das jährliche Frankfurter Bienenfestival vorbereiten. Gottlieb und Werner sind Gründer der Initiative und Kessel ist der Gastgeber und Leiter des Botanischen Gartens, wo das Festival stattfindet.",
+   "Die Beschäftigung mit Bienen wirkt entspannend im stressigen Tempo des Alltags. Außerdem ist die Welt, wie sie ist. Ohne Bienen gar nichts vorstellbar. Sie sorgen für die Verbreitung hunderttausender Pflanzen, die Mensch und Tiere zur Ernährung brauchen.",
+   "In Frankfurt besteht seit vielen hundert Jahren eine Tradition der Bienenhaltung. Für Einsteiger gibt es ein großes Angebot an Kursen.",
+   "„Du brauchst Grundlagen und eine gute Ausbildung, sonst machst du einfach zu viele Fehler“, warnt Thorsten Gottlieb. „Du hast eine riesengroße Verantwortung“, fügt Sebastian Werner hinzu. „Du musst wissen, was du da tust - nicht nur, weil du für bis zu 60.000 Bienen in einem einzigen Volk zu sorgen hast. Alle Bienenvölker im Umkreis sind betroffen, wenn dein Volk krank ist.“."
+  ],
+  "questions": [
+   {
+    "q": "Das Bienensterben",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist ein noch ungelöstes Problem."
+     },
+     {
+      "key": "b",
+      "text": "kann man nur in bestimmten Regionen beobachten."
+     },
+     {
+      "key": "c",
+      "text": "lässt sich auf eine einzige Ursache zurückführen."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "In vielen Städten",
+    "options": [
+     {
+      "key": "a",
+      "text": "finden Bienen wenig Futter."
+     },
+     {
+      "key": "b",
+      "text": "kann man keine Bienen mehr sehen."
+     },
+     {
+      "key": "c",
+      "text": "schafft man mehr Platz für Bienen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Werner, Gottlieb und Kessel",
+    "options": [
+     {
+      "key": "a",
+      "text": "arbeiten in einer Parkanlage in Frankfurt."
+     },
+     {
+      "key": "b",
+      "text": "forschen über Bienen und ihren Lebensraum."
+     },
+     {
+      "key": "c",
+      "text": "organisieren eine Veranstaltung über Bienen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Experten nehmen an, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "es in vier Jahren keine Bienen mehr gibt."
+     },
+     {
+      "key": "b",
+      "text": "man viele Lebensmittel ohne Bienen herstellen kann."
+     },
+     {
+      "key": "c",
+      "text": "menschliches Leben ohne Bienen nicht möglich ist."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "In Frankfurt gibt es schon lange Bienenhalter.",
+    "options": [
+     {
+      "key": "a",
+      "text": "schon lange Bienenhalter."
+     },
+     {
+      "key": "b",
+      "text": "viele kranke Bienenvölker."
+     },
+     {
+      "key": "c",
+      "text": "zurzeit 60 000 Bienen."
+     }
+    ],
+    "answer": "a"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-18",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "MORITZ",
+  "source": "quiz/248.html",
+  "heading": "Ein Leben auf Sumatra",
+  "passage": [
+   "Der Abend, an dem Svenja Peters ihr Herz verlor, war ihr erster auf der Insel. Sie hatte gar nicht geplant, nach Sumatra zu reisen. Aber dann hatte sie in Thailand anderen Reisenden von dem großen und traumhaft gelegenen See erzählt. Und sie war dann einfach nach Indonesien geflogen. Für den Mann, den die damals 26-Jährige auf Sumatra traf, gab sie ihre geplante Karriere als Anwältin auf.",
+   "Die Reise sollte eine kurze Pause zwischen Uni und Job sein. Doch zurück in Deutschland packte sie ihre Sachen in Kisten und machte sich mit ihnen wieder auf den Weg zurück nach Sumatra.",
+   "Meine Eltern machten sich damals große Sorgen, dass ich meine Fachkenntnisse nicht nutze, sagt Svenja Peters., Aber als ich 18 wurde, hatten sie mir gesagt: Du stehst jetzt auf eigenen Füßen! Und daran erinnerte ich sie. Bei ihren jährlichen Besuchen sehen sie auch, „wie gut es mir hier geht, Sie selbst haben keine Sekunde an ihrer Entscheidung gezweifelt“, sagt sie. Und es sind viele Sekunden seit damals vergangen. Mehr als 800 Millionen, um genau zu sein. Svenja Peters lebt seit 26 Jahren auf Sumatra.",
+   "Sie hat den Mann geheiratet, in den sie sich auf ihrer Reise verliebte, und ist mit ihm seit 26 Jahren zusammen. Die beiden besitzen ein kleines Hotel mit 36 Zimmern und haben drei Kinder. Zwei leben gerade in Deutschland. Die Tochter studiert Tourismus und der Sohn macht eine Ausbildung zum Koch.",
+   "Svenja Peters ist überzeugt, dass sie wieder zurückkommen werden.",
+   "Ihr Start in die Selbstständigkeit war ein vegetarisches Restaurant. Mit den ersten Einnahmen kaufte sie ihr erstes kleines Haus mit zwei Gästezimmern. Nach und nach kaufte sie weitere Häuser. Heute sagt sie: „Ich verdiene so viel wie eine deutsche Anwältin.“"
+  ],
+  "questions": [
+   {
+    "q": "Svenja Peters blieb auf Sumatra, weil",
+    "options": [
+     {
+      "key": "a",
+      "text": "ihr Thailand nicht gefiel."
+     },
+     {
+      "key": "b",
+      "text": "sie dort als Anwältin arbeiten konnte."
+     },
+     {
+      "key": "c",
+      "text": "sie sich verliebte."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Nach ihrer Rückkehr nach Deutschland",
+    "options": [
+     {
+      "key": "a",
+      "text": "organisierte Svenja ihren Umzug."
+     },
+     {
+      "key": "b",
+      "text": "setzte Svenja ihr Studium fort."
+     },
+     {
+      "key": "c",
+      "text": "suchte Svenja eine Stelle als Anwältin."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Ihre Eltern hatten Angst, dass",
+    "options": [
+     {
+      "key": "a",
+      "text": "sie Svenja nicht wiedersehen würden."
+     },
+     {
+      "key": "b",
+      "text": "Svenja nicht selbstständig sein würde."
+     },
+     {
+      "key": "c",
+      "text": "Svenjas Studium umsonst war."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Svenja und ihr Mann",
+    "options": [
+     {
+      "key": "a",
+      "text": "führen ein Hotel mit 36 Zimmern."
+     },
+     {
+      "key": "b",
+      "text": "haben zwei Kinder."
+     },
+     {
+      "key": "c",
+      "text": "sind seit 36 Jahren ein Paar."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "In Seminaren sollen die Teilnehmer lernen,",
+    "options": [
+     {
+      "key": "a",
+      "text": "direkt das Hotel."
+     },
+     {
+      "key": "b",
+      "text": "ein Büro als Anwältin."
+     },
+     {
+      "key": "c",
+      "text": "zuerst ein Restaurant."
+     }
+    ],
+    "answer": "c"
+   }
+  ]
+ },
+ {
+  "id": "b1-lesen2-19",
+  "level": "b1",
+  "part": "lesen2",
+  "type": "mc",
+  "title": "MARA",
+  "source": "quiz/249.html",
+  "heading": "",
+  "passage": [
+   "Das Projekt Sonnenhalde richtet sich an Männer, die wieder berufstätig werden wollen. Viele Männer haben jahrelang zu Hause gearbeitet, sich um Haushalt und Kinder gekümmert, aber möchten jetzt in den Arbeitsmarkt zurückkehren. Sie lernen im Projekt, wie sie sich für eine Ausbildung anmelden können und welche Schritte notwendig sind, um wieder eine berufliche Perspektive zu bekommen. Im Kurs erfahren die Männer, wie sie ihre Stärken und Schwächen besser kennenlernen und welche Fähigkeiten sie in den verschiedenen Bereichen entwickeln können.",
+   "Nach Auskunft von Frau Hanni, die das Projekt leitet, lernen die Teilnehmer vor allem, wie sie den Alltag ihrer Familie besser organisieren können. Dies ist besonders hilfreich für Männer, die in der Vergangenheit viel zu Hause waren und nun lernen möchten, wie sie ihre Zeit effektiver nutzen können.",
+   "Dabei erhalten sie auch wertvolle Tipps zur Bewerbung und zur Arbeitsorganisation. Sie erfahren, welche Arbeiten sie erledigen können und welche Anforderungen es gibt, um erfolgreich eine Stelle zu finden.",
+   "Ein weiteres wichtiges Thema im Kurs ist, wie man Bewerbungen schreibt.",
+   "Die Männer lernen, ihre bisherigen Erfahrungen und Fähigkeiten zu dokumentieren und sich für verschiedene Berufe zu bewerben. Frau Kadshi, eine Personalverantwortliche, unterstützt die Teilnehmer dabei, ihre Bewerbungen zu verbessern und zeigt ihnen, wie sie sich in der Arbeitswelt besser präsentieren können. Sie ist dafür zuständig, die Kommunikation zwischen den Kursteilnehmern und den Personalverantwortlichen zu verbessern, sodass die Männer am Ende des Kurses genau wissen, wie sie sich für eine neue Stelle bewerben können.",
+   "Viele der Kursteilnehmer sagen, dass sie sich auf das Projekt freuen, weil sie dadurch eine klare Perspektive auf ihre berufliche Zukunft bekommen. Sie sind motiviert, den nächsten Schritt zu gehen und endlich eine neue berufliche Herausforderung anzunehmen. Das Projekt bietet ihnen nicht nur die Möglichkeit, praktische Fähigkeiten zu erlernen, sondern hilft ihnen auch, ihr Selbstbewusstsein zu stärken und ihre beruflichen Ziele klar zu definieren.",
+   "Zusammengefasst bietet das Projekt Sonnenhalde eine wertvolle Unterstützung für Männer, die nach einer längeren Pause in den Arbeitsmarkt zurückkehren wollen. Die Teilnahme an diesem Kurs kann ihnen helfen, ihre berufliche Zukunft zu sichern und eine erfüllende Tätigkeit zu finden."
+  ],
+  "questions": [
+   {
+    "q": "Nach Auskunft von Frau Hänni lernen Männer im Projekt Sonnenhalde:",
+    "options": [
+     {
+      "key": "a",
+      "text": "wie sie an einem Kurs teilnehmen können."
+     },
+     {
+      "key": "b",
+      "text": "wie sie den Alltag ihrer Familie besser organisieren können."
+     },
+     {
+      "key": "c",
+      "text": "welche Arbeiten sie erledigen können."
+     }
+    ],
+    "answer": "b"
+   },
+   {
+    "q": "Männer, die sich nur um Haushalt und Kinder gekümmert haben:",
+    "options": [
+     {
+      "key": "a",
+      "text": "sagen, dass das Schreiben von Bewerbungen schwierig für sie ist."
+     },
+     {
+      "key": "b",
+      "text": "wissen genau, was sie können."
+     },
+     {
+      "key": "c",
+      "text": "sagen, dass sie jahrelang nicht außer Haus gearbeitet haben."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Im Kurs können die Männer:",
+    "options": [
+     {
+      "key": "a",
+      "text": "ihre Starken und Schwächen kennenlernen."
+     },
+     {
+      "key": "b",
+      "text": "lernen, wie sie Bewerbungen schreiben."
+     },
+     {
+      "key": "c",
+      "text": "lernen, wie sie sich für eine Ausbildung anmelden können."
+     }
+    ],
+    "answer": "a"
+   },
+   {
+    "q": "Frau Kadshi:",
+    "options": [
+     {
+      "key": "a",
+      "text": "ist Personalverantwortliche in einem großen Betrieb."
+     },
+     {
+      "key": "b",
+      "text": "hilft Männern, ihre Projekte der Familie zu präsentieren."
+     },
+     {
+      "key": "c",
+      "text": "verbessert die Kommunikation zwischen den Kursteilnehmern und den Personalverantwortlichen."
+     }
+    ],
+    "answer": "c"
+   },
+   {
+    "q": "Das Projekt richtet sich an",
+    "options": [
+     {
+      "key": "a",
+      "text": "Männer, die ihre bezahlte Arbeit aufgeben wollen."
+     },
+     {
+      "key": "b",
+      "text": "Männer, die wieder berufstätig sein wollen."
+     },
+     {
+      "key": "c",
+      "text": "Männer, die den Beruf wechseln wollen."
+     }
+    ],
+    "answer": "b"
+   }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "question 3 has three correct options (the text supports all three), so its key cannot be trusted"
+  ]
+ }
+]

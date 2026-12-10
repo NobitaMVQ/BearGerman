@@ -1,0 +1,149 @@
+{
+ "b1": {
+  "lesen1": {
+   "count": 19,
+   "testable": 17,
+   "units": 16
+  },
+  "lesen2": {
+   "count": 19,
+   "testable": 18,
+   "units": 18
+  },
+  "lesen3": {
+   "count": 16,
+   "testable": 15,
+   "units": 14
+  },
+  "sprach1": {
+   "count": 20,
+   "testable": 20,
+   "units": 19
+  },
+  "sprach2": {
+   "count": 20,
+   "testable": 17,
+   "units": 17
+  },
+  "hoeren": {
+   "count": 39,
+   "testable": 0
+  },
+  "schreiben": {
+   "count": 7,
+   "testable": 7
+  }
+ },
+ "b2": {
+  "lesen1": {
+   "count": 44,
+   "testable": 41,
+   "units": 40
+  },
+  "lesen2": {
+   "count": 28,
+   "testable": 26,
+   "units": 25
+  },
+  "lesen3": {
+   "count": 30,
+   "testable": 28,
+   "units": 25
+  },
+  "sprach1": {
+   "count": 38,
+   "testable": 38,
+   "units": 32
+  },
+  "sprach2": {
+   "count": 32,
+   "testable": 31,
+   "units": 30
+  },
+  "hoeren": {
+   "count": 221,
+   "testable": 40
+  },
+  "schreiben": {
+   "count": 30,
+   "testable": 30
+  }
+ },
+ "sprechen": [
+  {
+   "file": "sprechen/sprechen1.pdf",
+   "title": "Sprechen 1"
+  },
+  {
+   "file": "sprechen/sprechen2.pdf",
+   "title": "Sprechen 2"
+  },
+  {
+   "file": "sprechen/sprechen3_1.pdf",
+   "title": "Sprechen 3 (part 1)"
+  },
+  {
+   "file": "sprechen/sprechen3_2.pdf",
+   "title": "Sprechen 3 (part 2)"
+  }
+ ],
+ "damaged": [
+  "b1-lesen1-04",
+  "b1-lesen1-19",
+  "b1-lesen2-19",
+  "b1-lesen3-03",
+  "b1-sprach2-12",
+  "b1-sprach2-20",
+  "b2-lesen1-18",
+  "b2-lesen1-40",
+  "b2-lesen1-45",
+  "b2-lesen2-26",
+  "b2-lesen3-06"
+ ],
+ "families": {
+  "b1-lesen1-10": "b1-lesen1-10",
+  "b1-lesen1-13": "b1-lesen1-10",
+  "b1-lesen3-11": "b1-lesen3-11",
+  "b1-lesen3-12": "b1-lesen3-11",
+  "b1-sprach1-10": "b1-sprach1-10",
+  "b1-sprach1-19": "b1-sprach1-10",
+  "b1-sprach2-06": "b1-sprach2-06",
+  "b1-sprach2-16": "b1-sprach2-06",
+  "b2-lesen1-13": "b2-lesen1-13",
+  "b2-lesen1-14": "b2-lesen1-13",
+  "b2-lesen2-12": "b2-lesen2-12",
+  "b2-lesen2-13": "b2-lesen2-12",
+  "b2-lesen2-27": "b2-lesen2-27",
+  "b2-lesen2-28": "b2-lesen2-27",
+  "b2-lesen3-04": "b2-lesen3-04",
+  "b2-lesen3-05": "b2-lesen3-04",
+  "b2-lesen3-08": "b2-lesen3-08",
+  "b2-lesen3-21": "b2-lesen3-08",
+  "b2-lesen3-09": "b2-lesen3-09",
+  "b2-lesen3-10": "b2-lesen3-09",
+  "b2-lesen3-15": "b2-lesen3-15",
+  "b2-lesen3-16": "b2-lesen3-15",
+  "b2-sprach1-06": "b2-sprach1-06",
+  "b2-sprach1-07": "b2-sprach1-06",
+  "b2-sprach1-10": "b2-sprach1-10",
+  "b2-sprach1-30": "b2-sprach1-10",
+  "b2-sprach1-11": "b2-sprach1-11",
+  "b2-sprach1-12": "b2-sprach1-11",
+  "b2-sprach1-14": "b2-sprach1-14",
+  "b2-sprach1-15": "b2-sprach1-14",
+  "b2-sprach1-18": "b2-sprach1-18",
+  "b2-sprach1-38": "b2-sprach1-18",
+  "b2-sprach1-32": "b2-sprach1-32",
+  "b2-sprach1-36": "b2-sprach1-32",
+  "b2-sprach2-04": "b2-sprach2-04",
+  "b2-sprach2-11": "b2-sprach2-04",
+  "b2-sprach2-13": "b2-sprach2-13",
+  "b2-sprach2-28": "b2-sprach2-13"
+ },
+ "dupes": [
+  "b1-sprach2-16",
+  "b2-lesen2-13",
+  "b2-lesen3-21",
+  "b2-sprach2-11"
+ ]
+}

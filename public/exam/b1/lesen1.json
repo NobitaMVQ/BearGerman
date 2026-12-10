@@ -1,0 +1,1040 @@
+[
+ {
+  "id": "b1-lesen1-01",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "PETRA/JENNIFER",
+  "source": "quiz/204.html",
+  "headlines": [
+   "Angebot für Reisende: Für wenig Geld öffentliche Verkehrsmittel benutzen.",
+   "Bildband: Babys im Garten.",
+   "Ein Schüler mit vielen Ideen.",
+   "Früh übt sich: Hotels bieten Skikurse für Zweijährige an.",
+   "Neu: Taxi – Tickest für Discobesucher.",
+   "Straßenbahn und Bus im Flugticket enthalten.",
+   "Handbuch für Hobby-Fotografen.",
+   "Neu: Mit dem Taxi gratis zur Disco.",
+   "Schulkinder schreiben spannende Geschichten.",
+   "Skikurs für Eltern und Kinder."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Ich möchte, dass Menschen, die meine Fotos gesehen haben, von nun an die Welt mit anderen Augen betrachten. Das könnte der neuseeländischen Fotografin Anne Geddes gelingen. Denn die Bilder, die sie für das Buch. Drunten im Garten von den kleinen Menschenkindern gemacht hat, sind ungewöhnlich und wunderschön: Babys auf Blumen, Blattern, Beeren, verkleidet als Morcheln, Melonen oder Marienkäfer, Babys in Tulpen und als Schmetterlinge. Ein Bildband, angereichert mit poetischen Texten und Ratschlägen."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Die meisten Skikurse für Kinder beginnen im Alter von vier Jahren. Im Kärntner Baby-Dorf Trebesing ist das anders: Hier werden im Windel-Wedel-Camp bereits Kleinkinder ab zwei Jahren unterrichtet. Täglich zwei Stunden können die Skihaserln unter fachkundiger Anleitung auf einem flachen Hügel erste Geh- bzw. Fahrversuche auf zwei Brettern machen. Nach einigen Tagen Übung geht es dann mit dem Baby-Bus ins Skigebiet Innerkrems. Auch Ginas Baby- und Kinderhotel am Fiaker See bietet seinen jüngsten Gästen Skikurse. Fast 1000 Knirpse haben in der Windelschule schon Skifahren gelernt. Auskunft: Tourismusverband Lieser-Maltatal und die Kinderhotels."
+    ],
+    "answer": 3
+   },
+   {
+    "paras": [
+     "Berlins jüngster Schriftsteller hat deutlich mehr Texte verfasst als er Jahre zählt. Rund 50 Gedichte und Erzählungen tippte Daniel Story. 12, schon in seiner Computer. Ich schreibe fast, seitdem es mich gibt, sagt der Sechstklässler bereits mit sieben dichtete er die ersten Verse, jetzt mit zwölf ist er stolz auf seine erste Autorenlesung. Wenn Freunde Fußball spielen, tobt Daniels Phantasie im Kinderzimmer. Warum er lieber schreibt? Daniel: Ich schreibe, weil ich nicht alles erleben kann, was ich denke."
+    ],
+    "answer": 2
+   },
+   {
+    "paras": [
+     "Ob Sie privat oder geschäftlich unterwegs sind, mit dem Stadt Ticket können Sie billig die öffentlichen Verkehrsmittel nutzen. Voraussetzung: Sie sind mit dem Flugzeug oder der Deutschen Bahn(über 100 km) angereist. Gegen einen Aufpreis von nur Euro 2,50 ermöglicht Ihnen das Stadt Ticket auch nach der Ankunft am Zielort freie Fahrt. Mit U- S- oder Straßenbahnen sowie Bussen. Bis zu 48 Stunden. Übrigens: Ihr Stadt Ticket gilt an zwei aufeinanderfolgenden Tagen, die Sie beim Kauf Ihres Fahrscheines selbst bestimmen."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "In Mecklenburg-Vorpommern können junge Leute jetzt für den halben Fahrpreis mit dem Taxi auf Discotour gehen. Tickets dafür sind bei allen Geschäftsstellen der Allgemeinen Ortskrankenkasse (AOK) sowie an Esso Tankstellen zum halben Preis erhältlich. Junge Leute zwischen 16 und 25 Jahren können sie an Wochenenden und Feiertagen in der Zeit von 20 Uhr bis morgens 6 Uhr benutzen. Die Taxifahrer erhalten bei ihrer Zentrale dann den vollen Fahrpreis erstattet."
+    ],
+    "answer": 4
+   }
+  ],
+  "label": "Babybuch, Skikurse, Disco-Taxi"
+ },
+ {
+  "id": "b1-lesen1-02",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "EVA/IRIS",
+  "source": "quiz/206.html",
+  "headlines": [
+   "Zufriedenheit im Job schützt vor Stress.",
+   "Erfolgreiche Männer können auch gute Väter sein.",
+   "Keiner lacht so fröhlich wie der Weihnachtsmann.",
+   "Wie Männer und Frauen lachen.",
+   "Weniger Arbeit – weniger Stress.",
+   "Schlechte Nachrichten? Sagen Sie es mit einem Lächeln.",
+   "Der Beruf ist für Männer wichtiger als die Familie.",
+   "Auch ältere Menschen leiden unter Stress.",
+   "Frauen reagieren besser auf schlechte Nachrichten als Männer.",
+   "Mit 70 Jahren macht das Leben am meistens Spaß."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Frauen lachen auf viele Arten: Sie kichern, glucksen und manchmal singen sie fast; bei Männern dagegen kommt das viel seltener vor. Aber gemeinsam ist Männern und Frauen, dass sie in Vokalen lachen, die im Mundzentrum gebildet werden. Und das ist entscheidend: Nur wenn die Vokale im Mundzentrum gebildet werden, ist das Lachen für uns fröhlich und positiv. Damit ist bewiesen, dass das Lachen vom Weihnachtsmann, das wie ein tiefes „Ho, ho, ho“ klingt, kaum als fröhlich empfunden wird. Denn dieser Laut wird im hinteren Teil des Mundraums gebildet."
+    ],
+    "answer": 3
+   },
+   {
+    "paras": [
+     "Viel Arbeit, viel Stress. Wer viel arbeitet muss nicht unbedingt gestresst sein. Frauen in medizinischen Berufen zum Beispiel klagen trotz teilweise hoher Belastung deutlich weniger über stressbedingte Krankheiten als Raumpflegerinnen, Kindergärtnerinnen oder Berufsschullehrerinnen. Dies zeigt eine Untersuchung des Hamburger IPO – Instituts, das für eine Studie 1000 Frauen und Männer befragt hat. Vor Stress schützen laut Studie ein angenehmes Betriebsklima, ein gutes Verhältnis zur Chefin oder zum Chef und die Möglichkeit, die eigene Arbeit selbstständig zu planen."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "Ein neues Buch zeigt, wie Männer Fähigkeiten aus dem Arbeitsleben auf die Erziehung übertragen können und so zu erfolgreichen Vätern werden. Da wird die gemeinsame Kindererziehung zur Partnerarbeit (oder sogar zum Joint Venture); geschicktes Verhandeln heißt, das Kind zu überzeugen, dass die Zähne geputzt werden müssen, und der Familienurlaub hat alle Qualitäten einer Tagung oder eines Seminars: Man erhält die Gelegenheit, die Kinder intensiv zu studieren."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Eine Studie der Universität Essex hat ergeben dass wir mit siebzig Jahren am glücklichsten sind. Zwar haben die meisten Menschen in diesem Alter gesundheitliche Probleme, aber dafür genießen sie viel Freizeit und haben keinen Stress mehr. Deshalb macht ihnen das Leben so viel Spaß wie nie zuvor. Die Studie besagt auch, dass wir einen ersten Höhepunkt der Lebensfreude mit fünfzehn Jahren erreichen. Danach geht es bergab zwischen dreißig und fünfzig Jahren tragen wir am meisten Verantwortung das Leben ist geprägt von Sachzwängen."
+    ],
+    "answer": 9
+   },
+   {
+    "paras": [
+     "Warum bleiben manche Managerinnen erfolgreich, obwohl sie Nachrichten mitteilen, die ihr Publikum lieber nicht hören möchte? Ganz einfach: Sie verkaufen die schlechte Nachricht mit Humor. Ein Londoner Soziologe hat während einer Studie beobachtet, dass gerade bei Reden unangenehmen Inhalts oft heiter gelacht wird. Das Lachen wird bewusst provoziert, etwa durch bestimmte Wörter oder durch ein eigenes breites Lächeln. Die fröhliche Stimmung soll dafür sorgen, dass die Zuhörenden das Gefühl haben würden mehr wissen als alle anderen."
+    ],
+    "answer": 5
+   }
+  ],
+  "label": "Lachen, Stress im Job, Väter"
+ },
+ {
+  "id": "b1-lesen1-03",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "SOPHIE/ANDREAS2",
+  "source": "quiz/215.html",
+  "headlines": [
+   "Arbeitsplatz: Bezahlung wichtiger als Zufriedenheit.",
+   "Ausstellungseröffnung an bayerischem Gymnasium.",
+   "Frauen: mehr Spaß am Beruf als Männer.",
+   "Gründe für Zufriedenheit am Arbeitsplatz.",
+   "Immer mehr Teilzeitarbeitsplätze für Männer.",
+   "Karriere ist Männern weniger wichtig als Frauen.",
+   "Technik für Kleinkinder.",
+   "Technisches Museum vergibt Umwelt-und Technikpreis.",
+   "Umwelt- und Technikpreis.",
+   "Wünsche von berufstätigen Eltern."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Eine aktuelle Umfrage der Arbeiterkammer unter berufstätigen Eltern zeigt den dringenden Wunsch nach flexiblen Arbeitszeiten (60% der Eltern) und nach Kindergärten im oder in der Nähe des Betriebes (58%).",
+     "Frauen verlangen aber deutlich mehr Teilzeitarbeitsplätze (50%) als Männer (36%). 52% aller Eltern wünschen eine Ersatzperson, die den Vater oder die Mutter bei Krankheit des Kindes im Betrieb vertritt. Die Arbeiterkammer fordert, dass sich Bedarf der Eltern orientieren."
+    ],
+    "answer": 9
+   },
+   {
+    "paras": [
+     "MÜNCHEN:",
+     "Schüler an bayerischen Gymnasien, die sich für Umwelt oder Technik interessieren, können sich auch dieses Jahr wieder um den Carl Friedrich von Martius Umwelt und Technikpreis bewerben. Bei diesem Wettbewerb werden Facharbeiten aus dem letzten Schuljahr bewertet. Nähere Informationen erhältlich beim GSF- Forschungszentrum unter der Telefonnummer 089/311 87 27 12."
+    ],
+    "answer": 8
+   },
+   {
+    "paras": [
+     "WIEN:",
+     "Eine einmalige Abteilung für drei- bis sechsjährige Kinder wurde im Technischen Museum (15, Mariahilfer Straße 112) eröffnet. In einem speziell für Kinder eingerichteten Bereich können die jüngsten Besucher Technik angreifen. Dort gibt es unter anderem Plasmascheiben, die Blitze erzeugen, ein Laufrad und ein Hüpfklavier, mit dem die Kinder Töne erspringen können. Viel Spaß macht den Kleinen auch, in einem Elektroauto herumzukurven und sich in verschiedenen Zerrspiegeln zu betrachten."
+    ],
+    "answer": 6
+   },
+   {
+    "paras": [
+     "HAMBURG:",
+     "Männer haben mehr Karrierechancen, Frauen dafür mehr Freude am Beruf: Das ergab eine große Umfrage in Hamburg. Obwohl nur 8% der weiblichen Arbeitnehmer an ihre Aufstiegschancen glauben, geben 61% an, dass ihre Arbeit ihnen Spaß mache. Bei den Männern ist dieses Verhältnis 23 zu 57 Prozent."
+    ],
+    "answer": 2
+   },
+   {
+    "paras": [
+     "Für Zufriedenheit am Arbeitsplatz kann Geld allein nicht entscheidend sein. Dies gilt in besonderen Maß für hochqualifizierte europäische Arbeitskräfte, wie eine vergleichende internationale Management-Studie zeigt. Sowohl in Europa wie auch unter japanischen und amerikanischen Managern wird der Möglichkeit, neben der Arbeit auch Zeit für das Privatleben zu haben, ein zentraler Stellenwert beigemessen.",
+     "Viel stärker als in Japan spielt es unter europäischen Angestellten eine Rolle, dass die Arbeit Spaß macht. Die Analysen zeigen auch, dass neben dem Gehalt der Ruf des Unternehmens für die Arbeitsplatzwahl von europäischen Arbeitnehmern besonders wichtig ist."
+    ],
+    "answer": 3
+   }
+  ],
+  "label": "Berufstätige Eltern, Technikpreis"
+ },
+ {
+  "id": "b1-lesen1-04",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "NADJA/CLAUDIA",
+  "source": "quiz/219.html",
+  "headlines": [
+   "Bilder mit dem Computer bearbeiten.",
+   "Kirche bietet Backkurs für Kinder an.",
+   "Kirche eröffnet neuen Treffpunkt.",
+   "Neu: Kochbuch über Weiner Fleischgerichte.",
+   "Neue Computerprogramme werden getestet.",
+   "Preis für bestes Lernprogramm.",
+   "Rezepte für Kuchen und Torten.",
+   "Studie zeigt: Kaffeetrinker sind glücklicher.",
+   "Warum die Wiener ins Café gehen.",
+   "Zürcher Fotografen stellen aus."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Die Kunst- und Medienschule F+F Zürich bietet bereits zum dritten Mal den Computerkurs „Digitale Bildbearbeitung“ an. Im neuen Semester steht für zehn Samstage Fotografie nach der Fotografie, also die digitale Bearbeitung von Bildern, im Mittelpunkt. Dabei kommen verschiedene Softwareprodukte zum Einsatz. Der Kurs befasst sich aber nicht nur mit dem Vermitteln, auch mit Themen- und Problembereichen rund um die digitale Foto- und Bildbearbeitung.",
+     "Kurskosten: 800 Franken. Nähere Informationen und Anmeldung zu diesem Kurs: www.f-f.ch."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "Neuperlach-Süd – nach dem Einkaufen einen Kaffee genießen, mit anderen ins Gespräch kommen, sich mit Bekannten treffen oder einfach entspannen: All das geht ab 11. Juli immer dienstags zwischen 14 und 18 Uhr im neuen Eiscafé der Dietrich-Bonhoeffer-Kirche. „Wir wollten damit einen Ort der Begegnung für Jung und Alt anbieten und zur Belebung des Stadtteils beitragen“, erklärt Pfarrer Sebastian Kühnen. Neben kalten und heißen Getränken sowie Kuchen steht während der Öffnungszeiten auch ein Mitarbeiter für Gespräche zur Verfügung."
+    ],
+    "answer": 2
+   },
+   {
+    "paras": [
+     "Geheimnisse der modernen Konditorkunst: Der Meister des Süßen, Herwig Gasser, sammelte über Jahre hinweg als Bäcker des berühmten Wiener Café Landtmann Mehlspeisenrezepte. Von der Birnentorte über den Apfelstrudel bis hin zum Heidelbeerstollen. Verlag Kettel, 110 Fotos, 300 Seiten. ISBN 3-85134-014-0."
+    ],
+    "answer": 6
+   },
+   {
+    "paras": [
+     "Am Montag wird in Stuttgart die BildungsDidacta eröffnet. Dort werden vor allem Lehrmaterialien vorgestellt. Bei vielen sich um Bildungssoftware. Für ein gelungenes Softwareprojekt wird am der Bildungssoftwarepreis digital vergeben dabei handelt es sich um die wichtige Auszeichnung für Lehr – und Lernprogramm deutschsprachigen Raum die verzeichnen mit dem digital multimediale Gebote aus, die inhaltlich und formal als ragend und beispielgebend gelten können."
+    ],
+    "answer": 5
+   },
+   {
+    "paras": [
+     "Des Gallup – Instituts hat sich mit Kaffeehausverhaltens der Wiener ein Vorurteil hat sich dabei bestätigt Kaffeehaus und der Wiener Seine Melange Ergebnisse der Studie 27 der an, zumindest einmal im Monat der Nähe ihrer Wohnung zu gehen. Durchschnittlich 54 Minuten Befragten in ihrem Stamm Café Kundschaft umso länger wird gegessen. Der Grund ein Kaffeehaus wichtiger ist das Plaudern und Freunden. 77 der Befragten Grund für den Besuch im Kaffeehaus."
+    ],
+    "answer": 8
+   }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "coffeehouse survey text is missing words and figures",
+   "BildungsDidacta text is missing most of its second half"
+  ],
+  "label": "Computerbilder, Kirche, Wiener Cafés"
+ },
+ {
+  "id": "b1-lesen1-05",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "NICOLE",
+  "source": "quiz/221.html",
+  "headlines": [
+   "Sportkurse für ältere Menschen.",
+   "Für Jugendliche ist der Computer etwas Alltägliches.",
+   "Das Interesse am Handel über Internet nimmt stark ab.",
+   "Arbeiten am Computer verursacht häufig Rückenschmerzen.",
+   "Internetnutzer machen viele Dinge gleichzeitig.",
+   "Firmen müssen auch über Internet für Produkte werben.",
+   "Auch Freizeitsportarten sollten trainiert werden.",
+   "Was man gegen Rückenschmerzen tun kann.",
+   "Kinder wollen mit dem Computer nur spielen.",
+   "Internetnutzer interessieren sich nicht fürs Fernsehen."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Falsche Körperhaltung, mangelnde Bewegung und psychische Faktoren sind meistens die Hauptfaktoren für Rückenschmerzen. Hier finden Sie ein ganzheitliches Trainingsprogramm, das hilft: Alle Übungen lassen sich im Alltag gut umsetzen und sind auch bei Vorschäden der Wirbelsäule durchführbar. Mit speziellem Entspannungstraining. 114 Seiten, durchgehend Farbabbildungen, 18×25 cm, gebunden."
+    ],
+    "answer": 7
+   },
+   {
+    "paras": [
+     "Der Computer gehört heute wie selbstverständlich in das Jugendzimmer. Wie früher die Modelleisendbahn oder die Barbie-Puppe. Was aber genau treiben die Kids mit den hochgerüsteten Rechenmaschinen auf dem Schreibtisch? Das wollte die Jugendzeitschrift Bravo wissen. Selbstverständlich spielen, aber auch andere, nützlichere Dinge wie Texte schreiben oder Hausaufgaben für die Schule erledigen, Tabellen erstellen – und natürlich im Internet herumsurfen."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Inline-Skating ist ein idealer Ausdauersport – nicht nur für die jüngere Generation. Das haben jetzt Untersuchungen am Institut für Sportwissenschaften an der Universität Frankfurt bestätigt. Danach trainiert Inline-Skating das Herz-Kreislauf-System, beansprucht die wichtigsten Muskelgruppen und fördert die Koordination. Die Faszination dieser rasanten Freizeitsportart wirke generationenübergreifend und erfasst die Jungen wie die Alten, sagt Dr. Hans Jürgen Ahrens. Allerdings fragt der Arzt kritisch, warum jeder Skifahrer, Windsurfer oder Tennisspieler zu Beginn Trainingsstunden bei einem Profi belege, oft aber nicht der Inliner: Dabei lässt sich das Verletzungsrisiko durch regelmäßiges Fahrtraining deutlich verringern. In einem Kurs sollten die wichtigsten Sturz- Brems und Fahrtechniken erlernt werden."
+    ],
+    "answer": 6
+   },
+   {
+    "paras": [
+     "Eine Studie der Fernsehgesellschaften ARD und ZDF besagt, dass deutsche Internetnutzer sich auch mit anderen Dingen beschäftigen, wenn sie im Internet sind. Ein Großteil der beobachteten Personen telefoniert beim Surfen, hört nebenbei Musik, oder arbeitet mit anderen Computerprogrammen. Aber auch Konkurrenzmedien wie Fernsehen und Zeitschriften finden große Aufmerksamkeit, während im Internet nach Informationen gesucht wird."
+    ],
+    "answer": 4
+   },
+   {
+    "paras": [
+     "Geschäfte über das Internet werden in Deutschland auch in Zukunft Milliarden Euro einbringen. In spätestens zwei Jahren werden 20 Prozent aller europäischen Geschäfte über das Internet abgewickelt, sagen die Fachleute. Heutzutage ist es kaum vorstellbar, dass ein Unternehmen allein mit klassischen Verkaufsmethoden und ohne zusätzliches Online- Marketing erfolgreich sein wird. Wer heute nicht anfängt, diese Möglichkeiten zu nutzen, kann in Zukunft seine Kunden verlieren. Das Argument, dass die angebotene Ware sich ja auch ohne Internet gut verkaufe, stimmt so nicht mehr. Denn das Internet beeinflusst auch das Käuferverhalten auf der Straße."
+    ],
+    "answer": 5
+   }
+  ],
+  "label": "Rückenschmerzen, Internet, Freizeitsport"
+ },
+ {
+  "id": "b1-lesen1-06",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "ANDREAS",
+  "source": "quiz/223.html",
+  "headlines": [
+   "Märchen-Festspiele in Bremen.",
+   "Griechische Botschaft bietet Sprachkurse für Schüler.",
+   "Universitätsstadt wird 300 Jahre.",
+   "Wissenschaft: Von der Körpergröße hängt das Gehalt ab.",
+   "Durch Handel reich geworden.",
+   "Interessante Universitätsstadt mit hoher Lebensqualität.",
+   "Latein in deutschen Schulen wieder beliebter.",
+   "Wer wenig lacht, verdient auch weniger.",
+   "Fremdsprachen: Schüler lernen nur Englisch und Französisch.",
+   "Griechisch wird in deutschen Schulen kaum unterrichtet."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "In Deutschland lernen nur ganz wenige Schüler Griechisch. Es sind insgesamt nur 0.14 aller Schüler. Vor 30 Jahren waren es noch 0,48 So berichtet die griechische Botschaft in Berlin in ihrem Europabericht. Griechisch wird meistens von Zwölftklässlern als dritte Fremdsprache neben Französisch und Englisch gewählt. Die wenigen Schüler, die Griechisch wählen, haben Verwandte in Griechenland."
+    ],
+    "answer": 9
+   },
+   {
+    "paras": [
+     "Dem Meer verdankt die Hansestadt Bremen ihre Bedeutung. Bremer Kaufleute und Seefahrer nutzten die günstige geografische Lage, um in aller Welt heimisch zu werden. Seit Generationenhaben sie Handel getrieben, so dass Geld in die Stadt. Dies steht man der Stadt heute noch an: das Alte Rathaus, das Kaufmannhaus, die historische Innenstadt. Außerdem war Bremen auch immer eine Heimat für natürlich das Märchen der Bremer Stadtmusikanten."
+    ],
+    "answer": 4
+   },
+   {
+    "paras": [
+     "Freiburg, die Hauptstadt des Schwarzwaldes, liegt in einer der sonnigsten Gegenden Deutschlands. Wo es so viel Sonne gibt, da ist auch viel Lebensfreude, und nicht zuletzt gehören auch badische Küche und badischer Wein zum Besten was in Deutschland geboten wird. Zum einmaligen Flair gemütlichen Universitätsstadt trägt auch ihre Lage bei. Frankreich und die Schweiz sind nicht weit entfernt. Die Stadt selbst lockt mit vielen alten Straßen mit zahlreichen Museen und Baudenkmälern. Über alles hinaus ragt die große Kirche, die nach 300-jähriger Bauzeit 1513 vollendet wurde."
+    ],
+    "answer": 5
+   },
+   {
+    "paras": [
+     "In einer wissenschaftlichen Untersuchung hat man erforscht, warum bestimme Menschen mehr Geld verdienen als andere. Britische Wissenschaftler behaupten, größeren Menschen zahlt der Chef mehr. Im Laufe des vergangenen Jahres haben zwei weitere Untersuchungen festgestellt: Wer wenig lacht oder häufig mit Kollegen trinken geht, verdient mehr nur: Nicht lachen und mit Kollegen trinken, gehen das kann man lernen. Aber wachsen?"
+    ],
+    "answer": 3
+   },
+   {
+    "paras": [
+     "Das Statistische Bundesamt berichtet, dass in deutschen Schulen allgemein wieder mehr Latein gelernt wird. Allein in Thüringen hat sich die Anzahl in den letzten beiden Jahren verdoppelt: Während der Tiefpunkt bei Latein im vorletzten Jahr erreicht war, wählen zurzeit wieder mehr Schüler Latein als erste Fremdsprache. Als vorteilhaft hat sich offenbar vor allem das wittenbergische Modell erwiesen, das Latein in der fünften Klasse mit einer modernen Fremdsprache (Französisch, Englisch usw.) kombiniert. Allerdings sind hier meist nur drei Stunden für beide Sprachen pro Woche vorgesehen. Das sei bei Weitem zu wenig, kritisieren Lateinlehrer."
+    ],
+    "answer": 6
+   }
+  ],
+  "label": "Latein in der Schule, Universitätsstadt"
+ },
+ {
+  "id": "b1-lesen1-07",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "ANNIKA1",
+  "source": "quiz/226.html",
+  "headlines": [
+   "Der öffentliche Verkehr auf einen Blick.",
+   "Türen auf für fremde Kulturen.",
+   "Ski fahren in der Schweiz.",
+   "Schlank werden und trotzdem gut essen.",
+   "Herr Ober: Es schmeckt mir nicht!, sagen nur wenige Gäste.",
+   "Die schönsten Bahnstrecken in Deutschland.",
+   "Die Deutschen beschweren sich sofort.",
+   "Wanderungen im Schnee.",
+   "Hauptsache es schmeckt - Gesundheit ist Nebensache.",
+   "Immer beliebter: Studienreisen in die Schweiz."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Es stimmt: Wir essen einfach zu viel Fett, zu viel Fleisch und zu wenig Ballaststoffe. Doch die wenigsten scheint das zu kümmern. Die Hausmannskost mit Kohlrouladen, Schweinebraten und Currywurst sind nach wie vor die Lieblingsgerichte der Deutschen. Und nur jeder Fünfte will sich der Figur zuliebe beim Essen einschränken. Das ergab die neueste Umfrage der Gesellschaft für Konsumforschung über Trends in der Ernährung."
+    ],
+    "answer": 8
+   },
+   {
+    "paras": [
+     "Sämtliche Informationen zu den Bahnlinien und ausgesuchten Busverbindungen in der Bundesrepublik können Sie in gesammelter Form auf der Webseite des Verkehrsclubs Deutschland (www.vcd.net) finden. Unter dem Menüpunkt „Fahrpläne Bus und Bahn Deutschland“ können Sie die wichtigsten Daten zum Fernverkehr, zu Regional- und S-Bahnen sowie zu Buslinien abrufen. Per Suchbefehl erhalten Sie außerdem Auskunft über Verkehrsverbunde und rund 8000 Bahnhöfe in Deutschland."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "Immer mehr Gäste in den Wintersportorten wollen auch in der kalten Jahreszeit ihrem Hobby, dem Wandern, frönen und suchen Freunde und + Erholung abseits des Pistenrummeis. Sie finden beides auf markierten und vom Schnee geräumten Winterwanderwegen in den Bergen. Der Autor Emanuel Balsinger stellt drei Dutzend Routen in der Schweiz vor und liefert sämtliche Informationen zu einfachen Spazierengängen im Schnee oder anspruchsvollen, längeren Wanderungen. Das Buch kostet CHF 34,80 Euro. Erhältlich im Buchhandel oder direkt bei: Werd Verlag, Postfach, 8021 Zürich."
+    ],
+    "answer": 7
+   },
+   {
+    "paras": [
+     "Der Service im Restaurant ist schlecht, das Essen lauwarm und mäßig. Beschweren Sie sich? Nein, dann befinden Sie sich in großer Gesellschaft. Nach dem Ergebnis einer Studie der Bundesforschungsanstalt für Ernährung hat nur jeder Dritte beim Anblick des bestellten Menüs daran gedacht, sich zu beschweren. Wenige von ihnen machten ihrem Ärger auch tatsächlich Luft. Die übrigens zwei Drittel hielten lieber still, weil sie den Aufwand scheuten, keine Zeit hatten oder es peinlich fanden. Dabei hatten die Aufmüpfigen durchweg Erfolg. Die meisten erhielten eine Ersatzleistung. Seltener gab es eine Entschuldigung und noch seltener Preisnachlass."
+    ],
+    "answer": 4
+   },
+   {
+    "paras": [
+     "Die Jugendaustausch - Organisation AFS interkulturelle Programme Schweiz sucht Familien, die während eines Jahres Schüler und Schülerinnen aus dem Ausland beherbergen möchten. Die 16 bis 19 jährigen Jungen und Mädchen kommen vorwiegend aus Neuseeland und Australien, aber auch aus Südafrika, Chile, Simbabwe, Costa Rica und Kolumbien. In ihrem Austauschjahr möchten sie unsere Kultur und Sprache kennenlernen. Die Gastfamilien bieten kostenlos mit neuen Gedanken und Menschen aus fremden Kulturen auseinandersetzt, wendet sich an: AFS interkulturelle Programme Schweiz CH 8037 Zürich, Langstr. Tel 01-2116041."
+    ],
+    "answer": 1
+   }
+  ],
+  "label": "Essen im Restaurant, Verkehr, Wandern im Schnee"
+ },
+ {
+  "id": "b1-lesen1-08",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "ANNIKA2/SONJA CORINA",
+  "source": "quiz/227.html",
+  "headlines": [
+   "Finanzielle Unterstützung für Kunstprojekte mit Schülern.",
+   "Winterveranstaltung auf dem Eis mit Musik.",
+   "Aktionsprogramm der EU:Finanzielle Unterstützung für italienische Künstler.",
+   "Kunstausstellung von italienischen Schülern.",
+   "Deutschlernen mit euer Methode im Radio.",
+   "Geld für gemeinsame europäische Projekte.",
+   "Elternverein organisiert Kunstausstellung.",
+   "Mit der Eisenbahn ins winterliche Wien.",
+   "Mehr Geld für österreichische Musikschulen.",
+   "Wie Sprachaufenthalte auswählen?"
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Rund 150,000 Sprachreisen werden von Deutschen jährlich unternommen. Der Wunsch, eine andere Sprache zu lernen, kann verschieden Gründe haben: private, schulische oder berufliche. Das Angebot an Sprachreisen wächst ständig, über die Qualität ist jedoch wenig oder nichts bekannt. Im Marktplatz geht es diesmal um Kriterien für das Lernen mit Erfolg. Welche Methoden sind zu empfehlen, welche Anbieter kosten? Ihre Fragen werden am Hörertelefon unter 0800-839601 von Fachleuten beantwortet."
+    ],
+    "answer": 9
+   },
+   {
+    "paras": [
+     "Die Metropole Wien lädt zum winterlichen Eisvergnügen vor dem Wiener Rathaus ein: vom 22. Januar bis 7.März kann man auf 1800 Quadratmetern übers Eis fahren. Die Musik dazu bestimmt den Fahrstil und reicht vom klassischen Walzer bis zur Diskomusik. Nachts werden auf der Eisbahn Partys veranstaltet, vom Samba - Fest bis zum Hip-Hop –Event. Speisen und Getränke gibt es an verschiedenen Ständen, Schlittschuhe und Stiefel kann man leihen. Informationen: Wiener Tourismusverband."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Für das Aktionsprogramm der Europäischen Union (EU) zur beruflichen Weiterbildung, Leonardo da Vinci, können noch bis zum 31. März Anträge gestellt werden. Ziel des Programms ist es, europäische Projekte zur beruflichen Weiterbildung zu unterstützen Anträge auf finanzielle unterstützen können die Institutionen stellen, die mit mindestens zwei weiteren europäischen Partnern an einem Projekt arbeiten wollen. Information: Nationale Koordinierungsstelle Leonardo da Vinci, Fehrbelliner Platz 3, D-10707 Berlin, Tel, 030/8643-0, Fax- 2637."
+    ],
+    "answer": 5
+   },
+   {
+    "paras": [
+     "Wien(SN.APA). Wie das Unterrichtsministerium mitteilte, sollen im kommenden. Jahr monatlich 70,000 Euro für Kulturprojekte an Schulen zur Verfügung gestellt werden. Unterstützt würden damit Veranstaltungen und Projekte, die das Verständnis der Kinder und Jugendlichen für die Künste wecken, das Interesse am Musisch – Kreativen verstärken und zu Kontakten und einer Auseinandersetzung mit Künstlern führen. Dadurch soll in altersgemäßer Form die ganzheitliche Entwicklung der Persönlichkeit von Kindern und Jugendlichen gefördert werden."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "Zum sechsten Mal veranstaltet das Comitato Genitori Binningen/Bottmingen seine breit angelegte multikulturelle Kunstausstellung „Arte“. An der Veranstaltung nehmen 70 Künstlerinnen und Künstler aus der Region sowie Gäste aus Italien, Frankreich, Deutschland und weiteren Ländern teil. Bei dem vor 18 Jahren gegründeten Comitato handelt es sich um einen Elternverein, der damals italienischsprachigen Kindern bei ihren Schulproblemen hilfreich zur Seite stand. Da die jetzige dritte Kindergeneration nicht mehr diese Probleme hat, suchte das Comitato nach neuen Aufgaben und fand in der Organisation der alljährlichen Kunstausstellung ein neues, interessantes Betätigungsfeld."
+    ],
+    "answer": 6
+   }
+  ],
+  "label": "Sprachaufenthalte, Eisfest, Kunstförderung"
+ },
+ {
+  "id": "b1-lesen1-09",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "CAROLINA/ALICIA",
+  "source": "quiz/228.html",
+  "headlines": [
+   "Familienbildung Schwerpunkt Beruf und Familie.",
+   "Demonstration gegen Fluglärm.",
+   "Flughafen Frankfurt wird 10 Jahre.",
+   "Flughafen Frankfurt beliebter Veranstaltungsort.",
+   "Experten gegen Vergrößerung des Flughafens.",
+   "Diskussion über Flughafen und Arbeitsplätze.",
+   "Neue Kurse: Spiele für Mütter und Kinder.",
+   "Umwelt und Flughafen: Ein Informationsabend der Bürger.",
+   "Neue Kurse für Kinder.",
+   "Neue Kurse: Museumsführung für junge Väter."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Der Frankfurter Flughafen wird weiter ausgebaut. Eine Gruppe von Frankfurter Bürgern aus den östlichen Stadtteilen, die sich seit Jahren aktiv für den Naturschutz und die Umwelt einsetzt, lädt für Donnerstag dieser Woche um 19.30 Uhr zu einem Informationsabend über den Ausbau des Frankfurter Flughafens ein. Im Bürgerhaus Ostend, Parkstraße 24, Clubraum 12, werden verschiedene Sprecher zu hören sein. Die Gruppe möchte Antworten auf folgende Fragen suchen: Wie viel Lärm durch Flugzeuge verträgt die Stadt? Oder welche Auswirkungen hat der Flugverkehr auf Umwelt und Natur?"
+    ],
+    "answer": 7
+   },
+   {
+    "paras": [
+     "Der Frankfurter Flughafen erfreut sich bei vielen Firmen als beliebter Ort für Veranstaltungen und Tagungen. Dies zeigt ein Bericht des Frankfurter Flughafens, der beim zehnjährigen Jubiläum des Kongresszentrums vorgelegt wurde. Im Jubiläumsjahr haben am Frankfurter Flughafen 6800 Veranstaltungen mit insgesamt 72000 Teilnehmern stattgefunden. Im Jahr davor waren es nur 6300 Veranstaltungen mit 70000 Gästen. Im Kongresszentrum, das direkt gegenüber dem Hauptgebäude des Flughafens liegt, gibt es 28 Konferenzräume für bis zu 200 Teilnehmer. Modernste Technik wie Laptop-Anschlüsse und Internetzugänge in allen Konferenzräumen sind ebenso vorhanden, wie ein Dolmetscherdienst und verschiedene Speisemöglichkeiten. Eine transportable Videokonferenz-Anlage ermöglicht Verbindungen in die ganze Welt."
+    ],
+    "answer": 3
+   },
+   {
+    "paras": [
+     "Eine Bürgergruppe mit dem Namen südliches Frankfurt lädt für Montag kommender Woche, um 19.30 Uhr ins Pfarrhaus St. Mauritius, Mauritiusstraße 14, zu einer öffentlichen Expertenbefragung zum Thema Arbeitsplätze am Frankfurter Flughafen ein. Der Gruppe liegen Berichte und Daten vor, die nach den Worten der Sprecher der Gruppe sehr fantastisch und zweifelhaft sind. Deshalb hat die Bürgergruppe südliches Frankfurt den Personalleiter des Frankfurter Flughafens, einen Experten aus dem Wirtschaftsministerium, einen bekannten Stadtentwicklungsplaner und einen Soziologen, der sich mit der Arbeitsplatzentwicklung in der Frankfurter Region beschäftigt, eingeladen. Im Anschluss an die Vorträge der Experten haben die Gäste Zeit, Fragen zu stellen."
+    ],
+    "answer": 5
+   },
+   {
+    "paras": [
+     "Das neue Halbjahresprogramm der evangelischen Familienbildungsstätte bringt eine Übersicht über viele Veranstaltungen. Neben Kursen wie Geburtsvorbereitung und Babypflege steht diesmal das Thema Berufstätige Eltern im Mittelpunkt. In Gruppen und Kursen vor allem für Frauen geht es darum, wie sich nach der Geburt eines Kindes Beruf und Familie miteinander vereinbaren lassen. Das Verhältnis zwischen Mann und Frau spielt eine große Rolle im Angebot der Familienbildung; hierzu gibt es wieder spezielle Programme nur für Frauen oder nur für Männer. Auch zum Verhältnis der Generationen (Großeltern und Enkelkinder) gibt es wieder Angebote. Darüber hinaus wartet das Programm mit Kursen für Entspannung und Zeitmanagement auf, die bei Fragen des Alltags helfen wollen."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "Die Volkshochschule Dornbirn bietet in den kommenden Wochen neue Kurse an. Am Mittwoch nächster Woche beginnen zwei Malkurse für Kinder. Zweieinhalb- bis vierjährige Kinder treffen sich um 15.30 Uhr, Kinder im Alter von fünf und sechs Jahren um 17.00 Uhr. Für Kinder im Alter zwischen eineinhalb und sechs Jahren und ihre Väter beginnt am Samstag um 10.00 Uhr eine feste Vater-Kind-Gruppe. Am darauffolgenden Samstag gibt es dann auch ein Treffen für Väter und Kinder bis dreieinhalb Jahren. Etwas anderes ist die Kultur- und Kreativwerkstatt am Montag nächster Woche. Aus Ton und Erde sollen Figuren nach afrikanischen Beispielen gebastelt werden. Zur Vorbereitung treffen sich die Teilnehmer am kommenden Montag zuerst im Museum. Anmeldung spätestens morgen bis 15.00 Uhr."
+    ],
+    "answer": 8
+   }
+  ],
+  "label": "Flughafen Frankfurt, Familienkurse"
+ },
+ {
+  "id": "b1-lesen1-10",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "VERA",
+  "source": "quiz/230.html",
+  "headlines": [
+   "Abendwanderungen ab 89 Euro.",
+   "Ausflugsziele für Literaturinteressierte.",
+   "Hinweis für Besucher der Bregenzer Festspiele.",
+   "Ihre Zeitung folgt Ihnen in den Urlaub.",
+   "Laute Musik stört den Nachbarn.",
+   "Musikveranstaltungen am Nachmittag.",
+   "Neue Zeitung für Ihre Urlaubsplanung.",
+   "Rekord: 70.000 Besucher im Bücherdorf.",
+   "Schlechtes Wetter: Festspiele abgesagt.",
+   "Wandern ohne Gepäck."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Wenn Sie verreisen, wünschen wir Ihnen erholsame und angenehme Ferientage. Bitte denken Sie daran, sich Ihre Zeitung in den Urlaubsort nachsenden zu lassen. Denn mit den Neuigkeiten von zu Hause und aus aller Welt lässt sich die schönste Zeit des Jahres erst richtig genießen. Die Nachsendung ist in ganz Europa kostenlos, die Höhe des Bezugspreises bleibt unverändert. Ausführliche Informationen und entsprechende Coupons finden Sie in Ihrem Europabericht. Rufen Sie uns einfach an:",
+     "Telefon 01 30-18 58 50 zum Nulltarif.",
+     "Hannoversche Allgemeine Neue Presse."
+    ],
+    "answer": 3
+   },
+   {
+    "paras": [
+     "Im Luftkurort Stadtkylf in der Mittelgebirgslandschaft des Oberen Kullas werden dreitägige Wanderungen ohne Gepäck veranstaltet die Rundwanderung im deutsch-belgischen Naturpark führt abends zu reservierten Zimmern. Die Betriebe übernehmen den Gepäcktransport zum nächsten Tagesziel. Die Wanderungen werden ganzjährig angeboten. In dem Wanderprogramm sind drei Übernachtungen mit Frühstück dreimal Gepäcktransport, eine Wanderkarte, eine Wegbeschreibung und ein Wanderpass enthalten. Der Pauschalbetrag beträgt pro Person 89 Euro.",
+     "Auskünfte:",
+     "Verkehrsverein Erholungsgebiet Oberes Kylltal.",
+     "Kurallee, 54589 Stadtkylf, Telefon (06597) 28 78."
+    ],
+    "answer": 9
+   },
+   {
+    "paras": [
+     "Für den einen ist es musikalischer Hochgenuss, für den anderen schlicht Lärm. Gemeint ist Musik, die aus Lautsprechern, Radios oder durch Musikinstrumente durch geöffnete Türen und Fenster bei sommerlichen Temperaturen ins Freie dringt. Die Gemeinde weist darauf hin, dass in der Mittagsruhe von 13 bis 15 Uhr und nachts von 22 bis 7 Uhr keine musikalische Ruhestörung erfolgen darf. Gartengeräte mit Motoren dürfen montags bis freitags nur von 8 bis 13 und von 15 bis 19 Uhr benutzt werden, an Sonnabenden von 9 bis 13 Uhr. An Sonn- und Feiertagen dürfen die Geräte nicht zum Einsatz kommen."
+    ],
+    "answer": 4
+   },
+   {
+    "paras": [
+     "Das erste deutsche Bücherdorf hat in Mühlbeck/ Fredersdorf (Sachsen – Anhalt) seit Ende September seine Tore geöffnet. In acht Antiquarten warten über 70 000 Bücher aus allen Bereichen der Literatur auf Interessenten. Das in reizvoller landschaftlicher Umgebung liegende Bücherdorf nahe Bitterfeld - unweit der A19 und des Flughafens Leipzig - ist aus allen Teilen Deutschlands leicht zu erreich. Geöffnet sind die Antiquariate auch am Samstag und Sonntag.",
+     "In Europa gibt es bereits acht solcher Bücherdörfer in Belgien, Frankreich, Großbritannien, den Niederlanden, Norwegen und der Schweiz. Initiatorin des deutschen Bücherdorfes ist Heidi Dehne (Tel. 03493/4 30 43)."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Die Bregenzer Festspiele sind bemüht, die Vorstellungen auch bei zweifelhafter Witterung bzw. leichtem Regen auf der Seebühne abzuhalten, weshalb es zu Verzögerungen des Beginns oder zu Unterbrechungen kommen kann. Sollte die Seeaufführung nicht stattfinden können, wird eine halbszenische Version von Porgy and Bess im Festspielhaus gegeben. Wir empfehlen unseren Gästen, bei unsicherer Wetterlage regenfester Kleidung den Vorzug zu geben und auf Schirme zu verzichten, da diese die Sicht beeinträchtigen. Das Spiel auf dem See wird ohne Pause gespielt. Die Spieldauer beträgt ca.2 Std. 45 Min."
+    ],
+    "answer": 2
+   }
+  ],
+  "label": "Zeitung im Urlaub, Wandern, Literatur"
+ },
+ {
+  "id": "b1-lesen1-11",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "THOMAS",
+  "source": "quiz/232.html",
+  "headlines": [
+   "Eine Karte – viele Vorteile.",
+   "Endlich Ferien ohne Kinder.",
+   "Günstiger Urlaub für Vereinsmitglieder.",
+   "Meer statt Berge.",
+   "Neues Wohnprojekt für Alleinerziehende.",
+   "Reisebüros weltweit vernetzt.",
+   "Schweizer Seen weiterhin sehr beliebt.",
+   "Söhne schenken mehr als Töchter.",
+   "Söhne werden großzügiger beschenkt.",
+   "Beratung: Wo auch Kinder ihren Spaß haben."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Das fängt ja gut an: Schon im Kinderzimmer werden Jungs bevorzugt – sie bekommen mehr geschenkt als Mädchen. Das ist das Ergebnis einer Untersuchung vom Bundesverband des Spielwaren-Einzelhandels. Bundesweit wurden 6500 Familien nach ihren Schenkgewohnheiten befragt. Fast immer wurden für die Söhne – auch schon im Babyalter – mehr gekauft. Zuständig für die Geschenke sind übrigens meist die Mütter."
+    ],
+    "answer": 8
+   },
+   {
+    "paras": [
+     "In diesem Sommer werden weitere 200 Großstadt-Jugendherbergen auf der ganzen Welt miteinander vernetzt. „ICYN“ heißt das Zauberwort – International Communication Youth Network. Das System wurde speziell für Jugendherbergen entwickelt. Für nur 15 Euro Jahresgebühr kann man mit der ICYN-Karte weltweit nicht nur Übernachtungen in anderen Herbergen reservieren, sondern auch unbegrenzt im Internet surfen, sogar gratis übers Internet telefonieren, Bahn- und Flugtickets bargeldlos buchen sowie günstige Konzerttickets bekommen."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "Ob zu Hause, irgendwo in der Schweiz oder im Ausland: Ferien mit Kindern wollen gut geplant sein. Wo gibt es denn Orte, wo Kinder noch Abenteuer erleben, Hotels oder Wohnungen, in denen sie sich wohl fühlen, wo aber gleichzeitig auch die Eltern auf ihre Rechnung kommen? Ruth Michaela Richter gibt Tipps, verrät Adressen und zeigt Beispiele. Damit werden sogar Städtereisen oder Schlossferien in England interessant."
+    ],
+    "answer": 9
+   },
+   {
+    "paras": [
+     "Die Sehnsucht nach dem Meer ist in der Schweiz groß, vor allem bei der jüngeren Generation. Ein Drittel der Schweizerinnen und Schweizer würde nach einer Umfrage im Tausch für eine Meeresküste die Hälfte der Berge hergeben. Die Zeitschrift „mare“ ließ über 1000 Personen in der Schweiz nach ihrem Verhältnis zum Meer befragen. Rund 42 Prozent der 15- bis 34-Jährigen würden – treu dem Motto der Jugendbewegung der 80er Jahre: „Nieder mit den Alpen, freie Sicht aufs Mittelmeer“ – den Tausch eingehen. In der Deutschschweiz könnten sich nur 29 Prozent von den Bergen trennen, in der Romandie sind es 37 und im Tessin 43 Prozent."
+    ],
+    "answer": 3
+   },
+   {
+    "paras": [
+     "Ob für die traditionelle Familie oder für Alleinerziehende: Der Verein für Familienherbergen in Gelsenkirchen bietet schon seit Jahren preisgünstige Ferien. Über 1100 Zimmer und Wohnungen – auch für das kleine Portemonnaie – stehen zwischen Nordsee und Sizilien den Mitgliedern im neuen Katalog zur Auswahl. Nichtmitglieder erhalten diesen Katalog gegen eine Gebühr von 5 Euro. Infos: Telefon 061/981 25 25 oder www.ferienwohnung.ch."
+    ],
+    "answer": 2
+   }
+  ],
+  "label": "Geschenke für Söhne, Urlaub, Meer"
+ },
+ {
+  "id": "b1-lesen1-12",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "TAMARA/JAKOB PAUL",
+  "source": "quiz/234.html",
+  "headlines": [
+   "Neue Untersuchung über Familien in der Schweiz.",
+   "Ein Jahr preiswert reisen.",
+   "Bahnfahren im nächsten Jahr um 25% teurer!",
+   "Ein Unternehmen mit vielen beruflichen Möglichkeiten.",
+   "Neue Kindersendung im Fernsehen.",
+   "Der Film soll echt sein: Schweizer Filmteam in Indien.",
+   "Wie man im Zug Leute kennen lernt.",
+   "Jeden Tag ein Stück Wirklichkeit im Fernsehen.",
+   "Buchtipp: Ausflüge für Familien.",
+   "Filmaufnahmen im Berner Oberland."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Immer wieder drehen indische Regisseure Szenen ihrer Kinofilme in den Schweizer Bergen. Warum nehmen sie die Strapazen und hohen Kosten einer solch langen Reise auf sich? Das Hamburger Abendblatt besuchte eines dieser Filmteams auf dem Drehplatz im idyllischen Berner Oberland und erhielt spannende und heitere Antworten."
+    ],
+    "answer": 9
+   },
+   {
+    "paras": [
+     "KIDTOURS – Ferien mit Kindern ist ein praktischer Ausflugsführer für Familien: mit 1000 Tipps, Tricks und Ideen für jeden Geschmack, jedes Alter und jedes Budget. Das übersichtliche, hübsch illustrierte Nachschlage Werk erhalten Sie für € 19,50 im Buchhandel oder direkt bei Werd Verlag, www.werd.net."
+    ],
+    "answer": 8
+   },
+   {
+    "paras": [
+     "Das Halbtax-Abo ist Ihr Schlüssel zu günstigen Reisen mit Bahn, Bus und Schiff und präsentiert sich im praktischen Kreditkartenformat. Schon beim Abo selbst können Sie zünftig sparen: Für ein Jahr Halbtax bezahlen Sie 150 Schweizer Franken. Und das ist noch nicht alles: Mit dem Halbtax-Abo sind Sie gut informiert. Zweimal jährlich erhalten Sie das Kundenmagazin mit vielen Reise-Ideen und exklusiven Reiseangeboten. Mit Ihrem Halbtax-Abo erhalten Sie 25 % Preisnachlass auf Zugfahrten von der Schweiz nach Deutschland und Österreich, wenn Sie Ihre Fahrkarte in der Schweiz kaufen. SBB CFF FFS – Schweizerische Bundesbahnen."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Dokumentarfilm und Seifenoper zusammen heißt Doku-Soap, stammt aus England und macht sich seit Jahren auch auf deutschen TV-Kanälen breit. Vor allem Privatsender haben sich als erfolgreiche Doku-Soap-Sender etabliert. In vielen TV-Serien kann man das wirkliche Leben von Menschen verfolgen und mit ihnen mitleben. Zurzeit besonders erfolgreich: die Sendung „Tausche Familie“, die täglich um 18 Uhr viele Zuschauer vor den Fernseher lockt."
+    ],
+    "answer": 7
+   },
+   {
+    "paras": [
+     "Wir wollen dir bei der Berufswahl helfen: die deutsche Bahn, ein Unternehmen mit Zukunft. Viele Berufe ändern sich im Laufe der Zeit. Genauso wie die Interessen im Leben. Und trotzdem gibt es Neigungen und Fähigkeiten, die du lange Zeit in deinem Leben behalten wirst. So zum Beispiel die Freude am Kontakt mit Menschen. Oder die Begeisterung für fremde Sprachen. Oder das Arbeiten in der freien Natur und im Team. Oder das Interesse an Technik und die Freude am Handwerk. Je nachdem, wofür du dich interessierst, kannst du bei der Deutschen Bahn aus insgesamt 15 Lehrberufen wählen. Um die richtige Entscheidung zu treffen, lohnt es sich, sich gründlich zu informieren, zum Beispiel aus unserer Website www. Bahn.de."
+    ],
+    "answer": 3
+   }
+  ],
+  "label": "Berner Oberland, Reisen, Fernsehen"
+ },
+ {
+  "id": "b1-lesen1-13",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "JAN",
+  "source": "quiz/235.html",
+  "headlines": [
+   "Abendwanderungen ab 89 Euro.",
+   "Neues für Literaturinteressierte.",
+   "Hinweis für Besucher der Bregenzer Festspiele.",
+   "Ihre Zeitung folgt Ihnen in den Urlaub.",
+   "Laute Musik stört den Nachbarn.",
+   "Musikveranstaltungen am Nachmittag.",
+   "Neue Zeitung für Ihre Urlaubsplanung.",
+   "Rekord: 70.000 Besucher im Bücherdorf.",
+   "Schlechtes Wetter: Festspiele abgesagt.",
+   "Wandern ohne Gepäck."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Wenn Sie verreisen, wünschen wir Ihnen erholsame und angenehme Ferientage. Bitte denken Sie daran, sich Ihre Zeitung in den Urlaubsort nachsenden zu lassen. Denn mit den Neuigkeiten von zu Hause und aus aller Welt lässt sich die schönste Zeit des Jahres erst richtig genießen. Die Nachsendung ist in ganz Europa kostenlos, die Höhe des Bezugspreises bleibt unverändert. Ausführliche Informationen und entsprechende Coupons finden Sie in Ihrem Europabericht. Rufen Sie uns einfach an:",
+     "Telefon 01 30-18 58 50 zum Nulltarif.",
+     "Hannoversche Allgemeine Neue Presse."
+    ],
+    "answer": 3
+   },
+   {
+    "paras": [
+     "Im Luftkurort Stadtkylf in der Mittelgebirgslandschaft des Oberen Kullas werden dreitägige Wanderungen ohne Gepäck veranstaltet die Rundwanderung im deutsch-belgischen Naturpark führt abends zu reservierten Zimmern. Die Betriebe übernehmen den Gepäcktransport zum nächsten Tagesziel. Die Wanderungen werden ganzjährig angeboten. In dem Wanderprogramm sind drei Übernachtungen mit Frühstück dreimal Gepäcktransport, eine Wanderkarte, eine Wegbeschreibung und ein Wanderpass enthalten. Der Pauschalbetrag beträgt pro Person 89 Euro.",
+     "Auskünfte:",
+     "Verkehrsverein Erholungsgebiet Oberes Kylltal.",
+     "Kurallee, 54589 Stadtkylf, Telefon (06597) 28 78."
+    ],
+    "answer": 9
+   },
+   {
+    "paras": [
+     "Für den einen ist es musikalischer Hochgenuss, für den anderen schlicht Lärm. Gemeint ist Musik, die aus Lautsprechern, Radios oder durch Musikinstrumente durch geöffnete Türen und Fenster bei sommerlichen Temperaturen ins Freie dringt. Die Gemeinde weist darauf hin, dass in der Mittagsruhe von 13 bis 15 Uhr und nachts von 22 bis 7 Uhr keine musikalische Ruhestörung erfolgen darf. Gartengeräte mit Motoren dürfen montags bis freitags nur von 8 bis 13 und von 15 bis 19 Uhr benutzt werden, an Sonnabenden von 9 bis 13 Uhr. An Sonn- und Feiertagen dürfen die Geräte nicht zum Einsatz kommen."
+    ],
+    "answer": 4
+   },
+   {
+    "paras": [
+     "Das erste deutsche Bücherdorf hat in Mühlbeck/ Fredersdorf (Sachsen – Anhalt) seit Ende September seine Tore geöffnet. In acht Antiquarten warten über 70 000 Bücher aus allen Bereichen der Literatur auf Interessenten. Das in reizvoller landschaftlicher Umgebung liegende Bücherdorf nahe Bitterfeld - unweit der A19 und des Flughafens Leipzig - ist aus allen Teilen Deutschlands leicht zu erreich. Geöffnet sind die Antiquariate auch am Samstag und Sonntag.",
+     "In Europa gibt es bereits acht solcher Bücherdörfer in Belgien, Frankreich, Großbritannien, den Niederlanden, Norwegen und der Schweiz. Initiatorin des deutschen Bücherdorfes ist Heidi Dehne (Tel. 03493/4 30 43)."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Die Bregenzer Festspiele sind bemüht, die Vorstellungen auch bei zweifelhafter Witterung bzw. leichtem Regen auf der Seebühne abzuhalten, weshalb es zu Verzögerungen des Beginns oder zu Unterbrechungen kommen kann. Sollte die Seeaufführung nicht stattfinden können, wird eine halbszenische Version von Porgy and Bess im Festspielhaus gegeben. Wir empfehlen unseren Gästen, bei unsicherer Wetterlage regenfester Kleidung den Vorzug zu geben und auf Schirme zu verzichten, da diese die Sicht beeinträchtigen. Das Spiel auf dem See wird ohne Pause gespielt. Die Spieldauer beträgt ca.2 Std. 45 Min."
+    ],
+    "answer": 2
+   }
+  ],
+  "label": "Zeitung im Urlaub, Wandern, Bregenzer Festspiele"
+ },
+ {
+  "id": "b1-lesen1-14",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "VIKTOR",
+  "source": "quiz/237.html",
+  "headlines": [
+   "Nur wenige lesen im Zug.",
+   "Bahnfahren bei älteren Menschen immer beliebter.",
+   "Per Internet leichter ans Ziel.",
+   "Männer fahren besser.",
+   "Hilfe beim Reisen mit der Bahn.",
+   "Frauen finden den richtigen Weg.",
+   "Neuer Deutschkurs in Solothurn.",
+   "Jetzt wird auch im Zug gelernt.",
+   "Lesen im Zug ist beliebt.",
+   "Neue Verkehrsregeln für Autofahrer."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Frauen kommen genauso gut an ihr Ziel wie Männer, sie geben nur nicht so damit an. Das ergab eine Studie der Eberhard – Karls – Universität Tübingen mit 600 Testpersonen. Obwohl Frauen sich so gut zurechtfinden wie Männer. Wenn Frauen allein unterwegs sind, fragen sie öfter nach dem Weg und freuen sich, wenn ihnen Freunde helfen. Die Tübinger Forscher nennen das ein kommunikatives. Orientierungsmodell Männer dagegen verfahren sich lieber dreimal, als einmal um Hilfe zu bitten. Dabei spielt offsichtlich die Erziehung eine Rolle."
+    ],
+    "answer": 5
+   },
+   {
+    "paras": [
+     "Bahnfahren ist entspannend und lädt zum Lesen ein. Deswegen liest auch etwa die Hälfte aller Reissenden während ihrer Banfahrt. Frauen sind dabei lesefreudiger als Männer: 63 Prozent von ihnen steigen mit dem Buch in den Zug unterwegs ist, verbringt im Durchschnitt etwa eine Stunde und 28 Minuten mit dem Lesen eines Buches oder einer Zeitung. Ein Zehntel aller Bahnreisenden gesteht, dass sie keine Buchleser sind. Dies sind die wesentlichen Ergebnisse einer Studie der Stiftung Lesen in Zusammenarbeit mit der Deutschen Bahn."
+    ],
+    "answer": 8
+   },
+   {
+    "paras": [
+     "Der friere Verein junger Mädchen heißt nun Cornpagna und hat sich zu einem modernen gemeinnützigen Dienstleistungsbetrieb gewandelt. Das wichtigste Ziel des Vereins ist es weiterhin, Menschen zu begleiten. Diese Dienstleistung richtet sich vor allem an Menschen, die Hilfe angewiesen sind: Alleinreisende Kinder alte und behinderte Menschen. Die Reisen werden am Ausgangsbahnhof abgeholt und mit den öffentlich Verkehrsmitteln bis zum Zielort begleitet."
+    ],
+    "answer": 4
+   },
+   {
+    "paras": [
+     "Christine zum Stein, Leiterin der Volkshochschule Solothurn (VHS), ist begeistert: Super gelaufen seien die Kurse, die die VHS in diesem Quartal in den Morgenzügen angeboten hat. Weil sich das Pilotprojekt von VHS und RBS auf der Strecke Solothurn–Bern bestens bewährt hat, sollen künftig auch Pendlerinnen und Pendler in umgekehrter Richtung die Möglichkeit erhalten, während der Bahnfahrt Sprachen zu lernen: Zug ab Bern, mit einem Kurs in neuer Rechtschreibung. Ebenfalls angeboten werden Englisch, Italienisch und Französisch."
+    ],
+    "answer": 7
+   },
+   {
+    "paras": [
+     "Sie sind in der Schweiz zu einem Fest eingeladen aber auf der Einladung steht nur die Adresse? Kein Problem, auch ohne Auto: Seit einiger Zeit hat er Internet Fahrplan der Schweizerischen Bundesbahnen (www.sbb.ch) einen großen Bruder. Bis jetzt konnte man nur Verbindungen von Bahnhöfen zu Bahnhöfen oder Haltestellen zu abfragen. Neuerdings ist das auch für den Weg von einer Adresse zu einer anderen möglich. Der elektronische Fahrplan führt Sie automatisch zum Haltepunkt des öffentlichen Verkehrs der am nächsten bei der Zieladresse liegt. Das ist mit dem Verkehrsleitsystem für Autos vergleichbar, das Sie aber auch in der verkehrten Richtung durch Einbahnstraßen führen kann. Beim öffentlichen Verkehr kommt das glücklicherweise nicht vor."
+    ],
+    "answer": 2
+   }
+  ],
+  "label": "Lesen und Lernen im Zug, Bahn"
+ },
+ {
+  "id": "b1-lesen1-15",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "ALEX & CORA",
+  "source": "quiz/240.html",
+  "headlines": [
+   "Eltern trotz Kritik mit der Schule zufrieden.",
+   "Elektromobilität für Angestellte.",
+   "Stärkung von Bus und Bahn.",
+   "Schule und Umweltschutz.",
+   "Bald keine Firmenwagen mehr?",
+   "Ticketpreise bei der Bahn.",
+   "Lehrerberuf wird immer attraktiver.",
+   "Engagement für die Natur.",
+   "Preissenkungen bei Bus, Straßenbahn und U-Bahn!",
+   "Zu wenig Lehrer - Stadt reagiert."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Sie haben Mitarbeiter, die gern mit dem Fahrrad zur Arbeit kommen? Warum dann nicht mehr E-Bikes leasen statt nur teure Firmenwagen? Gerade In Städten kommt man mit einem E-Bike schneller und bequemer ans Ziel als mit dem Auto. Und Parkplatzprobleme gibt es auch nicht. Sie fördern zudem die Gesundheit Ihrer Mitarbeiter und schonen die Umwelt, und dabei können Sie noch Steuern sparen.",
+     "Bei der BikeLaasing GmbH bekommen Sie Angebote, die zu Ihnen passen. Melden Sie sich bei uns an, und wir kümmern uns um den Rest."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Die Bahn erhöht dieses Jahr die Ticketpreise nicht. Dies soll die Bahn attraktiver machen, sodass mehr Menschen die Züge nutzen. Ob dies wirklich erfolgreich ist, bestreiten manche Experten. Sie argumentieren, dass das Auto in Deutschland zu beliebt ist. Günstiger werden außerdem die Tickets im öffentlichen Nahverkehr, weil dann nicht mehr so viele Berufstätige mit. Dem Auto zur Arbeit fahren. Ob diese Maßnahmen wirklich erfolgreich sind, wird sich zeigen. Experten sind sich einig: ein Schritt in die richtige Richtung!"
+    ],
+    "answer": 5
+   },
+   {
+    "paras": [
+     "Vergangenen Monat wurden etwa tausend Eltern von der Stiftung Schulqualität befragt, ob sie mit der Schule ihrer Kinder zufrieden sind. Dabei sagten 80%, dass die Schule gut oder sogar sehr gut sei. Und das, obwohl nur 40% der Eiter denken, dass die Kinder in der Schule auf den Beruf vorbereitet werden. Die Schülerinnen und Schüler sollten mehr über Ökonomie lernen. Außerdem sagten über 60%, dass das Thema Umweltschutz im Unterricht eine größere Rolle spielen sollte."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "Berlin. In der Hauptstadt herrscht weiterhin Lehrermangel: Tausende Lehrkräfte fehlen. Mittlerweile unterrichten sogar schon Studierende die Schülerinnen und Schüler der Hauptstadt, weil sich nicht genügend ausgebildete Lehrkräfte finden. Die Unterrichtsqualität leidet stark. Daher plant der Berliner Senat eine Werbekampagne, um den Lehrerberuf attraktiver zu gestalten. Dabei sollen auch Menschen in anderen Berufen angesprochen werden; zugleich denkt man über eine Erhöhung der Gehälter für Lehrerinnen und Lehrer nach."
+    ],
+    "answer": 9
+   },
+   {
+    "paras": [
+     "KaturVerband ist der größte Umweltverband in Deutschland. Er engagiert sich für Umwelt- und Tierschutz. Sie wollen sich auch aktiv gegen Umweltverschmutzung einsetzen? Sie wollen sich für mehr Naturschutz engagieren? ‚Dann sind Sie bei uns richtig. Wir haben regelmäßige Treffen und führen Informationsveranstaltungen zu verschiedenen aktuellen Themen durch, außerdem gibt es eine monatliche Mitgliederzeitschrift, Melden Sie sich einfach bei uns."
+    ],
+    "answer": 7
+   }
+  ],
+  "label": "Elektromobilität, Bahnpreise, Schule"
+ },
+ {
+  "id": "b1-lesen1-16",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "RITA",
+  "source": "quiz/242.html",
+  "headlines": [
+   "Schweizer sollen gesunder leben.",
+   "Neu im Trend: Jung und gesund - mit der Schokolade.",
+   "Studie zeigt: Heiraten macht dick.",
+   "Japanische Studie: Vielschläfer leben länger.",
+   "Die Mehrheit der Schweizer treibt aktiv Sport.",
+   "Statistik: Unverheiratete haben oft ein paar Kilos zu viel.",
+   "Teures Essen für mehr Jugend und Schönheit.",
+   "USA: Nachfrage nach freuen Lebensmitteln geht zurück.",
+   "Schokolade essen - jung bleiben.",
+   "Weniger schlafen - länger leben."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Der Schokolade-Boom zeigt sich hierzulande nicht nur im hohen Verbrauch (jeder Schweizer isst fast 12 Kilo Schokolade im Jahr!), nein, er hat nun auch die Schönheitsindustrie erreicht. Vom 16. Januar bis zum 24. Februar bietet das Grand Hotel Bad Ragaz unter dem Namen Choco Therapy zahlreiche kosmetische Behandlungsmethoden mit Schokolade an die Bäder Massagen und Hautcremes mit Kakao sind durchaus ernst gemeint, denn Kakao soll eine belebende Eigenschaft haben, die den Menschen jung und gesund aussehen lässt."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Frisch verheiratete Paare nehmen oft schon in den Flitterwochen einige Kilos zu, weil sie ihre Essgewohnheiten ändern. Das belegt eine neue Studie. In Deutschland sind fast die Hälfte der verheirateten Frauen und circa zwei Drittel der Ehrenmänner übergewichtig. Alleinstehende sind vermutlich schlanker, weil sie besonderen Wert auf ihr Äußeres legen, mehr Sport treiben und sich selten Zeit für gemütliche Mahlzeiten nehmen."
+    ],
+    "answer": 2
+   },
+   {
+    "paras": [
+     "Wer acht Stunden und länger schläft, hat eine deutlich kürzere Lebenserwartung. Das berichtete das Apothekenmagazin „Gesundheit“ am Mittwoch und bezog sich dabei auf eine neue japanische Studie. Schlecht für die Männer, denn laut dieser Studie schlafen Männer im Durchschnitt eine halbe Stunde länger pro Nacht als Frauen. Aber es gibt auch eine gute Nachricht für die Viel- und Langschläfer: Wer lange schläft, hat weniger Gewichtsprobleme und fühlt sich gesünder."
+    ],
+    "answer": 9
+   },
+   {
+    "paras": [
+     "Nach dem Motto beschwingt und bewegt starten die Schweizer Gesundheitsbehörden eine landesweite Bewegungskampagne. Dabei sollte die Schweizer Bevölkerung aufgerufen werden, ausgewogen zu essen und sich täglich zu bewegen. Fast zwei Drittel der Bevölkerung in der Schweiz sind wenig aktiv und essen zu viel. Die Kampagne soll den Leuten zeigen, wie Sport und gesunde Ernährung ohne großen Aufwand in den Alltag integriert werden können, z.B. mit einem Spaziergang am Mittag oder mit einem Apfel zum Znüni statt Schokolade."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "Du bist, was du isst hat als Slogan ausgedient. Heute muss es heißen: Gut aussehen mit dem richtigen Essen. Der Trend kommt aus den USA: Dort kaufen bereits viele Leute neue teure Lebensmittel mit wissenschaftlichen Inhaltsstoffen, die dem Kunden jüngeres und schöneres Aussehen versprechen. So bietet z.B. ein New Yorker Nobelhotel das Menü Gegen-Graue-Haare an, das gegen das Älterwerden wirken soll. Aber wer wird schon eine solche Mahlzeit bestellen? Millionen von Leuten, so die Trendforscher. Und zwar aus dem einfachen Grund, weil jeder jung und gut aussehen will, und das mit möglichst wenig Aufwand."
+    ],
+    "answer": 6
+   }
+  ],
+  "label": "Heiraten macht dick, Schlaf, Gesundheit"
+ },
+ {
+  "id": "b1-lesen1-17",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "MIROSLAV",
+  "source": "quiz/244.html",
+  "headlines": [
+   "Baumaterial für saubere Luft.",
+   "Bäume als Lebensraum.",
+   "Betonfreies Bauen wieder im Trend.",
+   "Entspannungstechniken im Alltag.",
+   "Erst die Arbeit, dann das Vergnügen.",
+   "Firmen organisieren Partys in der Freizeit.",
+   "Fortbildung zur Yogatrainerin.",
+   "Holz als natürlicher Baustoff.",
+   "Neue umweltfreundliche Wohnformen.",
+   "Seminar „Umweltbewusstes“ Bauen."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Ein neuer Trend in Sachen Wohnen setzt sich immer mehr durch: Ökodörfer. Ihre Vielfalt ist groß. Außerdem bieten sie eine echte Alternative zur Anonymität und dem Großstadtleben. Nicht nur auf sich selbst, sondern auch auf einen bewussten Umgang mit Gesellschaft und Natur soll in Zukunft geachtet werden. Bei den neuen Wohnungen setzt man auf ökologisches Bauen und auf erneuerbare Energien. Die meisten Ökosiedlungen verfügen über Seminarzentren, in denen Lehrgänge zu dieser neuen Form des Miteinanders angeboten werden."
+    ],
+    "answer": 8
+   },
+   {
+    "paras": [
+     "Angebot für Menschen, die durch ihren Beruf überlastet sind: „Yoga und Meditation für das innere Gleichgewicht“. Renate Loebner, ausgebildete Yogalehrerin, erklärt und zeigt in Wochenendseminaren in einem Haus am See, wie es funktioniert. Die Diplom-Biologin bezeichnet Yoga als Kraftquelle für Körper, Geist und Seele. Mit diesen Methoden können gestresste Menschen in kurzer Zeit wieder zur Ruhe kommen, da die körperlichen und geistigen Übungen relativ schnell zu erlernen sind."
+    ],
+    "answer": 3
+   },
+   {
+    "paras": [
+     "Grau, trocken und hart: Der Baustoff Beton hat einen eher langweiligen Ruf. Dabei ist er ein Multitalent. Je nach Rezeptur wird Beton nun sogar zum Luftreiniger in Großstädten. Der neue Zement mit dem Namen TioCem ist das Ergebnis eines knapp vierjährigen Forschungsprojekts. Er reagiert auf Licht und kann bis zu 90 Prozent der Schadstoffe aus der Luft entfernen."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "Immer mehr Menschen erfüllen sich einen Traum: ein eigenes Baumhaus. Die Baustile sind so unterschiedlich wie die Besitzer, sie dienen zum Beispiel als Gästezimmer oder Teehäuser. Viele nutzen sie sogar in den Sommermonaten zum Schlafen. Baumhaus-Spezialist Erwin Köstinger freut sich über diese Entwicklung: Kind-Baumhäuser können nicht nur zum Wohnen, sondern auch zum Arbeiten als Büro genutzt werden."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "In Großstädten gehören sie schon zum Alltagsleben die Partys nach der Arbeit. Neben Musik und Tanz umfasst das Angebot bei solchen Partys auch die Möglichkeit zu einem Imbiss, in der Regel als Ersatz für das Abendessen. Kein Wunder, dass sich aus solchen Treffen, die in der Mehrzahl von Alleinstehenden besucht werden, schon jede Menge Freundschaften und Partnerschaften fürs Leben ergeben haben."
+    ],
+    "answer": 4
+   }
+  ],
+  "label": "Umweltfreundlich wohnen, Entspannung"
+ },
+ {
+  "id": "b1-lesen1-18",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "KARLA",
+  "source": "quiz/246.html",
+  "headlines": [
+   "Autofahrer schlafen schlechter.",
+   "Dieses Getränk bei Hitze vermeiden.",
+   "Genuss, der uns gut tut.",
+   "Kaffee hat keinen Einfluss auf Gesundheit.",
+   "Kaffeekonsum steigt auf sechs Tassen täglich.",
+   "Leichter Schlaf bei heller Nacht.",
+   "Mehr trinken bei starker Hitze.",
+   "Stress auf dem Arbeitsweg führt zu Schlafmangel.",
+   "Wenn Genussmittel gefährlich werden.",
+   "Wissenschaftler empfehlen Mittagsschlaf."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Schätzungen zufolge werden weltweit täglich etwa drei Milliarden Tassen Kaffee getrunken. Viele benötigen das Koffein, um wach in den Tag zu starten. Aber ab einer bestimmten Menge kann Koffein zu einem erhöhten Blutdruck führen. Laut Wissenschaftlern gilt dieser als einer der wichtigsten Risikofaktoren für Herz Kreislauf-Erkrankungen, Sie stellten fest: Bei mehr als sechs Tassen Kaffee pro Tag nimmt das Risiko für Herzerkrankungen um bis zu 22 Prozent zu."
+    ],
+    "answer": 8
+   },
+   {
+    "paras": [
+     "Um den Kreislauf in Schwung zu bringen, trinken viele Menschen Kaffee. Vor allem, wenn sie mehrere Stunden arbeiten und sich konzentrieren müssen. Diese Energie vom Koffein halt aber nicht sehr lange, denn der Kreislauf sinkt wieder und die Müdigkeit kehrt zurück. Vor allem bei hohen Temperaturen sollte man nicht zu viel Kaffee trinken, weil einen das noch mehr ins Schwitzen bringt."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Wer eine neue Arbeitsstelle sucht, sollte sich über Folgende im Klaren sein: Berufliches Pendeln wird oftmals als anstrengend angesehen. Eine gesundheitliche Belastung für viele Pendler ist zu wenig Schlaf. Wer nicht genug schläft, wird oft müde und unkonzentriert. Gründe für Schlafstörungen können auch die vielen Alltagsprobleme von Pendlern sein: Verspätungen, Staus, Baustellen oder einfach nur viel Verkehr."
+    ],
+    "answer": 7
+   },
+   {
+    "paras": [
+     "Ist der Vollmond daran schuld, dass wir nachts schlecht schlafen? Bisher konnte noch keine Studie zu 100 Prozent beweisen, dass der Vollmond wirklich zu Schlafstörungen führt. Allerdings vermutet man, dass die Qualität des Schlafes bei manchen durch die Helligkeit des Vollmondes leidet. Allein die Erwartung, bei einer Vollmondnacht. Schlechter zu schlafen, kann diesen Effekt auslösen. Deshalb raten Schlafforscher sensible Menschen dazu, die Schlafzimmer abzudunkeln."
+    ],
+    "answer": 5
+   },
+   {
+    "paras": [
+     "Kann Kaffeetrinken doch gesund sein? Wenn man englischen Studien glaubt, dann gibt es mehr gesundheitliche Vorteile als Nachteile, eine gute Nachricht für regelmäßige Kaffeegenießer. Den größten positiven Effekt sollen diejenigen erreichen, die drei bis vier Tassen Kaffee am Tag trinken. Laut Forschern soll das Kaffeetrinken das Risiko für bestimmte Krankheiten senken, wie zum Beispiel Krebserkrankungen. Auf den Kreislauf soll dieses beliebte Getränk keine negativen Auswirkungen haben."
+    ],
+    "answer": 2
+   }
+  ],
+  "label": "Kaffee, Hitze, Schlafmangel"
+ },
+ {
+  "id": "b1-lesen1-19",
+  "level": "b1",
+  "part": "lesen1",
+  "type": "headline_match",
+  "title": "MORITZ",
+  "source": "quiz/247.html",
+  "headlines": [
+   "Bürgermeister eröffnet Weihnachtsmarkt.",
+   "Glasflaschen nicht so gut wie gedacht.",
+   "Innenstadt mit Christbäumen geschmückt.",
+   "Laufend die Welt vom Müll befreien.",
+   "Mit der eigenen Dose in den Supermarkt.",
+   "Neue Sportart aus Schweden.",
+   "Plastikflaschen immer beliebter.",
+   "Regionale Produkte im Supermarkt.",
+   "Supermarkt setzt auf Plastik.",
+   "Weihnachtsmarkt für Kunst-Begeisterte."
+  ],
+  "texts": [
+   {
+    "paras": [
+     "Man muss auch mal mutig sein! Das dachte sich Jannik. Warum ist es so mutig? Seit drei Jahren kauft er regelmäßig in einem Unverpackt-Laden ein.",
+     "„Dabei spare ich nicht nur eine Menge Plastik“, sagt er. „Auch an der Frische der Produkte merkt man einen Unterschied. Die Schokolade bei uns ist immer knackiger als im Supermarkt.“ Offenbar sind Unverpackt-Läden gerade im Trend. Das merkt man auch daran, dass in den letzten zwei Jahren doppelt so viele Läden eröffnet haben. Doch es funktioniert: Die Kundinnen und Kunden geben mehr aus, weil es der Umwelt gut geht."
+    ],
+    "answer": 4
+   },
+   {
+    "paras": [
+     "Warum nicht das Angenehme mit dem Nützlichen verbinden?",
+     "„Umweltschutz fängt mit kleinen Schritten an. Ich fahre jetzt seit Monaten mit meinem Rad zur Arbeit. Da tue ich etwas für mich, aber auch für die Umwelt“, sagt Lea. Seit ihrem Auslandssemester in Schweden ist sie überzeugt: „Dort ist Umweltschutz ganz selbstverständlich.“ „Warum kann man nicht auch hier sein Hobby mit dem Umweltschutz verbinden?“"
+    ],
+    "answer": 3
+   },
+   {
+    "paras": [
+     "Wir merken deutlich, dass Getränke in Glasflaschen wieder beliebter werden, besonders aber Mineralwasser, berichtet Jürgen Fischer auf der Getränkemesse in Düsseldorf. Auch die Verkaufszahlen bestätigen diesen Trend. Dabei sind Glasflaschen nicht unbedingt besser für die Umwelt als Plastikflaschen. Der Grund ist der teilweise ange Tir es für Milch zum Beispiel nur die die mich Glasflaschen ab Durchschnitt Wind ene En 721 Kilometer transportiert BE ankommt."
+    ],
+    "answer": 1
+   },
+   {
+    "paras": [
+     "Am 25. November beginnt wieder der Frankfurter Weihnachtsmarkt. Los geht es um 17:05 Uhr mit einem Glockenspiel von der Nikolaikirche. Danach gibt es eine Rede des Bürgermeisters. Es ist für mich immer etwas ganz Besonderes, den Weihnachtsbaum mit seinen 6500 Lichtern zu sehen, erzählt dieser der Frankfurter Rundschau. 700 Sterne sollen den Bavaria verschönern. Das HR-Roche-Abendprogramm sorgt für gemütliche Stimmung mit Weihnachtsliedern."
+    ],
+    "answer": 0
+   },
+   {
+    "paras": [
+     "Ein Spaziergang in der Regensburger Altstadt ist in der Weihnachtszeit besonders schön. Im Schatten des Alten Rathauses und der Lucr Markt zum Träumen ein. Suchen Sie noch ein besonderes Geschenk? Dann sind Sie dort genau richtig denn Handwerker poloenberen und verkaufen Ire Produkte aus Metall, Glas oder Holz. Und Kreativen wird ohne Behere für Musik und Theater geboten. Außerdem gibt es heißen Apfelsaft aus der Region."
+    ],
+    "answer": 9
+   }
+  ],
+  "damaged": true,
+  "damaged_reasons": [
+   "Christmas market text has lost words",
+   "glass-bottle text ends in unreadable fragments"
+  ],
+  "label": "Mehrwegdose, Müll, Weihnachtsmarkt"
+ }
+]
