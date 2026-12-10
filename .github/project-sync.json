@@ -1,0 +1,27 @@
+{
+  "project": { "owner": "NobitaMVQ", "number": 0 },
+  "priority": {
+    "field": "Priority",
+    "labels": { "priority: high": "P0", "priority: medium": "P1", "priority: low": "P2" }
+  },
+  "team": {
+    "field": "Team",
+    "labels": {
+      "team: Product & Engineering": "Product & Engineering",
+      "team: Content": "Content"
+    },
+    "assignees": {
+      "team: Product & Engineering": "NobitaMVQ",
+      "team: Content": "NobitaMVQ"
+    }
+  },
+  "iteration": {
+    "field": "Iteration",
+    "milestones": {
+      "Iteration 1": "Iteration 1",
+      "Iteration 2": "Iteration 2",
+      "Iteration 3": "Iteration 3"
+    },
+    "clearFor": ["Backlog"]
+  }
+}

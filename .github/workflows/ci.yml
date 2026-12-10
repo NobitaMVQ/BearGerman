@@ -1,0 +1,25 @@
+# Runs on every push and pull request. The required status check for `master` is the job name: `check`.
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Formatting of the tooling files, and the study data (JSON shapes, recordings, counts).
+      - run: npm run check
+      # Opens the real page at phone size, visits every tab, fails on any error.
+      - run: |
+          npx http-server public -p 8787 -s &
+          for i in $(seq 1 20); do curl -sf http://localhost:8787/ >/dev/null && break; sleep 1; done
+          node scripts/smoke.mjs
+        env:
+          SMOKE_URL: http://localhost:8787/
+          CHROMIUM_PATH: /usr/bin/google-chrome

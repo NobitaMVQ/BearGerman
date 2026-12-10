@@ -1,0 +1,22 @@
+{
+  "name": "beargerman",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bear German: a telc German (A1-B2) study web app: vocabulary flashcards, grammar, mock tests",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "validate": "node scripts/validate-content.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "check": "prettier --check . && node scripts/validate-content.mjs"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "playwright-core": "^1.65.1",
+    "prettier": "^3.9.10",
+    "wrangler": "^4.153.0"
+  }
+}
